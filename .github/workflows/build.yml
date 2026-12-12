@@ -30,6 +30,9 @@ jobs:
       - name: Generate website
         run: yarn run build:prod
 
+      - name: Check redirects
+        run: ./_dev_/redirects-check
+
       # Options are in lychee.toml; absolute links to the site itself are remapped onto the generated files
       - name: Check links
         uses: lycheeverse/lychee-action@v2
@@ -44,3 +47,11 @@ jobs:
         run: |
           yarn run start:e2e &
           yarn run cy:ci
+
+      - name: Upload screenshots of failed tests
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: cypress-screenshots
+          path: cypress/screenshots
+          if-no-files-found: ignore

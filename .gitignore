@@ -2,6 +2,7 @@
 *.iml
 /.idea/
 /.yarn/
+/cypress/screenshots/
 /node_modules
 /public/
 /resources/

@@ -1,0 +1,117 @@
+#!/usr/bin/python3
+#=======================================================================================================================
+# Check the Netlify _redirects file in the generated site. Netlify silently ignores rules it doesn't understand, and
+# neither the Hugo server nor the link checker processes this file.
+# Synopsis:
+#     redirects-check [directory]
+# Arguments:
+#     directory  Directory with the generated site. Default is 'public' in the project directory
+#=======================================================================================================================
+
+import pathlib
+import re
+import sys
+import urllib.parse
+
+LANGUAGES = ('en', 'ru', 'nl')
+
+# Rules that must be present, in this order: the first matching rule wins. Each is (source, target, status, conditions)
+ROOT_RULES = [
+    ('/', '/ru/', 302, 'Language=ru,uk,be'),
+    ('/', '/ru/', 302, 'Country=ru,ua,by'),
+    ('/', '/nl/', 302, 'Language=nl'),
+    ('/', '/nl/', 302, 'Country=nl,be'),
+    ('/', '/en/', 301, ''),
+]
+NOT_FOUND_RULES = [
+    ('/nl/*', '/nl/404.html', 404, ''),
+    ('/ru/*', '/ru/404.html', 404, ''),
+    ('/*', '/en/404.html', 404, ''),
+]
+
+
+def check(site: pathlib.Path) -> list[str]:
+    """Check the _redirects file in the given site directory and return a list of errors."""
+    errors = []
+    rules = []
+    for num, line in enumerate((site / '_redirects').read_text(encoding='utf-8').splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith('#'):
+            continue
+        m = re.fullmatch(r'(/\S*)\s+(/\S*)(?:\s+(\d{3}))?((?:\s+\w+=\S+)*)', line)
+        if not m:
+            errors.append(f'line {num}: malformed rule: {line}')
+            continue
+        # Netlify's default status is 301
+        rules.append((m[1], m[2], int(m[3] or 301), m[4].strip()))
+
+        # The target must be an existing page
+        target = site / urllib.parse.unquote(m[2]).lstrip('/')
+        if not (target / 'index.html' if m[2].endswith('/') else target).is_file():
+            errors.append(f'line {num}: target does not exist: {m[2]}')
+
+    # Check for rules that can never apply
+    seen = set()
+    for source, target, _, conditions in rules:
+        if (source, conditions) in seen:
+            errors.append(f'duplicate rule for {source} (to {target})')
+        seen.add((source, conditions))
+
+    # Fixed rules
+    if rules[:len(ROOT_RULES)] != ROOT_RULES:
+        errors.append('the file must start with the root URL rules')
+    if rules[-len(NOT_FOUND_RULES):] != NOT_FOUND_RULES:
+        errors.append('the file must end with the 404 rules')
+
+    # Everything in between is about post permalinks
+    by_source = {}
+    for source, target, status, conditions in rules[len(ROOT_RULES):-len(NOT_FOUND_RULES)]:
+        m = re.fullmatch(rf'(?:/({"|".join(LANGUAGES)}))?/blog/post/(\d+)', source)
+        if not m or status != 301 or conditions:
+            errors.append(f'unexpected rule: {source} to {target}')
+            continue
+        if not target.startswith(f'/{m[1]}/blog/post/' if m[1] else '/'):
+            errors.append(f'{source} leads to a different language: {target}')
+        by_source[source] = target
+
+    # A permalink must work with and without leading zeroes, as well as without a language
+    for source, target in by_source.items():
+        prefix, post_id = source.rsplit('/', 1)
+        if by_source.get(f'{prefix}/{post_id.lstrip("0")}', target if prefix == '/blog/post' else None) != target:
+            errors.append(f'{source}: missing or different redirect without leading zeroes')
+        if len(post_id) == 4 and f'/blog/post/{post_id}' not in by_source:
+            errors.append(f'{source}: missing redirect without a language')
+
+    # Every post must have a permalink
+    targets = {urllib.parse.unquote(t) for t in by_source.values()}
+    posts = 0
+    for lang in LANGUAGES:
+        for page in (site / lang / 'blog/post').glob('[0-9]*/[0-9]*/*/index.html'):
+            # Skip Hugo aliases, which are mere client-side redirects
+            if re.search(r'http-equiv="?refresh', page.read_text(encoding='utf-8')[:1000]):
+                continue
+            posts += 1
+            url = f'/{page.parent.relative_to(site)}/'
+            if url not in targets:
+                errors.append(f'no permalink redirect for post {url}')
+    if not posts:
+        errors.append('no posts found')
+
+    print(f'Checked {len(rules)} redirects for {posts} posts: {len(errors)} errors')
+    return errors
+
+
+def main() -> None:
+    project_dir = pathlib.Path(__file__).resolve().parent.parent
+    site = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else project_dir / 'public'
+    if not (site / '_redirects').is_file():
+        sys.exit(f'{site}/_redirects not found. Run `yarn build:prod` first')
+    errors = check(site)
+    for e in errors:
+        print(f'ERROR: {e}', file=sys.stderr)
+    if errors:
+        sys.exit(1)
+
+
+if __name__ == '__main__':
+    main()

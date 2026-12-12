@@ -82,6 +82,14 @@ module:
         - source: static
           target: static
 
+# Snippets are only meant for inclusion with the include-file shortcode: don't publish them as pages
+cascade:
+    - target:
+          path: /blog/_snippets/**
+      build:
+          render: never
+          list: never
+
 # Related indices settings
 related:
     threshold: 0

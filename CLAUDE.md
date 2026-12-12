@@ -2,6 +2,12 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Ground rules
+
+- Never run `git commit`. When work is done, propose a commit message for the user to use instead. The message must not
+  include any Claude tags or annotations (no `Co-Authored-By: Claude…`, `Claude-Session:` or "Generated with Claude
+  Code" lines).
+
 ## What this is
 
 The source of [yktoo.com](https://yktoo.com/) — a trilingual (en/ru/nl) Hugo static site combining a blog, a
@@ -37,6 +43,15 @@ yarn cy:ci                       # headless Chrome, no video
 yarn cypress run --spec cypress/e2e/site.cy.ts   # a single spec
 ```
 
+If port 1313 is taken (e.g. by `yarn start`), Hugo silently picks another one and the tests hit the wrong server. Use:
+`yarn start:e2e --port 14313 --renderToMemory` together with `CYPRESS_BASE_URL=http://localhost:14313 yarn cy:ci`.
+
+`cypress/support/e2e.ts` applies to every test: requests to third-party hosts are answered by stubs (`stubs.ts`), any
+`console.error()` on the page fails the test, and the cookie bar is suppressed. Pages used by the specs are listed in
+`support/util.ts`: pick old, stable content there, never "the latest post". When adding a layout, add a page using it
+to `smoke.cy.ts`. Netlify `_redirects` aren't covered, since the Hugo server doesn't process them: see
+`_dev_/redirects-check` below.
+
 `yarn test` is not wired up — it exits 1.
 
 Link checking uses [lychee](https://lychee.cli.rs/) offline over the built `public/`: internal links, images, scripts
@@ -47,6 +62,9 @@ and `#fragment` anchors. Absolute `https://yktoo.com/…` links (canonical, href
 ```bash
 yarn build:prod && ./_dev_/link-check
 ```
+
+`_dev_/redirects-check` validates the generated `public/_redirects` (root and 404 rules, existing targets, a permalink
+for every post); CI runs it after the production build.
 
 `_dev_/link-check` pins the lychee version bundled by the action; keep the two in step when Dependabot bumps the
 action.

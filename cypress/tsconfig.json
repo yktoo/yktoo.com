@@ -1,7 +1,7 @@
 {
     "compilerOptions": {
         "target": "ES2019",
-        "lib": ["ES2019", "dom"],
+        "lib": ["ES2019", "dom", "dom.iterable"],
         "types": ["cypress", "node"]
     },
     "include": [
