@@ -33,7 +33,7 @@ will not do:
 ```bash
 yarn start:e2e &                 # hugo server, production env, :1313
 yarn cy                          # interactive runner (Chrome)
-yarn cy:ci                       # headless, no video
+yarn cy:ci                       # headless Chrome, no video
 yarn cypress run --spec cypress/e2e/site.cy.ts   # a single spec
 ```
 

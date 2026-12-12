@@ -60,6 +60,11 @@ $enable-gradients: true;
 @import "vendor/magnific-popup";
 @import "vendor/cookieconsent";
 
+// FontAwesome 7 makes all icons fixed-width by default: revert to their natural width
+:root {
+    --fa-width: auto;
+}
+
 // Override Bootstrap vars
 .btn-primary, .btn-secondary {
     --bs-btn-color:        #fff;

@@ -10,7 +10,7 @@
         "clean": "rm -rf public",
         "copy-assets": "cp public/en/_redirects public/ && rm public/index.html",
         "cy": "cypress open --e2e --browser chrome",
-        "cy:ci": "cypress run --config video=false",
+        "cy:ci": "cypress run --browser chrome --config video=false",
         "test": "echo \"Error: no test specified\" && exit 1",
         "start": "hugo server -DFO",
         "start:e2e": "hugo server --minify --disableBrowserError --disableFastRender --disableLiveReload --environment=production"
@@ -23,18 +23,18 @@
         "devDependencies": {}
     },
     "dependencies": {
-        "@fortawesome/fontawesome-free": "^6.7.2",
+        "@fortawesome/fontawesome-free": "^7.3.1",
         "@popperjs/core": "^2.11.8",
-        "bootstrap": "^5.3.8",
+        "bootstrap": "^5.3.9",
         "cookieconsent": "^3.1.1",
-        "gsap": "^3.15.0",
-        "jquery": "^3.7.1",
+        "gsap": "^3.15.1",
+        "jquery": "^4.1.0",
         "magnific-popup": "^1.2.0"
     },
     "devDependencies": {
-        "cypress": "^15.20.1",
+        "cypress": "^16.5.1",
         "sass-embedded": "^1.109.0",
         "typescript": "^5.9.3"
     },
-    "packageManager": "yarn@4.18.0"
+    "packageManager": "yarn@4.19.0"
 }
