@@ -29,7 +29,7 @@
     {{- $ld = merge $ld (dict "keywords" (union .Params.categories .Params.tags)) }}
 {{- end }}
 <!-- Description -->
-{{- $ld = merge $ld (dict "description" (default .Summary .Params.description | .RenderString | plainify)) }}
+{{- $ld = merge $ld (dict "description" (default .Summary .Description | .RenderString | plainify)) }}
 <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
 {{- end }}
 

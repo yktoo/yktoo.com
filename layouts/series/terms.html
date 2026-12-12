@@ -36,7 +36,7 @@
                 <!-- Name -->
                 <h5 class="card-title">{{ .Page.Title }}</h5>
                 <!-- Description -->
-                {{- with .Page.Params.description -}}
+                {{- with .Page.Description -}}
                 <p class="card-subtitle text-muted">{{ . | $.RenderString }}</p>
                 {{- end }}
             </div>

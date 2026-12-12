@@ -10,7 +10,7 @@
         {{- range .Pages }}
         <tr>
             <td class="date">{{ partial "date" (dict "date" .Date "long" false) }}</td>
-            <td><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.description }}<br>{{ . | $.RenderString }}{{ end }}</td>
+            <td><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }}<br>{{ . | $.RenderString }}{{ end }}</td>
         </tr>
         {{- end }}
     </table>

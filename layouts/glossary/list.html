@@ -2,7 +2,7 @@
 
 {{ define "main" }}
 <section id="glossary-term">
-    {{ .Params.description | .RenderString | default .Content }}
+    {{ .Description | .RenderString | default .Content }}
 
     <!-- Detail link, which is the first page corresponding to the glossary term, if any -->
     {{- range first 1 .Pages }}

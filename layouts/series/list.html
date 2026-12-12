@@ -19,7 +19,7 @@
 
 {{- define "main" }}
 <!-- Description -->
-{{- with .Params.description }}
+{{- with .Description }}
 <p class="series-description">{{ . | $.RenderString }}</p>
 {{- end }}
 

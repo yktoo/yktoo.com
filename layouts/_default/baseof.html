@@ -15,7 +15,13 @@
     <title>{{ block "title" . }}{{ with .Title }}{{ . | $.RenderString | plainify | safeHTML }} | {{ else }}{{ if .IsHome }}{{ T "blogTitle" }} | {{ i18n "blog" }} | {{ end }}{{ end }}{{ .Site.Title }}{{ end }}</title>
 
     <!-- Stylesheets -->
-    <link href="{{ (resources.Get `main.scss` | toCSS | minify).Permalink }}" rel="stylesheet">
+    {{- /* Bootstrap 5 and FontAwesome 6 still rely on @import and other features deprecated in Dart Sass */}}
+    {{- $sassOpts := dict
+        "transpiler" "dartsass"
+        "silenceDeprecations" (slice "import")
+        "silenceDependencyDeprecations" true }}
+    {{- $css := resources.Get `main.scss` | css.Sass $sassOpts | minify }}
+    <link href="{{ $css.Permalink }}" rel="stylesheet">
 
     <!-- RSS feed -->
     {{ with .OutputFormats.Get "RSS" -}}

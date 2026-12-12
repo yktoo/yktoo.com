@@ -10,6 +10,7 @@ bundled by Hugo Pipes. Deployed to Netlify (`netlify.toml`); CI in `.github/work
 
 Requires **Hugo extended** at the minimum set in `module.hugoVersion` in the config, and Node with Yarn 4 via Corepack.
 The exact Hugo and Node versions are pinned in the CI workflow and `netlify.toml`; bump all three Hugo versions together.
+Node no longer bundles Corepack (since v25), so CI installs it from npm; Netlify installs its own copy.
 
 ## Commands
 
@@ -125,11 +126,12 @@ variables, not overrides. `layouts/partials/scripts.html` concatenates jQuery �
 cookieconsent → GSAP/ScrollTrigger → `assets/main.js` into one minified bundle; **a new JS dependency must be appended
 to that slice**, and FontAwesome webfonts are mounted into `static/webfonts`.
 
-SCSS goes through Hugo's built-in libsass (`toCSS` in `layouts/_default/baseof.html`). That constrains the
-dependencies: **FontAwesome must stay on 6.x** — 7.x uses SCSS that libsass cannot parse, and moving to it means
-switching to Dart Sass (`css.Sass` with `transpiler: dartsass` plus a `sass-embedded` dependency), which in turn
-breaks the `@import`s of the plain-CSS dependencies (magnific-popup, cookieconsent) unless they are mounted under
-an `.scss` name.
+SCSS is compiled with Dart Sass (`css.Sass` with `transpiler: dartsass` in `layouts/_default/baseof.html`). The
+compiler comes from the `sass-embedded` dev dependency: **run Hugo through `yarn`**, which puts `node_modules/.bin` on
+the `PATH`; a bare `hugo` fails with "Dart Sass not found" unless `sass` is installed globally. Plain-CSS dependencies
+(magnific-popup, cookieconsent) can only be inlined via `@import` under an `.scss` name, so they are mounted into
+`assets/vendor/*.scss` in the config. `@import` deprecations are silenced, as are all deprecations in dependencies,
+because Bootstrap 5 relies on them; in our own SCSS use the `sass:color` module rather than the global colour functions.
 
 `assets/main.js` is a single jQuery-ready block: GSAP scroll animations (`[data-slide-in]`), cookie consent (strings
 injected from i18n by the template), scroll-to-top, image lightbox (`.image-popup`), copy-permalink, the audio player

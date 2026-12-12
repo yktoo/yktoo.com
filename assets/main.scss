@@ -1,3 +1,5 @@
+@use "sass:color";
+
 // Import fonts
 @import url('https://fonts.googleapis.com/css?family=Arimo|Noto+Sans|Roboto+Condensed&display=swap');
 
@@ -15,9 +17,9 @@ $h5-font-size: 1.15rem;
 $h6-font-size: 1rem;
 
 // Our own vars
-$primary-fade:   fade_out($primary, 0.7);
-$primary-light:  adjust_color($primary, $saturation: -50%, $lightness: 40%);
-$primary-pale:   adjust_color($primary, $saturation: -70%, $lightness: 20%);
+$primary-fade:   color.adjust($primary, $alpha: -0.7);
+$primary-light:  color.adjust($primary, $saturation: -50%, $lightness: 40%, $space: hsl);
+$primary-pale:   color.adjust($primary, $saturation: -70%, $lightness: 20%, $space: hsl);
 $primary-accent: #ffcc00; // Accent brand colour
 $link-hover-bg:  #333333;
 
@@ -54,8 +56,9 @@ $enable-gradients: true;
 @import "node_modules/@fortawesome/fontawesome-free/scss/fontawesome";
 @import "node_modules/@fortawesome/fontawesome-free/scss/solid";
 @import "node_modules/@fortawesome/fontawesome-free/scss/brands";
-@import "node_modules/magnific-popup/dist/magnific-popup";
-@import "node_modules/cookieconsent/build/cookieconsent.min";
+// These two are plain CSS, mounted under an .scss name in the Hugo config so that Sass inlines them
+@import "vendor/magnific-popup";
+@import "vendor/cookieconsent";
 
 // Override Bootstrap vars
 .btn-primary, .btn-secondary {
@@ -226,7 +229,7 @@ td.date {
 // Blockquotes
 blockquote {
     background-color: $gray-100;
-    border-left: 2px solid transparentize($primary, 0.6);
+    border-left: 2px solid color.adjust($primary, $alpha: -0.6);
     border-bottom-right-radius: 18px;
     padding: 1rem;
 
@@ -462,7 +465,7 @@ kbd {
         }
         .blog-post-image-credit {
             font-size: 85%;
-            color: fade_out($body-color, 0.3);
+            color: color.adjust($body-color, $alpha: -0.3);
         }
     }
 }
@@ -730,7 +733,7 @@ a {
     margin-left: 0.25rem;
     margin-right: 0.25rem;
     line-height: 1;
-    --bs-btn-bg: #{adjust-color($secondary, $lightness: 45%)};
+    --bs-btn-bg: #{color.adjust($secondary, $lightness: 45%, $space: hsl)};
 
     @include media-breakpoint-up(sm) {
         line-height: 1.5;

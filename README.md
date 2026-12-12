@@ -7,8 +7,8 @@ This repository contains the code that runs [yktoo.com](https://yktoo.com/).
 
 ## Requirements
 
-* Node.js 24.x
-* Hugo extended 0.169+
+* Node.js 26.x, with Corepack (`npm install -g corepack`; no longer bundled with Node)
+* Hugo extended 0.172.1+
 
 ## Build
 

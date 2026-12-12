@@ -66,12 +66,17 @@ services:
 module:
     hugoVersion:
         extended: true
-        min: "0.169.0"
+        min: "0.172.1"
     mounts:
         - source: node_modules
           target: assets/node_modules
         - source: assets
           target: assets
+        # Plain-CSS dependencies: Dart Sass can only inline them via @import under an .scss name
+        - source: node_modules/magnific-popup/dist/magnific-popup.css
+          target: assets/vendor/magnific-popup.scss
+        - source: node_modules/cookieconsent/build/cookieconsent.min.css
+          target: assets/vendor/cookieconsent.scss
         - source: node_modules/@fortawesome/fontawesome-free/webfonts
           target: static/webfonts
         - source: static

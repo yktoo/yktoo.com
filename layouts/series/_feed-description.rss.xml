@@ -1,1 +1,1 @@
-{{- T "blog" }}: {{ .Title }} — {{ .Params.description -}}
+{{- T "blog" }}: {{ .Title }} — {{ .Description -}}
