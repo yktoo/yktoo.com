@@ -8,6 +8,13 @@
     <!-- Link to self -->
     <link rel="canonical" href="{{ .Permalink }}">
 
+    <!-- Links to all language versions of the page, including itself -->
+    {{- if and .IsTranslated (ne .Kind "404") }}
+        {{- range .AllTranslations }}
+    <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+        {{- end }}
+    {{- end }}
+
     <!-- Favicon   -->
     <link rel="shortcut icon" type="image/x-icon" href="{{ `favicon.ico` | absURL }}"/>
 
