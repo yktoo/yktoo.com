@@ -45,10 +45,9 @@ I'll definitely keep watching their development.
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "vk8aep1d3egnluw7pepd" "Modern Value (EP)" >}}|2018|Modern Value (EP)|
 |{{< albumimg "urvmudhuqwbnauudfq6a" "Kepler" >}}           |2019|Kepler (single)|
 |{{< albumimg "btpfw0rmcqwk38su1raj" "Iris" >}}             |2019|Iris (single)|
-{{< /table >}}
+{.table-striped .table-headless}

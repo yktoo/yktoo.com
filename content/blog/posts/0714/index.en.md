@@ -56,7 +56,6 @@ To my great regret the band ceased to exist after a tragic car accident, which h
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "ebpljukzszqbngfdbixi" "Lavori in Corso"         >}}|1997|Lavori in Corso        |
@@ -64,4 +63,4 @@ To my great regret the band ceased to exist after a tragic car accident, which h
 |{{< albumimg "ztqgisp3lwj4kp3fww9f" "Work in Progress — Live" >}}|2001|Work in Progress — Live|
 |{{< albumimg "g5169lc9ptx50we6phev" "Kaleidoscope"            >}}|2007|Kaleidoscope           |
 |{{< albumimg "svzrfc1e09cortfds2dv" "4th"                     >}}|2008|4th                    |
-{{< /table >}}
+{.table-striped .table-headless}

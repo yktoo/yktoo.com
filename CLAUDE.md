@@ -131,8 +131,12 @@ resolved to actual pages, tagged `class="internal"`, and titled with the page's 
 internal link calls `errorf` and fails the build**. A link may target another language with an `xx;` prefix, e.g.
 `[text](ru;/blog/…)`.
 
+Markdown tables go through `layouts/_default/_markup/render-table.html`, which wraps them in `.table-responsive` and always
+adds the `table` class. Put extra classes on the line right after the table (no blank line in between):
+`{.table-striped .table-narrow}`. A `#` immediately following the leftmost `|` turns the row into a subheading.
+
 Custom shortcodes in `layouts/shortcodes/` are used heavily in content (`imgfig`, `opener-image`, `carousel`, `toc`,
-`table`, `spoiler`, `wiki`, `abbr`, `fl` for foreign-language spans, `video`, `stats`, `snapcraft-card`,
+`spoiler`, `wiki`, `abbr`, `fl` for foreign-language spans, `video`, `stats`, `snapcraft-card`,
 `rss-permalink`, `audio-page-player`, …). Read the shortcode's comment header for its argument order before using it.
 
 ### Assets

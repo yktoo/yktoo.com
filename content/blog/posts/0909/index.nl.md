@@ -51,13 +51,11 @@ Met mijn afspeellijst van ruim **16 duizend** nummers kon Ymuse prima overweg, m
 
 En toen kwam Claude, wat in feite een revolutie betekende op het gebied van applicatieprogrammering (en ik ben er nog steeds niet helemaal uit). Ik vroeg hem uit te zoeken waar al de resources naartoe gingen. Slechts zes minuten later bleek dat de grootste vertraging werd veroorzaakt door de procedure voor het leegmaken van de lijst: deze verwijderde rijen van de eerste tot de laatste, en bij elke verwijdering moest GTK het filter voor alle overgebleven rijen opnieuw berekenen. De vraag "waarom" laat ik liever over aan de ontwikkelaars van `gtk_list_store_clear()`. Claude voerde ondertussen een benchmark uit met de verwijderingsvolgorde omgekeerd, van de laatste rij naar de eerste, en de resultaten waren, nou ja, merkwaardig:
 
-{{< table "table" >}}
 | Rijen  | Verwijderen vanaf het begin | Verwijderen vanaf het einde | Lijst vullen (ter vergelijking) |
 |--------|-----------------------------|-----------------------------|---------------------------------|
 | 10.000 | 0,68 s                      | 0,034 s                     | 0,31 s                          |
 | 20.000 | 3,99 s                      | 0,060 s                     | 0,74 s                          |
 | 40.000 | 21,06 s                     | 0,127 s                     | 1,52 s                          |
-{{< /table >}}
 
 Bij een lijst met **40 duizend** rijen ging het verwijderen maar liefst **166** keer sneller! Vervolgens hebben we het laden nog verder geoptimaliseerd door rijen uit het filter (`GtkTreeModelFilter`) te verbergen wanneer dit niet in gebruik is, en hebben we nog een paar andere trucjes toegepast. Het resultaat is dat Ymuse zelf met mijn afspeellijst echt vlot werkt.
 

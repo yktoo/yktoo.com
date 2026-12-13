@@ -36,8 +36,7 @@ In my humble opinion, it's just brilliant (which is the case with most works by 
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "zmn3nfdrol2jexdpgyxw" "Reinventing the Past">}}|2010|Reinventing the Past|
-{{< /table >}}
+{.table-striped .table-headless}

@@ -66,10 +66,9 @@ All in all, highly recommended. And I'll stay tuned in for more "greatest hits".
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "lyqdeigosmglmkf4gzkn" "Greatest Hits (EP)" >}}|2015|Greatest Hits (EP)|
 |{{< albumimg "xbaw2hwvyvn9n192uycm" "Dunno" >}}             |2016|Dunno|
 |{{< albumimg "ijh1xppz1sakjyhyie7a" "Yeah Whatever" >}}     |2018|Yeah Whatever|
-{{< /table >}}
+{.table-striped .table-headless}

@@ -49,10 +49,9 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "e37g5liif6owtumudial" "Gravity" >}}             |1998|Gravity             |
 |{{< albumimg "cmdpxpouhsrayuvclo8x" "Radio Waves Goodbye" >}} |2002|Radio Waves Goodbye |
 |{{< albumimg "flruaazr0gwlkgfxqjtm" "Malice in Wonderland" >}}|2012|Malice in Wonderland|
-{{< /table >}}
+{.table-striped .table-headless}

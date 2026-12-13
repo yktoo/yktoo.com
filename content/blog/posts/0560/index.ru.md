@@ -46,8 +46,7 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "ulkscyet6aiopzcfm1rw" "Cosmogenesis" >}}|2010|Cosmogenesis|
-{{< /table >}}
+{.table-striped .table-headless}

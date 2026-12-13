@@ -36,8 +36,7 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "zmn3nfdrol2jexdpgyxw" "Reinventing the Past">}}|2010|Reinventing the Past|
-{{< /table >}}
+{.table-striped .table-headless}

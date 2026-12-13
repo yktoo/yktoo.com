@@ -46,10 +46,9 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "hkrhtdermmijp2lketwb" "Gradus (сингл)" >}}|2014|Gradus (сингл)|
 |{{< albumimg "t0fosxrhkpfhprcr7agf" "Causa (EP)" >}}    |2015|Causa (EP)|
 |{{< albumimg "hx5d5apubwccnqz6onn9" "Sy" >}}            |2017|Sy|
-{{< /table >}}
+{.table-striped .table-headless}

@@ -42,7 +42,6 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "wkpsft0ftiylqdlr7rzv" "2010 songs" >}}             |2011|2010 songs             |
@@ -53,7 +52,7 @@ series: music
 |{{< albumimg "o7hgmwsjgbsk6uqzzzig" "Hidden Dimensions" >}}      |2017|Hidden Dimensions      |
 |{{< albumimg "axn2icwhbcgoxiesjaqx" "Dream Reflection" >}}       |2018|Dream Reflection       |
 |{{< albumimg "cihrjxpvyvepaugudbi5" "The Garden of Existence" >}}|2019|The Garden of Existence|
-{{< /table >}}
+{.table-striped .table-headless}
 
 
 

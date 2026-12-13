@@ -16,7 +16,6 @@ It's time to fulfil my promise and publish a review of my "[inflatable treasure]
 
 ## Specifications
 
-{{< table "table table-striped table-headless" >}}
 |                                     |                                                                                 |
 |-------------------------------------|---------------------------------------------------------------------------------|
 |Product model                        |MJCQ01QJ                                                                         |
@@ -30,7 +29,7 @@ It's time to fulfil my promise and publish a review of my "[inflatable treasure]
 |Max. charging time                   |3 hours                                                                          |
 |Single charge performance            |41 footballs (1 min each), 8 bike tyres (3 min each), or 5 car tyres (6 min each)|
 |Price                                |About [**€ 40** on AliExpress](http://ali.pub/3unhyy)                 |
-{{< /table >}}
+{.table-striped .table-headless}
 
 ## What's in the box
 

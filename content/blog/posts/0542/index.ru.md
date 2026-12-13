@@ -42,7 +42,6 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |#Yvette Young|||
@@ -56,4 +55,4 @@ series: music
 |{{< albumimg "ppgfoh0j6xqy1k3rvekq" "Ares (сингл)" >}}                    |2017|Ares (сингл)|
 |{{< albumimg "j4doxtvatbee2kpdhic6" "Effloresce" >}}                      |2018|Effloresce|
 |{{< albumimg "v4nxm0y6ebduaxgrrg17" "Acoustics" >}}                       |2019|Acoustics|
-{{< /table >}}
+{.table-striped .table-headless}

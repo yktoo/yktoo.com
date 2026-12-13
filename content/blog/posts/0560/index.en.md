@@ -46,8 +46,7 @@ People keep summoning *Gru* in comments, demanding more music. Yet, no reply so 
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "ulkscyet6aiopzcfm1rw" "Cosmogenesis" >}}|2010|Cosmogenesis|
-{{< /table >}}
+{.table-striped .table-headless}

@@ -21,7 +21,6 @@ For all other countries, the Dutch customs regulation [establishes](https://www.
 
 This can be [summarised](https://www.postnl.nl/ontvangen/pakket-ontvangen/pakket-uit-het-buitenland/) in the following table:
 
-{{< table "table" >}}
 |Shipment kind     |Declared value      |VAT|Customs duty|Processing cost|
 |------------------|--------------------|:-:|:----------:|:-------------:|
 |#EU countries    |
@@ -31,7 +30,6 @@ This can be [summarised](https://www.postnl.nl/ontvangen/pakket-ontvangen/pakket
 |• Purchase        |**€ 22…150**        |Yes|      No    |     € 13      |
 |• Purchase        |Above **€ 150**     |Yes|      Yes   |     € 13      |
 |• Gift            |Up to **€ 45**      |No |      No    |     No        |
-{{< /table >}}
 
 ## VAT
 
@@ -48,7 +46,6 @@ A duty is to be paid for all packages valued above **€ 150**. This one is a 
 
 Dutch Tax Office [provides](https://www.belastingdienst.nl/wps/wcm/connect/nl/internetaankopen/content/hoeveel-betaal-ik-de-douane-als-ik-iets-koop-bij-buitenlandse-webshop) the following examples:
 
-{{< table "table table-narrow table-striped" >}}
 |Category             |Customs duty             |
 |---------------------|------------------------:|
 |Headphones and mikes |                     0…2%|
@@ -62,7 +59,7 @@ Dutch Tax Office [provides](https://www.belastingdienst.nl/wps/wcm/connect/nl/in
 |Make-up              |                       0%|
 |Car and bike parts   |                   3…4.5%|
 |Watches              | 4.5% (€ 0.30…0.80/piece)|
-{{< /table >}}
+{.table-narrow .table-striped}
 
 So, for instance, if you buy an item worth **€ 21.95**, you'll pay exactly that amount. But if your item costs **€ 22.50**, the total price will all of a sudden soar to `22.50 + 13 + (22.50 × 0.21)` = **€ 40.23**.
 

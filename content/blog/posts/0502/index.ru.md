@@ -47,10 +47,9 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "vk8aep1d3egnluw7pepd" "Modern Value (EP)" >}}|2018|Modern Value (EP)|
 |{{< albumimg "urvmudhuqwbnauudfq6a" "Kepler" >}}           |2019|Kepler (сингл)|
 |{{< albumimg "btpfw0rmcqwk38su1raj" "Iris" >}}             |2019|Iris (сингл)|
-{{< /table >}}
+{.table-striped .table-headless}

@@ -8,6 +8,10 @@ enableRobotsTXT: true
 
 markup:
     goldmark:
+        parser:
+            attribute:
+                # Allow attributes after block elements, e.g. {.table-striped} after a table
+                block: true
         renderer:
             unsafe: true
 

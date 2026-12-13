@@ -49,8 +49,6 @@ comentario --config-write-to=/path/to/file.yaml
 
 Некоторые параметры были сгруппированы и/или переименованы; ниже представлен обзор наиболее важных из них.
 
-{{< table "table table-striped" >}}
-
 | Было                   | Стало                        | Эквивалент в виде переменной  |
 |------------------------|------------------------------|-------------------------------|
 | `-v`                   | `--log.level=info`           | `$LOG_LEVEL=info`             |
@@ -63,8 +61,7 @@ comentario --config-write-to=/path/to/file.yaml
 | `--stats-max-days`     | `--stats.max-days`           | `$STATS_MAX_DAYS`             |
 | `--no-live-update`     | `--lu.disable`               | `$NO_LIVE_UPDATE`             |
 | `--ws-max-clients`     | `--lu.max-clients`           | `$WS_MAX_CLIENTS`             |
-
-{{< /table >}}
+{.table-striped}
 
 Более подробную информацию см. на соответствующей [странице документации](https://docs.comentario.app/en/configuration/backend/static/).
 

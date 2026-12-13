@@ -38,7 +38,6 @@ The tracks' names are all related to space, which, along with the music itself, 
 
 **Andromida** is also strikingly prolific. It has released as many as five albums and a dozen singles in the last three years.
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "hxfdt9fkcq55w2lrjxdn" "Celestial" >}}          |2016|Celestial (EP)|
@@ -57,5 +56,5 @@ The tracks' names are all related to space, which, along with the music itself, 
 |{{< albumimg "lvwwlcfl2mqq7kwu4szc" "Lose You to Love Me" >}}|2019|Lose You to Love Me (Single)|
 |{{< albumimg "hxoahuz6fkavgjq8azhw" "Take What You Want" >}} |2019|Take What You Want (Single)|
 |{{< albumimg "yl37ovgnr2sgjvlmooyd" "Metalbirb 64" >}}       |2019|Metalbirb 64 (Single)|
-{{< /table >}}
+{.table-striped .table-headless}
 

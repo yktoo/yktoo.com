@@ -52,8 +52,7 @@ The only thing I didn't really appreciate in *Esc* was lots of growling vocals. 
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "vrepna7soyvffps7yuj4" "Esc">}}|2015|Esc|
-{{< /table >}}
+{.table-striped .table-headless}

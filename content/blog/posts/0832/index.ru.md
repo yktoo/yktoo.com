@@ -59,8 +59,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ntfuflzi19edrfsgftjg.
 
 ## Спецификации
 
-{{< table "table table-headless table-striped" >}}
-
 |                          |                                                                                                     |
 |--------------------------|-----------------------------------------------------------------------------------------------------|
 | Модель                   | {{< fl "Denver DAB-18" >}}                                                                          |
@@ -71,7 +69,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ntfuflzi19edrfsgftjg.
 | Дисплей                  | Двухстрочный, монохромный ЖК, с настройкой яркости                                                  |
 | Габариты                 | **21,6**×**11,3**×**14,8** см                                                                       |
 | Масса                    | **1,4** кг                                                                                          |
-{{< /table >}}
+{.table-headless .table-striped}
 
 ## В эксплуатации
 

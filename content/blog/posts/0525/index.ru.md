@@ -48,8 +48,7 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "ut0l6euobvh5kfm72sfx" "Meridian (EP)" >}}|2014|Meridian (EP)|
-{{< /table >}}
+{.table-striped .table-headless}

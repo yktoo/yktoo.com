@@ -90,7 +90,6 @@ series: business
 {{< fl "Zelfstandigenaftrek" >}} будет постепенно [уменьшаться](https://www.kvk.nl/advies-en-informatie/prinsjesdag/zelfstandigenaftrek-in-9-jaar-fors-omlaag/) с **€ 7 280** до **€ 5 000** по следующей схеме:
 
 {{< spoiler "Посмотреть таблицу" >}}
-{{< table "table table-narrow table-striped" >}}
 |Год |Сумма вычета|
 |:--:|-----------:|
 |2019|     € 7 280|
@@ -103,7 +102,7 @@ series: business
 |2026|     € 5 530|
 |2027|     € 5 280|
 |2028|     € 5 000|
-{{< /table >}}
+{.table-narrow .table-striped}
 {{< /spoiler >}}
 
 В течение **9** лет вычет уменьшится на **€ 2 280**.

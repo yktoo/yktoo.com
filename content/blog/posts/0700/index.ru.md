@@ -45,8 +45,7 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "kqknz66alkl8u3n9kdoh" "Presto" >}}|2003|Presto|
-{{< /table >}}
+{.table-striped .table-headless}

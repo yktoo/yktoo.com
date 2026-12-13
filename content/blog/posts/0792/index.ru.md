@@ -96,79 +96,78 @@ sudo apt install gnome-tweaks
 [В документации X.org](https://www.x.org/releases/X11R7.7/doc/libX11/i18n/compose/en_US.UTF-8.html) приведён полный список доступных комбинаций {{< fl "Compose" >}}, а ниже под спойлером ещё несколько ходовых примеров.
 
 {{< spoiler "Ещё примеры комбинаций Compose" >}}
-{{< table "table table-narrow table-striped mx-auto" >}}
-|Комбинация                          |Результат|
-|------------------------------------|:-------:|
-|<kbd>'</kbd><kbd>a</kbd>            |á|
-|<kbd>"</kbd><kbd>a</kbd>            |ä|
-|<kbd>\`</kbd><kbd>a</kbd>           |à|
-|<kbd>~</kbd><kbd>a</kbd>            |ã|
-|<kbd>^</kbd><kbd>a</kbd>            |â|
-|<kbd>c</kbd><kbd>a</kbd>            |ǎ|
-|<kbd>&lt;</kbd><kbd>s</kbd>         |š|
-|<kbd>o</kbd><kbd>a</kbd>            |å|
-|<kbd>-</kbd><kbd>a</kbd>            |ā|
-|<kbd>,</kbd><kbd>a</kbd>            |ą|
-|<kbd>b</kbd><kbd>a</kbd>            |ă|
-|<kbd>?</kbd><kbd>a</kbd>            |ả|
-|<kbd>.</kbd><kbd>a</kbd>            |ȧ|
-|<kbd>a</kbd><kbd>e</kbd>            |æ|
-|<kbd>A</kbd><kbd>E</kbd>            |Æ|
-|<kbd>o</kbd><kbd>e</kbd>            |œ|
-|<kbd>O</kbd><kbd>E</kbd>            |Œ|
-|<kbd>d</kbd><kbd>h</kbd>            |ð|
-|<kbd>D</kbd><kbd>H</kbd>            |Ð|
-|<kbd>o</kbd><kbd>o</kbd>            |°|
-|<kbd>o</kbd><kbd>x</kbd>            |¤|
-|<kbd>o</kbd><kbd>c</kbd>            |©|
-|<kbd>o</kbd><kbd>r</kbd>            |®|
-|<kbd>s</kbd><kbd>o</kbd>            |§|
-|<kbd>s</kbd><kbd>s</kbd>            |ß|
-|<kbd>S</kbd><kbd>S</kbd>            |ẞ|
-|<kbd>t</kbd><kbd>h</kbd>            |þ|
-|<kbd>T</kbd><kbd>H</kbd>            |Þ|
-|<kbd>t</kbd><kbd>m</kbd>            |™|
-|<kbd>x</kbd><kbd>x</kbd>            |×|
-|<kbd>.</kbd><kbd>.</kbd>            |…|
-|<kbd>.</kbd><kbd>^</kbd>            |·|
-|<kbd>&lt;</kbd><kbd>&lt;</kbd>      |«|
-|<kbd>&gt;</kbd><kbd>&gt;</kbd>      |»|
-|<kbd>/</kbd><kbd>/</kbd>            |\\|
-|<kbd>/</kbd><kbd>C</kbd>            |₡|
-|<kbd>/</kbd><kbd>o</kbd>            |ø|
-|<kbd>/</kbd><kbd>O</kbd>            |Ø|
-|<kbd>?</kbd><kbd>?</kbd>            |¿|
-|<kbd>'</kbd><kbd>&lt;</kbd>         |‘|
-|<kbd>'</kbd><kbd>&gt;</kbd>         |’|
-|<kbd>,</kbd><kbd>c</kbd>            |ç|
-|<kbd>,</kbd><kbd>C</kbd>            |Ç|
-|<kbd>"</kbd><kbd>&lt;</kbd>         |“|
-|<kbd>"</kbd><kbd>&gt;</kbd>         |”|
-|<kbd>!</kbd><kbd>!</kbd>            |¡|
-|<kbd>-</kbd><kbd>-</kbd><kbd>-</kbd>|—|
-|<kbd>-</kbd><kbd>-</kbd><kbd>.</kbd>|–|
-|<kbd>-</kbd><kbd>:</kbd>            |÷|
-|<kbd>-</kbd><kbd>d</kbd>            |đ|
-|<kbd>-</kbd><kbd>D</kbd>            |Đ|
-|<kbd>-</kbd><kbd>L</kbd>            |£|
-|<kbd>^</kbd><kbd>0</kbd>            |⁰|
-|<kbd>^</kbd><kbd>1</kbd>            |¹|
-|<kbd>^</kbd><kbd>2</kbd>            |²|
-|<kbd>^</kbd><kbd>3</kbd>            |³|
-|<kbd>^</kbd><kbd>_</kbd><kbd>a</kbd>|ª|
-|<kbd>^</kbd><kbd>_</kbd><kbd>o</kbd>|º|
-|<kbd>_</kbd><kbd>0</kbd>            |₀|
-|<kbd>_</kbd><kbd>1</kbd>            |₁|
-|<kbd>_</kbd><kbd>2</kbd>            |₂|
-|<kbd>_</kbd><kbd>3</kbd>            |₃|
-|<kbd>~</kbd><kbd>n</kbd>            |ñ|
-|<kbd>\|</kbd><kbd>c</kbd>           |¢|
-|<kbd>=</kbd><kbd>y</kbd>            |¥|
-|<kbd>=</kbd><kbd>c</kbd>            |€|
-|<kbd>1</kbd><kbd>2</kbd>            |½|
-|<kbd>1</kbd><kbd>4</kbd>            |¼|
-|<kbd>3</kbd><kbd>4</kbd>            |¾|
-{{< /table >}}
+| Комбинация                           | Результат |
+|--------------------------------------|:---------:|
+| <kbd>'</kbd><kbd>a</kbd>             |     á     |
+| <kbd>"</kbd><kbd>a</kbd>             |     ä     |
+| <kbd>\`</kbd><kbd>a</kbd>            |     à     |
+| <kbd>~</kbd><kbd>a</kbd>             |     ã     |
+| <kbd>^</kbd><kbd>a</kbd>             |     â     |
+| <kbd>c</kbd><kbd>a</kbd>             |     ǎ     |
+| <kbd>&lt;</kbd><kbd>s</kbd>          |     š     |
+| <kbd>o</kbd><kbd>a</kbd>             |     å     |
+| <kbd>-</kbd><kbd>a</kbd>             |     ā     |
+| <kbd>,</kbd><kbd>a</kbd>             |     ą     |
+| <kbd>b</kbd><kbd>a</kbd>             |     ă     |
+| <kbd>?</kbd><kbd>a</kbd>             |     ả     |
+| <kbd>.</kbd><kbd>a</kbd>             |     ȧ     |
+| <kbd>a</kbd><kbd>e</kbd>             |     æ     |
+| <kbd>A</kbd><kbd>E</kbd>             |     Æ     |
+| <kbd>o</kbd><kbd>e</kbd>             |     œ     |
+| <kbd>O</kbd><kbd>E</kbd>             |     Œ     |
+| <kbd>d</kbd><kbd>h</kbd>             |     ð     |
+| <kbd>D</kbd><kbd>H</kbd>             |     Ð     |
+| <kbd>o</kbd><kbd>o</kbd>             |     °     |
+| <kbd>o</kbd><kbd>x</kbd>             |     ¤     |
+| <kbd>o</kbd><kbd>c</kbd>             |     ©     |
+| <kbd>o</kbd><kbd>r</kbd>             |     ®     |
+| <kbd>s</kbd><kbd>o</kbd>             |     §     |
+| <kbd>s</kbd><kbd>s</kbd>             |     ß     |
+| <kbd>S</kbd><kbd>S</kbd>             |     ẞ     |
+| <kbd>t</kbd><kbd>h</kbd>             |     þ     |
+| <kbd>T</kbd><kbd>H</kbd>             |     Þ     |
+| <kbd>t</kbd><kbd>m</kbd>             |     ™     |
+| <kbd>x</kbd><kbd>x</kbd>             |     ×     |
+| <kbd>.</kbd><kbd>.</kbd>             |     …     |
+| <kbd>.</kbd><kbd>^</kbd>             |     ·     |
+| <kbd>&lt;</kbd><kbd>&lt;</kbd>       |     «     |
+| <kbd>&gt;</kbd><kbd>&gt;</kbd>       |     »     |
+| <kbd>/</kbd><kbd>/</kbd>             |   &#92;   |
+| <kbd>/</kbd><kbd>C</kbd>             |     ₡     |
+| <kbd>/</kbd><kbd>o</kbd>             |     ø     |
+| <kbd>/</kbd><kbd>O</kbd>             |     Ø     |
+| <kbd>?</kbd><kbd>?</kbd>             |     ¿     |
+| <kbd>'</kbd><kbd>&lt;</kbd>          |     ‘     |
+| <kbd>'</kbd><kbd>&gt;</kbd>          |     ’     |
+| <kbd>,</kbd><kbd>c</kbd>             |     ç     |
+| <kbd>,</kbd><kbd>C</kbd>             |     Ç     |
+| <kbd>"</kbd><kbd>&lt;</kbd>          |     “     |
+| <kbd>"</kbd><kbd>&gt;</kbd>          |     ”     |
+| <kbd>!</kbd><kbd>!</kbd>             |     ¡     |
+| <kbd>-</kbd><kbd>-</kbd><kbd>-</kbd> |     —     |
+| <kbd>-</kbd><kbd>-</kbd><kbd>.</kbd> |     –     |
+| <kbd>-</kbd><kbd>:</kbd>             |     ÷     |
+| <kbd>-</kbd><kbd>d</kbd>             |     đ     |
+| <kbd>-</kbd><kbd>D</kbd>             |     Đ     |
+| <kbd>-</kbd><kbd>L</kbd>             |     £     |
+| <kbd>^</kbd><kbd>0</kbd>             |     ⁰     |
+| <kbd>^</kbd><kbd>1</kbd>             |     ¹     |
+| <kbd>^</kbd><kbd>2</kbd>             |     ²     |
+| <kbd>^</kbd><kbd>3</kbd>             |     ³     |
+| <kbd>^</kbd><kbd>_</kbd><kbd>a</kbd> |     ª     |
+| <kbd>^</kbd><kbd>_</kbd><kbd>o</kbd> |     º     |
+| <kbd>_</kbd><kbd>0</kbd>             |     ₀     |
+| <kbd>_</kbd><kbd>1</kbd>             |     ₁     |
+| <kbd>_</kbd><kbd>2</kbd>             |     ₂     |
+| <kbd>_</kbd><kbd>3</kbd>             |     ₃     |
+| <kbd>~</kbd><kbd>n</kbd>             |     ñ     |
+| <kbd>\|</kbd><kbd>c</kbd>            |     ¢     |
+| <kbd>=</kbd><kbd>y</kbd>             |     ¥     |
+| <kbd>=</kbd><kbd>c</kbd>             |     €     |
+| <kbd>1</kbd><kbd>2</kbd>             |     ½     |
+| <kbd>1</kbd><kbd>4</kbd>             |     ¼     |
+| <kbd>3</kbd><kbd>4</kbd>             |     ¾     |
+{.table-narrow .table-striped .mx-auto}
 {{< /spoiler >}}
 
 Удобно и то, что в процессе построения ваш ввод также отображается, заменяясь на готовый символ после завершения последовательности.

@@ -40,8 +40,7 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "ri8ri92ht5wmfwia8ezf" "ĀTMA (EP)">}}|2019|ĀTMA (EP)|
-{{< /table >}}
+{.table-striped .table-headless}

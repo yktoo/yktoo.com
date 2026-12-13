@@ -33,7 +33,6 @@ The main downside of thermal printing is though that the paper is sensitive to p
 
 The technical specs of the printer:
 
-{{< table "table table-narrow table-striped table-headless" >}}
 |                   |                                |
 |-------------------|--------------------------------|
 |Model              |{{< fl "PeriPage A6" >}}        |
@@ -46,7 +45,7 @@ The technical specs of the printer:
 |Weight             |155 g (0.34 lb)                 |
 |Colour             |Pink, blue, white               |
 |Dimensions         |79×79×42 mm (3.1×3.1×1.65")     |
-{{< /table >}}
+{.table-narrow .table-striped .table-headless}
 
 ## What's in the box
 

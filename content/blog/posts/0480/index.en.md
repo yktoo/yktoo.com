@@ -50,12 +50,11 @@ Their second album reveals a clear professional growth. Also the band's sound ha
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "krjvfuufyyv86x8iy48g" "Arch Echo" >}}                           |2017|Arch Echo|
 |{{< albumimg "wysttbxecrqswh1jpraf" "You Won't Believe What Happens Next!" >}}|2019|You Won't Believe What Happens Next!|
 |{{< albumimg "bjforveradndumbvauya" "Story I" >}}                             |2020|Story I|
-{{< /table >}}
+{.table-striped .table-headless}
 
 **Update:** added *Story I*.

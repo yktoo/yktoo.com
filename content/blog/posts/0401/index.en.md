@@ -56,7 +56,6 @@ I've chosen for the first option as it'd supposedly be well enough for all three
 
 Below are the technical specifications of SRK60 copied from Netgear's [document](https://www.netgear.com/images/datasheet/orbi/SRK60.pdf):
 
-{{< table "table table-striped" >}}
 |Feature            |Value                                                   |
 |-------------------|--------------------------------------------------------|
 |Total bandwidth    |3000 Mbps (1733 + 866 + 400 Mbps)                       |
@@ -70,7 +69,7 @@ Below are the technical specifications of SRK60 copied from Netgear's [document]
 |Insight app        |Yes                                                     |
 |WPA/PSK2 support   |Yes                                                     |
 |Traffic separation |3 SSIDs                                                 |
-{{< /table >}}
+{.table-striped}
 
 At this moment, it's on sale on [bol.com](https://bit.ly/2nMIMM6) at **€ 369**.
 
@@ -285,14 +284,13 @@ When it comes to bandwidth Netgear Orbi is stellar. I've made some measurements 
 
 Below is the summary of my readings (the speed is in **Mbps**):
 
-{{< table "table table-striped" >}}
 |Client device location                   |Speed according to fast.com|Speed according to speedtest.net|
 |-----------------------------------------|---------------------------|--------------------------------|
 |Wi-Fi next to the router                 | ⇓ 590 — ⇑ 400             | ⇓ 306 — ⇑ 394                  |
 |Wi-Fi next to the satellite              | ⇓ 570 — ⇑ 420             | ⇓ 263 — ⇑ 457                  |
 |Wi-Fi away from both router and satellite| ⇓ 280 — ⇑ 280             | ⇓ 279 — ⇑ 200                  |
 |LTE/4G+                                  | ⇓ 190 — ⇑ 11              | ⇓ 157 — ⇑ 10                   |
-{{< /table >}}
+{.table-striped}
 
 {{< spoiler "Speed measurement screenshots" >}}
 

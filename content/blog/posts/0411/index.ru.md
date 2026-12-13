@@ -18,7 +18,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/0dia9k0gfhbs1940.jpg"
 
 ## Характеристики
 
-{{< table "table table-striped table-headless" >}}
 |                                     |                                                                                   |
 |-------------------------------------|-----------------------------------------------------------------------------------|
 |Наименование модели                  |{{< fl "MJCQ01QJ" >}}                                                              |
@@ -32,7 +31,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/0dia9k0gfhbs1940.jpg"
 |Максимальное время зарядки           |3 ч                                                                                |
 |Производительность на полном заряде  |41 футбольный мяч (по 1 мин), 8 велоколёс (по 3 мин) или 5 автомобильных (по 6 мин)|
 |Цена                                 |Около [**€ 40** на AliExpress](http://ali.pub/3unhyy)                   |
-{{< /table >}}
+{.table-striped .table-headless}
 
 
 ## Комплект поставки

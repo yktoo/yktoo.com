@@ -40,8 +40,7 @@ The album's only shortcoming is that it's, well, too short. Twenty minutes is wa
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "ri8ri92ht5wmfwia8ezf" "ĀTMA (EP)">}}|2019|ĀTMA (EP)|
-{{< /table >}}
+{.table-striped .table-headless}

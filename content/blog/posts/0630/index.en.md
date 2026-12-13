@@ -41,9 +41,8 @@ I love literally everything about *Renascence*: the composition, the arrangement
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "xdgyiwdemm5kkrsf7bsb" "Opus Arise" >}}|2011|Opus Arise|
 |{{< albumimg "lvsocdd5r5iqvcuvhvb3" "Renascence" >}}|2018|Renascence|
-{{< /table >}}
+{.table-striped .table-headless}

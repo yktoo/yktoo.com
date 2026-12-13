@@ -35,7 +35,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/f2rs1fnau7lh1150.jpg"
 
 Полностью рейтинг выглядит следующим образом:
 
-{{< table "table table-narrow table-striped" >}}
 |Место|Страна              |
 |----:|--------------------|
 |   1 |Бутан               |
@@ -48,7 +47,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/f2rs1fnau7lh1150.jpg"
 |   8 |Либерия             |
 |   9 |Марокко             |
 |  10 |Уругвай             |
-
-{{< /table >}}
+{.table-narrow .table-striped}
 
 Нидерландское бюро по туризму уже [выразило](https://www.nbtc.nl/nl/home/artikel/nederland-in-top-10-best-in-travel-van-lonely-planet.htm) своё одобрение тому, что в публикации {{< fl "Lonely Planet" >}} Нидерланды не ограничиваются одним лишь Амстердамом.

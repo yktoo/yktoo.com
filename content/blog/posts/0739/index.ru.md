@@ -52,8 +52,7 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "vrepna7soyvffps7yuj4" "Esc">}}|2015|Esc|
-{{< /table >}}
+{.table-striped .table-headless}

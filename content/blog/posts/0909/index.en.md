@@ -51,13 +51,11 @@ Ymuse coped just fine with my playlist of **16 thousand**-odd tracks, but any ch
 
 And then came Claude, which essentially meant a revolution in application programming (and I'm still trying to wrap my head around it). I asked it to find out where all the ~~money~~ resources went. Just six minutes later it discovered that the main slowdown came from the list clearing procedure: it removed rows from first to last, and every removal forces GTK to recalculate the filter for all the remaining ones. The "why" question I'd rather leave to the developers of `gtk_list_store_clear()`. Claude, meanwhile, ran a benchmark with the removal order reversed, from the last row to the first, and the results were, well, peculiar:
 
-{{< table "table" >}}
 | Rows   | Removal from the start | Removal from the end | Filling the list (for comparison) |
 |--------|------------------------|----------------------|-----------------------------------|
 | 10,000 | 0.68 s                 | 0.034 s              | 0.31 s                            |
 | 20,000 | 3.99 s                 | 0.060 s              | 0.74 s                            |
 | 40,000 | 21.06 s                | 0.127 s              | 1.52 s                            |
-{{< /table >}}
 
 On a list of **40 thousand** rows, removal became no less than **166** times faster! We then optimised loading even further by hiding rows from the filter (`GtkTreeModelFilter`) when it isn't in use, and pulled a couple more tricks. As a result, Ymuse is as snappy as ever with my playlist.
 

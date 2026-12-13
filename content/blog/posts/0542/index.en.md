@@ -42,7 +42,6 @@ So do sit back, listen and ~~fall asleep~~ enjoy!
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |#Yvette Young|||
@@ -56,4 +55,4 @@ So do sit back, listen and ~~fall asleep~~ enjoy!
 |{{< albumimg "ppgfoh0j6xqy1k3rvekq" "Ares (single)" >}}                   |2017|Ares (single)|
 |{{< albumimg "j4doxtvatbee2kpdhic6" "Effloresce" >}}                      |2018|Effloresce|
 |{{< albumimg "v4nxm0y6ebduaxgrrg17" "Acoustics" >}}                       |2019|Acoustics|
-{{< /table >}}
+{.table-striped .table-headless}

@@ -58,9 +58,8 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "he4arpnwijvljzewubrz" "Ashes of the Reborn" >}}|2012|Ashes of the Reborn|
 |{{< albumimg "dtuma3h8lh4dje2kvwop" "The Room" >}}           |2018|The Room|
-{{< /table >}}
+{.table-striped .table-headless}

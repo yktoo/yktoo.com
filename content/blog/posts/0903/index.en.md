@@ -48,8 +48,6 @@ Then you can modify all settings to your taste.
 
 Some options were grouped and/or renamed, below is an overview of the most important ones.
 
-{{< table "table table-striped" >}}
-
 | Old option             | New option                   | Environment variable equivalent |
 |------------------------|------------------------------|---------------------------------|
 | `-v`                   | `--log.level=info`           | `$LOG_LEVEL=info`               |
@@ -62,8 +60,7 @@ Some options were grouped and/or renamed, below is an overview of the most impor
 | `--stats-max-days`     | `--stats.max-days`           | `$STATS_MAX_DAYS`               |
 | `--no-live-update`     | `--lu.disable`               | `$NO_LIVE_UPDATE`               |
 | `--ws-max-clients`     | `--lu.max-clients`           | `$WS_MAX_CLIENTS`               |
-
-{{< /table >}}
+{.table-striped}
 
 See the [Static configuration](https://docs.comentario.app/en/configuration/backend/static/) docpage for more detailed information.
 

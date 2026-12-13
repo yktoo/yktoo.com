@@ -44,9 +44,8 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "bg1nfivztq3gkexkt6dm" "On!" >}}|2006|On!|
-{{< /table >}}
+{.table-striped .table-headless}
 

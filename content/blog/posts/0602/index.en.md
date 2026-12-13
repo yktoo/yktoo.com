@@ -58,9 +58,8 @@ I do hope **Ostura** has settled now in terms of the line-up and look forward to
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "he4arpnwijvljzewubrz" "Ashes of the Reborn" >}}|2012|Ashes of the Reborn|
 |{{< albumimg "dtuma3h8lh4dje2kvwop" "The Room" >}}           |2018|The Room|
-{{< /table >}}
+{.table-striped .table-headless}

@@ -44,9 +44,8 @@ Genre-wise I'd personally relate them to [4Front](0659) and [7for4](0644).
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "bg1nfivztq3gkexkt6dm" "On!" >}}|2006|On!|
-{{< /table >}}
+{.table-striped .table-headless}
 

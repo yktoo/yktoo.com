@@ -46,10 +46,9 @@ A must-listen. I'm eagerly waiting for their next works.
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "hkrhtdermmijp2lketwb" "Gradus (single)" >}}|2014|Gradus (single)|
 |{{< albumimg "t0fosxrhkpfhprcr7agf" "Causa (EP)" >}}     |2015|Causa (EP)|
 |{{< albumimg "hx5d5apubwccnqz6onn9" "Sy" >}}             |2017|Sy|
-{{< /table >}}
+{.table-striped .table-headless}

@@ -1,0 +1,29 @@
+{{- /* Render a Markdown table as a responsive Bootstrap table. The "table" class is always present; extra classes (and any
+ other attributes) can be given on the line immediately following the table, for example: {.table-striped .table-narrow}
+ Also provides support for subheaders, which are denoted by a '#' immediately following the leftmost '|' */ -}}
+<div class="table-responsive">
+<table class="table{{ with .Attributes.class }} {{ . }}{{ end }}"
+    {{- range $k, $v := .Attributes }}{{ if and $v (ne $k "class") }}{{ printf " %s=%q" $k (string $v) | safeHTMLAttr }}{{ end }}{{ end }}>
+<thead>
+{{- range .THead }}
+<tr>
+{{- range . }}
+<th{{ with .Alignment }} style="text-align:{{ . }}"{{ end }}>{{ .Text }}</th>
+{{- end }}
+</tr>
+{{- end }}
+</thead>
+<tbody>
+{{- range .TBody }}
+{{- $subheading := hasPrefix (index . 0).Text "#" }}
+<tr{{ if $subheading }} class="subheading"{{ end }}>
+{{- range $i, $cell := . }}
+<td{{ with .Alignment }} style="text-align:{{ . }}"{{ end }}>
+    {{- if and $subheading (eq $i 0) }}{{ strings.TrimPrefix "#" .Text | safeHTML }}{{ else }}{{ .Text }}{{ end -}}
+</td>
+{{- end }}
+</tr>
+{{- end }}
+</tbody>
+</table>
+</div>

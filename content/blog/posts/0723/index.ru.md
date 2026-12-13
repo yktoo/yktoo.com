@@ -39,8 +39,7 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "t53p4ouhyzuxcdpxqqjq" "Permanence (EP)">}}|2019|Permanence (EP)|
-{{< /table >}}
+{.table-striped .table-headless}

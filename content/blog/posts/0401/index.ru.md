@@ -57,7 +57,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ihz4hlumirsc2592.jpg"
 
 Спецификации комплекта с [сайта](https://www.netgear.com/images/datasheet/orbi/SRK60.pdf) {{< fl "Netgear" >}}:
 
-{{< table "table table-striped" >}}
 |Характеристика          |Значение                                                      |
 |------------------------|--------------------------------------------------------------|
 |Суммарная скорость      |3000 Мбит/с (1733 + 866 + 400 Мбит/с)                         |
@@ -71,7 +70,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ihz4hlumirsc2592.jpg"
 |Приложение              |Есть                                                          |
 |Поддержка WPA/PSK2      |Есть                                                          |
 |Разделение трафика      |3 независимых Wi-Fi-сети                                      |
-{{< /table >}}
+{.table-striped}
 
 На [bol.com](https://bit.ly/2nMIMM6) его сейчас можно купить за **€ 369**.
 
@@ -282,14 +281,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ihz4hlumirsc2592.jpg"
 
 Результаты следующие (скорость в **Мбит/с**):
 
-{{< table "table table-striped" >}}
 |Расположение устройства            |Скорость по fast.com|Скорость по speedtest.net|
 |-----------------------------------|--------------------|-------------------------|
 |Wi-Fi у роутера                    | ⇓ 590 — ⇑ 400      | ⇓ 306 — ⇑ 394           |
 |Wi-Fi у сателлита                  | ⇓ 570 — ⇑ 420      | ⇓ 263 — ⇑ 457           |
 |Wi-Fi вдали от роутера и сателлита | ⇓ 280 — ⇑ 280      | ⇓ 279 — ⇑ 200           |
 |LTE/4G+                            | ⇓ 190 — ⇑ 11       | ⇓ 157 — ⇑ 10            |
-{{< /table >}}
+{.table-striped}
 
 {{< spoiler "Скриншоты измерения скорости" >}}
 

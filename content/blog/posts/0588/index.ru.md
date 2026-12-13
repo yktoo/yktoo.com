@@ -38,7 +38,6 @@ series: music
 
 Также примечательна его плодовитость: за три года {{< fl "Andromida" >}} выпустила пять альбомов и более десятка синглов.
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "hxfdt9fkcq55w2lrjxdn" "Celestial" >}}          |2016|Celestial (EP)|
@@ -57,4 +56,4 @@ series: music
 |{{< albumimg "lvwwlcfl2mqq7kwu4szc" "Lose You to Love Me" >}}|2019|Lose You to Love Me (сингл)|
 |{{< albumimg "hxoahuz6fkavgjq8azhw" "Take What You Want" >}} |2019|Take What You Want (сингл)|
 |{{< albumimg "yl37ovgnr2sgjvlmooyd" "Metalbirb 64" >}}       |2019|Metalbirb 64 (сингл)|
-{{< /table >}}
+{.table-striped .table-headless}

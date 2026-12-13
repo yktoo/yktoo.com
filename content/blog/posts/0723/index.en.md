@@ -41,8 +41,7 @@ I'd also like to recommend [Stephen's Facebook page](https://www.facebook.com/st
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "t53p4ouhyzuxcdpxqqjq" "Permanence (EP)">}}|2019|Permanence (EP)|
-{{< /table >}}
+{.table-striped .table-headless}

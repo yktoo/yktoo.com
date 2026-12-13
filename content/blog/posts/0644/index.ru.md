@@ -51,11 +51,10 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "hwo9a48avvtsu0llsmfk" "Contact" >}}  |2001|Contact  |
 |{{< albumimg "fihxpff3yqoqxuyagb9y" "Time" >}}     |2004|Time     |
 |{{< albumimg "kseniigclxeutiqnfslj" "Diffusion" >}}|2008|Diffusion|
 |{{< albumimg "do3kr1nwznnpxploxd96" "Splash" >}}   |2014|Splash   |
-{{< /table >}}
+{.table-striped .table-headless}

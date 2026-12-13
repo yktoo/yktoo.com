@@ -45,11 +45,10 @@ The band was formed in **2012** in Redwood City, San Francisco, California.
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "idng0bywxxx8hfrttqqg" "Sea in the Sky (EP)" >}}   |2013|Sea in the Sky (EP)|
 |{{< albumimg "jhzzvrkt9skpuaaisypy" "Serenity" >}}              |2014|Serenity|
 |{{< albumimg "ucvjlw7tuwmzsqyk8nts" "Visions" >}}               |2015|Visions|
 |{{< albumimg "ah4ckatxyakdkn7cf5yn" "Everything All at Once" >}}|2017|Everything All at Once|
-{{< /table >}}
+{.table-striped .table-headless}

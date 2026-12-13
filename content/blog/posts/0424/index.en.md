@@ -27,7 +27,6 @@ The tickets are on sale [here](https://www.thalys.com/nl/nl/speciale-deal-actiev
 * Arrival at {{< fl "Paris Gare du Nord" >}} or {{< fl "Disneyland Paris" >}}
 * The duration of the trip in only about three hours:
 
-{{< table "table table-narrow table-striped" >}}
 |Departure          |Arrival            |Duration           |
 |-------------------|-------------------|-------------------|
 |Amsterdam Centraal |Paris Gare du Nord |3 hours 18 minutes |
@@ -36,6 +35,6 @@ The tickets are on sale [here](https://www.thalys.com/nl/nl/speciale-deal-actiev
 |Schiphol Amsterdam |Disneyland Paris   |3 hours 30 minutes |
 |Rotterdam Centraal |Paris Gare du Nord |2 hours 37 minutes |
 |Rotterdam Centraal |Disneyland Paris   |3 hours 6 minutes  |
-{{< /table >}}
+{.table-narrow .table-striped}
 
 Kind up to 3 years old travel for free, for older children a [special tariff](https://www.thalys.com/nl/nl/aanbiedingen-tarieven/het-kindertarief-van-thalys) is available.

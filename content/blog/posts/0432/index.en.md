@@ -69,14 +69,13 @@ That's beause {{< fl "NS" >}}, the Dutch Railway Company, is offering the so-cal
 
 If you regularly travel with the train, it's likely you'll be better of buying one of the [provided subscriptions](https://www.ns.nl/businesscardaanvragen/) (all the prices are given for the cheaper **2** class trips):
 
-{{< table "table table-striped" >}}
 |Subscription              |Description                                                                                                                  |Monthly charge      |
 |--------------------------|-----------------------------------------------------------------------------------------------------------------------------|--------------------|
 |{{< fl "Dal" >}}          |**40%** discount on trips outside the rush hours on weekdays (09:00 until 16:00 and after 18:30), and all day in the weekend.|**€ 4**             |
 |{{< fl "Traject Vrij " >}}|Free trips on a fixed route, it also includes all the benefits of {{< fl "Dal" >}} (more on that below).                     |Depends on the route|
 |{{< fl "Trein Vrij" >}}   |Free train trips nationwide                                                                                                  |**€ 317**           |
 |{{< fl "OV Vrij" >}}      |Free trips in all kinds of public transport (train, bus, tram, metro) nationwide.                                            |**€ 370**           |
-{{< /table >}}
+{.table-striped}
 
 {{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wpyw59bv1yu60150.png" "Choice of subscriptions for NS Business Card." >}}
 

@@ -31,7 +31,6 @@ imageCredit: "Фото: fakeall/Pixabay."
 
 Для составления общей картины команда {{< fl "ImmuniWeb" >}} проверила следующие объекты с помощью своих собственных инструментов (таких как [Website Security Test](https://www.immuniweb.com/websec/) и [SSL Security Test](https://www.immuniweb.com/ssl/)):
 
-{{< table "table table-narrow table-striped" >}}
 |Объекты контроля                       |Количество|
 |---------------------------------------|---------:|
 |Основные веб-сайты                     |       100|
@@ -40,7 +39,7 @@ imageCredit: "Фото: fakeall/Pixabay."
 |API бэкендов мобильных приложений      |       244|
 |Внешие хранилища облачных служб        |        13|
 |Внешние сервисы {{< fl "SaaS/PaaS" >}} |        95|
-{{< /table >}}
+{.table-narrow .table-striped}
 
 ## Основные выводы
 

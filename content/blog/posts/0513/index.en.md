@@ -66,11 +66,10 @@ I'm under the impression that Yao-Ting is either too busy with his family affair
 
 ## Discography
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "sdz0lh4sblddbh3lsmhu" "Liberation (EP)" >}}  |2014|Liberation (EP)  |
 |{{< albumimg "bg5kdmdpanqlrkzje6m4" "Natural Evolution" >}}|2015|Natural Evolution|
 |{{< albumimg "y7ayqonihn7oioi5crj6" "Dr. Doofenshmirtz" >}}|2016|Dr. Doofenshmirtz|
 |{{< albumimg "tmrq90xxrawmoi1lp52u" "Pure Love" >}}        |2016|Pure Love        |
-{{< /table >}}
+{.table-striped .table-headless}

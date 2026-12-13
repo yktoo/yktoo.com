@@ -49,8 +49,7 @@ series: music
 
 ## Дискография
 
-{{< table "table table-striped table-headless" >}}
 |   |   |   |
 |---|---|---|
 |{{< albumimg "d0hjn7kuqgmrfxmqn4jq" "The Old Man and the Spirit" >}}|2012|The Old Man and the Spirit|
-{{< /table >}}
+{.table-striped .table-headless}

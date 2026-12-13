@@ -33,7 +33,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/v88b3iimmleulip3p5dk.
 
 Технические характеристики принтера:
 
-{{< table "table table-narrow table-striped table-headless" >}}
 |                        |                                                     |
 |------------------------|-----------------------------------------------------|
 |Наименование модели     |{{< fl "PeriPage A6" >}}                             |
@@ -46,7 +45,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/v88b3iimmleulip3p5dk.
 |Вес                     |155 г                                                |
 |Цвет корпуса            |Розовый, голубой, белый                              |
 |Размеры                 |79×79×42 мм                                          |
-{{< /table >}}
+{.table-narrow .table-striped .table-headless}
 
 ## Комплект поставки
 

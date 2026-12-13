@@ -61,8 +61,6 @@ On the rear side you find a telescopic antenna, a battery compartment (it takes 
 
 ## Technical specs
 
-{{< table "table table-headless table-striped" >}}
-
 |                        |                                                                |
 |------------------------|----------------------------------------------------------------|
 | Model                  | Denver DAB-18                                                  |
@@ -73,7 +71,7 @@ On the rear side you find a telescopic antenna, a battery compartment (it takes 
 | Display                | Two-line monochrome LCD with adjustable brightness             |
 | Dimensions             | **21.6**×**11.3**×**14.8** cm                                  |
 | Weight                 | **1.4** kg                                                     |
-{{< /table >}}
+{.table-headless .table-striped}
 
 ## Conclusions
 

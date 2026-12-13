@@ -27,7 +27,6 @@ imageCredit: "Фото: Pexels/Pixabay."
 * Прибытие — тоже по выбору — на вокзал {{< fl "Paris Gare du Nord" >}} или {{< fl "Disneyland Paris" >}}
 * Поездка длится всего около трёх часов:
 
-{{< table "table table-narrow table-striped" >}}
 |Отправление        |Прибытие           | Длительность поездки |
 |-------------------|-------------------|----------------------|
 |Amsterdam Centraal |Paris Gare du Nord | 3 часа 18 минут      |
@@ -36,6 +35,6 @@ imageCredit: "Фото: Pexels/Pixabay."
 |Schiphol Amsterdam |Disneyland Paris   | 3 часа 30 минут      |
 |Rotterdam Centraal |Paris Gare du Nord | 2 часа 37 минут      |
 |Rotterdam Centraal |Disneyland Paris   | 3 часа 6 минут       |
-{{< /table >}}
+{.table-narrow .table-striped}
 
 Дети до 3 лет включительно — бесплатно, старше — по [детскому тарифу](https://www.thalys.com/nl/nl/aanbiedingen-tarieven/het-kindertarief-van-thalys).

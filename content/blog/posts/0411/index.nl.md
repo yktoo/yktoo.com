@@ -16,7 +16,6 @@ Zoals beloofd, schrijf ik een review van mijn "[opblaasbare schat](en;0384)", of
 
 ## Technische eigenschappen
 
-{{< table "table table-striped table-headless" >}}
 |                                 |                                                                                   |
 |---------------------------------|-----------------------------------------------------------------------------------|
 |Naam model                       |MJCQ01QJ                                                                           |
@@ -30,7 +29,7 @@ Zoals beloofd, schrijf ik een review van mijn "[opblaasbare schat](en;0384)", of
 |Maximale oplaadtijd              |3 uur                                                                              |
 |Prestaties bij volledige oplading|41 voetballen (elke 1 min), 8 fietsbanden (elke 3 min) of 5 autobanden (elke 6 min)|
 |Prijs                            |Circa [**€ 40** op AliExpress](http://ali.pub/3unhyy)                   |
-{{< /table >}}
+{.table-striped .table-headless}
 
 ## Verpakkingsinhoud
 
