@@ -26,11 +26,11 @@ Its full name is [ Xiaomi Mijia Huohou automatic electric corkscrew](http://ali.
 
 It comes in a minimalistic white cardboard box, like many other {{< fl "Xiaomi" >}} products.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s3v3c28lw46a3034.jpg" "The packaging of the corkscrew." >}}
+![The packaging of the corkscrew.](https://res.cloudinary.com/yktoo/image/upload/blog/s3v3c28lw46a3034.jpg)
 
 Apart from the corkscrew (pretty heavy one) there's also a user's manual in Chinese, a foil-cutter, and a USB-to-Micro-USB charging cable, but no USB charger.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pim8zbe8n0uy0327.jpg" "The entire contents of the box." >}}
+![The entire contents of the box.](https://res.cloudinary.com/yktoo/image/upload/blog/pim8zbe8n0uy0327.jpg)
 
 ## Usage
 
@@ -50,7 +50,7 @@ The battery level is displayed by four small white LEDs when you hold either but
 
 In order to charge it, plug it to any USB port or charger using the provided Micro USB cable:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oavtltbtxfzo3584.jpg" "Charging the corkscrew." >}}
+![Charging the corkscrew.](https://res.cloudinary.com/yktoo/image/upload/blog/oavtltbtxfzo3584.jpg)
 
 A full charge takes a couple of hours.
 

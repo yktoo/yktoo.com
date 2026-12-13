@@ -17,6 +17,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ljepeem9sx9q3247.png"
 
 Правда, в данный момент сервис доступен лишь для жителей США, однако это проверяется только при регистрации, так что желающим — прокси в помощь.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ljepeem9sx9q3247.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ljepeem9sx9q3247.png)
 
 Облака — штука неторопливая: за сутки туда отправилась лишь четверть накопленного непосильным трудом. Но уже только то, что Google выпустил приложение Google Music Manager для Линукса, заслуживает уважения. Спасибо.

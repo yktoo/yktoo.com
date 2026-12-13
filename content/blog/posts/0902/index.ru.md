@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1749218114/blog/fdmhb3ik2m3ifpxt3mto.jpg" "Изображение: кибермозг." >}}
+![Изображение: кибермозг.](https://res.cloudinary.com/yktoo/image/upload/v1749218114/blog/fdmhb3ik2m3ifpxt3mto.jpg)
 
 > <i class="fas fa-info-circle"></i> Вы можете подписаться на новости {{< fl "Comentario" >}} в [соответствующем блоге](/series/comentario) или через {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -56,7 +56,8 @@ software: comentario
 
 Новая функция *перемещения данных страницы* — {{< fl "Move data" >}} — позволяет перенести все комментарии и статистику посещений с одной страницы на другую:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1749220802/blog/qlrtklvol4rtvhb0vfyr.png" "Страница перемещения данных." "border shadow" >}}
+![Страница перемещения данных.](https://res.cloudinary.com/yktoo/image/upload/v1749220802/blog/qlrtklvol4rtvhb0vfyr.png)
+{.border .shadow}
 
 После того, как все данные перенесены, оригинальная страница автоматически удаляется, а комментарии продолжают жить по новому адресу.
 
@@ -64,7 +65,8 @@ software: comentario
 
 Сортировка в списках {{< fl "Comentario" >}} теперь запоминается и восстанавливается при последующем их посещении. Кроме того, выбранный порядок сортировки отныне отображается на кнопке сортировки — вместо безликого {{< fl "Sort" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1749221788/blog/h4ox7mcogyphvyhksrxd.png" "Новая кнопка сортировки." "border shadow" >}}
+![Новая кнопка сортировки.](https://res.cloudinary.com/yktoo/image/upload/v1749221788/blog/h4ox7mcogyphvyhksrxd.png)
+{.border .shadow}
 
 ### Прочие изменения
 

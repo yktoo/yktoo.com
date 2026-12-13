@@ -35,7 +35,7 @@ series: coronavirus
 
 Эти меры многих застали врасплох, так как объявили о них примерно за полчаса до их вступления в силу. К кофешопам выстроились длинные очереди торопящихся затариться марихуаной:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u2lv6zse2ipyifmb3cus.jpg" "Фото: NOS/Guus Dietvorst." >}}
+![Фото: NOS/Guus Dietvorst.](https://res.cloudinary.com/yktoo/image/upload/blog/u2lv6zse2ipyifmb3cus.jpg)
 
 {{< fl "De Telegraaf" >}} [пишет](https://www.telegraaf.nl/nieuws/1885548307/politie-maakt-eind-aan-turkse-bruiloft-500-man), как в Гааге полиция остановила турецкую свадьбу в полтысячи человек. Они разделились по залам в **96** мест каждый  в надежде вписаться в допустимые рамки, но тут на них свалился полный запрет на массовые мероприятия.
 
@@ -45,7 +45,7 @@ series: coronavirus
 
 {{< fl "NS" >}} сообщает, что сегодня было на **85%** меньше пассажиров, чем в обычный понедельник.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702141879/blog/qehbhj8ssxvlwnvipl1f.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702141879/blog/qehbhj8ssxvlwnvipl1f.png)
 
 Правительство по-прежнему призывает население не [хомячить](0674), но получается, видимо, неубедительно.
 
@@ -67,7 +67,7 @@ series: coronavirus
 
 Сообщают о фальшивых письмах, якобы рассылаемых муниципалитетом, в которых рассказывается о закрытии супермаркетов и предлагается заказать «наборы еды» по **€ 45**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702141898/blog/lgzkfgzfyukg10pvel4h.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702141898/blog/lgzkfgzfyukg10pvel4h.png)
 
 На всякий случай уточню — супермаркеты закрывать никто не собирается. По крайней мере, пока.
 

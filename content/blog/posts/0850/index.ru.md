@@ -49,7 +49,7 @@ series: beg-to-differ
 
 Вот так представляется рост минималки на [сайте Евростата](https://yktoo.me/hUU4JI) с **2000** года по наши дни:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dvtfhs172ga9hspggyim.png" "График изменения минимальной зарплаты в Нидерландах. Источник: данные [Eurostat](https://yktoo.me/hUU4JI)." >}}
+![График изменения минимальной зарплаты в Нидерландах. Источник: данные [Eurostat](https://yktoo.me/hUU4JI).](https://res.cloudinary.com/yktoo/image/upload/blog/dvtfhs172ga9hspggyim.png)
 
 ## Россия
 

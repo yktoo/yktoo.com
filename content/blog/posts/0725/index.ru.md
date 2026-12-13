@@ -29,7 +29,7 @@ imageCredit: "Фото: Pxhere/CC0."
 
 Ранее пожары — а точнее, поджоги — происходили в Роттердаме, Беесде ({{< fl "Beesd" >}}) и Деурне ({{< fl "Deurne" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/j1pg8hv1zw2lemnmuvnn.jpg" "Нюнен. Фото: Wouter Hagens/Wikimedia/CC-BY-SA 3.0." >}}
+![Нюнен. Фото: Wouter Hagens/Wikimedia/CC-BY-SA 3.0.](https://res.cloudinary.com/yktoo/image/upload/blog/j1pg8hv1zw2lemnmuvnn.jpg)
 
 На то, что это именно поджоги, указывает то, что во всех случаях пламя возникало снаружи в самом низу вышки.
 
@@ -43,7 +43,7 @@ imageCredit: "Фото: Pxhere/CC0."
 
 Департаменту культуры даже пришлось это опровергать:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702142453/blog/jzpf4timpltexthp7qph.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702142453/blog/jzpf4timpltexthp7qph.jpg)
 
 ## Вышкоборцы
 
@@ -53,7 +53,7 @@ imageCredit: "Фото: Pxhere/CC0."
 
 Основные нидерландские провайдеры {{< fl "KPN" >}}, {{< fl "T-Mobile" >}} и {{< fl "Vodafone" >}} отмечают, что процесс получения разрешений проходит с большим трудом и задержками, и сравнивают его с тем, как в своё время приходилось бороться за {{< fl "3G" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eu1wpbllz44evdd7sugh.jpg" "Вышка мобильной связи. Фото: Pxhere/CC0." >}}
+![Вышка мобильной связи. Фото: Pxhere/CC0.](https://res.cloudinary.com/yktoo/image/upload/blog/eu1wpbllz44evdd7sugh.jpg)
 
 {{< fl "KPN" >}} оценивает среднее время развёртывания одной вышки в полтора-два года. В настоящее время окрестные жители, пытаясь воспрепятствовать провайдерам, всё чаще обращаются в суд, что ещё сильнее замедляет работу.
 

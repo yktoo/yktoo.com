@@ -20,7 +20,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/immk1jtfjo9wj6k7xzln.
 
 Мгновенно узнаваемый портрет висел на стенде среди прочих примечательных и не очень шедевров. Впоследствии мы идентифицировали художника — это колумбиец {{< wiki "Ботеро,_Фернандо" "ru" "Фернандо Ботеро" >}}, известным своим «пухлым» стилем.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dr9crqif4zbn7nle7jof.jpg" "Картины на набережной Сены." >}}
+![Картины на набережной Сены.](https://res.cloudinary.com/yktoo/image/upload/blog/dr9crqif4zbn7nle7jof.jpg)
 
 Картина, нарисованная маслом на холсте, была оценена в **€ 75**.
 
@@ -34,11 +34,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/immk1jtfjo9wj6k7xzln.
 
 Результат получился просто замечательным:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/faxg06jjjyflrcnb6low.jpg" "Мона Лиза Плюс." >}}
+![Мона Лиза Плюс.](https://res.cloudinary.com/yktoo/image/upload/blog/faxg06jjjyflrcnb6low.jpg)
 
 Посмотрите, какая прелесть:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/immk1jtfjo9wj6k7xzln.jpg" "Мона Лиза Плюс." >}}
+![Мона Лиза Плюс.](https://res.cloudinary.com/yktoo/image/upload/blog/immk1jtfjo9wj6k7xzln.jpg)
 
 Кстати, вместе с картиной [Albelli](https://www.albelli.nl/) прислали мне код `19WINTER`: он даёт скидку **40%** на открытки и календари и **25%** на всё остальное. Код действует до **31** января **2020** г.
 

@@ -23,7 +23,7 @@ imageCredit: "Изображение: SRON."
 
 В январе {{< year 2019 "этого" >}} года канадский инструмент {{< fl "GHGSat" >}} и нидерландский [TROPOMI](http://www.tropomi.eu/) ({{< fl "TROPOspheric Monitoring Instrument" >}}) обнаружили три крупных утечки метана в атмосферу, расположенные в Центральной Азии.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qd1x0zltldgjaf1jfwes.jpg" "Данные измерений выброса метана, собранные TROPOMI. Изображение: SRON." >}}
+![Данные измерений выброса метана, собранные TROPOMI. Изображение: SRON.](https://res.cloudinary.com/yktoo/image/upload/blog/qd1x0zltldgjaf1jfwes.jpg)
 
 Канадский {{< fl "GHGSat" >}} прездназначен для целенаправленного измерения содержания метана в атмосфере с высоким разрешением (**50x50 м**) на участках размером **12×12 км**. Январская находка была случайной, и она подтвердилась после сравнения данных с {{< fl "TROPOMI" >}} — инструментом, разработанным {{< fl "SRON" >}}.
 

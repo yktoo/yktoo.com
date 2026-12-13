@@ -18,7 +18,7 @@ imageCredit: "Фото: Ministerie van Buitenlandse Zaken."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lc9i6ghyk85a3105.jpg" "Министр иностранных дел Стеф Блок. Фото: Ministerie van Buitenlandse Zaken." >}}
+![Министр иностранных дел Стеф Блок. Фото: Ministerie van Buitenlandse Zaken.](https://res.cloudinary.com/yktoo/image/upload/blog/lc9i6ghyk85a3105.jpg)
 
 Ситуация, когда в {{< fl "Prinsjesdag" >}} 17 сентября какой-то из министров будет отсутствовать, случится впервые ~~а вот при Беатрикс такого не было~~.
 

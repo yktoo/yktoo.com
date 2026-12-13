@@ -22,7 +22,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1709303351/blog/tf3czhpofujlxezoj0eh.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1709303351/blog/tf3czhpofujlxezoj0eh.jpg)
 
 ## Что нового
 
@@ -32,7 +32,8 @@ software: comentario
 
 Главным новшеством в версии **3.5.0** является, безусловно, [встроенная поддержка](https://docs.comentario.app/en/installation/requirements/#sqlite) файловой базы данных {{< fl "SQLite" >}}. Попробовать {{< fl "Comentario" >}} в деле стало теперь совсем просто: достаточно лишь [установить бинарный пакет](https://docs.comentario.app/en/installation/binary-package/), и сервер тут же будет запущен и готов к использованию.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1709307684/blog/igyms1own0oicxj45avl.gif" "Установка Comentario из пакета." "border shadow" >}}
+![Установка Comentario из пакета.](https://res.cloudinary.com/yktoo/image/upload/v1709307684/blog/igyms1own0oicxj45avl.gif)
+{.border .shadow}
 
 Этот же подход можно использовать для простых, не сильно загруженных веб-сайтов (работает же это для {{< fl "remark42" >}}) — таким образом, вы экономите время на настройку и деньги на оплату отдельного экземпляра {{< fl "PostgreSQL" >}}.
 

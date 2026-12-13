@@ -32,7 +32,7 @@ series: dutch-expressions
 
 Кстати, о птичках. У голландцев есть более близкое к этому переводу выражение:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jvwljleu5rgt4qt5wl48.png" "Beter één vogel in de hand dan tien in de lucht." >}}
+![Beter één vogel in de hand dan tien in de lucht.](https://res.cloudinary.com/yktoo/image/upload/blog/jvwljleu5rgt4qt5wl48.png)
 
 Дословно переводится: «Лучше одна птица в руке, чем десять в небе».
 

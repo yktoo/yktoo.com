@@ -12,4 +12,4 @@ It's always nice to get a Tesla for your birthday.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/trwh8tiw67e4xg2kb3xc.jpg" "\"Tesla for daddy for his birthday.\"" >}}
+!["Tesla for daddy for his birthday."](https://res.cloudinary.com/yktoo/image/upload/blog/trwh8tiw67e4xg2kb3xc.jpg)

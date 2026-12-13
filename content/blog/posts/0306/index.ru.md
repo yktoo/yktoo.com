@@ -27,7 +27,7 @@ places:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/76ae56xhkvvq2118.jpg" "Ла-Плань." >}}
+![Ла-Плань.](https://res.cloudinary.com/yktoo/image/upload/blog/76ae56xhkvvq2118.jpg)
 
 Я прошлой весной даже и сноуборд купил ({{< fl "Burton Blunt" >}}) — со скидкой, так как после окончания сезона. Его форма под названием {{< fl "New Flying V" >}}, с двумя «волнами», должна была быть дружелюбной к новичкам.
 
@@ -37,27 +37,27 @@ places:
 
 В Ла-Плань вкатились уже затемно, около шести вечера. Гостиницу мы в этот раз забронировали особенную — прямо на склоне. Сразу после завтрака спускаешься в камеру хранения за сноубордом, оттуда выходишь на улицу и можешь катиться ~~на все четыре стороны~~ вниз. Наш балкон как раз выходил на этот склон.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wfl8v2q4g0e33196.jpg" "Ла-Плань. Вид с балкона отеля." >}}
+![Ла-Плань. Вид с балкона отеля.](https://res.cloudinary.com/yktoo/image/upload/blog/wfl8v2q4g0e33196.jpg)
 
 Для начала приведу сухие цифры. Согласно {{< wiki "La_Plagne" "en" "Википедии" >}}, со своими двумя с половиной миллионов посетителей Ла-Плань является самым популярным горнолыжным курортом в мире. Курорт является частью огромного горнолыжного региона *Парадиски* ({{< wiki "Paradiski" "en" "Paradiski" >}}), куда, помимо Ла-Плани, входят ещё курорты Лез-Арк ({{< wiki "Les_Arcs" "en" "Les Arcs" >}}) и Пейзе-Валландри ({{< wiki "Peisey-Vallandry" "en" "Peisey-Vallandry" >}}). Все три области связаны в единую систему, насчитывающую **160 подъёмников** и **425 км** подготовленных горнолыжных трасс (для сравнения: в [Зёльдене](0270) — **33** подъёмника и **145 км** склонов, в [Ишгле](0239) — **45** подъёмников и **238 км**). К тому же, от {{< fl "Champagny-en-Vanoise" >}} буквально рукой подать до столь любимого русскими Куршевеля — по прямой там километров шесть.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zcg36pq9eiyi3024.jpg" "Карта курортов Paradiski. Источник: winter.la-plagne.com." >}}
+![Карта курортов Paradiski. Источник: winter.la-plagne.com.](https://res.cloudinary.com/yktoo/image/upload/blog/zcg36pq9eiyi3024.jpg)
 
 В общем, здесь есть, где разгуляться! Возможных маршрутов столько, что постоянно приходилось следить за временем, чтобы не опоздать на последний лифт до нашей деревни {{< fl "Belle Plagne 2050" >}} (2050 — это высота над уровнем моря в метрах, в горах её часто указывают вместе с названием населённого пункта). К счастью, большинство спусков в нашем районе ведёт в долину к {{< fl "Plagne Bellecôte 1930" >}}, а оттуда в {{< fl "Belle Plagne" >}} допоздна ходит подъёмник-кабинка.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xuz30s46ddsm1572.jpg" "Plagne Bellecôte 1930." >}}
+![Plagne Bellecôte 1930.](https://res.cloudinary.com/yktoo/image/upload/blog/xuz30s46ddsm1572.jpg)
 
 Обшитые деревом домики гостиниц все похожи друг на друга, вот и наша {{< fl "Les Balcons" >}} тоже на их фоне не особо выделялась. Мы арендовали отличную квартиру на восемь человек: в двух уровнях, с четырьмя спальнями, залом и кухней. Каждая спальня — с отдельной ванной комнатой.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xk1brih2ozf91034.jpg" "Belle Plagne 2050, гостиница Les Balcons." >}}
+![Belle Plagne 2050, гостиница Les Balcons.](https://res.cloudinary.com/yktoo/image/upload/blog/xk1brih2ozf91034.jpg)
 
 Когда мы приехали, первые ощущения были: да здесь у вас мороз! После наших вечных **+5 °C** здешние **-15 °C** (а по ночам и до **-27**) воспринимаются довольно зябко, но привыкаешь быстро. Первые пару дней ушли на акклиматизацию и вспоминание, как пользоваться сноубордом.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yhowyt0nh1wk0402.jpg" "Автор этих строк и его Burton Blunt." >}}
+![Автор этих строк и его Burton Blunt.](https://res.cloudinary.com/yktoo/image/upload/blog/yhowyt0nh1wk0402.jpg)
 
 Ровно в полдевятого, когда мы обычно выползали на завтрак, солнце начинало золотить вершины гор напротив.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5q99yqzmwpvp0952.jpg" "Ла-Плань. Вид с балкона отеля." >}}
+![Ла-Плань. Вид с балкона отеля.](https://res.cloudinary.com/yktoo/image/upload/blog/5q99yqzmwpvp0952.jpg)
 
 Распорядок дня у нас был примерно такой:
 
@@ -76,100 +76,100 @@ places:
 
 В последние пару дней мне приглянулся длинный спуск с вершины {{< fl "L'Arpette" >}} (2385 м) в деревню {{< fl "Montchavin" >}} (1250 м).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mb6dyzgxo4ra3217.jpg" "Спуск на Montchavin." >}}
+![Спуск на Montchavin.](https://res.cloudinary.com/yktoo/image/upload/blog/mb6dyzgxo4ra3217.jpg)
 
 Всего длина трассы здесь получается около 6 км, которые можно пролететь в один присест минут за пятнадцать.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rvzxelmeudya2303.jpg" "Спуск на Montchavin." >}}
+![Спуск на Montchavin.](https://res.cloudinary.com/yktoo/image/upload/blog/rvzxelmeudya2303.jpg)
 
 Потом, правда, приходится подниматься обратно на четырёх лифтах.
 
 Не все из нас, впрочем, штурмовали склоны. Некоторые просто гуляли — а местность здесь весьма живописная.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zwpsujp7ecpi1019.jpg" "Ла-Плань. Вид с подъёмника." >}}
+![Ла-Плань. Вид с подъёмника.](https://res.cloudinary.com/yktoo/image/upload/blog/zwpsujp7ecpi1019.jpg)
 
 А с вершин и подавно открываются завораживающие виды!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9ihe5lc5mqn73587.jpg" "Ла-Плань. Вид на долину." >}}
+![Ла-Плань. Вид на долину.](https://res.cloudinary.com/yktoo/image/upload/blog/9ihe5lc5mqn73587.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8weo3waxm4u83000.jpg" "Ледник La Chiaupe." >}}
+![Ледник La Chiaupe.](https://res.cloudinary.com/yktoo/image/upload/blog/8weo3waxm4u83000.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ad3w1o3cykjr3292.jpg" "Ледник La Chiaupe." >}}
+![Ледник La Chiaupe.](https://res.cloudinary.com/yktoo/image/upload/blog/ad3w1o3cykjr3292.jpg)
 
 ## Снег! {#snow}
 
 Несмотря на мороз, снега в этом году выпало довольно мало, так что вершины скал были все голые. Особенно вверху, например, на леднике {{< fl "La Chiaupe" >}} (**3417 м**).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8avmwve39r1w0436.jpg" "Ледник La Chiaupe." >}}
+![Ледник La Chiaupe.](https://res.cloudinary.com/yktoo/image/upload/blog/8avmwve39r1w0436.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zaft3y5773gg0708.jpg" "Ледник La Chiaupe." >}}
+![Ледник La Chiaupe.](https://res.cloudinary.com/yktoo/image/upload/blog/zaft3y5773gg0708.jpg)
 
 На ледник ведёт канатная дорога ({{< fl "Bellecôte" >}}), такая длинная и крутая, что аж дух захватывает.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/szyk5hkgz2oa1461.jpg" "Подъёмник Bellecôte." >}}
+![Подъёмник Bellecôte.](https://res.cloudinary.com/yktoo/image/upload/blog/szyk5hkgz2oa1461.jpg)
 
 Впрочем, на большинстве склонов снега было достаточно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4ka7ni2389142142.jpg" "Ла-Плань." >}}
+![Ла-Плань.](https://res.cloudinary.com/yktoo/image/upload/blog/4ka7ni2389142142.jpg)
 
 Об этом заботились почти круглосуточно работающие снежные пушки.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/566b9awzzptw3445.jpg" "Снежные пушки." >}}
+![Снежные пушки.](https://res.cloudinary.com/yktoo/image/upload/blog/566b9awzzptw3445.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8jy9mdqx3lip0501.jpg" "Снежная пушка." >}}
+![Снежная пушка.](https://res.cloudinary.com/yktoo/image/upload/blog/8jy9mdqx3lip0501.jpg)
 
 За ночь непрерывной работы такая пушка наметает неплохой сугроб:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cqs4ghwk560c2239.jpg" "Снежная пушка." >}}
+![Снежная пушка.](https://res.cloudinary.com/yktoo/image/upload/blog/cqs4ghwk560c2239.jpg)
 
 Также я видел множество бульдозеров, передвигающих снег с места на место. Особенно весело было, когда они урчали по ночам под нашими окнами.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vocratt1zj2x2190.jpg" "Снег, убранный бульдозером." >}}
+![Снег, убранный бульдозером.](https://res.cloudinary.com/yktoo/image/upload/blog/vocratt1zj2x2190.jpg)
 
 Нам очень повезло с погодой: всю неделю было солнечно, но не жарко. В небе — ни облачка.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/21i12hmjov3s1158.jpg" "Одинокое заблудившееся облако." >}}
+![Одинокое заблудившееся облако.](https://res.cloudinary.com/yktoo/image/upload/blog/21i12hmjov3s1158.jpg)
 
 Но везло не всем. Один раз кто-то что-то сломал прямо на нашем склоне рядом с отелем: беднягу потом увезли на снегоходе.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mjt1msdyb8zy0420.jpg" "Спасательная операция." >}}
+![Спасательная операция.](https://res.cloudinary.com/yktoo/image/upload/blog/mjt1msdyb8zy0420.jpg)
 
 ## Лез-Арк {#les-arcs}
 
 В один из дней мы побывали и в другой части «Парадиски», в Лез-Арке, находящемся по другую сторону долины.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gtfvtw9nzh893146.jpg" "Ски-лифт между Ла-Планью и Лез-Арком." >}}
+![Ски-лифт между Ла-Планью и Лез-Арком.](https://res.cloudinary.com/yktoo/image/upload/blog/gtfvtw9nzh893146.jpg)
 
 Между Ла-Планью и Лез-Арком проложена канатная дорога под названием {{< fl "Vanoise Express" >}} с двумя огромными кабинками, которые по очереди ходят туда-сюда. Каждая кабинка двухэтажная и вмещает до 187 человек (хотя и не без труда), буквально за пять минут преодолевая расстояние около двух километров.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cmjfbbqti5rs0564.jpg" "Vanoise Express между Ла-Планью и Лез-Арком." >}}
+![Vanoise Express между Ла-Планью и Лез-Арком.](https://res.cloudinary.com/yktoo/image/upload/blog/cmjfbbqti5rs0564.jpg)
 
 В остальном Лез-Арк сильно напоминает Ла-Плань, всё такие же разбросанные по склонам гостиницы вперемешку с ресторанами и спортивными магазинами.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bo9h76ary6693319.jpg" "Лез-Арк." >}}
+![Лез-Арк.](https://res.cloudinary.com/yktoo/image/upload/blog/bo9h76ary6693319.jpg)
 
 На и склоны, конечно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p2w6zc2cqc303037.jpg" "Лез-Арк." >}}
+![Лез-Арк.](https://res.cloudinary.com/yktoo/image/upload/blog/p2w6zc2cqc303037.jpg)
 
 ## Итого {#bottom-line}
 
 Что я могу сказать по результатам моего отпуска: мы провели в Альпах шесть дней, но я бы с удовольствием остался ещё на недельку.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1m7ebltgqk711303.jpg" "Ла-Плань." >}}
+![Ла-Плань.](https://res.cloudinary.com/yktoo/image/upload/blog/1m7ebltgqk711303.jpg)
 
 К концу своего там пребывания я, кажется, наконец-то постиг дзен сноуборда и *почти* перестал бояться скорости! Пока что мой рекорд, согласно {{< fl "Ski Tracks" >}}, всего лишь **63,5 км/ч**, так что есть ещё куда расти:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/c5qlsre7wkr30993.png" "Последний день по данным Ski Tracks." >}}
+![Последний день по данным Ski Tracks.](https://res.cloudinary.com/yktoo/image/upload/blog/c5qlsre7wkr30993.png)
 
 И да, в этот раз у меня даже не возникало мысли вернуться к лыжам, сноуборд просто неизмеримо круче, лучше, моднее и здоровее!
 
 Мои перчатки не выдержали третьего сезона подряд (особенно тяжело пришлось им, конечно, в первые два):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hcsq9o8autaz0318.jpg" "Последствия слишком частого торможения руками." >}}
+![Последствия слишком частого торможения руками.](https://res.cloudinary.com/yktoo/image/upload/blog/hcsq9o8autaz0318.jpg)
 
 В общем, затягивает эта штука ещё почище бега. Теперь буду мечтать о следующей поездке…
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/imwbtus5k9bg2847.jpg" "Ла-Плань." >}}
+![Ла-Плань.](https://res.cloudinary.com/yktoo/image/upload/blog/imwbtus5k9bg2847.jpg)
 
 **Апдейт:** [следующая поездка](0315) не заставила себя долго ждать!

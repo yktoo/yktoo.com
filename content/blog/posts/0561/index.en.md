@@ -21,29 +21,29 @@ We'll unbox and study the *professional*, as the seller puts it, [nail clipper](
 
 The sealed packaging contains a single piece of the professional nail clipper. The fact that it's sealed assures the hygienic state of the gadget.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/avvdemolgmabg67ttfki.jpg" "Gadget in the packaging." >}}
+![Gadget in the packaging.](https://res.cloudinary.com/yktoo/image/upload/blog/avvdemolgmabg67ttfki.jpg)
 
 ## Nail clipper
 
 Let's agree on this, the tool looks great. Kudos to Xiaomi designers!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tcaib8ewvrvmp6kkbcd0.jpg" "Xiaomi nail clipper." >}}
+![Xiaomi nail clipper.](https://res.cloudinary.com/yktoo/image/upload/blog/tcaib8ewvrvmp6kkbcd0.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f8padbwpzkur81a4dwca.jpg" "Xiaomi nail clipper." >}}
+![Xiaomi nail clipper.](https://res.cloudinary.com/yktoo/image/upload/blog/f8padbwpzkur81a4dwca.jpg)
 
 Just look how pretty this one is:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kokfnqt42anuwfcsxbxu.jpg" "Xiaomi nail clipper." >}}
+![Xiaomi nail clipper.](https://res.cloudinary.com/yktoo/image/upload/blog/kokfnqt42anuwfcsxbxu.jpg)
 
 The quality of the materials and the sharpness are great, too. The inside of the handle has a pretty rough nail file.
 
 It's also worth mentioning the plastic cover that prevents the cut fragments from scattering all around:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qsewylrfrfvp5wbdfuq2.jpg" "Xiaomi nail clipper." >}}
+![Xiaomi nail clipper.](https://res.cloudinary.com/yktoo/image/upload/blog/qsewylrfrfvp5wbdfuq2.jpg)
 
 The case can be taken off should you ever need to empty or wash it:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/woaq3b9ahzppj245aeef.jpg" "The nail clipper separated from the case." >}}
+![The nail clipper separated from the case.](https://res.cloudinary.com/yktoo/image/upload/blog/woaq3b9ahzppj245aeef.jpg)
 
 ## Conclusions
 

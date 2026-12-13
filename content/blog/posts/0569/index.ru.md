@@ -19,7 +19,7 @@ imageCredit: "Изображение: Transparency International."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vpl2euveo8d9tmdb7ar5.png" "Карта индекса восприятия коррупции. Источник: Transparency International/CPI 2019." >}}
+![Карта индекса восприятия коррупции. Источник: Transparency International/CPI 2019.](https://res.cloudinary.com/yktoo/image/upload/blog/vpl2euveo8d9tmdb7ar5.png)
 
 Основной вывод отчёта — коррупция более распространена в странах, где деньги влияют на политическую власть (вот сюрприз!):
 

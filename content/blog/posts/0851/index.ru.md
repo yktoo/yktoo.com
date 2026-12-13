@@ -25,7 +25,7 @@ software: ymuse
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png" "Ymuse в светлой и тёмной темах." >}}
+![Ymuse в светлой и тёмной темах.](https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png)
 
 Ожидается, что [Ymuse](/software/ymuse) появится уже в следующей версии **Ubuntu 23.04 Lunar Lobster**, которая выйдет в апреле {{< yearn 2023 "следующего" >}} года.
 

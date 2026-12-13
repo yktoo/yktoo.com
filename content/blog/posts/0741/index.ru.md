@@ -20,7 +20,7 @@ imageCredit: "Фото: PublicDomainPictures/Pixabay."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/guscfuhvn5nk1rmoneqs.jpg" "Фото: PublicDomainPictures/Pixabay." >}}
+![Фото: PublicDomainPictures/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/guscfuhvn5nk1rmoneqs.jpg)
 
 Для бутылок объёмом **1 л** и больше залог останется прежним: **25** центов.
 

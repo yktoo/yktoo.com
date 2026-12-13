@@ -52,7 +52,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/skdho46ws3bhmj9qrvxb.
 
 Такая установка разогревает теплоноситель до **75-83 °C**, а тот, в свою очередь, нагревает воду, поступающую в теплосеть.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mrdwferzpwvae5u2c9tb.png" "Схема организации теплоснабжения в проекте. Источник: Eneco/FD.nl." >}}
+![Схема организации теплоснабжения в проекте. Источник: Eneco/FD.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/mrdwferzpwvae5u2c9tb.png)
 
 Станция должна будет генерировать около **400 тыс.** гигаджоулей тепла в год, это примерно **10%** всего тепла в городе и достаточно для снабжения отоплением и горячей водой десяти тысяч домов.
 

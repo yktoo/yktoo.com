@@ -32,52 +32,53 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1682697539/blog/koningsda
 
 По всему центру примерно в границах «пояса каналов» ({{< fl "grachtengordel" >}}) устанавливаются сцены, прилавки, киоски, возникают стихийные рынки.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676268/blog/koningsdag-2023/vewvdtgcr45amvgnwe5f.jpg" "Выступает школьная рок-группа." >}}
+![Выступает школьная рок-группа.](https://res.cloudinary.com/yktoo/image/upload/v1682676268/blog/koningsdag-2023/vewvdtgcr45amvgnwe5f.jpg)
 
 На углу улиц выступает джаз-бэнд. Саксофонист и тромбонист — отец и сын:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676267/blog/koningsdag-2023/or3cwgpxflcstecxvxt2.jpg" "Джазовый квартет." >}}
+![Джазовый квартет.](https://res.cloudinary.com/yktoo/image/upload/v1682676267/blog/koningsdag-2023/or3cwgpxflcstecxvxt2.jpg)
 
 Мы приехали пораньше, в районе полудня, когда по улицам ещё можно было пройти довольно легко, а народонаселение было в основном трезвым.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676272/blog/koningsdag-2023/mgfqreari2rodf62d6rk.jpg" "День Короля." >}}
+![День Короля.](https://res.cloudinary.com/yktoo/image/upload/v1682676272/blog/koningsdag-2023/mgfqreari2rodf62d6rk.jpg)
 
 Но в ходе праздника народ быстро прибывал, и на отдельных перекрёстках — где обычно устраивались импровизированные дискотеки — буквально было не протолкнуться.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/ijpxgushoiznpkyy8b2k.jpg" "В День Короля в Амстердаме яблоку некуда упасть." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/ftjvgeax3njbwiooetbb.jpg" "И здесь тоже." >}}
+![В День Короля в Амстердаме яблоку некуда упасть.](https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/ijpxgushoiznpkyy8b2k.jpg)
+
+![И здесь тоже.](https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/ftjvgeax3njbwiooetbb.jpg)
 
 Естественно, всё движение в центре перекрыто, во многих местах даже для велосипедов. Оно и правда, кое-где и пешком-то не продраться бывает.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/jjvmzlk2iwod2unnuq3y.jpg" "Движение в центре Амстердама перекрыто." >}}
+![Движение в центре Амстердама перекрыто.](https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/jjvmzlk2iwod2unnuq3y.jpg)
 
 Особый шик, когда ты живёшь в доме с видом на одну из центральных улиц. Можно приобщаться к веселью с комфортом, глядя на всех свысока.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/rypkhsowdrus49i1389x.jpg" "Дискотека на балконе." >}}
+![Дискотека на балконе.](https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/rypkhsowdrus49i1389x.jpg)
 
 День Короля — это единственный день в году, когда всем официально разрешено торговать на улицах. Поэтому в городах жители заранее, за день, занимают козырные места, выклеивая скотчем прямоугольник на асфальте, а **27** апреля торговля кипит — и дети, и взрослые избавляются от ненужного хлама, игрушек, одежды, посуды; самые предприимчивые продают какие-нибудь печеньки или пиво в банках.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/kqsqtrjknvxwbhgpscai.jpg" "Подрастающие бизнесмены." >}}
+![Подрастающие бизнесмены.](https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/kqsqtrjknvxwbhgpscai.jpg)
 
 По русским книжкам на «прилавках» можно легко идентифицировать соотечественников:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676268/blog/koningsdag-2023/zprxztnbgbfegwkgf3lc.jpg" "«Баюшки» и «Репка»." >}}
+![«Баюшки» и «Репка».](https://res.cloudinary.com/yktoo/image/upload/v1682676268/blog/koningsdag-2023/zprxztnbgbfegwkgf3lc.jpg)
 
 Один из символов праздника — так называемый томпу́с ({{< fl "tompouce" >}}) — пирожное, по сути являющееся родственником торту {{< wiki "Мильфей" "ru" "Наполеон" >}}, но обязательно покрытое оранжевым кремом:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/a2gd0ae9hfevufev42qa.jpg" "Продажа томпуса." >}}
+![Продажа томпуса.](https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/a2gd0ae9hfevufev42qa.jpg)
 
 Множество прилавков с импровизированной кухней:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/yg9lm6pdxgr6urujfhuz.jpg" "Здесь жарят что-то африканское (кухня алжирских кочевников, судя по их веб-сайту)." >}}
+![Здесь жарят что-то африканское (кухня алжирских кочевников, судя по их веб-сайту).](https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/yg9lm6pdxgr6urujfhuz.jpg)
 
 Тут, должно быть, вкусно:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676268/blog/koningsdag-2023/d3ujwvjhvkwmjqgbkm24.jpg" "Шашлык-машлык." >}}
+![Шашлык-машлык.](https://res.cloudinary.com/yktoo/image/upload/v1682676268/blog/koningsdag-2023/d3ujwvjhvkwmjqgbkm24.jpg)
 
 В местном многоцветии можно даже встретить такую экзотику как чебурек!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/fvdatzrrxqesj3cv7l7y.jpg" "Чебуреки." >}}
+![Чебуреки.](https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/fvdatzrrxqesj3cv7l7y.jpg)
 
 ## Монархия
 
@@ -85,19 +86,19 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1682697539/blog/koningsda
 
 Ну, куда это годится: «Стань лучшим другом Виллема, купи коктейль за **€ 4**»:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676267/blog/koningsdag-2023/wqddllbviqbyr165yi3p.jpg" "Король Виллем-Александр — мастер на все имеющиеся в наличии руки." >}}
+![Король Виллем-Александр — мастер на все имеющиеся в наличии руки.](https://res.cloudinary.com/yktoo/image/upload/v1682676267/blog/koningsdag-2023/wqddllbviqbyr165yi3p.jpg)
 
 Проехались и по его супруге, королеве-консорт Ма́ксиме:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676267/blog/koningsdag-2023/uyu6rcz6akvibf8rt7ln.jpg" "Королева Ма́ксима с подарками." >}}
+![Королева Ма́ксима с подарками.](https://res.cloudinary.com/yktoo/image/upload/v1682676267/blog/koningsdag-2023/uyu6rcz6akvibf8rt7ln.jpg)
 
 Даже принцесса Амалия попала на плакат, на велосипеде и с бутылкой шампанского в корзинке. Хотя ей уже **19**, значит, можно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676268/blog/koningsdag-2023/hoqwaw1gf3toqqkcxby0.jpg" "Принцесса Амалия." >}}
+![Принцесса Амалия.](https://res.cloudinary.com/yktoo/image/upload/v1682676268/blog/koningsdag-2023/hoqwaw1gf3toqqkcxby0.jpg)
 
 Полиция и в ус не дует, и вообще явно скучает — преступников что-то не наблюдается:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676267/blog/koningsdag-2023/mjgj0k04jhz9orzoi2mc.jpg" "Полиция скучает." >}}
+![Полиция скучает.](https://res.cloudinary.com/yktoo/image/upload/v1682676267/blog/koningsdag-2023/mjgj0k04jhz9orzoi2mc.jpg)
 
 ## Каналы
 
@@ -115,19 +116,19 @@ https://res.cloudinary.com/yktoo/image/upload/v1682676267/blog/koningsdag-2023/g
 
 Вдоволь нагулявшись вдоль каналов, мы направились на Музейную площадь ({{< fl "Museumplein" >}}), где расположены знаменитый Рейксмузеум ({{< fl "Rijksmuseum" >}}) и музей Ван Гога.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676270/blog/koningsdag-2023/gjunjfbjnnotwvzzqkli.jpg" "Museumplein, Rijksmuseum." >}}
+![Museumplein, Rijksmuseum.](https://res.cloudinary.com/yktoo/image/upload/v1682676270/blog/koningsdag-2023/gjunjfbjnnotwvzzqkli.jpg)
 
 Обычно перед Рейксмузеумом находится искусственный пруд, но что-то он, похоже, слегка пересох:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676270/blog/koningsdag-2023/ssdaeznqui2uoaltzgas.jpg" "Museumplein, Rijksmuseum." >}}
+![Museumplein, Rijksmuseum.](https://res.cloudinary.com/yktoo/image/upload/v1682676270/blog/koningsdag-2023/ssdaeznqui2uoaltzgas.jpg)
 
 Слово {{< fl "stoer" >}} используется, как правило, в значении «крутой». Не знаю, к чему оно тут:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676270/blog/koningsdag-2023/zfrndq0laiwmowhx7wcb.jpg" "«Stoer». Museumplein." >}}
+![«Stoer». Museumplein.](https://res.cloudinary.com/yktoo/image/upload/v1682676270/blog/koningsdag-2023/zfrndq0laiwmowhx7wcb.jpg)
 
 Перед музеем Ван Гога загорают, выпивают и закусывают празднующие:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676270/blog/koningsdag-2023/gseyf53skjnihhfcdemu.jpg" "Museumplein, музей Ван Гога." >}}
+![Museumplein, музей Ван Гога.](https://res.cloudinary.com/yktoo/image/upload/v1682676270/blog/koningsdag-2023/gseyf53skjnihhfcdemu.jpg)
 
 Деревья стоят в полном цвету, очень красиво:
 
@@ -140,52 +141,56 @@ https://res.cloudinary.com/yktoo/image/upload/v1682676270/blog/koningsdag-2023/f
 
 В расположенном неподалёку Вонделпарке ({{< fl "Vondelpark" >}}) вообще народу видимо-невидимо.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/dl3pzrhu2c4804tgj9hm.jpg" "Vondelpark." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676270/blog/koningsdag-2023/g76c5owswq6r420cspgb.jpg" "Vondelpark." >}}
+![Vondelpark.](https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/dl3pzrhu2c4804tgj9hm.jpg)
+
+![Vondelpark.](https://res.cloudinary.com/yktoo/image/upload/v1682676270/blog/koningsdag-2023/g76c5owswq6r420cspgb.jpg)
 
 Как вам шапочка в виде оранжевого вантуза?
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/omynlis1shdvpleh9uz6.jpg" "Оранжевый вантуз." >}}
+![Оранжевый вантуз.](https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/omynlis1shdvpleh9uz6.jpg)
 
 ## Ещё фото
 
 Народ загорает на набережной речки Рокин:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676272/blog/koningsdag-2023/c2mhaqx1pkfde89dnhtm.jpg" "Набережная Рокин." >}}
+![Набережная Рокин.](https://res.cloudinary.com/yktoo/image/upload/v1682676272/blog/koningsdag-2023/c2mhaqx1pkfde89dnhtm.jpg)
 
 Характерные для Голландии велозавалы вдоль тротуаров:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676272/blog/koningsdag-2023/ogcp6razey2gwsxyrlfu.jpg" "Велозавалы на мосту через Амстел." >}}
+![Велозавалы на мосту через Амстел.](https://res.cloudinary.com/yktoo/image/upload/v1682676272/blog/koningsdag-2023/ogcp6razey2gwsxyrlfu.jpg)
 
 У некоторых велосипедистов, похоже, при поиске места для парковки не выдерживают нервы. Кто-то перекинул пристёгнутый велик через перила:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676268/blog/koningsdag-2023/tp2uirrmli27ejhdmzvm.jpg" "Борьба между велосипедами за место под солнцем." >}}
+![Борьба между велосипедами за место под солнцем.](https://res.cloudinary.com/yktoo/image/upload/v1682676268/blog/koningsdag-2023/tp2uirrmli27ejhdmzvm.jpg)
 
 «Подайте на благие цели». Что характерно, деньги лежат вообще без присмотра, никто и не думает на них посягать:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/poaqwowhhohluuru9w1n.jpg" "От имени Пита: подайте на благие цели." >}}
+![От имени Пита: подайте на благие цели.](https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/poaqwowhhohluuru9w1n.jpg)
 
 Искусство парковки в большом городе:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/gdnubrf10y9yycnjxomo.jpg" "Искусство парковки." >}}
+![Искусство парковки.](https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/gdnubrf10y9yycnjxomo.jpg)
 
 Зацените декорации на балконе:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/nnmim8sso450gltln8zs.jpg" "Праздничное украшение балкона." >}}
+![Праздничное украшение балкона.](https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/nnmim8sso450gltln8zs.jpg)
 
 Кто-то слоупок. Пасха-то давно прошла:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/l9r9zhqyk3eddyluxhnm.jpg" "Куличи." >}}
+![Куличи.](https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/l9r9zhqyk3eddyluxhnm.jpg)
 
 Так вот ты какой, амстердамский Петрович!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/zgp9fvp5kodbmttv8drk.jpg" "Сахарная фабрика «Петрович»." >}}
+![Сахарная фабрика «Петрович».](https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/zgp9fvp5kodbmttv8drk.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676268/blog/koningsdag-2023/wedjrsg9vqhgyod4gtyp.jpg" "Мини-король." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676270/blog/koningsdag-2023/u3v6tn1dsepyluq8flti.jpg" "Амстердамские улицы." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/rvkaawr5dhzncpdwuaox.jpg" "Амстердамские улицы." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676268/blog/koningsdag-2023/s5vgupxkvcqrdikqmndd.jpg" "Амстердамский балкон." >}}
+![Мини-король.](https://res.cloudinary.com/yktoo/image/upload/v1682676268/blog/koningsdag-2023/wedjrsg9vqhgyod4gtyp.jpg)
+
+![Амстердамские улицы.](https://res.cloudinary.com/yktoo/image/upload/v1682676270/blog/koningsdag-2023/u3v6tn1dsepyluq8flti.jpg)
+
+![Амстердамские улицы.](https://res.cloudinary.com/yktoo/image/upload/v1682676269/blog/koningsdag-2023/rvkaawr5dhzncpdwuaox.jpg)
+
+![Амстердамский балкон.](https://res.cloudinary.com/yktoo/image/upload/v1682676268/blog/koningsdag-2023/s5vgupxkvcqrdikqmndd.jpg)
 
 Очень повезло с погодой. Было нежарко, что-то около **14 °C**, но зато сухо и в основном солнечно. Соответственно, настроение у всех было приподнятым, — это было хорошо заметно. И правильно сделали, что поехали пораньше, так как ближе к вечеру в центре уже был полный шалман, и с ребёнком там находиться было уже не шарман.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682697539/blog/koningsdag-2023/fcw7wypqsotfd7l3wokp.jpg" "С Днём короля!" >}}
+![С Днём короля!](https://res.cloudinary.com/yktoo/image/upload/v1682697539/blog/koningsdag-2023/fcw7wypqsotfd7l3wokp.jpg)

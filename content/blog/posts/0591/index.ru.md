@@ -23,7 +23,7 @@ imageCredit: "Фото: Ulrike Leone/Pixabay."
 
 Во многих местах, в том числе и у нас в Хаутене, зацвели крокусы.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jp7cqhh6dv4auf0deo5m.jpg" "Крокусы (не хаутенские). Фото: Ulrike Leone/Pixabay." >}}
+![Крокусы (не хаутенские). Фото: Ulrike Leone/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/jp7cqhh6dv4auf0deo5m.jpg)
 
 Метеорологи объясняют невиданно тёплую погоду сильным (**4-5** баллов Бофорта) юго-западным ветром, переносящим к нам тёплые воздушные массы через Атлантический океан и Западную Европу.
 

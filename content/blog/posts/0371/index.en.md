@@ -23,7 +23,7 @@ You can find perhaps a zillion of similar thermometers, however what is special 
 
 The thermo-hygrometer can be hung on a wall or put on a desk using the provided stand.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9e7brluw405h3500.jpg" "Xiaomi Mijia thermometer on a wall." >}}
+![Xiaomi Mijia thermometer on a wall.](https://res.cloudinary.com/yktoo/image/upload/blog/9e7brluw405h3500.jpg)
 
 I bought mine [at AliExpress](http://ali.pub/3qdxv7) at a nifty price of **€ 9**, shipping included.
 
@@ -33,7 +33,7 @@ I've started with one piece to try it out, and it worked out fine. Then I bought
 
 This thermometer is made of high quality materials and well-built—just like any other {{< fl "Xiaomi" >}} gadget I own. It requires one **CR2032** battery located under the back cover. Apart from the thermometer and the stand, the package includes a piece of double-sided sticky tape and a sticky magnetic pad, which you can use to affix the gadget on the fridge, for instance.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xsbaocevgeas3079.jpg" "The readings of all four thermometers are pretty closely aligned." >}}
+![The readings of all four thermometers are pretty closely aligned.](https://res.cloudinary.com/yktoo/image/upload/blog/xsbaocevgeas3079.jpg)
 
 As you can notice on the photo above, all four pieces I have provide very close temperature and humidity readings. The refresh rate is about once a half a minute.
 

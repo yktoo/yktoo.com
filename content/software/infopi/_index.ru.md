@@ -18,7 +18,7 @@ licenses:
 
 Выглядит это следующим образом:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wnaauxybvl1limkdx8mi.jpg" "Скриншот InfoPi" >}}
+![Скриншот InfoPi](https://res.cloudinary.com/yktoo/image/upload/blog/wnaauxybvl1limkdx8mi.jpg)
 
 ## Как построить
 

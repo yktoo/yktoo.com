@@ -23,7 +23,7 @@ places:
 
 Ещё через полтора года, **7 июля 2018 г.**, мне посчастливилось сдать экзамен на **второй дан** (*нидан*) Марку Йонгстену в [Aikido Centrum Leiden](https://aikidoleiden.nl/).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/znswu5xs9fft2640.jpg" "Фото с семинара 07.07.2018. Автор крайний справа внизу." >}}
+![Фото с семинара 07.07.2018. Автор крайний справа внизу.](https://res.cloudinary.com/yktoo/image/upload/blog/znswu5xs9fft2640.jpg)
 
 Разумеется, я не мог не записать видео с этого ответственного мероприятия:
 
@@ -33,15 +33,15 @@ places:
 
 Экзамен я сдал, о чём в декабре прошлого года получил соответствующий документ из Хомбу-додзё:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nwlx7tuf97210832.jpg" "Вручение сертификата." >}}
+![Вручение сертификата.](https://res.cloudinary.com/yktoo/image/upload/blog/nwlx7tuf97210832.jpg)
 
 Сертификат очень похож на предыдущий, только слово *шодан* ({{< fl "初段" >}}) заменено на *нидан* ({{< fl "弐段" >}}):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t054atyczr6q1664.jpg" "Сертификат второго дана Айкидо Айкикай." >}}
+![Сертификат второго дана Айкидо Айкикай.](https://res.cloudinary.com/yktoo/image/upload/blog/t054atyczr6q1664.jpg)
 
 Впервые я обратил внимание на то, что он не весь написан от руки, некоторая часть его заранее напечатана — можно разглядеть, что цвет напечатанных символов слегка отличается от рукописных.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5zffhkdqin932996.jpg" "После вручения сертификатов." >}}
+![После вручения сертификатов.](https://res.cloudinary.com/yktoo/image/upload/blog/5zffhkdqin932996.jpg)
 
 Ещё несколько фото с семинара:
 

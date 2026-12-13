@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1710609306/blog/wunuxiikkodzefwfw0wr.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1710609306/blog/wunuxiikkodzefwfw0wr.jpg)
 
 ## Что нового
 
@@ -32,7 +32,8 @@ software: comentario
 
 {{< fl "Comentario" >}} способен самостоятельно определить язык текущей страницы по значению атрибута `<html lang="…">`, но его можно также задать и явно при помощи [атрибута lang](https://docs.comentario.app/en/configuration/embedding/comments-tag/lang/) тега с комментами.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1710611199/blog/euxxgmfxbtamxqnqocgb.png" "Опции тега с комментами." "border shadow" >}}
+![Опции тега с комментами.](https://res.cloudinary.com/yktoo/image/upload/v1710611199/blog/euxxgmfxbtamxqnqocgb.png)
+{.border .shadow}
 
 Все три поддерживаемые на данный момент языка можно видеть на демо-сайте {{< fl "Comentario" >}}: [английский](https://demo.comentario.app/), [голландский](https://demo.comentario.app/nl/), [русский](https://demo.comentario.app/ru/).
 
@@ -40,7 +41,7 @@ software: comentario
 
 Добавлена возможность переопределить адреса стандартных юридических документов: *Условий предоставления услуг* ({{< fl "Terms of Service" >}}) и *Политики приватности* ({{< fl "Privacy Policy" >}}) ([#56](https://gitlab.com/comentario/comentario/-/issues/56)). Ссылки на них указываются, например, в диалоге регистрации пользователя.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1710611986/blog/vuzjcmvb5czuxja1cmfa.png" "Диалог регистрации." >}}
+![Диалог регистрации.](https://res.cloudinary.com/yktoo/image/upload/v1710611986/blog/vuzjcmvb5czuxja1cmfa.png)
 
 Их {{< fl "URL" >}} можно задать опциями [командной строки](https://docs.comentario.app/en/configuration/backend/static/) либо как [параметры](https://docs.comentario.app/en/installation/helm-chart/parameters/) {{< fl "Helm chart" >}}; по умолчанию они указывают на [собственные документы](https://docs.comentario.app/en/legal/) из документации сервера.
 

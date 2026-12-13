@@ -38,7 +38,7 @@ software: infopi
 
 Выглядит дисплей нынче следующим образом:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wnaauxybvl1limkdx8mi.jpg" "Скриншот InfoPi 2.0.0." >}}
+![Скриншот InfoPi 2.0.0.](https://res.cloudinary.com/yktoo/image/upload/blog/wnaauxybvl1limkdx8mi.jpg)
 
 Если сравнить его с предыдущей версией:
 
@@ -51,7 +51,7 @@ software: infopi
 
 Особенно удобны, на мой взгляд, новые графики максимальной и минимальной дневной температуры в прогнозе погоды (работает на [Chart.js](https://www.chartjs.org/)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1585833788/blog/hag7jpcjyxtfv7fdfjjf.jpg" "Графики дневной температуры InfoPi." >}}
+![Графики дневной температуры InfoPi.](https://res.cloudinary.com/yktoo/image/upload/v1585833788/blog/hag7jpcjyxtfv7fdfjjf.jpg)
 
 Здесь отображаются предсказанные {{< fl "Buienradar" >}} границы дневной и ночной температур. При этом хорошо заметно, что чем дальше в будущем предсказание, тем шире разброс значений.
 

@@ -37,19 +37,19 @@ The monument of {{< fl "Elfstedentocht" >}}, {{< wiki "Elfstedenmonument" "nl" "
 
 It looks like a regular bridge at a distance, with an ornament of a line of skaters.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/smtna04jggvo2104.jpg" "The Elfstedenmonument's northern side from afar." >}}
+![The Elfstedenmonument's northern side from afar.](https://res.cloudinary.com/yktoo/image/upload/blog/smtna04jggvo2104.jpg)
 
 But as you come closer, you get to see that it's made of small tiles, each of which is individually painted. Every sportsman reaching the finish line gets one, labelled with their name and tour dates.
 
 The photo below depicts, among others, Willem-Alexander of the Netherlands in 1986, then a Prince of Orange. The fourth row from the top, in the middle (labelled as {{< fl "Z.K.H. de prins van Oranje" >}}):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/89n8piy17g3w2341.jpg" "A close-up of the Elfstedenmonument." >}}
+![A close-up of the Elfstedenmonument.](https://res.cloudinary.com/yktoo/image/upload/blog/89n8piy17g3w2341.jpg)
 
 There is also a [short film](https://www.youtube.com/watch?v=6bqPgFaD1jc) about his visiting the monument in 2001.
 
 The mere number of tiles is impressive: there are more than *seven thousand* of them here.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2ll72zqyva5e1773.jpg" "More than 7000 tiles." >}}
+![More than 7000 tiles.](https://res.cloudinary.com/yktoo/image/upload/blog/2ll72zqyva5e1773.jpg)
 
 It's less than the total number of people having finished the run, which is some 16 thousand. But perhaps there are not so many pictures from the early XX century available.
 
@@ -57,39 +57,39 @@ The tour is clearly dominated by men. Professional skaters can cover the two hun
 
 The tiles begin at the northern side of the bridge and lead to its inner sides. There's also a narrow foot-way allowing one to see the bridge from below.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6ntcscuvz7pi3084.jpg" "The inside of the Elfstedenmonument." >}}
+![The inside of the Elfstedenmonument.](https://res.cloudinary.com/yktoo/image/upload/blog/6ntcscuvz7pi3084.jpg)
 
 The tiles get deep blue to ultramarine in the sunlight.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5649ke01smja3222.jpg" "The Elfstedenmonument." >}}
+![The Elfstedenmonument.](https://res.cloudinary.com/yktoo/image/upload/blog/5649ke01smja3222.jpg)
 
 The southern side is vacant at the moment, but it'll get tiled over too, should the weather permit more tours.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s8qc91blntkp1848.jpg" "The southern side of the Elfstedenmonument." >}}
+![The southern side of the Elfstedenmonument.](https://res.cloudinary.com/yktoo/image/upload/blog/s8qc91blntkp1848.jpg)
 
 Some true hardcore skaters have even participated in multiple editions of the tour.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ahpqv4x4w7de2086.jpg" "The Elfstedenmonument." >}}
+![The Elfstedenmonument.](https://res.cloudinary.com/yktoo/image/upload/blog/ahpqv4x4w7de2086.jpg)
 
 By the way, I was astonished by the years on that photo. The period between 1941-45 was arguably the hardest in the Soviet history, when the whole country was doing whatever they could to overcome the Nazi. Yet the Dutch seem to have enjoyed that time, what a stark contrast.
 
 Here's another one:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/z868tjn7yy190421.jpg" "The Elfstedentocht didn't wait for WWII to end." >}}
+![The Elfstedentocht didn't wait for WWII to end.](https://res.cloudinary.com/yktoo/image/upload/blog/z868tjn7yy190421.jpg)
 
 The Wikipedia page even states the weather was rather favourable in 1941-42.
 
 *Errare humanum est*, as the {{< fl "Elfstedentocht" >}} has been held in 1909 for the first time, in no way Mr. Van Roomen could make it in 1885.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mcjrvqw0jld10675.jpg" "Apparently a typo." >}}
+![Apparently a typo.](https://res.cloudinary.com/yktoo/image/upload/blog/mcjrvqw0jld10675.jpg)
 
 The bottom rows are not that fortunate, covered by the waters of Murk.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ly12db202tno3167.jpg" "Elfsteden-swimmers." >}}
+![Elfsteden-swimmers.](https://res.cloudinary.com/yktoo/image/upload/blog/ly12db202tno3167.jpg)
 
 When there's no ice (which is almost always the case), the river is navigable.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o0vto7bm5vuu2638.jpg" "The Murk river." >}}
+![The Murk river.](https://res.cloudinary.com/yktoo/image/upload/blog/o0vto7bm5vuu2638.jpg)
 
 And here's a video of how the monument looks like in the *real* winter:
 

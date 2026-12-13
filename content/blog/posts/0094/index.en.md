@@ -11,7 +11,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/u88f03gw759u1331.png"
 
 Google amazes me with its awareness—they congratulate the Dutch with the Queen's Day:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u88f03gw759u1331.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/u88f03gw759u1331.png)
 
 <!--more-->
 

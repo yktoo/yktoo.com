@@ -18,7 +18,7 @@ series: music
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1595602847/blog/qxlgoacewxf47jj0zwmw.jpg" "Поу Хок. Фото: Poh Hock/Bandcamp." >}}
+![Поу Хок. Фото: Poh Hock/Bandcamp.](https://res.cloudinary.com/yktoo/image/upload/v1595602847/blog/qxlgoacewxf47jj0zwmw.jpg)
 
 Поу Хок родился в Куала-Лумпур, столице Малайзии, но с **2011** года живёт в Бостоне, США. Там же он обучался гитаре в известной кузнице музыкальных кадров — музыкальном колледже Беркли, выпустившим в своё время бессчётное количество звёзд, таких как Стив Вай, Джон Петруччи и Эл Ди Меола.
 

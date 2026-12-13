@@ -19,7 +19,7 @@ imageCredit: "Кадр из [видео NOS](https://nos.nl/artikel/2330362-boll
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pxqk2fr7bqmsgtn3bmyp.jpg" "Процесс срезания цветов. Кадр из [видео NOS](https://nos.nl/artikel/2330362-bollenkwekers-halen-velden-leeg-om-dagjesmensen-af-te-houden.html)." >}}
+![Процесс срезания цветов. Кадр из [видео NOS](https://nos.nl/artikel/2330362-bollenkwekers-halen-velden-leeg-om-dagjesmensen-af-te-houden.html).](https://res.cloudinary.com/yktoo/image/upload/blog/pxqk2fr7bqmsgtn3bmyp.jpg)
 
 По утверждению одного из фермеров, Симона Пеннингса ({{< fl "Simon Pennings" >}}), никакие другие средства так и не помогли: ограждения, перекрытие дорог, полицейские проверки и дроны — туристы продолжали роиться вокруг его полей.
 
@@ -29,7 +29,7 @@ imageCredit: "Кадр из [видео NOS](https://nos.nl/artikel/2330362-boll
 
 Обычно цветки срезаются позже. Делается это для того, чтобы луковицы [выросли](https://www.omroepwest.nl/nieuws/3826052/Waarom-worden-de-bloemen-in-de-Bollenstreek-een-kopje-kleiner-gemaakt) крупнее — когда цветок срезан, питательные вещества, получаемые цветком, уходят на рост подземной части, которая впоследствии и подлежит продаже.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g0n7xbnlockg3428.jpg" "Фото: [Pitch Design Union](http://pitchdesignunion.com/?p=4808)." >}}
+![Фото: [Pitch Design Union](http://pitchdesignunion.com/?p=4808).](https://res.cloudinary.com/yktoo/image/upload/blog/g0n7xbnlockg3428.jpg)
 
 ## Финансовые потери
 

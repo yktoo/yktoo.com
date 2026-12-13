@@ -29,7 +29,7 @@ software: sound-switcher-indicator
 * Отныне можно назначать одну и ту же комбинацию клавиш на несколько разных портов устройств ([#106](https://github.com/yktoo/indicator-sound-switcher/issues/106)). В случае, когда комбинации соответствует более одного порта, нажатие её будет вызывать циклическое переключение между соответствующими портами.
 * В списке устройств в диалоге настроек теперь дополнительно отображаются изготовитель и наименование продукта ([#105](https://github.com/yktoo/indicator-sound-switcher/issues/105)), чтобы было легче различать похожие устройства:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lu73q8ojuvfso6oenuvq.png" "Диалог настроек." >}}
+![Диалог настроек.](https://res.cloudinary.com/yktoo/image/upload/blog/lu73q8ojuvfso6oenuvq.png)
 
 ## Поддержка Ubuntu в PPA
 

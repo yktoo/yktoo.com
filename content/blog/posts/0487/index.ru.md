@@ -23,7 +23,7 @@ imageCredit: "Фото: ©Picnic."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ux9m8684lerj0urf0snn.jpg" "Центр дистрибуции Picnic. Фото: ©Picnic." >}}
+![Центр дистрибуции Picnic. Фото: ©Picnic.](https://res.cloudinary.com/yktoo/image/upload/blog/ux9m8684lerj0urf0snn.jpg)
 
 Со-основатель компании {{< fl "Frederik Nieuwenhuys" >}}:
 
@@ -49,7 +49,7 @@ imageCredit: "Фото: ©Picnic."
 
 {{< fl "Picnic" >}} был основан в **2015** году, сейчас в нём работает около **4 000** человек. Супермаркет бесплатно доставляет продукты (сумма заказа — от **€ 25**) в **125** городах в Нидерландах и Германии с помощью **950** электрических мини-грузовиков.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mmwsxwvm3ky6bq5s6yt2.jpg" "Электрокар доставки «Пикника». Фото: ©Picnic." >}}
+![Электрокар доставки «Пикника». Фото: ©Picnic.](https://res.cloudinary.com/yktoo/image/upload/blog/mmwsxwvm3ky6bq5s6yt2.jpg)
 
 На рынке заказа продуктов через Интернет компания конкурирует с рядом традиционных, «оффлайновых», супермаркетов, таких как {{< fl "Albert Heijn" >}} и {{< fl "Jumbo" >}}.
  

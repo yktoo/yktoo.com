@@ -20,7 +20,8 @@ Het is een **online woordenboek** dat je helpt bij het ontcijferen van al die la
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jglf9fnsgpvoo9fxjnbf.png" "Nederlands afkortingenwoordenboek afk.best." "border rounded" >}}
+![Nederlands afkortingenwoordenboek afk.best.](https://res.cloudinary.com/yktoo/image/upload/blog/jglf9fnsgpvoo9fxjnbf.png)
+{.border .rounded}
 
 De website [afk.best](https://afk.best/nl/) is onlangs bijgewerkt (ik heb [Bootstrap](https://getbootstrap.com/) geüpgraded van versie **4** naar **5**, als je het wilt weten). Ik voeg ook steeds nieuwe afkortingen toe die ik af en toe tegenkom.
 

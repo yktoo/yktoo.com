@@ -12,7 +12,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/tqbix8gyq8gd3008.jpg"
 
 Вот пример уведомления, разосланного жильцам где-то с месяц назад:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tqbix8gyq8gd3008.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/tqbix8gyq8gd3008.jpg)
 
 <!--more-->
 

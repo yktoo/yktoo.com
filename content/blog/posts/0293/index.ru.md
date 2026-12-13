@@ -14,7 +14,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/k52ktf7bu7qi0956.png"
 
 Подумалось тут по следам брюссельского [семинара по айкидо](0292), что даже само это слово — «айкидо» — везде произносят по-разному.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k52ktf7bu7qi0956.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/k52ktf7bu7qi0956.png)
 
 * **Русские**: айкидо́
 * **Голландцы**: а́йкидо

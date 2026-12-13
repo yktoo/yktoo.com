@@ -27,7 +27,10 @@ software: comentario
 * Новая [настройка конфигурации](https://docs.comentario.app/en/configuration/backend/dynamic/markdown.tables.enabled/), позволяющая включить поддержку таблиц в комментариях ([#37](https://gitlab.com/comentario/comentario/-/issues/37)).
 * Ещё одна [настройка](https://docs.comentario.app/en/configuration/backend/dynamic/domain.defaults.comments.enablevoting/), при помощи которой можно отключить функционал голосования за комменты и скрыть соответствующие элементы управления ([#26](https://gitlab.com/comentario/comentario/-/issues/26)).
 * Емэйл-уведомления об ожидающем модерации комменте теперь сообщают причину постановки на модерацию:
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1703009034/blog/ktmboeipgvvwpr1fimen.png" "Емэйл-уведомление модератора." "border shadow" >}}
+
+  ![Емэйл-уведомление модератора.](https://res.cloudinary.com/yktoo/image/upload/v1703009034/blog/ktmboeipgvvwpr1fimen.png)
+  {.border .shadow}
+
 * Административный интерфейс надёжно защищён от {{< fl "CSRF" >}}-атак.
 * Фронтенд обновлён до {{< fl "Angular" >}} **17**, а бэкенд до {{< fl "Go" >}} **1.21.5**.
 
@@ -35,4 +38,4 @@ software: comentario
 
 {{< include-file "/blog/_snippets/_comentario-footer.ru.md" >}}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702132791/blog/vhfwsdpiknlyvzehr2ed.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702132791/blog/vhfwsdpiknlyvzehr2ed.jpg)

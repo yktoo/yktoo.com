@@ -38,7 +38,8 @@ software: sound-switcher-indicator
       * **13.10** ({{< fl "Saucy Salamander" >}})
       * **14.04** LTS ({{< fl "Trusty Tahr" >}}) — протестирован в Trusty Alpha 2.
 * Добавлена иконка программы по умолчанию, которая будет отображаться, если используется нестандартная тема оформления. Я сделал её более контрастной, чтобы она была хорошо заметна как в светлых, так и в тёмных темах:
-  {{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/64k0x3l8omtq0538.png" >}}
+
+  ![](https://res.cloudinary.com/yktoo/image/upload/blog/64k0x3l8omtq0538.png)
 
 ## Установка
 

@@ -19,7 +19,7 @@ Je bent sindsdien nooit meer buiten geweest. Jij wilde dat ook niet. Je kon niet
 
 Je bleef herhalen dat je dat leven beu was en niet verder wou; om je onlogische wijze weigerde je telkens naar het ziekenhuis te gaan en beweerde dat je dat niet zou overleven.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fxu7qq7edsn7nm2bkdgm.jpg" "**21 februari 1934** — **3 januari 2022**" >}}
+![**21 februari 1934** — **3 januari 2022**](https://res.cloudinary.com/yktoo/image/upload/blog/fxu7qq7edsn7nm2bkdgm.jpg)
 
 We deden allemaal ons best om behulpzaam te zijn maar dat scheelde maar weinig. Het is bijna onmogelijk om iemand te helpen als ze alleen op de wereld staan en al haar dierbaren of ver weg, of verdwenen zijn.
 

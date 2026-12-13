@@ -6,6 +6,6 @@ tags: ["день рожденья"]
 image: "https://res.cloudinary.com/yktoo/image/upload/blog/fs82byiznryb2875.png"
 ---
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fs82byiznryb2875.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/fs82byiznryb2875.png)
 
 Кажется, я нашёл ответ на главный вопрос жизни, вселенной и всего такого.

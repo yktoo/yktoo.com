@@ -22,7 +22,7 @@ New version [Comentario 3.5.0](https://gitlab.com/comentario/comentario/-/releas
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1709303351/blog/tf3czhpofujlxezoj0eh.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1709303351/blog/tf3czhpofujlxezoj0eh.jpg)
 
 ## What's new
 
@@ -32,7 +32,8 @@ New version [Comentario 3.5.0](https://gitlab.com/comentario/comentario/-/releas
 
 The most important novelty in **3.5.0** is [out-of-the-box support](https://docs.comentario.app/en/installation/requirements/#sqlite) for local, file-based SQLite database. It's now easier than ever to try Comentario out: simply [install a binary package](https://docs.comentario.app/en/installation/binary-package/), and it's up and running straight away!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1709307684/blog/igyms1own0oicxj45avl.gif" "Installing Comentario from a package." "border shadow" >}}
+![Installing Comentario from a package.](https://res.cloudinary.com/yktoo/image/upload/v1709307684/blog/igyms1own0oicxj45avl.gif)
+{.border .shadow}
 
 This will also work for a low-traffic website (it does for remark42, after all!), so you can save money and effort on running a separate PostgreSQL instance.
 

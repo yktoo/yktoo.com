@@ -22,8 +22,8 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/tc6ywrls51xq9cewiopu.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gw7pvz04mbyzj3h7up23.jpg" "Украинская весна в Хаутене." >}}
+![Украинская весна в Хаутене.](https://res.cloudinary.com/yktoo/image/upload/blog/gw7pvz04mbyzj3h7up23.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i24j9kh6vywh1rqamfh2.jpg" "Хаутен." >}}
+![Хаутен.](https://res.cloudinary.com/yktoo/image/upload/blog/i24j9kh6vywh1rqamfh2.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/etcpkjohzvincckajyc7.jpg" "Амерсфорт." >}}
+![Амерсфорт.](https://res.cloudinary.com/yktoo/image/upload/blog/etcpkjohzvincckajyc7.jpg)

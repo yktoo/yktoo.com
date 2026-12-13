@@ -22,14 +22,14 @@ places:
 
 Тем, кто, предпочитает быть в ладах с законом, полицейские в качестве поощрения дают Брелок Боба — мелочь, а приятно:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/11hyjqss632o0035.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/11hyjqss632o0035.jpg)
 
 Под катом — ночной осенний Амерсфорт с точки зрения *трезвого* водителя.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kiso0y774esk1340.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/kiso0y774esk1340.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v3kdnmw6czdq2396.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/v3kdnmw6czdq2396.jpg)
 
 Мостик под названием {{< fl "De Oversteek" >}} («Переход»):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3u8qoel9vqe51656.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3u8qoel9vqe51656.jpg)

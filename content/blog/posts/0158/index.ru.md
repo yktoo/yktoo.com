@@ -38,62 +38,62 @@ places:
 
 Помимо лодки мы попросили себе сухой контейнер: большую пластиковую банку с завинчивающейся крышкой, это очень полезное приспособление для спасения от брызг и, чем чёрт не шутит, [спасения от] утопления ценных предметов:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/aafjfvo1hejl2589.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/aafjfvo1hejl2589.jpg)
 
 На стандартном кольцевом маршруте вокруг Лёусдена шесть участков, где нельзя проплыть на лодке и приходится высаживаться и переносить её на себе ({{< fl "overdraagplaats" >}}). Это связано либо с перепадами уровня воды, либо со слишком низко расположенным мостом. Поскольку каяк весит килограмм пятьдесят, особой проблемы это не представляет даже в одиночку, даже наоборот, приятно вылезти и размять руки, ноги и всё остальное.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6xd0jxp6zy0n3592.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/6xd0jxp6zy0n3592.jpg)
 
 Гуси с интересом наблюдают за нашими манёврами:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ez6eafu7vx250965.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ez6eafu7vx250965.jpg)
 
 В этот раз мы решили несколько усложнить нашу задачу и пройти по каналам Амерсфорта, несколько отклонившись от маршрута. Мы свернули в город.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/my914lyym1p40453.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/my914lyym1p40453.jpg)
 
 Нам приходится проплывать под множеством мостов и мостиков всех видов: пешеходных, велосипедных, автомобильных, железнодорожных.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wvjoo6te10ja1659.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/wvjoo6te10ja1659.jpg)
 
 Попадаются даже такие:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ib6z5vndgqpc0979.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ib6z5vndgqpc0979.jpg)
 
 Вдоль канала расположены здоровенные буквы S, W, N, R, которые можно увидеть только с воды:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wbkvk4cq21rj1859.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/wbkvk4cq21rj1859.jpg)
 
 Смысл этого послания мы так и не поняли. Возможно, оно не для землян.
 
 После того, как мы проплыли километра четыре, оказалось, что путь мы выбрали не совсем верный. Тупик.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7opvo0upptza0752.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7opvo0upptza0752.jpg)
 
 Может быть, и можно было бы попытать счастья и перенести лодку дальше, но мы решили не рисковать — кто его знает, куда можно так заплыть. Пришлось возвращаться и продолжать по стандартному маршруту.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hpi18fgequ1o0257.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/hpi18fgequ1o0257.jpg)
 
 Вдоль канала нередко встречаются домики разной степени ухоженности, иногда просто очень красивые, утопающие в цветах.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uvjms2vtkgv61445.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/uvjms2vtkgv61445.jpg)
 
 Участок пятого перетаскивания лодки — самый мудрёный.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uivuuii6sf970792.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/uivuuii6sf970792.jpg)
 
 Там низкорасположенный мост, по которому проходит дорога с оживлённым движением, поэтому переносить лодку там запрещено. Вместо этого необходимо воспользоваться специальным механизмом наподобие лебёдки, приводящим в движение люльку, в которую помещается лодка. Вращением штурвала лодка медленно протягивается под мостом на противоположную его сторону.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cp42oan7iy5c2177.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/cp42oan7iy5c2177.jpg)
 
 Последний отрезок пути пролегает по лесу. За время, прошедшее с нашей последней поездки, воду основательно затянуло ряской. Река теперь сильно напоминает гладкий зелёный ковёр.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h4ekzuwmezpt2382.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/h4ekzuwmezpt2382.jpg)
 
 Грести по этому «ковру» довольно трудно, лодка заметно тормозится. Зато красота вокруг просто неописуемая.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mg3vp7o4nv102538.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mg3vp7o4nv102538.jpg)
 
 Подводя итог, могу лишь порекомендовать этот вид отдыха — довольно пассивный для нижней части тела, но активный для всего остального. На следующий день вы это обязательно почувствуете.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cyhasu1h50vr0423.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/cyhasu1h50vr0423.jpg)

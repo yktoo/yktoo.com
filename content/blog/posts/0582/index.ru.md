@@ -25,7 +25,7 @@ imageCredit: "Фото: NS."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oa6tyw5gra1oxsghlm9b.jpg" "Utrecht Centraal. Фото: NS." >}}
+![Utrecht Centraal. Фото: NS.](https://res.cloudinary.com/yktoo/image/upload/blog/oa6tyw5gra1oxsghlm9b.jpg)
 
 Центральный вокзал Утрехта перестраивается уже на протяжении многих лет. Из-за изменения конфигурации зданий, а также вследствии возросшего пассажиропотока мобильная сеть в районе вокзала с большим трудом справлялась с нагрузкой.
 
@@ -37,6 +37,6 @@ imageCredit: "Фото: NS."
 
 Оцените, этот триумф индустриального дизайна выглядит следующим образом:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ozxptvlh1hqfqgizqroi.jpg" "Крышки антенн новой сети. Фото: NS." >}}
+![Крышки антенн новой сети. Фото: NS.](https://res.cloudinary.com/yktoo/image/upload/blog/ozxptvlh1hqfqgizqroi.jpg)
 
 Как вам?

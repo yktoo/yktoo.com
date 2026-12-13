@@ -15,7 +15,7 @@ places:
 
 Last weekend, 16 through 19 May 2013, the traditional yearly jazz festival took place in Amersfoort, as I [announced](0183). Its thirty-fourth edition, to be precise. Chaired by the well-known Alexander Beets:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0o3yv6u8ib7v2787.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0o3yv6u8ib7v2787.jpg)
 
 <!--more-->
 
@@ -29,17 +29,17 @@ The venue was our [Flehite](http://www.museumflehite.nl/) city museum. It happen
 
 But in the end it was decidedly worth it. For the first time in my life I witnessed a flamenco performance right before me.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xbbph2a7yvc30566.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/xbbph2a7yvc30566.jpg)
 
 The singer's name is {{< fl "Erminia Fernández Córdoba" >}}. She was born in 1980 in Argentina (La Plata) and grew up in Spain (Alicante). Last 15 years she has been living in Holland and is nowadays a singer in genres jazz, pop, South-African and flamenco.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gzlqg8nwtor70995.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/gzlqg8nwtor70995.jpg)
 
 Her husband [Arturo Ramón](http://www.arturoramon.com/) was born in 1981 in The Hague (Holland) from a Dutch father and a Spanish mother. He performs quite often and has recorded a number of CDs.
 
 The pianist is a Dutch guy called {{< fl "Thijs Borsten" >}}, very bright and expressive. I liked his play a lot and will keep an eye on him for the future.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/si9byfa4etuc2289.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/si9byfa4etuc2289.jpg)
 
 Here's one of the videos I've taken at the concert:
 
@@ -59,7 +59,7 @@ All videos of that concert:
 
 [The Nordanians](http://www.nordanians.com/) is a six-headed band with a funny sound and somewhat mechanical music.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dmk15d3iombv2496.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/dmk15d3iombv2496.jpg)
 
 They play a guitar, a violin, a cello, a tabla and so on. I'd hardly call this jazz, but it's fun to see. Here's one of their tracks:
 
@@ -67,7 +67,7 @@ They play a guitar, a violin, a cello, a tabla and so on. I'd hardly call this j
 
 There were a lot of kids on the festival. As they find nothing interesting in jazz, they were doing something like this.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cgy480n9r08t1045.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/cgy480n9r08t1045.jpg)
 
 ## Anna Cuijpers {#anna-cuijpers}
 
@@ -85,7 +85,7 @@ It's a band formed on {{< fl "Ruud Jacobs'" >}} 75<sup>th</sup> birthday. Ruud p
 
 It's a bunch of jazz celebrities who performed in the closing act of the festival.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ljb2tcrzrcbx1541.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ljb2tcrzrcbx1541.jpg)
 
 Left to right, armed by saxes:
 

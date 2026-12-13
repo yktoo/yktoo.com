@@ -20,7 +20,7 @@ To properly answer this seemingly simple question one needs to take a deep dive 
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5l0s6yuhsutm3492.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5l0s6yuhsutm3492.png)
 
 ## Small business {#mkb}
 

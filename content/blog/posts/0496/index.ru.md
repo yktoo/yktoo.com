@@ -21,7 +21,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/yb7yqhaa45guddbri5oq.
 
 Выпил ещё один — результат тот же. Ну, думаю, плохи мои дела. Потом закралась-таки шальная мысль в мою звенящую главу: дай-ка, думаю, проверю. Так и есть: срок годности давно истёк.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yb7yqhaa45guddbri5oq.jpg" "Citrosan и срок его годности." >}}
+![Citrosan и срок его годности.](https://res.cloudinary.com/yktoo/image/upload/blog/yb7yqhaa45guddbri5oq.jpg)
 
 О'кей, поискал в пачке, нашёл тот, что годен до **2022** года. Результат, как говорится, ошеломляет — полтора часа и снова хочется жить. А у просроченного, соответственно, эффект отсутствует начисто. Вот и официальная медицина со мной [согласна](https://www.emedexpert.com/tips/expired-meds.shtml).
 

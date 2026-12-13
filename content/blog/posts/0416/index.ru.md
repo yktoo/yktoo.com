@@ -30,7 +30,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/8f54b4vu3vf03161.jpg"
 
 В настоящее время электрический вариант грузовика примерно в **3,5** раза дороже дизельного аналога. По расчётам экономистов, чтобы электрогрузовик стал финансово выгоднее дизельного, он должен проезжать около **100 000** км в год, что труднореализуемо. Три года спустя для окупаемости разницы в цене грузовику нужно будет проезжать лишь **60 тыс.** км в год, и это заметно реалистичнее — отсюда и взялась цифра **2028**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q0ke81nili760646.png" "Изменение годового пробега электрогрузовика для окупаемости разницы в цене с дизельным. Источник: ING." >}}
+![Изменение годового пробега электрогрузовика для окупаемости разницы в цене с дизельным. Источник: ING.](https://res.cloudinary.com/yktoo/image/upload/blog/q0ke81nili760646.png)
 
 ## Никола с Теслой спешат на помощь
 
@@ -38,11 +38,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/8f54b4vu3vf03161.jpg"
 
 {{< fl "Nikola" >}} [планирует](https://www.trucks.com/2019/03/25/nikola-land-deal-arizona-truck-plant/) ежегодно производить до **35 000** штук с **2023** года.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8l50tqr1kiz52106.jpg" "Nikola One." >}}
+![Nikola One.](https://res.cloudinary.com/yktoo/image/upload/blog/8l50tqr1kiz52106.jpg)
 
  {{< fl "Tesla" >}} [утверждает](https://electrek.co/2019/06/11/tesla-pickup-semi-truck-timelines-elon-musk/), что первые {{< fl "Semi" >}} выйдут раньше: уже в конце **2020** года.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8f54b4vu3vf03161.jpg" "Tesla Semi." >}}
+![Tesla Semi.](https://res.cloudinary.com/yktoo/image/upload/blog/8f54b4vu3vf03161.jpg)
 
 ## Будет тесно
 

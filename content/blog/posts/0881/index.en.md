@@ -21,7 +21,7 @@ In the run-up to Christmas, an exciting new version [Comentario 3.1.0](https://g
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702113479/blog/bjjqfyprqw9ddphehlto.jpg" "It's Beginning to Look a Lot Like Christmas (AI-generated image)." >}}
+![It's Beginning to Look a Lot Like Christmas (AI-generated image).](https://res.cloudinary.com/yktoo/image/upload/v1702113479/blog/bjjqfyprqw9ddphehlto.jpg)
 
 ## What's new
 
@@ -35,7 +35,8 @@ There's been a number of changes in this release, and the most noteworthy ones a
 
 Users were already able to upload a custom avatar in their profile, this upgrade adds the *Download from Gravatar* button:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702114302/blog/hu6hupxcavxgzjzvnjns.png" "Gravatar button in User Profile." "border shadow" >}}
+![Gravatar button in User Profile.](https://res.cloudinary.com/yktoo/image/upload/v1702114302/blog/hu6hupxcavxgzjzvnjns.png)
+{.border .shadow}
 
 There's more: if Gravatar is enabled in [Comentario Configuration](https://docs.comentario.app/en/configuration/backend/dynamic/domain.defaults.usegravatar/), it will also be downloaded automatically upon registration, and updated whenever the user logs in.
 
@@ -47,7 +48,8 @@ Following up on the subject of import, **3.1.0** adds support for importing comm
 
 The *Domain Import* screen has also got a facelift:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702114874/blog/aif8rayuavj4zfon2xg0.png" "Domain Import page, with WordPress source selected." "border shadow" >}}
+![Domain Import page, with WordPress source selected.](https://res.cloudinary.com/yktoo/image/upload/v1702114874/blog/aif8rayuavj4zfon2xg0.png)
+{.border .shadow}
 
 Moreover, Comentario now supports direct import from `.gz` and `.zip` archives, as well as from uncompressed files. It can also handle `.zip` archives containing folders.
 
@@ -85,7 +87,8 @@ The [Show deleted comments](https://docs.comentario.app/en/configuration/backend
 
 When set to `Off`, a deleted comment will be hidden in the comment tree immediately, as well as all its child comments.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702118404/blog/ju5y5lxojeyizzihug8s.png" "The Show deleted comments switch." "border shadow" >}}
+![The Show deleted comments switch.](https://res.cloudinary.com/yktoo/image/upload/v1702118404/blog/ju5y5lxojeyizzihug8s.png)
+{.border .shadow}
 
 This switch doesn't affect comment display in the Administration UI, though, since it has a separate filter button for that.
 
@@ -95,26 +98,27 @@ The *Domain Operations* page's got a new *Purge Comments* button that will perma
 
 Another option allows you to delete all comments by deleted authors (previously, those weren't deleted either):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702118843/blog/copztohrgilop2yruvya.png" "Purge Comments confirmation dialog." >}}
+![Purge Comments confirmation dialog.](https://res.cloudinary.com/yktoo/image/upload/v1702118843/blog/copztohrgilop2yruvya.png)
 
 #### Removal options when deleting/banning user
 
 When the user is about to delete their profile, there are new options that control their "legacy" in the service:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702119126/blog/gnud07gz4tx6qpwqfswu.png" "Delete Account confirmation dialog." >}}
+![Delete Account confirmation dialog.](https://res.cloudinary.com/yktoo/image/upload/v1702119126/blog/gnud07gz4tx6qpwqfswu.png)
 
 The user can opt to mark all their comments as deleted, or to remove them permanently (including replies).
 
 Exactly the same options are also available in the Administration UI when banning or deleting a user.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702119396/blog/gew4mlu0kfqnyioju2ll.png" "Ban User confirmation dialog." >}}
+![Ban User confirmation dialog.](https://res.cloudinary.com/yktoo/image/upload/v1702119396/blog/gew4mlu0kfqnyioju2ll.png)
 
 
 ### Snippet attribute editor
 
 The *Domain Properties* page has now a special *Options* button that reveals a form helping you configure the HTML snippet used to render comments:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702119836/blog/gke9noynvyvrq4psgyil.png" "HTML snippet option editor." "border shadow" >}}
+![HTML snippet option editor.](https://res.cloudinary.com/yktoo/image/upload/v1702119836/blog/gke9noynvyvrq4psgyil.png)
+{.border .shadow}
 
 ### Maximum nesting level
 
@@ -122,7 +126,8 @@ An attentive reader will have noticed a new setting on the above screenshot: the
 
 Here's an example of a comment tree with the maximum level set to **2**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702120460/blog/wgsazk7o35ycykr8s4ec.png" "Comment tree with max. two levels." "border shadow" >}}
+![Comment tree with max. two levels.](https://res.cloudinary.com/yktoo/image/upload/v1702120460/blog/wgsazk7o35ycykr8s4ec.png)
+{.border .shadow}
 
 ### … And More
 
@@ -140,4 +145,4 @@ See [CHANGELOG](https://gitlab.com/comentario/comentario/-/blob/master/CHANGELOG
 
 **There's more to come — stay tuned!**
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702132791/blog/vhfwsdpiknlyvzehr2ed.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702132791/blog/vhfwsdpiknlyvzehr2ed.jpg)

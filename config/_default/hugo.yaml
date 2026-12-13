@@ -12,6 +12,8 @@ markup:
             attribute:
                 # Allow attributes after block elements, e.g. {.table-striped} after a table
                 block: true
+            # Render standalone images as figures, without a surrounding <p> (see render-image.html)
+            wrapStandAloneImageWithinParagraph: false
         renderer:
             unsafe: true
 

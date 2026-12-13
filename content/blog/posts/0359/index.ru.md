@@ -17,7 +17,7 @@ image: intellij-about.jpg
 
 <!--more-->
 
-{{< imgfig "intellij-about.jpg" "Intellij IDEA 2019.2 Ultimate." >}}
+![Intellij IDEA 2019.2 Ultimate.](intellij-about.jpg)
 
 Такая лицензия всегда выдаётся сроком на год, после чего может быть продлена при условии, что проект по-прежнему соответствует требованиям их [программы поддержки опенсорса](https://www.jetbrains.com/community/opensource/?from=SoundSwitcherIndicator).
 

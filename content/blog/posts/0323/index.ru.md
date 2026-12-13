@@ -24,29 +24,29 @@ places:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q9pn41ahg3123343.jpg" "Автобус София-Пловдив." >}}
+![Автобус София-Пловдив.](https://res.cloudinary.com/yktoo/image/upload/blog/q9pn41ahg3123343.jpg)
 
 ## Культурная столица Европы {#ecc-2019}
 
 {{< wiki "Пловдив" "ru" "Пловдив" >}} — второй по величине после Софии болгарский город с населением **370 тыс.** человек. По какой-то неведомой причине его выбрали {{< wiki "Культурная_столица_Европы" "ru" "культурной столицей Европы" >}} {{< year 2019 "этого" >}} года, чем пловдивцы неимоверно гордятся.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8v2f3mgd7vel1117.jpg" "Пловдив 2019 — Культурная столица Европы." >}}
+![Пловдив 2019 — Культурная столица Европы.](https://res.cloudinary.com/yktoo/image/upload/blog/8v2f3mgd7vel1117.jpg)
 
 По всему центру развешены плакаты, напоминающие прохожим об этом большом везении маленького болгарского городка.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/buckiyds8xto1729.jpg" "Plovidv Together 2019." >}}
+![Plovidv Together 2019.](https://res.cloudinary.com/yktoo/image/upload/blog/buckiyds8xto1729.jpg)
 
 Это тем более удивительно, учитывая наличие вот таких импозантных зданий в двух шагах от центра:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gdbp0nmvucq72334.jpg" "Пловдивские руины." >}}
+![Пловдивские руины.](https://res.cloudinary.com/yktoo/image/upload/blog/gdbp0nmvucq72334.jpg)
 
 Надеюсь, что этот кошмар к 2019 году всё-таки будет снесён.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2tyh2rwgjmht3675.jpg" "Пловдивские руины." >}}
+![Пловдивские руины.](https://res.cloudinary.com/yktoo/image/upload/blog/2tyh2rwgjmht3675.jpg)
 
 Манекены, видимо, норовят разбежаться:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7p4lkkfopv6h0823.jpg" "Не убегут." >}}
+![Не убегут.](https://res.cloudinary.com/yktoo/image/upload/blog/7p4lkkfopv6h0823.jpg)
 
 ## Фонтаны! {#fountains}
 
@@ -54,15 +54,15 @@ places:
 
 Вот этот бассейн представляет собой так называемые «Поющие фонтаны»:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/taxplmxckpqn2169.jpg" "«Поющие фонтаны»." >}}
+![«Поющие фонтаны».](https://res.cloudinary.com/yktoo/image/upload/blog/taxplmxckpqn2169.jpg)
 
 Поют они, к сожалению, только вечером с **21:30** и только с четверга по субботу, так что послушать их не удалось. А выглядеть это должно [красиво](https://www.youtube.com/watch?v=Tk2kPkW_9ZQ).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hgueulccw6ue2439.jpg" "«Поющие фонтаны»." >}}
+![«Поющие фонтаны».](https://res.cloudinary.com/yktoo/image/upload/blog/hgueulccw6ue2439.jpg)
 
 Ещё один внушительный фонтан надёжно установлен напротив здания городской администрации:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7ihuzir7e5152576.jpg" "Фонтан у здания горадминистрации." >}}
+![Фонтан у здания горадминистрации.](https://res.cloudinary.com/yktoo/image/upload/blog/7ihuzir7e5152576.jpg)
 
 ## Free Plovdiv Tour {#free-plovdiv-tour}
 
@@ -70,15 +70,15 @@ places:
 
 Экскурсия начинается у вышеупомянутого фонтана, напротив здания администрации города, по-болгарски {{< fl "Община" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ofbktar2zi5j2110.jpg" "Пловдивская горадминистрация." >}}
+![Пловдивская горадминистрация.](https://res.cloudinary.com/yktoo/image/upload/blog/ofbktar2zi5j2110.jpg)
 
 Наш гид — студент-энтузиаст Илья ([Ilia Iliev](https://www.facebook.com/profile.php?id=100001670580619)) — рассказывает о слабоумном, но добродушном пловдивце по имени {{< fl "Мильо" >}}, некогда известном всему городу и ставшем своего рода талисманом Пловдива:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/emdakjoq49vy1585.jpg" "Ilia Iliev." >}}
+![Ilia Iliev.](https://res.cloudinary.com/yktoo/image/upload/blog/emdakjoq49vy1585.jpg)
 
 Мильо умер от пневмонии в 1984 году, в нищете. А в 2000-х ему поставили — точнее, посадили — памятник. На том самом месте, где по обыкновению он и сидел:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q7l2g03e2fom2354.jpg" "Памятник Мильо." >}}
+![Памятник Мильо.](https://res.cloudinary.com/yktoo/image/upload/blog/q7l2g03e2fom2354.jpg)
 
 Городская легенда гласит, что изначально Мильо был очень умным и мог говорить на нескольких языках, но свернулся с ума от избытка чтения книг.
 
@@ -86,79 +86,79 @@ places:
 
 Одной из этих построек был огромный стадион римского периода на 30 тыс. зрителей. В конце улицы установлен его макет:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eyb9i2ln8i8c1922.jpg" "Макет античного стадиона." >}}
+![Макет античного стадиона.](https://res.cloudinary.com/yktoo/image/upload/blog/eyb9i2ln8i8c1922.jpg)
 
 В оригинале можно увидеть лишь дальнюю, закруглённую его часть, — через «разрез» в улице:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/htaxyfu7mpj71918.jpg" "Римский стадион." >}}
+![Римский стадион.](https://res.cloudinary.com/yktoo/image/upload/blog/htaxyfu7mpj71918.jpg)
 
 Там же, рядом, находится {{< wiki "Dzhumaya_Mosque" "en" "пловдивская мечеть" >}}, построенная в **1364** году и являющаяся старейшей в Европе:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eb2r9zlv1dsi3474.jpg" "Мечеть Джумайя." >}}
+![Мечеть Джумайя.](https://res.cloudinary.com/yktoo/image/upload/blog/eb2r9zlv1dsi3474.jpg)
 
 Потом Илья повёл нас в исторический квартал Пловдива ({{< fl "Стария Град" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/txaeistdigvo1164.jpg" "Free Plovdiv Tour." >}}
+![Free Plovdiv Tour.](https://res.cloudinary.com/yktoo/image/upload/blog/txaeistdigvo1164.jpg)
 
 На экскурсии были посетители из самых разных разных стран: пара из Турции, пара из Британии, австралиец, парень из США, девушка из Аргентины, живущая в Испании. Ну и, само собой, пара русских, живущих в Нидерландах.
 
 Дома здесь представляют собой смешение самых разных стилей и эпох.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nbphnxwbeaiv1733.jpg" "Старый город." >}}
+![Старый город.](https://res.cloudinary.com/yktoo/image/upload/blog/nbphnxwbeaiv1733.jpg)
 
 Снаружи выглядит очень изящно, но я знаю, что в плане комфорта исторические здания оставляют желать много лучшего.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4d90hamtfqls0291.jpg" "Старый город." >}}
+![Старый город.](https://res.cloudinary.com/yktoo/image/upload/blog/4d90hamtfqls0291.jpg)
 
 Образчик нараспределительношкафной уличной живописи:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dbnbp1xba3i32825.jpg" "Распределительный шкаф." >}}
+![Распределительный шкаф.](https://res.cloudinary.com/yktoo/image/upload/blog/dbnbp1xba3i32825.jpg)
 
 Становилось довольно жарко, так что наше самочувствие было примерно таким:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sz9g3zlc4ehs1932.jpg" "Индикатор самочувствия." >}}
+![Индикатор самочувствия.](https://res.cloudinary.com/yktoo/image/upload/blog/sz9g3zlc4ehs1932.jpg)
 
 Чем дальше, тем историчнее. Уж и не знаю, удобно ли здесь жить, в таких домах и с такими улицами:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jno4eef55jf13195.jpg" "Старый город." >}}
+![Старый город.](https://res.cloudinary.com/yktoo/image/upload/blog/jno4eef55jf13195.jpg)
 
 Вот Илья что-то увлечённо рассказывает. Рассказчик он интересный, хотя стиль его совершенно отличается от Славяна:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3x6c6z872avx1725.jpg" "Илья Илиев." >}}
+![Илья Илиев.](https://res.cloudinary.com/yktoo/image/upload/blog/3x6c6z872avx1725.jpg)
 
 Характерная особенность старой пловдивской архитектуры — нависающие над улицей верхние этажи. Делалось это из экономии, поскольку городской налог взимался с площади фундамента дома:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ggxsvsiktags1602.jpg" "Исторический дом." >}}
+![Исторический дом.](https://res.cloudinary.com/yktoo/image/upload/blog/ggxsvsiktags1602.jpg)
 
 А вот в этом неприметном доме останавливался в 1833 году на целых три дня французский поэт {{< wiki "Ламартин,_Альфонс_де" "ru" "Альфонс де Ламартин" >}}, о чём гордо возвещает памятная доска на нём. В связи с этим его также посетил в 1989 году тогдашний Президент Франции Франсуа Миттеран — после чего появилась ещё одна доска:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/srtry2pzu1o23391.jpg" "Дом, Где Были Ламартин и Миттеран." >}}
+![Дом, Где Были Ламартин и Миттеран.](https://res.cloudinary.com/yktoo/image/upload/blog/srtry2pzu1o23391.jpg)
 
 Значительная часть истории Пловдива связана с социалистическо-коммунистическим прошлым страны, о котором бо́льшая часть населения навряд ли сохранила тёплые воспоминания.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gilxjs1418wu2019.jpg" "«Пловдив-Ленинград 1980»." >}}
+![«Пловдив-Ленинград 1980».](https://res.cloudinary.com/yktoo/image/upload/blog/gilxjs1418wu2019.jpg)
 
 Вот памятник одной из жертв тех лет, бесстрашному джазовому музыканту {{< wiki "Александър_Николов" "bg" "Александру Николову" >}} по прозвищу {{< fl "Сашо Сладура" >}} (что примерно переводится как «милый Саша»), известному своими издевательскими шутками над коммунистами и за них поплатившемуся жизнью. В 1961 году его отправили в трудовой лагерь, где он был вскоре убит:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/24ku38wr81qi2456.jpg" "Сашо Сладура." >}}
+![Сашо Сладура.](https://res.cloudinary.com/yktoo/image/upload/blog/24ku38wr81qi2456.jpg)
 
 Ещё Илья рассказал, что годы после падения коммунистического режима ознаменовались сильным ростом уличной преступности, когда человека могли застрелить на улице средь бела дня. Эти времена, к счастью, позади, и в настоящий момент здесь довольно безопасно. Хотя карманников опасаться всё же стоит.
 
 Православная церковь Св. Николая, построенная в 1835 году:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/00v8xzjj34ld3569.jpg" "Храм Св. Николая." >}}
+![Храм Св. Николая.](https://res.cloudinary.com/yktoo/image/upload/blog/00v8xzjj34ld3569.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/itw8w9zi172y3068.jpg" "Ул. Митрополита Паисия." >}}
+![Ул. Митрополита Паисия.](https://res.cloudinary.com/yktoo/image/upload/blog/itw8w9zi172y3068.jpg)
 
 Дальше мы пошли к {{< wiki "Пловдивский_античный_театр" "ru" "античному театру" >}}, двухтысячелетнему сооружению, построенному во времена Римской империи.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yat4cwjqm26p1098.jpg" "Пловдивский античный театр: вход." >}}
+![Пловдивский античный театр: вход.](https://res.cloudinary.com/yktoo/image/upload/blog/yat4cwjqm26p1098.jpg)
 
 Невероятно, что столь древняя постройка настолько хорошо сохранилась — причём, под землёй, откуда её в 70-х годах прошлого века успешно извлекли.
 
 Театр в виде полукруга диаметром восемьдесят метров вмещает от пяти до семи тысяч зрителей и используется до сих пор. Кстати, прямо под театром проходит тоннель, бульвар Царя Бориса III Объединителя — его видно на фото внизу:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cfzidoiaw1yf0343.jpg" "Пловдивский античный театр." >}}
+![Пловдивский античный театр.](https://res.cloudinary.com/yktoo/image/upload/blog/cfzidoiaw1yf0343.jpg)
 
 На этом наша экскурсия завершилась, гид попрощался с нами, и все разбрелись кто куда. Мы же пошли обратно к автовокзалу, чтобы вернуться в Софию.
 
@@ -174,4 +174,4 @@ places:
 
 А нам пора в Амстердам!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hhthdgiz6ehz2957.jpg" "Самолёт в Амстердам." >}}
+![Самолёт в Амстердам.](https://res.cloudinary.com/yktoo/image/upload/blog/hhthdgiz6ehz2957.jpg)

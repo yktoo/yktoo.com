@@ -31,7 +31,7 @@ imageCredit: "Фото: Marcelo Leal/Unsplash."
 * {{< fl "Menzis" >}} — страховка подорожает на **€ 1** до **€ 123**.
 * {{< fl "Zilveren Kruis" >}} (входит в концерн {{< fl "Achmea" >}}) — понизит премию на **€ 1,50** до **€ 125,45**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l3dadmoehli2gbfeyibi.png" "Обзор страховых полисов «большой четвёрки» на 2020 год. Источник: zorgwijzer.nl." >}}
+![Обзор страховых полисов «большой четвёрки» на 2020 год. Источник: zorgwijzer.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/l3dadmoehli2gbfeyibi.png)
 
 Снижение ежемесячной платы, анонсированное страховщиками, будет скомпенсировано за счёт снижения максимальной скидки по модели коллективного страхования с **10** до **5%**.
 
@@ -41,11 +41,11 @@ imageCredit: "Фото: Marcelo Leal/Unsplash."
 
 Нидерландский рынок медицинского страхования фактически [поделен](https://www.zorgwijzer.nl/faq/welke-zorgverzekeraars-zijn-er) между четырьмя концернами, суммарно контролирующими на нём **86%**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zyi0nd4rburm94knibsp.jpg" "Распределение рынка медицинского страхования в Нидерландах. Источник: zorgwijzer.nl." >}}
+![Распределение рынка медицинского страхования в Нидерландах. Источник: zorgwijzer.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/zyi0nd4rburm94knibsp.jpg)
 
 У каждого концерна имеется ряд дочерних компаний, оперирующих под различными брендами:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/iwjhxxhkgnflyj8g4cou.jpg" "Бренды медицинского страхования и их принадлежность. Источник: zorgwijzer.nl." >}}
+![Бренды медицинского страхования и их принадлежность. Источник: zorgwijzer.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/iwjhxxhkgnflyj8g4cou.jpg)
 
 ## Изменения в бюджете
 

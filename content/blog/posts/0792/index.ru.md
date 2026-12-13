@@ -31,11 +31,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/hnn2tkz7h5novfdi9t3x.
 
 Если речь идёт о {{< fl "Gnome" >}} (в частности, об {{< fl "Ubuntu" >}}), здесь имеется стандартное приложение под названием [Characters](https://gitlab.gnome.org/GNOME/gnome-characters) (`gnome-characters`), в котором можно просматривать смайлы и все прочие символы, сгруппированные по тематике. Если кликнуть на символе, появится окно, позволяющее скопировать его в буфер обмена (вопрос, что делает мухомор в разделе «Еда и напитки», остаётся открытым):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hinhtjs8fwuyfmeswzvn.gif" "Приложение Gnome Characters." >}}
+![Приложение Gnome Characters.](https://res.cloudinary.com/yktoo/image/upload/blog/hinhtjs8fwuyfmeswzvn.gif)
 
 Что ещё удобнее, здесь есть поиск символа по названию, мгновенно фильтрующий символы по мере набора.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mvtwvjn6n4ilkaju7mja.png" "Поиск в Gnome Characters." >}}
+![Поиск в Gnome Characters.](https://res.cloudinary.com/yktoo/image/upload/blog/mvtwvjn6n4ilkaju7mja.png)
 
 ## Приложение Character Map
 
@@ -53,7 +53,7 @@ sudo apt install gucharmap
 
 Оно скорее ориентировано на просмотр символов разных алфавитов, нежели на выбор смайлов. Тут также присутствует поиск, но при этом желательно точно знать, как называется то, что ты ищешь.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mbkibtq93kcppns4famm.png" "Приложение Character Map (`gucharmap`)." >}}
+![Приложение Character Map (`gucharmap`).](https://res.cloudinary.com/yktoo/image/upload/blog/mbkibtq93kcppns4famm.png)
 
 ## Клавиша Compose: для продвинутых
 
@@ -75,11 +75,11 @@ sudo apt install gnome-tweaks
 
 В {{< fl "Tweaks" >}} нужно перейти в раздел настроек клавиатуры и мыши и нажать на соответствующую кнопку:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qvpqsshuyboixnig4jmu.png" "Настройка клавиши Compose в Gnome Tweaks." >}}
+![Настройка клавиши Compose в Gnome Tweaks.](https://res.cloudinary.com/yktoo/image/upload/blog/qvpqsshuyboixnig4jmu.png)
 
 На выбор предлагается несколько вариантов. Я предпочитаю навешивать функцию {{< fl "Compose" >}} на правый <kbd>Alt</kbd>, так как это и удобно, и не конфликтует с используемыми мной сочетаниями клавиш.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/go9lrixq5cmugbjem2kz.png" "Выбор клавиши Compose в Gnome Tweaks." >}}
+![Выбор клавиши Compose в Gnome Tweaks.](https://res.cloudinary.com/yktoo/image/upload/blog/go9lrixq5cmugbjem2kz.png)
 
 После назначения кнопки {{< fl "Compose" >}} у вас появляется возможность «составлять» символы из нескольких частей. Кнопку {{< fl "Compose" >}} нужно нажать и отпустить, после чего ввести последовательность «частей», например, для ввода:
 
@@ -172,7 +172,7 @@ sudo apt install gnome-tweaks
 
 Удобно и то, что в процессе построения ваш ввод также отображается, заменяясь на готовый символ после завершения последовательности.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/elcnj8hy1esl9tbgld32.gif" "Пример ввода текста с применением кнопки Compose." >}}
+![Пример ввода текста с применением кнопки Compose.](https://res.cloudinary.com/yktoo/image/upload/blog/elcnj8hy1esl9tbgld32.gif)
 
 А если после нажатия на {{< fl "Compose" >}} вы передумали составлять символ, просто нажмите <kbd>Esc</kbd>.
 
@@ -184,7 +184,7 @@ sudo apt install gnome-tweaks
 
 Вот пример того, как полагается ставить ударе́ние над буквой — путём ввода {{< wiki "Комбинируемые_диакритические_знаки" "ru" "комбинируемого символа" >}} с кодом `301` после буквы (не вводом другой буквы!):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ngdeit5oghnqu2idwvgt.gif" "Пример ввода модификатора акцента (`U+0301`) с помощью кода." >}}
+![Пример ввода модификатора акцента (`U+0301`) с помощью кода.](https://res.cloudinary.com/yktoo/image/upload/blog/ngdeit5oghnqu2idwvgt.gif)
 
 ## Итог
 

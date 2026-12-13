@@ -13,7 +13,7 @@ licenses:
     - gpl3
 ---
 
-{{< imgfig "screenshot-main.png" "The main program window." >}}
+![The main program window.](screenshot-main.png)
 
 * The main window of the application displays a list of all processes that have been loaded. When you select a process, the right pane shows detailed process information and a list of libraries loaded by it. For each loaded library the application displays the preferred base address (the address the library was built with) and the real base address (the one the library was loaded at).
 * It is important to assign a libary a unique base address, because operating system will relocate a library if it is not possible to load it at its preferred address. Which, in turn, slows down application startup and wastes physical memory. popular media player, violates this rule big time.

@@ -21,18 +21,30 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/mja3xub4wqlctkhomal0.
 
 С утра температура была в районе нуля и шёл снег, ложась прямо на розовые лепестки.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m6gcmahqiknve4xstanm.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pfvwvneg8ikag0t35yew.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f5ln9yhi2aahahins8yt.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qa4adfbnon5eaj7oqhrc.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wa7wakbxj9bkzvuomcmy.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mja3xub4wqlctkhomal0.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qc6y0ejbthlkdtnblw92.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h1vjgkwixdq5zdbmxjuu.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ozjhhk6v2cdjgzjhsnsw.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eaf4iqlltnjnavc47zyg.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ractgzzblkdhrtdix0jp.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/aeysdmijtaiwxzosrmwt.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nlfhkwwgxyjejixllgmc.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/m6gcmahqiknve4xstanm.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pfvwvneg8ikag0t35yew.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/f5ln9yhi2aahahins8yt.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/qa4adfbnon5eaj7oqhrc.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/wa7wakbxj9bkzvuomcmy.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mja3xub4wqlctkhomal0.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/qc6y0ejbthlkdtnblw92.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/h1vjgkwixdq5zdbmxjuu.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ozjhhk6v2cdjgzjhsnsw.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/eaf4iqlltnjnavc47zyg.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ractgzzblkdhrtdix0jp.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/aeysdmijtaiwxzosrmwt.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/nlfhkwwgxyjejixllgmc.jpg)
 
 Мне сразу вспомнилось, как в Амерсфорте в течение пары месяцев [лето сменилось на зиму](0063) и обратно.

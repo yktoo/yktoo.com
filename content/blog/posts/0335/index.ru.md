@@ -17,26 +17,26 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/eftkwnhz3i5m1628.jpg"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eftkwnhz3i5m1628.jpg" "Медаль De Halve van De Haar." >}}
+![Медаль De Halve van De Haar.](https://res.cloudinary.com/yktoo/image/upload/blog/eftkwnhz3i5m1628.jpg)
 
 И вновь мне удалось побить свой прежний рекорд в полумарафоне (**21,1 км**):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oye9l7lhr4rd1407.png" "Результат полумарафона." >}}
+![Результат полумарафона.](https://res.cloudinary.com/yktoo/image/upload/blog/oye9l7lhr4rd1407.png)
 
 [Результат](https://evenementen.uitslagen.nl/2018/dehalvevandehaar/details.php?s=21071) такой: **1:45:56**, **271 место** из 794 (что не вполне объективно, поскольку места распределяют по брутто-времени, которое у меня на 23 секунды больше). Мой прежний рекорд [был](0320) 1:47:54, я улучшил его сразу на две минуты — сам не ожидал. Среднее время на один километр: 5:01, что почти соответствует скорости 12 км/ч.
 
 Всего на данной дистанции было 794 участника, как сказано выше. На сотню меньше, чем в предыдущий раз, хотя на старте было всё равно довольно многолюдно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8a5umaogfui73203.jpg" "Старт De Halve van De Haar." >}}
+![Старт De Halve van De Haar.](https://res.cloudinary.com/yktoo/image/upload/blog/8a5umaogfui73203.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zq9gyijuat222085.jpg" "Старт De Halve van De Haar." >}}
+![Старт De Halve van De Haar.](https://res.cloudinary.com/yktoo/image/upload/blog/zq9gyijuat222085.jpg)
 
 Погода для бега была идеальная: нежарко, пасмурно, с умеренным ветром:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ao05ia3dv6jz2550.jpg" "De Halve van De Haar." >}}
+![De Halve van De Haar.](https://res.cloudinary.com/yktoo/image/upload/blog/ao05ia3dv6jz2550.jpg)
 
 Вообще меня подобные соревнования не особенно увлекают, но зато мотивируют улучшать результат.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qwu6sqoj3lo31091.jpg" "«I'm better than yesterday, but not as good as tomorrow»." >}}
+![«I'm better than yesterday, but not as good as tomorrow».](https://res.cloudinary.com/yktoo/image/upload/blog/qwu6sqoj3lo31091.jpg)
 
 Надеюсь как-нибудь пробежать быстрее пяти минут на километр.

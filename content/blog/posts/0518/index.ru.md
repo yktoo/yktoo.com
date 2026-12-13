@@ -28,10 +28,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/txdcfimyyxndaarvugwk.
 
 Вот, что у нас получилось на тему предстоящих Рождества и Нового года:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yc9dcespnctseolh1uy3.jpg" "Самодельная открытка." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pdoni37vqcjdiv2efvgu.jpg" "Самодельная открытка." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/iswldwsfojjpm1tt0tug.jpg" "Самодельная открытка." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/owu7mkledfqgs9k50jyd.jpg" "Самодельная открытка." >}}
+![Самодельная открытка.](https://res.cloudinary.com/yktoo/image/upload/blog/yc9dcespnctseolh1uy3.jpg)
+
+![Самодельная открытка.](https://res.cloudinary.com/yktoo/image/upload/blog/pdoni37vqcjdiv2efvgu.jpg)
+
+![Самодельная открытка.](https://res.cloudinary.com/yktoo/image/upload/blog/iswldwsfojjpm1tt0tug.jpg)
+
+![Самодельная открытка.](https://res.cloudinary.com/yktoo/image/upload/blog/owu7mkledfqgs9k50jyd.jpg)
 
 С наступающими праздниками!
 

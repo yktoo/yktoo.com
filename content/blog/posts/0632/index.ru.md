@@ -24,6 +24,6 @@ imageCredit: "Фото: ©Lobke de Jong."
 
 Но, по словам представителя похоронного агентства {{< fl "DELA" >}}, лошадь на такой церемонии присутствует на его памяти впервые.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/keaeh5ajs8p021ytbhpm.jpg" "Лошадь покойного с траурной лентой. Фото: ©Lobke de Jong." >}}
+![Лошадь покойного с траурной лентой. Фото: ©Lobke de Jong.](https://res.cloudinary.com/yktoo/image/upload/blog/keaeh5ajs8p021ytbhpm.jpg)
 
 Эта лошадь много значила для покойного, пишет {{< fl "AD" >}}.

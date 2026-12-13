@@ -41,7 +41,7 @@ The band's music is instrumental with the only exception of a cover on David Bow
 
 ## Line-up
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yws4kajxmiuojwbd6fek.jpg" "Photo by 4Front/Facebook." >}}
+![Photo by 4Front/Facebook.](https://res.cloudinary.com/yktoo/image/upload/blog/yws4kajxmiuojwbd6fek.jpg)
 
 * *Zak Rizvi* — guitar, keyboards
 * *Joe Bergamini* — drums

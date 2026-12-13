@@ -23,7 +23,7 @@ Do read on for intriguing details explaining what that is and why it is so fasci
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hsrz3lvxzubnlp4yjzbf.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/hsrz3lvxzubnlp4yjzbf.png)
 
 ## Link shortener
 
@@ -55,13 +55,13 @@ We strongly believe we're capable of building a service that is **simply better*
 
 [once.to](https://once.to/once)'s tagline — **World's fastest link shortener** — is founded upon our [performance comparison](https://once.to/fast) with other (still) more popular analogs.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/adbyy2vbx5wexge1dtfx.svg" "The throughput of once.to compared with similar services." >}}
+![The throughput of once.to compared with similar services.](https://res.cloudinary.com/yktoo/image/upload/blog/adbyy2vbx5wexge1dtfx.svg)
 
 Why is the performance important?
 
 As you might have heard, search engines tend to [punish sluggish websites](https://developers.google.com/web/updates/2018/07/search-ads-speed) by lowering them in their search results. And rightly so: according to [stats by Google](https://www.thinkwithgoogle.com/consumer-insights/consumer-trends/mobile-site-load-time-statistics/), about a half (!) of visits get abandoned if a website takes longer than three seconds to open:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1617274911/blog/derdrpazmsbyojyupfeu.png" "The percentage of abandoned visits for sites taking longer than 3 seconds to load. Source: Google." >}}
+![The percentage of abandoned visits for sites taking longer than 3 seconds to load. Source: Google.](https://res.cloudinary.com/yktoo/image/upload/v1617274911/blog/derdrpazmsbyojyupfeu.png)
 
 So, are you still considering using `t.ly`, which takes [2.81 s on average](https://once.to/fast) *only to redirect* to your website?
 
@@ -106,7 +106,7 @@ What we are offering right now:
 * Mobile-first web application.
 * Product [documentation](https://docs.once.to/en/) (a bit limited, but evolving).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xdfx7qliv8emldv3qqib.png" "once.to dashboard." >}}
+![once.to dashboard.](https://res.cloudinary.com/yktoo/image/upload/blog/xdfx7qliv8emldv3qqib.png)
 
 ## Our aspirations
 

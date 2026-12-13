@@ -24,7 +24,7 @@ imageCredit: "Фото: Mae Mu/Unsplash."
 
 Аналогично, при именовании сорта хлеба несколькими видами муки, их суммарное содержание в продукте также должно быть не менее **98%**, а содержание каждого отдельного из них — не менее **5%**. Кроме того, перечисляться в названии хлеба они должны в порядке убывания своей доли.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xj6mhhjkssqui9ly3v2h.jpg" "Фото: Mae Mu/Unsplash." >}}
+![Фото: Mae Mu/Unsplash.](https://res.cloudinary.com/yktoo/image/upload/blog/xj6mhhjkssqui9ly3v2h.jpg)
 
 Например, хлеб с **60%** кукурузной и **40%** пшеничной муки должен называться {{< fl "maïstarwebrood" >}}, а с **60%** пшеницы и **40%** кукурузы — {{< fl "tarwemaïsbrood" >}}.
 

@@ -12,7 +12,7 @@ imageCredit: "Изображение: Rijksoverheid."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zq2wlgmwk0oxmte2rewb.png" "Новый логотип Нидерландов. Изображение: Rijksoverheid." >}}
+![Новый логотип Нидерландов. Изображение: Rijksoverheid.](https://res.cloudinary.com/yktoo/image/upload/blog/zq2wlgmwk0oxmte2rewb.png)
 
 Министр по внешней торговле {{< fl "S. Kaag" >}} утверждает:
 
@@ -27,7 +27,7 @@ imageCredit: "Изображение: Rijksoverheid."
 
 Новый символ заменит прежний, разработанный около четверти века назад Нидерландским бюро по туризму и конгрессам ({{< fl "NBTC" >}}):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/a6inoubv2onv57g58ezb.png" "Прежний логотип. Изображение: NBTC." >}}
+![Прежний логотип. Изображение: NBTC.](https://res.cloudinary.com/yktoo/image/upload/blog/a6inoubv2onv57g58ezb.png)
 
 Слово {{< fl "Holland" >}} в символике больше не используется — правительство хочет продвигать на международном рынке всю страну, а не небольшую её часть — Голландию (речь идёт о двух провинциях, Северной и Южной Голландиях). О новой стратегии [стало](https://www.dutchnews.nl/news/2019/10/dutch-change-international-branding-holland-becomes-the-netherlands/) известно в начале октября, и анонсированная смена логотипа, очевидно, — первый шаг в этом направлении.
 

@@ -23,7 +23,7 @@ series: dutch-expressions
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ifuf6vi8e0lvivkhjvml.jpg" "Сливочное масло. Фото: [David Masters/Flickr/CC-BY 2.0](https://www.flickr.com/photos/davidmasters/3626277386)." >}}
+![Сливочное масло. Фото: [David Masters/Flickr/CC-BY 2.0](https://www.flickr.com/photos/davidmasters/3626277386).](https://res.cloudinary.com/yktoo/image/upload/blog/ifuf6vi8e0lvivkhjvml.jpg)
 
 ## Значение
 

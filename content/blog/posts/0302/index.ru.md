@@ -17,7 +17,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/41diu1z68uu63471.png"
     <b>Поздравляю всех читателей моего блога с наступающим <big>2017</big> годом и желаю вам оптимизма, настойчивости, везения и хорошей погоды!</b>
 </p>
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/41diu1z68uu63471.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/41diu1z68uu63471.png)
 
 По уже сложившейся [традиции](/tags/итоги) подведу личные итоги минувшего года — у меня он вышел, к счастью, довольно позитивным. В **2016 году** мне удалось:
 

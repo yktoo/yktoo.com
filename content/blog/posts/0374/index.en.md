@@ -13,7 +13,7 @@ Today I've experienced a real paradigm shift. As I've found out, cubes are not t
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q1620veklkc13676.jpg" "Sugar cylinders." >}}
+![Sugar cylinders.](https://res.cloudinary.com/yktoo/image/upload/blog/q1620veklkc13676.jpg)
 
 I found these at a Lidl supermarket in the French Cannes.
 
@@ -25,10 +25,10 @@ In my post I'd like to highlight the greediness of {{< fl "Nestlé" >}}. Just re
 
  They thought, well, it's just getting too easy for our loyal customers, let's make it a bit more engaging. So they've introduced cups of a different shape—totally not compatible with the existing system—and called it *Vertuo*.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hm8lxvkvgsoc1879.jpg" "Nespresso Vertuo cups." >}}
+![Nespresso Vertuo cups.](https://res.cloudinary.com/yktoo/image/upload/blog/hm8lxvkvgsoc1879.jpg)
 
 They're almost twice as expensive: starting at **60** eurocents a piece vs. 35-40 eurocents for the previous generation. Furthermore, to really challenge the customers' commitment to *Nespresso*, these cups can *again* be only purchased at Nespresso brand stores or ordered via Internet.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/331spxdkyxi13367.jpg" "Nespresso Vertuo cups." >}}
+![Nespresso Vertuo cups.](https://res.cloudinary.com/yktoo/image/upload/blog/331spxdkyxi13367.jpg)
 
 To lure you in they've priced the coffee machine as low as **€ 79**. Which is fine for them I guess, as you're going to spend way more on the cups afterwards.

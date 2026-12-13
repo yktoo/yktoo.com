@@ -10,7 +10,8 @@ tags:
 image: "https://res.cloudinary.com/yktoo/image/upload/blog/at42zqjiftay1230.jpg"
 ---
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/at42zqjiftay1230.jpg" "Картинка с сайта fleetmotive.nl" >}}
+![Картинка с сайта fleetmotive.nl](https://res.cloudinary.com/yktoo/image/upload/blog/at42zqjiftay1230.jpg)
+
 Как [сообщают](http://www.dutchnews.nl/news/archives/2011/11/traffic_fines_go_up_sharply_ne.php) в новостях, согласно документам Министерства юстиции, в 2012 году штрафы за нарушение правил дорожного движения резко вырастут, порой почти вдвое.
 
 <!--more-->

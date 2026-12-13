@@ -27,7 +27,9 @@ software: ymuse
 
 * Добавлена давно ожидавшаяся поддержка обложек альбома, содержащихся в аудиофайлах ([#52](https://github.com/yktoo/ymuse/issues/52), благодарность [@imsamuka](https://github.com/imsamuka)). В предыдущих версиях {{< fl "Ymuse" >}} использовал только обложки из файлов `cover.*`, находящихся в том же каталоге, что и аудиофайл.
 * Добавлена настройка размера изображения обложки:
-  {{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1660928665/blog/jeq6qyqsmbvor3uc63d1.png" "Настройка размера изображения обложки альбома." >}}
+
+  ![Настройка размера изображения обложки альбома.](https://res.cloudinary.com/yktoo/image/upload/v1660928665/blog/jeq6qyqsmbvor3uc63d1.png)
+
 * Изображение обложки теперь всегда масштабируется с сохранением пропорций ([#59](https://github.com/yktoo/ymuse/issues/59)).
 * Добавлена возможность перематывать текущий трек назад и вперёд на заданное количество секунд (по умолчанию **5**) при помощи сочетаний клавиш <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>←</kbd> и <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>→</kbd> ([#56](https://github.com/yktoo/ymuse/issues/56)).
 

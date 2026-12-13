@@ -20,7 +20,7 @@ The new version [Comentario 3.7.0 Armagh](https://gitlab.com/comentario/comentar
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713628168/blog/b3blrv7cunv6z9fykscg.jpg" "Comentario against the backdrop of the Irish Armagh. AI-generated image." >}}
+![Comentario against the backdrop of the Irish Armagh. AI-generated image.](https://res.cloudinary.com/yktoo/image/upload/v1713628168/blog/b3blrv7cunv6z9fykscg.jpg)
 
 ## What's new
 
@@ -38,13 +38,16 @@ We've extended the concept of a [dynamic configuration](https://docs.comentario.
 
 The new configuration items are spread over two tabs on the `Edit domain` page: `General` and `Authentication`:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713629173/blog/kor2lb4sxxvbekcekntp.png" "General tab in Edit domain." "border shadow" >}}
+![General tab in Edit domain.](https://res.cloudinary.com/yktoo/image/upload/v1713629173/blog/kor2lb4sxxvbekcekntp.png)
+{.border .shadow}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713629278/blog/elyblqaumpaxa7f5fjjn.png" "Authentication tab in Edit domain." "border shadow" >}}
+![Authentication tab in Edit domain.](https://res.cloudinary.com/yktoo/image/upload/v1713629278/blog/elyblqaumpaxa7f5fjjn.png)
+{.border .shadow}
 
 Most of them may sound familiar, and rightly so: they originate from the same-named [global (instance) settings](https://docs.comentario.app/en/configuration/backend/dynamic/), which serve as defaults when adding a new domain:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713629474/blog/amogxh5dveu5cjybqtif.png" "Dynamic instance configuration." "border shadow" >}}
+![Dynamic instance configuration.](https://res.cloudinary.com/yktoo/image/upload/v1713629474/blog/amogxh5dveu5cjybqtif.png)
+{.border .shadow}
 
 Items marked with an asterisk (`*`) on the screenshot above are those providing defaults for new domains.
 
@@ -52,13 +55,13 @@ Items marked with an asterisk (`*`) on the screenshot above are those providing 
 
 What was previously known as simply *Anonymous* is now called **Commenting without registration** (see the `Authentication` tab pictured above). The main difference is that unregistered users, should they be allowed to write comments, don't have to stay anonymous anymore — although they can if they choose to. There is a new field labelled `Your name` in the `Sign in` dialog the commenter can fill in before choosing to proceed without signing up:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713629947/blog/lmxtlnlpcq46vqgvxmp5.png" "Log in dialog with the commenter name field." >}}
+![Log in dialog with the commenter name field.](https://res.cloudinary.com/yktoo/image/upload/v1713629947/blog/lmxtlnlpcq46vqgvxmp5.png)
 
 ### Comment status notifications
 
 Every user has got a new setting — configured independently for each domain — for enabling comment status notifications:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713630437/blog/drd6w5lioqx3xasgvqiu.png" "Comment status notifications commenter setting." >}}
+![Comment status notifications commenter setting.](https://res.cloudinary.com/yktoo/image/upload/v1713630437/blog/drd6w5lioqx3xasgvqiu.png)
 
 When it's on, which is also the default, you'll receive an email every time your comment gets **approved** or **rejected** by a moderator.
 
@@ -66,7 +69,7 @@ When it's on, which is also the default, you'll receive an email every time your
 
 *Edited* and *deleted* comments display the metadata more clearly now, indicating who did that, and when:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713630930/blog/vmhzpzmstrsbh0kc1quk.png" "New comment metadata display." >}}
+![New comment metadata display.](https://res.cloudinary.com/yktoo/image/upload/v1713630930/blog/vmhzpzmstrsbh0kc1quk.png)
 
 ---
 
@@ -80,7 +83,8 @@ When a user (or someone trying to impersonate them) fails to provide the correct
 
 The superuser can see the related properties:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713631362/blog/jhsz0dfvepbnqwmdjc69.png" "New properties related to authentication." "border shadow" >}}
+![New properties related to authentication.](https://res.cloudinary.com/yktoo/image/upload/v1713631362/blog/jhsz0dfvepbnqwmdjc69.png)
+{.border .shadow}
 
 The failed login counter will reset to zero on a first successful login.
 
@@ -90,13 +94,14 @@ As you can see on the screenshot above, Comentario now also registers the moment
 
 The superuser is now also able to see all sessions by a specific user, and to make them *expired* so that the user will have to log in again:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713631917/blog/q4kxokyszndbwwmxzbfb.png" "User session list." "border shadow" >}}
+![User session list.](https://res.cloudinary.com/yktoo/image/upload/v1713631917/blog/q4kxokyszndbwwmxzbfb.png)
+{.border .shadow}
 
 ### Blocked popup handling
 
 When you try to login via [SSO](https://docs.comentario.app/en/configuration/frontend/domain/authentication/sso/) or a [social provider](https://docs.comentario.app/en/configuration/idps/) (such as Facebook or Google), Comentario will try open a popup window allowing you to do that. As it turns out, Safari and Firefox seem to impede that by default; we've added an in-page popup that explains what happened and how it can be resolved:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713632115/blog/xmgz4evckqorvdmjvjai.png" "Popup blocked message." >}}
+![Popup blocked message.](https://res.cloudinary.com/yktoo/image/upload/v1713632115/blog/xmgz4evckqorvdmjvjai.png)
 
 ### Other changes
 

@@ -14,7 +14,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/skgvzt41286o1646.jpg"
 
 Ну вот, спустя почти четыре месяца со дня сдачи [экзамена](0273) я наконец-то стал официальным обладателем первого дана Айкидо Айкикай:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/skgvzt41286o1646.jpg" "Шодан-сертификат." >}}
+![Шодан-сертификат.](https://res.cloudinary.com/yktoo/image/upload/blog/skgvzt41286o1646.jpg)
 
 Диплом был торжественно вручён Марком Йонгстеном ({{< fl "Marc Jongsten" >}}, он же принимал у меня экзамен) на короткой церемонии в [Aikido Centrum Leiden](http://aikidoleiden.nl/).
 
@@ -22,6 +22,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/skgvzt41286o1646.jpg"
 
 Вместе с этим — написанным, кстати, от руки — сертификатом я получил и официальный паспорт {{< wiki "Хомбу_Додзё" "ru" "Хомбу-додзё" >}} взамен прежнего паспорта {{< fl "DAF" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9pkp7ur2sc752946.jpg" "Паспорт айкидоки." >}}
+![Паспорт айкидоки.](https://res.cloudinary.com/yktoo/image/upload/blog/9pkp7ur2sc752946.jpg)
 
 Стоит, кстати, это удовольствие ох как недёшево: за шодан (первый дан) надо отвалить **125** евромонет, за нидан (второй) — **175**.

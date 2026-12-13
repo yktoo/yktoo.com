@@ -19,7 +19,7 @@ My abbreviation dictionary [afk.best](https://afk.best/en/) has received an opti
 
 For that you'll need to tick off the **In abbr. only** check box:
 
-{{< imgfig "afk-best.en.gif" "Searching only abbreviations or all fields on afk.best." >}}
+![Searching only abbreviations or all fields on afk.best.](afk-best.en.gif)
 
 If the check box is cleared, all fields, including the translation, will be sought. Any punctuation or whitespace are ignored just like before.
 

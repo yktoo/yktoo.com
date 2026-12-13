@@ -22,11 +22,11 @@ Cables that are a *real* innovation in my view. Carrying just regular **USB Type
 
 Here's the Micro USB version. Notice the symmetrical shape of the connector:
 
-{{< imgfig "micro-usb.w.jpg" "A two-way Micro USB connector." >}}
+![A two-way Micro USB connector.](micro-usb.w.jpg)
 
 So it's easily plugged in in both directions, here's the proof:
 
-{{< imgfig "micro-usb-plugged-in.w.jpg" "Symmetrical Micro USB plugged in." >}}
+![Symmetrical Micro USB plugged in.](micro-usb-plugged-in.w.jpg)
 
 And it isn't charging-only, also the data lines are properly wired so that the data transfer is possible. You can buy one, for example, [on AliExpress](http://ali.pub/3oqjf5).
 
@@ -34,16 +34,16 @@ And it isn't charging-only, also the data lines are properly wired so that the d
 
 This one has a Type C connector at one end, which is on itself symmetrical, but the cunning Chinese managed to make the conventional USB A plug at the opposite end also two-sided. It's really unbelievable:
 
-{{< imgfig "usb-a.w.jpg" "Symmetrical USB Type A plug." >}}
+![Symmetrical USB Type A plug.](usb-a.w.jpg)
 
 And here it is in action:
 
-{{< imgfig "usb-a-plugged-in.w.jpg" "Symmetrical USB A plugged in." >}}
+![Symmetrical USB A plugged in.](usb-a-plugged-in.w.jpg)
 
 I got this cable [also on AliExpress](http://ali.pub/3oqjre).
 
 So one might wonder why aren't we using these just everywhere? That's a perfect solution to unravel the infamous USB superposition problem:
 
-{{< imgfig "usb-superposition.jpg" "The USB superposition problem." >}}
+![The USB superposition problem.](usb-superposition.jpg)
 
 Why indeed.

@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713628168/blog/b3blrv7cunv6z9fykscg.jpg" "Comentario на фоне северо-ирландского Арма. Киберизображение." >}}
+![Comentario на фоне северо-ирландского Арма. Киберизображение.](https://res.cloudinary.com/yktoo/image/upload/v1713628168/blog/b3blrv7cunv6z9fykscg.jpg)
 
 ## Что нового
 
@@ -38,13 +38,16 @@ software: comentario
 
 Новые динамические настройки распределены по двум вкладкам на странице редактирования свойств домена: {{< fl "General" >}} и {{< fl "Authentication" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713629173/blog/kor2lb4sxxvbekcekntp.png" "Вкладка «General»  на странице редактирования домена." "border shadow" >}}
+![Вкладка «General»  на странице редактирования домена.](https://res.cloudinary.com/yktoo/image/upload/v1713629173/blog/kor2lb4sxxvbekcekntp.png)
+{.border .shadow}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713629278/blog/elyblqaumpaxa7f5fjjn.png" "Вкладка «Authentication»  на странице редактирования домена." "border shadow" >}}
+![Вкладка «Authentication»  на странице редактирования домена.](https://res.cloudinary.com/yktoo/image/upload/v1713629278/blog/elyblqaumpaxa7f5fjjn.png)
+{.border .shadow}
 
 С большей частью из них вы уже знакомы, так как они и ранее присутствовали в [глобальной (системной) динамической конфигурации](https://docs.comentario.app/en/configuration/backend/dynamic/). В новой версии системные параметры лишь задают установки по умолчанию при регистрации нового домена:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713629474/blog/amogxh5dveu5cjybqtif.png" "Динамическая конфигурация системы." "border shadow" >}}
+![Динамическая конфигурация системы.](https://res.cloudinary.com/yktoo/image/upload/v1713629474/blog/amogxh5dveu5cjybqtif.png)
+{.border .shadow}
 
 Настройки, отмеченные звёздочкой (`*`) на скриншоте выше, как раз и являются теми, которые задают исходные значения при создании нового домена.
 
@@ -52,13 +55,13 @@ software: comentario
 
 Возможность комментировать без регистрации присутствовала в {{< fl "Comentario" >}} и раньше, но пользователь при этом всегда оставался анонимным ({{< fl "Anonymous" >}}). Сейчас соответствующая настройка называется {{< fl "Commenting without registration" >}} («Комментирование без регистрации ~~и смс~~» на скриншоте {{< fl "Authentication" >}} выше), и при её активации у пользователей появляется возможность указать своё имя. Делается это в диалоге логина в специальном поле, когда выбирается комментирование без регистрации:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713629947/blog/lmxtlnlpcq46vqgvxmp5.png" "Диалог логина с полем имени комментатора." >}}
+![Диалог логина с полем имени комментатора.](https://res.cloudinary.com/yktoo/image/upload/v1713629947/blog/lmxtlnlpcq46vqgvxmp5.png)
 
 ### Емэйл-уведомления об утверждённых и отклонённых комментариях
 
 У каждого пользователя появилась новая настройка, позволяющая включить уведомления об изменении статуса его комментов и задаваемая отдельно для каждого домена:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713630437/blog/drd6w5lioqx3xasgvqiu.png" "Настройка уведомления о статусе коммента." >}}
+![Настройка уведомления о статусе коммента.](https://res.cloudinary.com/yktoo/image/upload/v1713630437/blog/drd6w5lioqx3xasgvqiu.png)
 
 Когда она активирована — а это является её состоянием по умолчанию, — пользователь будет получать емэйл-уведомления о каждом комменте, утверждённом ({{< fl "approved" >}}) или отклонённом ({{< fl "rejected" >}}) модератором.
 
@@ -66,7 +69,7 @@ software: comentario
 
 У отредактированных и удалённых комментариев теперь понятнее отображается, кто, что и когда сделал:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713630930/blog/vmhzpzmstrsbh0kc1quk.png" "Метаданные коммента." >}}
+![Метаданные коммента.](https://res.cloudinary.com/yktoo/image/upload/v1713630930/blog/vmhzpzmstrsbh0kc1quk.png)
 
 ---
 
@@ -80,7 +83,8 @@ software: comentario
 
 Обладатель роли суперпользователя ({{< fl "superuser" >}}) может видеть соответствующие свойства:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713631362/blog/jhsz0dfvepbnqwmdjc69.png" "Новые свойства, относящиеся к аутентификации." "border shadow" >}}
+![Новые свойства, относящиеся к аутентификации.](https://res.cloudinary.com/yktoo/image/upload/v1713631362/blog/jhsz0dfvepbnqwmdjc69.png)
+{.border .shadow}
 
 Счётчик неудачных попыток входа сбрасывается в ноль после первого успешного логина.
 
@@ -90,13 +94,14 @@ software: comentario
 
 Суперпользователи теперь могут просматривать все сессии конкретного юзера, а также принудительно прекращать их:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713631917/blog/q4kxokyszndbwwmxzbfb.png" "Список сессий пользователя." "border shadow" >}}
+![Список сессий пользователя.](https://res.cloudinary.com/yktoo/image/upload/v1713631917/blog/q4kxokyszndbwwmxzbfb.png)
+{.border .shadow}
 
 ### Сообщение о заблокированном окне
 
 Для входа через [SSO](https://docs.comentario.app/en/configuration/frontend/domain/authentication/sso/) и [социальных провайдеров](https://docs.comentario.app/en/configuration/idps/) (таких как экстремистский {{< fl "Facebook" >}} или не менее экстремистский {{< fl "Google" >}}), {{< fl "Comentario" >}} открывает всплывающее окно с соответствующим сайтом внутри. Как недавно выяснилось, {{< fl "Safari" >}} и {{< fl "Firefox" >}} по умолчанию блокируют открытие такого окна; в новой версии было добавлено всплывающее уведомление, объясняющее пользователю, что произошло и что ему нужно сделать:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1713632115/blog/xmgz4evckqorvdmjvjai.png" "Уведомление о заблокированном попапе." >}}
+![Уведомление о заблокированном попапе.](https://res.cloudinary.com/yktoo/image/upload/v1713632115/blog/xmgz4evckqorvdmjvjai.png)
 
 ### Прочие изменения
 

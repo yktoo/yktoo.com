@@ -16,7 +16,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/8ghogu0wxhqr1069.png"
 
 На досуге сделал доброе дело и сваял сайт для своей школы айкидо (по-научному {{< fl "доджо" >}}) **Aikikai Amersfoort**, ныне расположенный по адресу [aikikai-amersfoort.nl](http://aikikai-amersfoort.nl/).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8ghogu0wxhqr1069.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8ghogu0wxhqr1069.png)
 
 Прежний сайт был разработан в глубокой древности, году так в две тыщи четвёртом, и морально совершенно устарел. Например, для просмотра видео предлагалось скачать файл в формате .avi — Ютьюба в те далёкие времена ещё не существовало.
 
@@ -28,11 +28,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/8ghogu0wxhqr1069.png"
 
 Также добавил немного удобства для админа: кнопку создания нового поста в главном меню и служебная строка в нижней части каждого поста:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/c6yrswy0p0oy1337.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/c6yrswy0p0oy1337.png)
 
 Чуть больше усилий потребовалось для встраивания гуглокарты, где отмечены оба наших зала, но с помощью расширения EGMap это оказалось несложно:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pf78ur0lhkg10864.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pf78ur0lhkg10864.png)
 
 Сайт весь на голландском — для его целевой аудитории другого и не требуется. Ну и, конечно, вся модная социальная шелуха: [Facebook](http://www.facebook.com/pages/Aikikai-Amersfoort/233137963447868), [Twitter](http://twitter.com/aiki_amersfoort), [Google+](http://plus.google.com/112010950208592078236), [YouTube](http://www.youtube.com/user/JoginderSinghAikido).
 

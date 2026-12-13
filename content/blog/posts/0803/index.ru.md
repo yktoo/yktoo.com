@@ -15,7 +15,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1642786407/blog/fevcpuudk
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1642786407/blog/fevcpuudkzpdsvilqjtt.jpg" "Журнал «Крокодил», №9, 1938 г." >}}
+![Журнал «Крокодил», №9, 1938 г.](https://res.cloudinary.com/yktoo/image/upload/v1642786407/blog/fevcpuudkzpdsvilqjtt.jpg)
 
 Подпись:
 

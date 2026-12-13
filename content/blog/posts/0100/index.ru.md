@@ -10,7 +10,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/eohk8bbakv223159.png"
 
 После прокладки [новых кабелей](0099) и продувки лазеров байты заструились по оптоволокну ещё пуще [прежнего](0096):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eohk8bbakv223159.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/eohk8bbakv223159.png)
 
 <!--more-->
 

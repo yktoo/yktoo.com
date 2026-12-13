@@ -25,12 +25,12 @@ imageCredit: "Изображение: Rijkswaterstaat."
 
 Там, где раньше было ограничение в **120** или **130 км/ч**, можно ехать с такой скоростью в ночные часы — с **19:00** до **6:00**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702141766/blog/nfjytdpedc2geqp4ri89.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702141766/blog/nfjytdpedc2geqp4ri89.png)
 
 ## Spitsstrook
 
 На участках дороги, где открыта дополнительная полоса ({{< fl "spitsstrook" >}}), действует ограничение в **80** или **100 км/ч** — обращайте внимание на установленные знаки.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jqnkmjnx8lweojzlzfg3.png" "Изображение: Rijkswaterstaat." >}}
+![Изображение: Rijkswaterstaat.](https://res.cloudinary.com/yktoo/image/upload/blog/jqnkmjnx8lweojzlzfg3.png)
 
 Хотя само по себе новое ограничение скорости мало кого радует, {{< fl "Rijkswaterstaat" >}} ожидает, что количество пробок уменьшится благодаря тому, что на всех дорогах скорость теперь одинаковая.

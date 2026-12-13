@@ -15,7 +15,7 @@ places:
 
 Tomasa Quartet, whom I know since [Dias Latinos 2011](0109), honoured Amersfoort with a live gig. I couldn't miss the (quite rare) opportunity of seeing that.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pq681zl1dr1l1463.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pq681zl1dr1l1463.jpg)
 
 <!--more-->
 
@@ -23,11 +23,11 @@ They rocked the favourite jazz venue of Amersfoort, city café [De Observant](ht
 
 Not much has changed in the past two years, except that they've got a new drummer. {{< fl "Elvin Marchena" >}} left and {{< fl "Ulas﻿ Aksunger" >}} took over. But I was pleasantly surprised that they still remember me and even know my name. They wouldn't expect to see my face there anyway.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yleb93twhamn0226.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/yleb93twhamn0226.jpg)
 
 In the break an Internet news site asked them for an interview, and they took me along.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/06afn552fefj0735.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/06afn552fefj0735.jpg)
 
 The interview didn't take long. I learned, among other things, that Mathias and Claudia Valenzuela are married and live in Amsterdam, whereas Ulas and the other Claudia are not, but both live in Rotterdam. I'm not sure how often they manage to rehearse with all this.
 

@@ -13,7 +13,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/soa53y4plkva0834.jpg"
 
 Сегодня, 17 января 2016 года, природа выкинула неожиданный трюк. Ночью выпал первый за эту зиму снег — мы уже, как [в песне поётся](/radiolaria/tracks/032), его не ожидали.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soa53y4plkva0834.jpg" "Первый снег." >}}
+![Первый снег.](https://res.cloudinary.com/yktoo/image/upload/blog/soa53y4plkva0834.jpg)
 
 <!--more-->
 
@@ -21,7 +21,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/soa53y4plkva0834.jpg"
 
 К вечеру как будто ничего и не было.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r1imm6tidm593385.jpg" "Предзакатный Баарн." >}}
+![Предзакатный Баарн.](https://res.cloudinary.com/yktoo/image/upload/blog/r1imm6tidm593385.jpg)
 
 Эта зима опять в который раз бьёт все рекорды, например, 22 декабря в 2015 году [было самым тёплым](http://nieuws.weeronline.nl/22-december-2015-winter-begint-record-warm/) (**+13,4 °C**) за всю историю наблюдений.
 

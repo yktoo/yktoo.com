@@ -26,7 +26,7 @@ imageCredit: "Фото: Living Cocoon."
 
 Боб Хендрикс ({{< fl "Bob Hendrikx" >}}), называющий себя *биодизайнером*, разработал биоразлагаемую разновидность гроба [Living Cocoon](https://www.loop-of-life.com/) («живой кокон»). Стенки изделия изготавливаются из грибного {{< wiki "мицелий" "ru" "мицелия" >}} (сетки из грибных гиф) и корней растений. Гробы фактически выращиваются в специально изготовленной форме.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tiswlailomsq22vwytit.jpg" "Living Cocoon. Фото: Living Cocoon." >}}
+![Living Cocoon. Фото: Living Cocoon.](https://res.cloudinary.com/yktoo/image/upload/blog/tiswlailomsq22vwytit.jpg)
 
 Проект возник около года назад на базе Делфтского технического университета, и в то время ритуальный стартап не мог удовлетворить спрос на неожиданно оказавшийся популярным продукт.
 
@@ -42,6 +42,6 @@ imageCredit: "Фото: Living Cocoon."
 
 Компания с уверенностью смотрит в будущее и планирует автоматизировать и расширять производство, благодаря чему цены должны значительно снизиться. Также исследуется вопрос организации производства в США и Германии — но с условием, что это будет именно местное производство, а не экспорт.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cv8spjlkcbqhr7dg8rsq.jpg" "Биоразлагаемый гроб. Фото: Living Cocoon." >}}
+![Биоразлагаемый гроб. Фото: Living Cocoon.](https://res.cloudinary.com/yktoo/image/upload/blog/cv8spjlkcbqhr7dg8rsq.jpg)
 
 Ну как, захотелось себе такой же?

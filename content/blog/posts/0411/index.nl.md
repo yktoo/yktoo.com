@@ -35,7 +35,7 @@ Zoals beloofd, schrijf ik een review van mijn "[opblaasbare schat](en;0384)", of
 
 Traditioneel ingetogen witte kartonnen doos, licht beschadigd tijdens het leveringsproces:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8glbicne1nyh2849.jpg" "De luchtpomp in verpakking." >}}
+![De luchtpomp in verpakking.](https://res.cloudinary.com/yktoo/image/upload/blog/8glbicne1nyh2849.jpg)
 
 Gelukkig was de pomp zelf perfect in orde.
 
@@ -48,13 +48,13 @@ De inhoud van de doos is als volgt:
 * Stoffen opbergtas met een apart accessoirevak
 * Handleiding in Chinees (niet op de foto)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/243bztuyv3h52136.jpg" "De volledige inhoud van de doos." >}}
+![De volledige inhoud van de doos.](https://res.cloudinary.com/yktoo/image/upload/blog/243bztuyv3h52136.jpg)
 
 ## Bediening
 
 Iedereen die ooit een {{< wiki "iPod_Classic" "en" "iPod Classic" >}} bezat, zal zeker déjà-vu ervaren als hij deze ziet:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ylguy3luey6i3652.jpg" "Xiaomi Mijia luchtpomp." >}}
+![Xiaomi Mijia luchtpomp.](https://res.cloudinary.com/yktoo/image/upload/blog/ylguy3luey6i3652.jpg)
 
 Maar oké, iemand zei ooit: *"good artists borrow, ~~Chinese~~ great artists steal."*
 
@@ -67,11 +67,11 @@ Het voorpaneel is voorzien van een groot wit led-scherm met daaronder een ring m
 
 De bovenkant heeft een luchtbuis, die met het vrije uiteinde in de rood gemarkeerde opening moet worden gestoken wanneer deze niet gebruikt wordt. Er is ook een heldere witte led in het midden die je als zaklamp kan gebruiken.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xl8g3i4fvrwv2881.jpg" "Bovenaanzicht." >}}
+![Bovenaanzicht.](https://res.cloudinary.com/yktoo/image/upload/blog/xl8g3i4fvrwv2881.jpg)
 
 De onderkant is voorzien van een Micro USB-oplaadpoort met een rubberen dopje. Daarnaast is er ook een witte/oranje led die aangeeft dat het apparaat ingeschakeld is of dat deze aan het opladen is.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1p4lxlpxhtvv0919.jpg" "Onderaanzicht: de laadpoort en de led." >}}
+![Onderaanzicht: de laadpoort en de led.](https://res.cloudinary.com/yktoo/image/upload/blog/1p4lxlpxhtvv0919.jpg)
 
 Dit zijn alle besturingselementen die dit apparaat heeft.
 
@@ -81,7 +81,7 @@ Ik vind Xiaomi-ontwerpprincipes nogal aantrekkelijk. Ze besteden veel aandacht a
 
 Bijvoorbeeld, er is geen aan/uit-knop. De pomp gaat automatisch aan zodra je de luchtbuis uit het met een rode ring gemarkeerde houdergat trekt. En uiteraard ook automatisch uit als je die terugstopt:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7s9pzp2ceoq60821.jpg" "Auto-on van het toestel  bij het uitnemen van de buis." >}}
+![Auto-on van het toestel  bij het uitnemen van de buis.](https://res.cloudinary.com/yktoo/image/upload/blog/7s9pzp2ceoq60821.jpg)
 
 Voor de rest zijn de bedieningselementen ook even intuïtief.
 
@@ -99,25 +99,25 @@ Dit is de default opstartmodus van de gadget waarin je zelf de gewenste luchtdru
 
 Bereik: **30** t/m **65** psi.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0dia9k0gfhbs1940.jpg" "Fietsband modus." >}}
+![Fietsband modus.](https://res.cloudinary.com/yktoo/image/upload/blog/0dia9k0gfhbs1940.jpg)
 
 ### Motorband modus
 
 Bereik: **1,8** t/m **3** bar.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9s1tvc5vlduh2607.jpg" "Motorband modus." >}}
+![Motorband modus.](https://res.cloudinary.com/yktoo/image/upload/blog/9s1tvc5vlduh2607.jpg)
 
 ### Autoband modus
 
 Bereik: **1,8** t/m **3,5** bar.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m9w7yaeek14q0543.jpg" "Autoband modus." >}}
+![Autoband modus.](https://res.cloudinary.com/yktoo/image/upload/blog/m9w7yaeek14q0543.jpg)
 
 ### Voetbal modus
 
 Bereik: **4** t/m **16** psi.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5iqjtl1ruq8f0662.jpg" "Voetbal modus." >}}
+![Voetbal modus.](https://res.cloudinary.com/yktoo/image/upload/blog/5iqjtl1ruq8f0662.jpg)
 
 ### Het starten en stoppen van de pomp
 
@@ -127,7 +127,7 @@ Om te beginnen met het oppompen moet de knop in het midden ingedrukt worden. Pas
 
 De koppeling op de luchtbuis is standaard geschikt voor autoventielen. Met behulp van de bijgevoegde opschroefadapter kun je het ook op een fietsband aansluiten. Deze adapter hoef je niet van de buis af te nemen want het past perfect in het houdergat.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jvh3dpiao5tp3288.jpg" "Fietsband opschroefadapter." >}}
+![Fietsband opschroefadapter.](https://res.cloudinary.com/yktoo/image/upload/blog/jvh3dpiao5tp3288.jpg)
 
 ## Videodemonstratie
 

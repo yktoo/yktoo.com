@@ -18,7 +18,7 @@ imageCredit: "Фото: Jan Derwig/Wikimedia."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qrfsf65l6g4r3636.jpg" "«Песочный замок» — Zandkasteel — в Амстердаме. Фото: Jan Derwig/Wikimedia." >}}
+![«Песочный замок» — Zandkasteel — в Амстердаме. Фото: Jan Derwig/Wikimedia.](https://res.cloudinary.com/yktoo/image/upload/blog/qrfsf65l6g4r3636.jpg)
 
 ## Бывшая штаб-квартира ING Group
 
@@ -42,7 +42,7 @@ https://res.cloudinary.com/yktoo/image/upload/blog/zkktyusfc4u30590.jpg Копи
 
 В таких условиях аренда {{< fl "Zandkasteel" >}} с его **50 000** м² офисной площади обходилась слишком дорого. В **2017** году банк [начал](https://www.ing.com/Newsroom/All-news/Groundbreaking-on-new-HQ-begins-with-first-tree.htm) строительство нового кампуса под названием [Cumulus Park](https://www.cumuluspark.com/), который официально [открыли](https://www.cumuluspark.com/news/press-release-innovatie-district-amsterdam-zuidoost-van-start-cumulus-park) **9** октября {{< year 2019 "этого" >}} года.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ro1jqdclhl281991.jpg" "Изображение завершённого кампуса ING. Источник: ing.com." >}}
+![Изображение завершённого кампуса ING. Источник: ing.com.](https://res.cloudinary.com/yktoo/image/upload/blog/ro1jqdclhl281991.jpg)
 
 ## Трансформация
 

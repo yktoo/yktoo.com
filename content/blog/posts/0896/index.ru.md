@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1729847452/blog/ga9qrqmkyfndr4lkirf4.jpg" "Изображение: кибермозг." >}}
+![Изображение: кибермозг.](https://res.cloudinary.com/yktoo/image/upload/v1729847452/blog/ga9qrqmkyfndr4lkirf4.jpg)
 
 > <i class="fas fa-info-circle"></i> Вы можете подписаться на новости {{< fl "Comentario" >}} в [соответствующем блоге](/series/comentario) или через {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -34,11 +34,13 @@ software: comentario
 
 В обоих появились круговые диаграммы, показывающие разбивку просмотров по *странам*, *типам устройств*, *браузерам* и *ОС*:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1729849646/blog/ebtpkk7adibj3rhejve8.png" "Диаграммы статистики просмотров." "border shadow" >}}
+![Диаграммы статистики просмотров.](https://res.cloudinary.com/yktoo/image/upload/v1729849646/blog/ebtpkk7adibj3rhejve8.png)
+{.border .shadow}
 
 Также добавлен раздел {{< fl "Top performing pages" >}}, в котором отображаются списки из пяти страниц с наибольшим количеством просмотров и комментариев:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1729849646/blog/uvj6vnizsxvr6l1dytko.png" "Страницы с наибольшим количеством просмотров и комментариев." "border shadow" >}}
+![Страницы с наибольшим количеством просмотров и комментариев.](https://res.cloudinary.com/yktoo/image/upload/v1729849646/blog/uvj6vnizsxvr6l1dytko.png)
+{.border .shadow}
 
 Если кликнуть по странице из списка, то попадаешь сразу на соответствующую страницу свойств.
 
@@ -48,7 +50,8 @@ software: comentario
 
 Не обойдён вниманием и встраиваемый {{< fl "Comentario" >}}. Так, в редакторе комментариев теперь можно использовать сочетания клавиш:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1729850383/blog/tnokqflqibnkbutebbmv.png" "Комбинации клавиш  в редакторе комментов." "border shadow" >}}
+![Комбинации клавиш  в редакторе комментов.](https://res.cloudinary.com/yktoo/image/upload/v1729850383/blog/tnokqflqibnkbutebbmv.png)
+{.border .shadow}
 
 Например, текст можно выделить **жирным** при помощи <kbd>Ctrl</kbd><kbd>B</kbd>, а *курсивом* — нажав <kbd>Ctrl</kbd><kbd>I</kbd>. Полный же список сочетаний клавиш доступен на странице [документации по редактору](https://docs.comentario.app/en/kb/comment-editor/).
 
@@ -58,7 +61,8 @@ software: comentario
 
 Аватары в {{< fl "Comentario" >}} на экранах высокого разрешения (таких как {{< fl "Retina display" >}}) теперь отображаются с двойной плотностью пикселов ([#123](https://gitlab.com/comentario/comentario/-/issues/123)). Благодаря этому они выглядят заметно чётче:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1729851658/blog/cpqm2ti2aqdfjpobkbdv.png" "Аватары до и после применения апскейла." "border" >}}
+![Аватары до и после применения апскейла.](https://res.cloudinary.com/yktoo/image/upload/v1729851658/blog/cpqm2ti2aqdfjpobkbdv.png)
+{.border}
 
 Такой же подход применяется и к аватарам в админке ({{< fl "Administration UI" >}}).
 
@@ -93,6 +97,6 @@ software: comentario
 
 [Демонстрационный сайт](https://demo.comentario.app/) теперь доступен на большем количестве языков:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1729853358/blog/lqfmnpl1lab2faleikvo.png" "Выбор языка демо-сайта." >}}
+![Выбор языка демо-сайта.](https://res.cloudinary.com/yktoo/image/upload/v1729853358/blog/lqfmnpl1lab2faleikvo.png)
 
 {{< include-file "/blog/_snippets/_comentario-footer.ru.md" >}}

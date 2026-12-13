@@ -20,7 +20,7 @@ New **Comentario** version [**3.11.0 Enniskillen**](https://gitlab.com/comentari
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1729847452/blog/ga9qrqmkyfndr4lkirf4.jpg" "AI-generated image." >}}
+![AI-generated image.](https://res.cloudinary.com/yktoo/image/upload/v1729847452/blog/ga9qrqmkyfndr4lkirf4.jpg)
 
 > <i class="fas fa-info-circle"></i> You can follow relevant news in the [Comentario blog](/series/comentario) or via {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -34,11 +34,13 @@ The most notable change in this release are the enhanced **Dashboard** and **Dom
 
 Both display now pie charts of page views, broken down by *country*, *device*, *browser*, and *operating system*:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1729849646/blog/ebtpkk7adibj3rhejve8.png" "Page view pie charts." "border shadow" >}}
+![Page view pie charts.](https://res.cloudinary.com/yktoo/image/upload/v1729849646/blog/ebtpkk7adibj3rhejve8.png)
+{.border .shadow}
 
 They've also got the **Top performing pages** section, allowing you to see top five pages by views and comments:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1729849646/blog/uvj6vnizsxvr6l1dytko.png" "Top performing pages in Comentario." "border shadow" >}}
+![Top performing pages in Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1729849646/blog/uvj6vnizsxvr6l1dytko.png)
+{.border .shadow}
 
 Clicking a page in the table will bring you directly to the page details.
 
@@ -48,7 +50,8 @@ The chart data reflects the same period as the daily charts — the last **30** 
 
 Embedded Comentario has gotten better, too. You can now use keyboard shortcuts in the Comment editor:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1729850383/blog/tnokqflqibnkbutebbmv.png" "Keyboard shortcuts in the Comment editor." "border shadow" >}}
+![Keyboard shortcuts in the Comment editor.](https://res.cloudinary.com/yktoo/image/upload/v1729850383/blog/tnokqflqibnkbutebbmv.png)
+{.border .shadow}
 
 So you can, for example, hit <kbd>Ctrl</kbd><kbd>B</kbd> to make selected text **bold** or <kbd>Ctrl</kbd><kbd>I</kbd> to turn it *italic* — see the [editor documentation page](https://docs.comentario.app/en/kb/comment-editor/) for a complete list of supported key combinations.
 
@@ -58,7 +61,8 @@ Moreover, on a Mac shortcuts will use <kbd>Cmd</kbd> (a.k.a. <kbd>⌘</kbd>) ins
 
 Comentario now renders avatar icons at double pixel density on high-DPI screens, such as Retina displays ([#123](https://gitlab.com/comentario/comentario/-/issues/123)), which makes them much sharper:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1729851658/blog/cpqm2ti2aqdfjpobkbdv.png" "Avatars before and after the upscaling." "border" >}}
+![Avatars before and after the upscaling.](https://res.cloudinary.com/yktoo/image/upload/v1729851658/blog/cpqm2ti2aqdfjpobkbdv.png)
+{.border}
 
 The same applies to avatars displayed in the Administration UI.
 
@@ -91,6 +95,6 @@ If you've configured email sending via SMTP, Comentario now validates that the "
 
 The [Live Demo website](https://demo.comentario.app/) now includes additional languages, letting you experience localized versions of Comentario in action:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1729853358/blog/lqfmnpl1lab2faleikvo.png" "Language selector on the Live Demo website." >}}
+![Language selector on the Live Demo website.](https://res.cloudinary.com/yktoo/image/upload/v1729853358/blog/lqfmnpl1lab2faleikvo.png)
 
 {{< include-file "/blog/_snippets/_comentario-footer.en.md" >}}

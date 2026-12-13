@@ -51,29 +51,29 @@ The technical specs of the printer:
 
 The printer comes in a playful cardboard box featuring a bear and a strange slogan reading *"Print you like, enjoy little happiness"* (Google Translate I guess). The box is just a tiny bit bigger that the printer itself:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/etqdcstdwplqtyxcilfb.jpg" "Thermal printer PeriPage A6 in packaging." >}}
+![Thermal printer PeriPage A6 in packaging.](https://res.cloudinary.com/yktoo/image/upload/blog/etqdcstdwplqtyxcilfb.jpg)
 
 The contents of the package: a printer, a Micro USB charging/data cable and a user manual in several languages (English included):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v88b3iimmleulip3p5dk.jpg" "PeriPage A6: package contents." >}}
+![PeriPage A6: package contents.](https://res.cloudinary.com/yktoo/image/upload/blog/v88b3iimmleulip3p5dk.jpg)
 
 The top side of the printer has a power on-off button and an outlet slit:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hcqmmiuaqwxb84gl5mbg.jpg" "PeriPage A6: top view." >}}
+![PeriPage A6: top view.](https://res.cloudinary.com/yktoo/image/upload/blog/hcqmmiuaqwxb84gl5mbg.jpg)
 
 The right side features a Micro USB port. The printer has a built-in rechargeable battery, which can be charged via this port. You can also connect the device to a computer with a regular USB cable to use it as a regular printer.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nad6oxvtkkxtvxt41qhk.jpg" "PeriPage A6: right view." >}}
+![PeriPage A6: right view.](https://res.cloudinary.com/yktoo/image/upload/blog/nad6oxvtkkxtvxt41qhk.jpg)
 
 That's about all controls the printer has.
 
 To open the printer case, you have to lightly slide the upper half while holding the lower one. Inside the device you'll find a thermal head (left on the photo below) and a platen (on the right):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sto7cvbh13imx4t9wefk.jpg" "The inside of PeriPage A6." >}}
+![The inside of PeriPage A6.](https://res.cloudinary.com/yktoo/image/upload/blog/sto7cvbh13imx4t9wefk.jpg)
 
 Inserting the paper is trivial: you'll need to stick a plastic core into the roll, put the roll into the corresponding groove inside PeriPage and pull the paper's end towards the outlet slit:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s3rfhisjwmo1mwp1bs5m.jpg" "Inserting a paper roll into PeriPage A6." >}}
+![Inserting a paper roll into PeriPage A6.](https://res.cloudinary.com/yktoo/image/upload/blog/s3rfhisjwmo1mwp1bs5m.jpg)
 
 And, finally, refit the lid.
 
@@ -83,7 +83,7 @@ The printer is pretty simple to use. A long press on the button switches the dev
 
 The resolution of **203** dots per inch (i.e. **8** dots per millimetre) allows for printing fine graphics. You can also print out photos and grayscale images but I wouldn't call the results acceptable.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/amjt1dimmw01pgtyx1mt.jpg" "Printouts." >}}
+![Printouts.](https://res.cloudinary.com/yktoo/image/upload/blog/amjt1dimmw01pgtyx1mt.jpg)
 
 It's also quite quick, the printing speed is about a centimetre per second. Here's a video example:
 
@@ -103,7 +103,7 @@ You can find lots of [thermal paper options](http://ali.pub/4gq5xf) on AliExpres
 
 One roll is some **5.5 m** (**18 ft**) long and **57 mm** (**2.24"**) wide. The [price](http://ali.pub/4gq5xf) is about **€ 10** for a six-pack.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kydluzvmxzqn1i3yonmp.jpg" "Thermal sticker rolls." >}}
+![Thermal sticker rolls.](https://res.cloudinary.com/yktoo/image/upload/blog/kydluzvmxzqn1i3yonmp.jpg)
 
 ## Mobile application
 
@@ -111,11 +111,11 @@ Once paired to a mobile via Bluetooth, the printer gets automatically connected 
 
 The Android app is huge for some reason (ca. **80 MB**). On the positive side, it's simple and functional.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/msxr5rpu7gdjjmahzhre.png" "PeriPage mobile app." >}}
+![PeriPage mobile app.](https://res.cloudinary.com/yktoo/image/upload/blog/msxr5rpu7gdjjmahzhre.png)
 
 You can design labels, add pictures or text etc.:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fvfm3t5mukajifxbfdjy.png" "PeriPage mobile app." >}}
+![PeriPage mobile app.](https://res.cloudinary.com/yktoo/image/upload/blog/fvfm3t5mukajifxbfdjy.png)
 
 ## Conclusions
 

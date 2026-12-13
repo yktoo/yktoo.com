@@ -16,7 +16,7 @@ places:
 
 I've [published](/videoevents/vevt0012) rare footage I filmed a few years ago. It was a performance given by two greatest jazz musicians of our time, [Daniel Kramer](http://www.kramerdaniel.com/) (piano) and [Arkady Shilkloper](http://www.shilkloper.com/) (French horn, flugelhorn, alphorn) at [Tyumen Concert Hall](http://www.tgf.ru/) on February 10, 2008.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1dfhait370ll1769.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/1dfhait370ll1769.jpg)
 
 <!--more-->
 

@@ -12,7 +12,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ho1xszpvho3x3128.png"
 
 We're four days into a [record-breaking](0229) heatwave here. An "orange alert" ({{< fl "code oranje" >}}) has been declared in almost every province of the Netherlands:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ho1xszpvho3x3128.png" "Orange alert on the map of Holland." >}}
+![Orange alert on the map of Holland.](https://res.cloudinary.com/yktoo/image/upload/blog/ho1xszpvho3x3128.png)
 
 The **75 years** old absolute temperature record established back in 1944 has been broken yesterday.
 
@@ -22,7 +22,7 @@ KNMI, the Royal Netherlands Meteorological Institute, first [reported](https://t
 
 The current official heat record was registered yesterday, 25 July 2019, in {{< fl "Gilze-Rijen" >}} and equals **40.7 °C**:
 
-{{< imgfig "tweet-1154429975216283648.png" >}}
+![](tweet-1154429975216283648.png)
 
 The air temperature has surpassed the 40 degrees mark in many places yesterday. This has never happened before.
 

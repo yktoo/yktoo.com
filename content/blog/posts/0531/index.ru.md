@@ -35,7 +35,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/yds3vwnj3i6ucvf8oyuq.
 
 От пожаров пострадали десятки автомобилей. В Утрехте пришлось вмешаться спецназу, задержаны **38** человек. В Гааге пожарные [участвовали](https://www.omroepwest.nl/nieuws/3980896/Al-tientallen-auto-s-in-en-rond-Den-Haag-in-vlammen-op) в тушении **64** автомобилей.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ykirmvv3vlpie0numq0q.jpg" "Горящее авто на Melis Stokelaan в Гааге. Фото: Regio 15." >}}
+![Горящее авто на Melis Stokelaan в Гааге. Фото: Regio 15.](https://res.cloudinary.com/yktoo/image/upload/blog/ykirmvv3vlpie0numq0q.jpg)
 
 В Веене ({{< fl "Veen" >}}) сожжено шесть автомобилей, три в {{< fl "Uithoorn" >}} и по меньшей мере семь в Эйндховене.
 
@@ -57,7 +57,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/yds3vwnj3i6ucvf8oyuq.
 
 В городе Бовенкарспел ({{< fl "Bovenkarspel" >}}), что на севере страны, [сгорела](https://www.nu.nl/278223/video/molen-in-bovenkarspel-uit-1848-afgebrand.html?jwsource=cl) ветряная мельница **1848** года постройки под названием {{< fl "Ceres" >}}, по сей день моловшая пшеницу для соседней пекарни.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cwpheedz07vfhbx2sdv5.jpg" "Ветряная мельница в Бовенкарспеле. Кадр из видео NOS." >}}
+![Ветряная мельница в Бовенкарспеле. Кадр из видео NOS.](https://res.cloudinary.com/yktoo/image/upload/blog/cwpheedz07vfhbx2sdv5.jpg)
 
 Причиной пожара почти наверняка [послужили](https://nos.nl/artikel/2316909-historische-molen-in-bovenkarspel-uitgebrand-dan-schrompelt-je-hart-ineen.html) фейерверки.
 
@@ -67,7 +67,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/yds3vwnj3i6ucvf8oyuq.
 
 Во второй половине дня **31** декабря почти на всей территории Нидерландов спустился туман. Он был настолько плотным, что в некоторых местах видимость упала до десяти метров, а национальная метеорологическая служба {{< fl "KNMI" >}} объявила код опасности вплоть до самого критического, красного:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cufd24fxluhvmvpdyiay.jpg" "Карта предупреждений KNMI." >}}
+![Карта предупреждений KNMI.](https://res.cloudinary.com/yktoo/image/upload/blog/cufd24fxluhvmvpdyiay.jpg)
 
 Плохая видимость послужила причиной множества [столкновений](https://nos.nl/artikel/2316893-dode-en-meerdere-gewonden-bij-grote-kettingbotsing-bij-akkrum.html):
 

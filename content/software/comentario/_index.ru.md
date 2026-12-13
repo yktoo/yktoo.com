@@ -21,7 +21,8 @@ seeAlso:
 
 Увидеть {{< fl "Comentario" >}} в действии можно на [демонстрационном сайте](https://demo.comentario.app/).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1700385664/blog/seyqgwcnbnqk44r30lb6.png" "Дашборд Comentario." "border shadow" >}}
+![Дашборд Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1700385664/blog/seyqgwcnbnqk44r30lb6.png)
+{.border .shadow}
 
 ## Как использовать Comentario
 

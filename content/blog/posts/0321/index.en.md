@@ -35,21 +35,21 @@ So please don't mind the quality of the photos taken with my mobile. The video q
 
 Despite the low ticket price, the hall in {{< fl "De Boerderij" >}} was as good as empty. Perhaps it was caused by school holidays in Holland, during which many families leave the country.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/aacxaqpumr8w2672.jpg" "Before the show." >}}
+![Before the show.](https://res.cloudinary.com/yktoo/image/upload/blog/aacxaqpumr8w2672.jpg)
 
 The not-so-large {{< fl "CreativeColors Zaal" >}} hosted some thirty people of audience. A bunch of photographers, who didn't seem to be carried away by the music, would jump around with their shotgun-like cameras, trying to make their best shot. Which I found quite annoying (and no, I ain't jealous).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7xb2nadea1bs3093.jpg" "The audience." >}}
+![The audience.](https://res.cloudinary.com/yktoo/image/upload/blog/7xb2nadea1bs3093.jpg)
 
 [One of the reviews](http://rockmuzine.nl/2017/05/02/progressive-aspects-tour-met-wolverine-rain-en-oddland-daalt-neer-de-boerderrij/) reports of two hundred spectators of this show, but you can see on the photo above that doesn't check out.
 
 ## Oddland {#oddland}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rlj6b9h1m5t62730.jpg" " Before Oddland's performance: seven string guitars of Sakari Ojanen." >}}
+![ Before Oddland's performance: seven string guitars of Sakari Ojanen.](https://res.cloudinary.com/yktoo/image/upload/blog/rlj6b9h1m5t62730.jpg)
 
 For me the almost-empty room was pretty flattering, but I felt a bit bad for the musicians. I remember from my own staging experience how disconcerting that might be. Even the sturdy [Oddland](http://www.oddlandband.com/) dudes seemed to be upset by that.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vsrnh9rw3lwl2368.jpg" "Oddland." >}}
+![Oddland.](https://res.cloudinary.com/yktoo/image/upload/blog/vsrnh9rw3lwl2368.jpg)
 
 The band's frontman and singer {{< fl "Sakari Ojanen" >}} opened the show with a disclaimer that he wasn't in his best shape and that two days ago he couldn't even speak.
 
@@ -59,17 +59,17 @@ But to his credit I must say I didn't catch any false note or a break-off. On th
 
 Both guitarists, {{< fl "Sakari Ojanen" >}} and {{< fl "Jussi Poikonen" >}}, play seven-string guitars, which are usually used to expand the sound into the lows. Combined with the rich baritone of {{< fl "Sakari" >}} it gives the music some *doom*-ish tint, as you feel it resonate somewhere inside your stomach.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zrlgr5ma2y8c2280.jpg" "Oddland: Jussi Poikonen and Sakari Ojanen." >}}
+![Oddland: Jussi Poikonen and Sakari Ojanen.](https://res.cloudinary.com/yktoo/image/upload/blog/zrlgr5ma2y8c2280.jpg)
 
 Their music sounded like heavier versions of {{< fl "Sieges Even" >}} (and {{< fl "Subsignal" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wtjsd22jjhod0022.jpg" "Oddland: Sakari Ojanen." >}}
+![Oddland: Sakari Ojanen.](https://res.cloudinary.com/yktoo/image/upload/blog/wtjsd22jjhod0022.jpg)
 
 Brawny and utterly serious {{< fl "Joni Palmroth" >}} played five-string bass, time to time contributing his growls to the sound.
 
 Here's a moment when all three use tapping technique:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qpwn1wt8nngo1465.jpg" "Oddland: tapping." >}}
+![Oddland: tapping.](https://res.cloudinary.com/yktoo/image/upload/blog/qpwn1wt8nngo1465.jpg)
 
 My conclusion is that this band is well worth listening to, so it goes to my progressive piggy bank.
 
@@ -77,7 +77,7 @@ My conclusion is that this band is well worth listening to, so it goes to my pro
 
 I've been listening to these guys for about a year now, and I was looking forward to seeing them live. The band only has three full-length albums to date, with the most recent *Inure* being out just a day before the show.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vviunt2gje9g1226.jpg" "Until Rain." >}}
+![Until Rain.](https://res.cloudinary.com/yktoo/image/upload/blog/vviunt2gje9g1226.jpg)
 
 The live line-up of *Until Rain* is diverse:
 
@@ -87,7 +87,7 @@ The live line-up of *Until Rain* is diverse:
 * {{< fl "Denis Efimenko" >}} — bass (Ukraine).
 * {{< fl "Matthew Vella" >}} — drums (Malta).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ipvmkwrit6p43042.jpg" "Until Rain: Theodore Amaxopoulos, Cons Marg, Matthew Vella, Denis Efimenko." >}}
+![Until Rain: Theodore Amaxopoulos, Cons Marg, Matthew Vella, Denis Efimenko.](https://res.cloudinary.com/yktoo/image/upload/blog/ipvmkwrit6p43042.jpg)
 
 {{< fl "Until Rain" >}} are a cheerful and positive lot, which anyone can verify by watching their *Because Something Might Happen*, stuffed with horror and BDSM scenes, from the band's latest album:
 
@@ -95,21 +95,21 @@ The live line-up of *Until Rain* is diverse:
 
 I must also mention the vocals by *Cons Marg* possessing an incredible vocal range. I wish *Dream Theater* had a singer like him!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pf9as9uxrffe0393.jpg" "Until Rain: Cons Marg." >}}
+![Until Rain: Cons Marg.](https://res.cloudinary.com/yktoo/image/upload/blog/pf9as9uxrffe0393.jpg)
 
 I managed to talk to *Theodore Amaxopoulos* (30), a very friendly person, after the show. I expressed my regrets in connection with the poor attendance, which he reacted on by saying they had to play for 11 people once and that they didn't mind.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/09nmfx9lvp2n2534.jpg" "Until Rain: Theodore Amaxopoulos, Cons Marg." >}}
+![Until Rain: Theodore Amaxopoulos, Cons Marg.](https://res.cloudinary.com/yktoo/image/upload/blog/09nmfx9lvp2n2534.jpg)
 
 Anyway, I must admit the band's performance was amazing. Theodore also said he started playing guitar when he was fourteen years old, and that he also plays acoustic one.
 
 *Denis Efimenko* (29) on the bass stands out because of the gloves he's wearing during playing. Although that didn't seem to negatively impact his play as far as I could tell.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1y0lx1q2rvw53406.jpg" "Until Rain: Denis Efimenko." >}}
+![Until Rain: Denis Efimenko.](https://res.cloudinary.com/yktoo/image/upload/blog/1y0lx1q2rvw53406.jpg)
 
 Thanks to the low attendance it was easy to chat with the musicians after the show. And to make a traditional dark photo with the band:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jr7d11a98u5y1462.jpg" "Until Rain fronted by the author." >}}
+![Until Rain fronted by the author.](https://res.cloudinary.com/yktoo/image/upload/blog/jr7d11a98u5y1462.jpg)
 
 ## Wolverine {#wolverine}
 
@@ -119,17 +119,17 @@ What's curious is that one gets some graphic image in his head as he listens to 
 
 I wouldn't probably recognise the singer {{< fl "Stefan Zell" >}} if I bumped into him on the street.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/phb347i2ec531920.jpg" "Wolverine: Stefan Zell." >}}
+![Wolverine: Stefan Zell.](https://res.cloudinary.com/yktoo/image/upload/blog/phb347i2ec531920.jpg)
 
 No long hair, no flashy outfits, the musicians looked much like typical office workers.
 
 {{< fl "Per Henriksson" >}} on keyboard, notable for his bicepses, and {{< fl "Thomas Jansson" >}} on bass:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hgh5ewueydj92580.jpg" "Wolverine: Per Henriksson and Thomas Jansson." >}}
+![Wolverine: Per Henriksson and Thomas Jansson.](https://res.cloudinary.com/yktoo/image/upload/blog/hgh5ewueydj92580.jpg)
 
 The imperturbable {{< fl "Jonas Jonsson" >}} on guitar:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ujcsmm97mzm73251.jpg" "Wolverine: Jonas Jonsson." >}}
+![Wolverine: Jonas Jonsson.](https://res.cloudinary.com/yktoo/image/upload/blog/ujcsmm97mzm73251.jpg)
 
 (The drummer {{< fl "Marcus Losbjer" >}} is unfortunately nowhere on my photos.)
 

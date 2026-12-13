@@ -18,7 +18,7 @@ places:
 
 Нам повезло жить в живописной местности, забитой лесами под самую завязку. В один из них, расположенный около в равной степени живописной деревни Баарна (см. мой [пост](0006) пятилетней давности), и оттого прозванный Баарнским лесом ({{< wiki "Baarnse_Bos" "nl" "Baarnse Bos" >}}), мы нанесли стремительный визит.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g3t2x5c65r5e2783.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/g3t2x5c65r5e2783.jpg)
 
 <!--more-->
 
@@ -30,15 +30,15 @@ places:
 
 Из съедобных грибов преобладали опята — они росли буквально на каждом пне.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/95ehn714tcnc1050.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/95ehn714tcnc1050.jpg)
 
 Мы десять, двадцать, сто раз уже пожалели, что не взяли ни тары, ни ножей.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/42lz9jjmjmbd0130.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/42lz9jjmjmbd0130.jpg)
 
 Я думаю, за час, не особо напрягаясь, можно было накосить их ведра так с три.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pbfg6ajvgvr00769.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pbfg6ajvgvr00769.jpg)
 
 А сейчас у вас наступит небольшое лирическое отупление. А у нас — отступление.
 
@@ -50,14 +50,14 @@ places:
 
 Для полноты картины добавлю, что «гриб» по-голландски звучит как «стул для жабы» ({{< fl "paddestoel" >}} или {{< fl "paddenstoel" >}}: {{< fl "pad" >}} — жаба, {{< fl "stoel" >}} — стул).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/b1mzt3bxwjnx0511.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/b1mzt3bxwjnx0511.jpg)
 
 Так что смотреть на них, безусловно, безопаснее. Но мучительно.
 
 А в остальном — в лесу очень хорошо. Тихо. А в выходные, в хорошую погоду, многолюдно — голландцы просто обожают прогулки на природе.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0ong12yhpc172444.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0ong12yhpc172444.jpg)
 
 И, напоследок, панорама культурного, воспитанного голландского леса. Перекрёсток трёх дорог:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4ba97g6ep9ls3581.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/4ba97g6ep9ls3581.jpg)

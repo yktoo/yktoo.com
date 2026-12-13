@@ -24,7 +24,7 @@ There are the following two major differences with the previous release:
 * Support for virtual devices ([#48](https://github.com/yktoo/indicator-sound-switcher/issues/48)) has been added: network *sources* and *sinks* from other PulseAudio servers are now also displayed in the indicator menu and can be switched to.
 * A *Preferences* dialog has finally arrived. These days you can easily adjust the looks of the menu using a GUI (which was previously only possible by editing `$HOME/.config/indicator-sound-switcher.json`). A corresponding menu item has been planted:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9revw9yiv80r1938.png" "Sound Switcher Indicator's menu." >}}
+![Sound Switcher Indicator's menu.](https://res.cloudinary.com/yktoo/image/upload/blog/9revw9yiv80r1938.png)
 
 ## Preferences dialog
 
@@ -32,10 +32,12 @@ The dialog features two tabs:
 
 * The **General** tab allows to hide all inputs and/or outputs at once:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/x1v4c133z4wx0600.png" "Sound Switcher Indicator: general preferences." >}}
+![Sound Switcher Indicator: general preferences.](https://res.cloudinary.com/yktoo/image/upload/blog/x1v4c133z4wx0600.png)
+
 * The **Devices** tab configures device and port display:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/aq5ubcb4zk473469.png" "Device preferences." >}}
+![Device preferences.](https://res.cloudinary.com/yktoo/image/upload/blog/aq5ubcb4zk473469.png)
+
 * The **Refresh** button at top right reloads all devices and their ports so you don't need to reopen the dialog after device removal or addition.
 
 All settings are applied on-the-fly after a short delay.

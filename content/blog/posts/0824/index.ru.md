@@ -17,7 +17,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/g7dslllnhpl6v5knmol6.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g7dslllnhpl6v5knmol6.jpg" "«Путин — должен он остаться ↔ уйти»." >}}
+![«Путин — должен он остаться ↔ уйти».](https://res.cloudinary.com/yktoo/image/upload/blog/g7dslllnhpl6v5knmol6.jpg)
 
 *Параметры опроса: случайная выборка из нескольких сотен курящих лиссабонцев и гостей города; период проведения не ограничен.*
 
@@ -25,6 +25,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/g7dslllnhpl6v5knmol6.
 
 Если серьёзно, то поддержка Украины (и соответствующее неодобрение действий России) в Португалии впечатляет: флаги Украины, плакаты в поддержку и т.п. встречаются не только в столице, но даже в самых глухих местах.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/d25zco9spnkwr7yidfvb.jpg" "«We stand with Ukraine»." >}}
+![«We stand with Ukraine».](https://res.cloudinary.com/yktoo/image/upload/blog/d25zco9spnkwr7yidfvb.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yvnbxqpumeniiqmsybwy.jpg" "«Ми з Украïною»." >}}
+![«Ми з Украïною».](https://res.cloudinary.com/yktoo/image/upload/blog/yvnbxqpumeniiqmsybwy.jpg)

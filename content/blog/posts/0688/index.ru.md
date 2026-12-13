@@ -24,7 +24,7 @@ imageCredit: "Фото: EenVandaag."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pvejwdk4j0bmik4xkeoq.jpg" "Jan Willem Popma, владелец Ace Pharmaceuticals. Фото: EenVandaag." >}}
+![Jan Willem Popma, владелец Ace Pharmaceuticals. Фото: EenVandaag.](https://res.cloudinary.com/yktoo/image/upload/blog/pvejwdk4j0bmik4xkeoq.jpg)
 
 ## Круглосуточная охрана
 

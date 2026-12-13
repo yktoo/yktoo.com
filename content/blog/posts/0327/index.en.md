@@ -16,13 +16,13 @@ Today I've run yet another half marathon (**21.1 km**), in the small town of {{<
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/elqndv0yg6bk2335.jpg" "Ijsselsteinloop medal." >}}
+![Ijsselsteinloop medal.](https://res.cloudinary.com/yktoo/image/upload/blog/elqndv0yg6bk2335.jpg)
 
 The run was expectedly called [Ijsselsteinloop](http://www.ijsselsteinloop.nl/) ("Ijsselstein run").
 
 This time my result of **1:49:01** didn't beat the record, but it was just a minute more than the [previous run at De Haar](0320). Which is not bad, considering sauna-like conditions and even a short rain-shower!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/we8r7srmubcu1120.jpg" "The author finishing." >}}
+![The author finishing.](https://res.cloudinary.com/yktoo/image/upload/blog/we8r7srmubcu1120.jpg)
 
 The outcome is the **123<sup>rd</sup>** place (out of **307**) among boys.
 

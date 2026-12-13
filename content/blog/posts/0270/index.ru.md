@@ -24,13 +24,13 @@ places:
 
 Точкой назначения был выбран австрийский {{< wiki "Зёльден_(Австрия)" "ru" "Зёльден" >}} ({{< wiki "Sölden" "en" "Sölden" >}}), расположенный в Тироле, — так же, как и Ишгль, где я [был год назад](0239).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3sk9zs0ru1wz0465.jpg" "Зёльден. Тироль. Альпы." >}}
+![Зёльден. Тироль. Альпы.](https://res.cloudinary.com/yktoo/image/upload/blog/3sk9zs0ru1wz0465.jpg)
 
 <!--more-->
 
 Добирались до Австрии на машине, при этом основная часть маршрута пролегает по территории Германии. Везде вокруг снег, но автобаны в отличном состоянии, и бо́льшая их часть не имеет никакого ограничения скорости. Самое же главное достижение немцев — это бесплатные туалеты, расставленные вдоль трасс.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w9xrkz8if43d2769.jpg" "Дорога в горы, Германия." >}}
+![Дорога в горы, Германия.](https://res.cloudinary.com/yktoo/image/upload/blog/w9xrkz8if43d2769.jpg)
 
 Но всё-таки зима, сыро и туман, так что стараешься держаться около 150-160 км/ч. Немного раздражают частые ремонты с лимитом в 80 км/ч и полосами шириной ровно в два метра. Несмотря на сообщения об усилении австрийцами пограничного контроля в связи с наплывом беженцев, никаких препятствий не было ни на голландско-немецкой, ни на немецко-австрийской границах. Просто едешь по трассе и в какой-то момент — бац — и оказываешься в другой стране.
 
@@ -46,23 +46,23 @@ places:
 
 Горы начинаются ещё, пока едешь по Германии, по мере приближения к Австрии становясь выше и значительней.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w1u5mths9yc21079.jpg" "Австрия, берег реки." >}}
+![Австрия, берег реки.](https://res.cloudinary.com/yktoo/image/upload/blog/w1u5mths9yc21079.jpg)
 
 Последние километров тридцать пролегают по долине {{< wiki "Эцталь" "ru" "Эцталь" >}} ({{< fl "Ötztal" >}}), зажатой с обеих сторон крутыми склонами. Мы остановились в гостинице в небольшом городке {{< wiki "Ленгенфельд_(Тироль)" "ru" "Ленгенфельд" >}} ({{< fl "Längenfeld" >}}), что в пятнадцати минутах горного серпантина от Зёльдена. Апартаменты не то, что с видом на горы — скорее, там кроме гор ничего и не видно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/togy2lizvhag1175.jpg" "Ленгенфельд. Наша хата с правого краю." >}}
+![Ленгенфельд. Наша хата с правого краю.](https://res.cloudinary.com/yktoo/image/upload/blog/togy2lizvhag1175.jpg)
 
 ## Зёльден {#solden}
 
 Городок Зёльден, в остальном очень похожий на Ленгенфельд, отличается от него наличием обширной горнолыжной зоны. Она несколько меньше, чем в [Ишгле](0239) (**33** подъёмника против **45** и **145 км** склонов против **238 км** в Ишгле), но в целом какая-то более запутанная.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/na93i4ucjazg0266.jpg" "Горнолыжная карта Зёльдена (источник: soelden.com)." >}}
+![Горнолыжная карта Зёльдена (источник: soelden.com).](https://res.cloudinary.com/yktoo/image/upload/blog/na93i4ucjazg0266.jpg)
 
 Так, например, вся верхняя левая часть карты, именующаяся «Тифенбахский ледник» ([Tiefenbach Gletscher](http://www.soelden.com/glacier-skiing)), доступна только посредством цепочки лифтов и склонов, начинающейся справа-сверху.
 
 Самый первый лифт поднимает с высоты долины, **1350 м**, до **2284 м** за десять минут ~~зловещей~~ тишины.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hk44ggeiv5cr2864.jpg" "Вид на Зёльден из подъёмника канатной дороги." >}}
+![Вид на Зёльден из подъёмника канатной дороги.](https://res.cloudinary.com/yktoo/image/upload/blog/hk44ggeiv5cr2864.jpg)
 
 Теперь о главном.
 
@@ -70,67 +70,67 @@ places:
 
 После четырёх часов кувыркания с небольшой группой страдальцев навроде меня (по забавному совпадению все они оказались голландцами) я научился управляемому скольжению на переднем и заднем *кантах*, а также основам разворота с переднего на задний и обратно. Мы практиковались на коротеньком участке склона, каждый раз поднимаясь по нему пешком. Занятие, надо отметить, крайне утомительное.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g4kbvbxhl11s1127.jpg" "Наш тренировочный кусочек склона." >}}
+![Наш тренировочный кусочек склона.](https://res.cloudinary.com/yktoo/image/upload/blog/g4kbvbxhl11s1127.jpg)
 
 В последующие пять дней я занимался отработкой этих базовых элементов и, скажу без ложной скромности, изрядно в этом преуспел.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p0b639qojrfd1722.jpg" "Зёльден." >}}
+![Зёльден.](https://res.cloudinary.com/yktoo/image/upload/blog/p0b639qojrfd1722.jpg)
 
 Новичкам Зёльден предлагает отличный способ сэкономить деньги на пропуске на подъёмники, карточке {{< fl "ski pass" >}}: есть специальная карта {{< fl "Beginners Pass" >}}, которая стоит вдвое дешевле (**€26** в день вместо **€51**), но даёт доступ лишь к одной мини-горке и к одной обычной (склон **№13**).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qefb2ttr05u40460.jpg" "Мини-горка с начинающей сноубордисткой." >}}
+![Мини-горка с начинающей сноубордисткой.](https://res.cloudinary.com/yktoo/image/upload/blog/qefb2ttr05u40460.jpg)
 
 Для того, чтобы отрабатывать свои падения, ныряния головой в снег и кувыркания вниз по склону, этого вполне достаточно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/38snhmwqgiwh1507.jpg" "Склон №13 — как много в этом звуке…" >}}
+![Склон №13 — как много в этом звуке…](https://res.cloudinary.com/yktoo/image/upload/blog/38snhmwqgiwh1507.jpg)
 
 Когда мы поднимались на склон около девяти утра, температура обычно была в районе -4…0 °C. Но в ясные дни солнце, едва выйдя из-за вершин на востоке, начинало жарить прямо-таки по-летнему, так что в тени доходило до **+10 °C**, а с учётом высоты в два с лишним километра жжёт оно намного сильнее обычного. Снег на солнце, к счастью, не таял, лишь становясь несколько более липким, но вот в тёплом горнолыжном костюме было ну очень жарко. А ровно в 16:00, когда все подъёмники останавливались, солнце пряталось за западную гряду.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f6x0rt3iqhcf0368.jpg" "Погода была в основном ясной." >}}
+![Погода была в основном ясной.](https://res.cloudinary.com/yktoo/image/upload/blog/f6x0rt3iqhcf0368.jpg)
 
 За пять дней «тринадцатый» нам порядком осточертел, так что в последний день мы взяли, наконец, полный ски-пасс и пошли смотреть всё остальное.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/53wqax3drx373250.jpg" "Зёльден." >}}
+![Зёльден.](https://res.cloudinary.com/yktoo/image/upload/blog/53wqax3drx373250.jpg)
 
 Первым делом мы поднялись по цепочке лифтов на самый верх — на Тифенбахский ледник. С утра там стоял такой туман, что едва ли в десяти метрах можно было что-то различить. Уже это само по себе добавляло адреналинчику.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8fyjloro9dwa3430.jpg" "Подъёмник на Tiefenbach Gletscher." >}}
+![Подъёмник на Tiefenbach Gletscher.](https://res.cloudinary.com/yktoo/image/upload/blog/8fyjloro9dwa3430.jpg)
 
 Это любопытное место — лыжный туннель ({{< fl "skitunnel" >}}), проложенный сквозь гору, — пришлось искать почти что наощупь:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lfeiqkzbsykfqpe8g3m0.jpg" "Лыжный туннель на леднике." >}}
+![Лыжный туннель на леднике.](https://res.cloudinary.com/yktoo/image/upload/blog/lfeiqkzbsykfqpe8g3m0.jpg)
 
 На леднике оказалось очень просторно — широченные и очень длинные склоны, спуск занимает минут двадцать. Это тебе не 5-7 минут на «тринадцатом». А виды какие!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2wgbwq9bmzkp3495.jpg" "Тифенбахский ледник." >}}
+![Тифенбахский ледник.](https://res.cloudinary.com/yktoo/image/upload/blog/2wgbwq9bmzkp3495.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ct7i132agtdt2048.jpg" "Тифенбахский ледник." >}}
+![Тифенбахский ледник.](https://res.cloudinary.com/yktoo/image/upload/blog/ct7i132agtdt2048.jpg)
 
 Специально для селфи-филов построили прозрачный мостик, нависающий над пропастью. Иные не могли на него ступить без дрожи в коленках.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nxjba9qv4nfg1836.jpg" "Селфи-мост." >}}
+![Селфи-мост.](https://res.cloudinary.com/yktoo/image/upload/blog/nxjba9qv4nfg1836.jpg)
 
 По ту сторону пропасти раскинулись девственные горы. Даже страшно себе представить, сколько метров снега в этих сугробах:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/urd1pph3mvnz0083.jpg" "Горная целина." >}}
+![Горная целина.](https://res.cloudinary.com/yktoo/image/upload/blog/urd1pph3mvnz0083.jpg)
 
 Между нами, голландцами, говоря, конец января — самое лучшее время, чтобы быть в тирольских Альпах: превосходная солнечная погода, довольно снега и умеренное количество народу, поскольку самый сезон наступает в начале февраля (хотя первые два фактора, конечно, зависят от везения).
 
 Насчёт же публики — несмотря на вроде бы большое количество людей, очередь на ски-лифты движется очень быстро, и вряд ли приходилось стоять дольше 3-5 минут. Ну а на склонах места хватает с лихвой.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yoz64vg53hdi0489.jpg" "Тифенбахский ледник, 3309 м." >}}
+![Тифенбахский ледник, 3309 м.](https://res.cloudinary.com/yktoo/image/upload/blog/yoz64vg53hdi0489.jpg)
 
 Накатавшись вдоволь по множеству незнакомых доселе маршрутов, под конец я настолько обнаглел, что решил спуститься в город не на подъёмнике, а своим ходом, по «красному» склону. Тот меня не разочаровал: очень крутое начало без каких либо ограждений, много льда и попадающиеся на пути камни.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/93ogv6ninfn02522.jpg" "Спуск в город." >}}
+![Спуск в город.](https://res.cloudinary.com/yktoo/image/upload/blog/93ogv6ninfn02522.jpg)
 
 В горах, как известно, самые опасные маршруты открывают самые захватывающие виды:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g86o6oga14bt1971.jpg" "Спуск в город." >}}
+![Спуск в город.](https://res.cloudinary.com/yktoo/image/upload/blog/g86o6oga14bt1971.jpg)
 
 И опять я по ошибке едва не свернул на «чёрный» склон — вовремя вернулся.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/iqc5m8qpen1j3290.jpg" "Спуск в город: развилка." >}}
+![Спуск в город: развилка.](https://res.cloudinary.com/yktoo/image/upload/blog/iqc5m8qpen1j3290.jpg)
 
 Самым жёстким был участок непосредственно у подножия горы: настолько крутой, что многие лыжники спускались чуть ли не четвереньках, к тому же весь в сугробах, которые для меня были как естественные трамплины. Всё обошлось.
 
@@ -148,34 +148,34 @@ places:
 
 И напоследок — ещё немного фото.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/id5miy3skqni1916.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/id5miy3skqni1916.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/phkze5x738aq1536.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/phkze5x738aq1536.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1wn5312ymbre3451.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/1wn5312ymbre3451.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8d38h9vmjs2c3576.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8d38h9vmjs2c3576.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f7clf3xhpuam3437.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/f7clf3xhpuam3437.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tufslldiswx10991.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/tufslldiswx10991.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ps84qmdi2kvy3664.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ps84qmdi2kvy3664.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l5hwcatjicih1689.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/l5hwcatjicih1689.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t30sjbe2bkzz2287.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/t30sjbe2bkzz2287.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m58m2xpipi9f2572.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/m58m2xpipi9f2572.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6d5a9axb9as93191.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/6d5a9axb9as93191.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lcuw16i4ru9g2072.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/lcuw16i4ru9g2072.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xpjzv3kmuiab2011.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/xpjzv3kmuiab2011.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3p5owbl8c4r90255.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3p5owbl8c4r90255.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/82i3z2rdqo033184.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/82i3z2rdqo033184.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cxdtk27p5sam2380.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/cxdtk27p5sam2380.jpg)

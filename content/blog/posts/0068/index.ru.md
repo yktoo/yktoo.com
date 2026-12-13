@@ -13,4 +13,4 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/va0b8m7rcznt1262.png"
 
 Всем же, кому посчастливилось жить на родине Ходорковского, сайт IfItWereMyHome.com [предлагает](http://www.ifitweremyhome.com/compare/RU/NL) помечтать:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/va0b8m7rcznt1262.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/va0b8m7rcznt1262.png)

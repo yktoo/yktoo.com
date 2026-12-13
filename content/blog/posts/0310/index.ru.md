@@ -20,7 +20,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/5l0s6yuhsutm3492.png"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5l0s6yuhsutm3492.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5l0s6yuhsutm3492.png)
 
 ## Частный бизнес {#mkb}
 

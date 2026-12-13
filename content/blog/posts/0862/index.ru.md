@@ -33,7 +33,7 @@ software: comentario
 
 В один прекрасный день меня окончательно достали его глюки, так что я решил сам создать альтернативный продукт (ранее я по похожим причинам разработал [Sound Switcher Indicator](/software/sound-switcher-indicator) и [Ymuse](/software/ymuse) — и это действительно оказалось отличным выходом).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1680875488/blog/aymiialjtcr6gxvtlh7d.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1680875488/blog/aymiialjtcr6gxvtlh7d.png)
 
 ## Встречайте Comentario
 
@@ -55,7 +55,8 @@ software: comentario
 
 Список отличий огромен — просто как следствие объёма выполненной работы по переписыванию кода.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1680877677/blog/qyoppijmu3zffyk9usah.png" "Административный интерфейс Comentario." "border shadow" >}}
+![Административный интерфейс Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1680877677/blog/qyoppijmu3zffyk9usah.png)
+{.border .shadow}
 
 В настоящий момент функционал {{< fl "Comentario" >}} полностью покрывает всё, что умел {{< fl "Commento" >}}, а также предлагает кое-что ещё. Из основного:
 

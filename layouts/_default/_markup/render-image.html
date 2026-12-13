@@ -1,0 +1,27 @@
+{{- /* Render a Markdown image. An image standing in a paragraph of its own becomes a figure: a full-width, clickable block
+ with the image description (which may contain markup) as the caption. Extra image classes can be given on the line
+ immediately following the image, for example:
+
+    ![The *caption*](image.png)
+    {.border .shadow}
+
+ An image surrounded by other text is rendered as a plain, inline img element.
+*/ -}}
+{{- $url := .Destination }}
+{{- /* If it isn't a URL starting with "http(s)://" or an absolute path, consider it a page resource */ -}}
+{{- if not (findRE "^(/|https?://)" $url) }}
+    {{- with .Page.Resources.GetMatch $url }}
+        {{- $url = .RelPermalink }}
+    {{- else }}
+        {{- errorf "%s: Failed to find image %q" $.Page.Path $url }}
+    {{- end }}
+{{- end }}
+{{- $alt := .Text | plainify | default "Image" | safeHTML }}
+{{- if .IsBlock -}}
+<figure class="figure imgfig" data-slide-in>
+    <a class="image-link image-popup" href="{{ $url }}" data-effect="mfp-with-zoom" data-lightbox="image-1"><img src="{{ $url }}" alt="{{ $alt }}" class="figure-img img-fluid{{ with .Attributes.class }} {{ . }}{{ end }}"{{ with .Title }} title="{{ . }}"{{ end }}></a>
+    {{- with .Text }}<figcaption class="figure-caption">{{ . }}</figcaption>{{ end -}}
+</figure>
+{{ else -}}
+<img src="{{ $url }}" alt="{{ $alt }}"{{ with .Title }} title="{{ . }}"{{ end }}>
+{{- end -}}

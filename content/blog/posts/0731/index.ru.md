@@ -22,7 +22,7 @@ imageCredit: "Изображение: [Koninklijke Marechaussee/Twitter](https:/
 
 Изначально запрет был введён на **30** дней.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1587036933/blog/leumentvidfglzz6loiy.jpg" "Изображение: [Koninklijke Marechaussee/Twitter](https://mobile.twitter.com/Marechaussee/status/1240354410326302724)." >}}
+![Изображение: [Koninklijke Marechaussee/Twitter](https://mobile.twitter.com/Marechaussee/status/1240354410326302724).](https://res.cloudinary.com/yktoo/image/upload/v1587036933/blog/leumentvidfglzz6loiy.jpg)
 
 Сегодня Военная полиция Нидерландов ({{< fl "Koninklijke Marechaussee" >}}) [объявила](https://mobile.twitter.com/Marechaussee/status/1250717709454790656) о том, что это ограничение продлено до **15** мая.
 

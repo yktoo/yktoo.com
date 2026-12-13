@@ -24,7 +24,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/p2m7bcrlfvpq0811.jpg"
 
 Это один из самых больших телевизоров компании, имеющихся в массовой продаже на сегодняшний день; крупнее него есть лишь «гнутые» 78-дюймовики [78JU7500](http://www.samsung.com/us/video/tvs/UN78JU7500FXZA) и [78HU9000](http://www.samsung.com/us/video/tvs/UN78HU9000FXZA) и мегамонстр [85HU7500](http://www.samsung.com/nl/consumer/tv-audio-video/televisions/uhd-tv/UE85HU7500LXXN) с диагональю 85" — но у них цены уж совсем заоблачные (85-дюймовая модель стоит десять тысяч евро).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p2m7bcrlfvpq0811.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/p2m7bcrlfvpq0811.jpg)
 
 Предлагаю вашему вниманию (почти) полный обзор телевизора от, так сказать, первого лица. Обзор разбит на несколько частей, поскольку иначе он получался слишком объёмным.
 
@@ -121,64 +121,64 @@ Samsung UE75HU7500 - LED-телевизор самого последнего п
 
 Коробка этого телевизора необъятна, она почти два метра в длину и чуть больше метра в высоту.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r9u57ajhwayy3035.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/r9u57ajhwayy3035.jpg)
 
 Вот она в сравнении с креслом — для масштаба. Весит она более пятидесяти кило, так что одному с ней справиться почти нереально. При этом она лишь 25 см в толщину, что необходимо учитывать при распаковке — особой устойчивостью она не отличается.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/61x844dzg1ut0306.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/61x844dzg1ut0306.jpg)
 
 Обратите внимание на надпись: сэкономили на HDMI-кабеле за пять евро с ТВ за пять тыщ. И даже не постыдились написать об этом на упаковке.
 
 Верхняя часть коробки легко снимается, если извлечь пластиковые защёлки, расположенные внизу.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3686nrcdiasw2038.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3686nrcdiasw2038.jpg)
 
 Панель удерживается в вертикальном положении лишь пенопластовыми вставками по углам, поэтому не стоит заниматься распаковкой этого устройства при землетрясении. Удаляем лишний пенопласт, вытаскиваем обе детали подставки и коробочку с аксессуарами.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l98uz7cwi2711357.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/l98uz7cwi2711357.jpg)
 
 Вот всё, что входит в комплект: два пульта с батарейками, пластиковые втулки для крепления VESA-кронштейна, сетевой провод, инфракрасный излучатель, адаптер для CI+, две пары 3D-очков и инструкция. HDMI-кабеля действительно нет, хм…
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5sf4j3pmusx73457.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5sf4j3pmusx73457.jpg)
 
 Аккуратно прикрепив панель к подставке (на первое время), включаем монстра в сеть. Первое, на что обращаешь внимание — шум кулера! Да-да, в этом телевизоре есть кулер и его довольно хорошо слышно.
 
 Запускается мастер настройки и первым делом просит подключить устройство к живительному интернету — благо и Ethernet, и Wi-Fi уже встроены.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/phg7xsnsy54a2908.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/phg7xsnsy54a2908.jpg)
 
 Потом следуют ещё несколько экранов со всякой всячиной, навроде лицензионного соглашения и политики приватности. Приходит очередь подключить инфракрасный излучатель (IR Extender) — маленькую пластиковую шайбу с проводом, заканчивающимся обычным 3,5-мм-штеккером.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8l9prjm1oncx3069.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8l9prjm1oncx3069.jpg)
 
 Штеккер втыкается в специальное гнездо на спине телевизора, а шайбу надо положить перед декодером кабельного ТВ (set-top box):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vg59w2tjyfzu2355.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vg59w2tjyfzu2355.jpg)
 
 Этот механизм позволяет телевизору самостоятельно управлять декодером, включая его питание, меняя каналы или вызывая расписание программ (TV guide), и это крайне удобно.
 
 Десятый, финальный, экран обещает, что телевизор будет сам умнеть день ото дня.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v8a9vfk4boq63252.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/v8a9vfk4boq63252.jpg)
 
 ## Осматриваемся {#look}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k8lg101j3h1f1486.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/k8lg101j3h1f1486.jpg)
 
 Выглядит монстр, надо признать, довольно стильно. Очень тонкая металлическая рамка экрана и полное отсутствие каких-либо посторонних предметов на лицевой панели. Подставка из чистого алюминия вытягивает на семь (!) килограмм.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0sooctchdbfn2884.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0sooctchdbfn2884.jpg)
 
 В профиль он очень тонкий, лишь 38 миллиметров без учёта подставки.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s8409dnvst210506.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/s8409dnvst210506.jpg)
 
 Прямо под экраном находится голубой индикатор включения, работу которого можно настраивать через меню телевизора (всегда включен, всегда выключен, включается вместе с телевизором):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2s3vkssma2c93374.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/2s3vkssma2c93374.jpg)
 
 Задняя панель устройства: слева блок коннекторов, посередине четыре отверстия под VESA-кронштейн для крепления на стену, правее гнездо сетевого кабеля. В нижнем левом углу расположен крохотный джойстик, который можно использовать для управления основными функциями телевизора в отсутствие пульта ДУ.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dsxau4dxvrpn1907.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/dsxau4dxvrpn1907.jpg)
 
 *Далее:* [Часть вторая. Подключение и управление](0244)

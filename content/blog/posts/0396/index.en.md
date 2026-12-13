@@ -22,7 +22,7 @@ If, for example, one typed "{{< fl "Buurvrouw, wat een mooie koolmezen, maar wat
 
 ## Great tits
 
-{{< imgfig "buurvrouw-wat-een-mooie-koolmezen.png" "Google Translate gets it right." >}}
+![Google Translate gets it right.](buurvrouw-wat-een-mooie-koolmezen.png)
 
 And Google isn't wrong here because {{< wiki "Great_tit" "en" "great tit" >}} and *cock* (rooster) are birds, and *ass* is simply a donkey.
 
@@ -30,7 +30,7 @@ And Google isn't wrong here because {{< wiki "Great_tit" "en" "great tit" >}} an
 
 Another example someone might find shocking at first glance:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qdmqrl1ufhsm2710.jpg" "Mama, die, die, die…" >}}
+![Mama, die, die, die…](https://res.cloudinary.com/yktoo/image/upload/blog/qdmqrl1ufhsm2710.jpg)
 
 Only a Dutch (or a German) will understand the kid is actually saying "Mom, this one, this one, this one please."
 

@@ -20,7 +20,7 @@ New version [Comentario **3.8.0 Belfast**](https://gitlab.com/comentario/comenta
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1716551682/blog/nglvr7hasxqcky6ydixu.jpg" "AI-generated image." >}}
+![AI-generated image.](https://res.cloudinary.com/yktoo/image/upload/v1716551682/blog/nglvr7hasxqcky6ydixu.jpg)
 
 ## What's new
 
@@ -30,13 +30,15 @@ New version [Comentario **3.8.0 Belfast**](https://gitlab.com/comentario/comenta
 
 Dashboard now also displays total number of comments you've written, as well as the number of pages you commented on:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1716552541/blog/j6g0brxiachzz0gfpdaq.png" "New Dashboard metrics in Comentario." "border shadow" >}}
+![New Dashboard metrics in Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1716552541/blog/j6g0brxiachzz0gfpdaq.png)
+{.border .shadow}
 
 ### Animated placeholders
 
 If your website or network is slow, users will see animated placeholders indicating comment loading is in progress — instead of a blank page:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1716555645/blog/i6y2yg9smrihziwblyza.gif" "Animated placeholders while loading comments." "border shadow" >}}
+![Animated placeholders while loading comments.](https://res.cloudinary.com/yktoo/image/upload/v1716555645/blog/i6y2yg9smrihziwblyza.gif)
+{.border .shadow}
 
 Hopefully you'll never see them, anyway. Comentario is, as you surely know, blazing fast.
 
@@ -46,13 +48,15 @@ On a page with comments, when you click on the gear (Settings) button and then o
 
 The **3.8.0** release solves it by requesting a special single-use *authentication token*, which gets subsequently passed to the Admin UI web app and used there to log in.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1716554338/blog/ym91p7ibhbemwyemoyag.png" "Edit Comentario profile button." "border shadow" >}}
+![Edit Comentario profile button.](https://res.cloudinary.com/yktoo/image/upload/v1716554338/blog/ym91p7ibhbemwyemoyag.png)
+{.border .shadow}
 
 ### Version upgrade check
 
 [Superusers](https://docs.comentario.app/en/kb/permissions/superuser/) (instance admins) will now see a notification badge in the sidebar, as well as a link to the latest release in the Static configuration, when a newer version is available:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1716554851/blog/nivou4ypbo5eppg9ogxk.png" "Config manager and the Upgrade available notification." "border shadow" >}}
+![Config manager and the Upgrade available notification.](https://res.cloudinary.com/yktoo/image/upload/v1716554851/blog/nivou4ypbo5eppg9ogxk.png)
+{.border .shadow}
 
 This way you can stay up-to-date with the latest features and security updates.
 
@@ -60,7 +64,8 @@ This way you can stay up-to-date with the latest features and security updates.
 
 When you're trying to open a comment page in a misconfigured environment and Comentario could not load, you'll see a clear message stating there's a problem, instead of a piece of some obscure JSON:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1716555148/blog/jgb5cvliwy5qlyyq3nd2.png" "Comentario failed to load." "border shadow" >}}
+![Comentario failed to load.](https://res.cloudinary.com/yktoo/image/upload/v1716555148/blog/jgb5cvliwy5qlyyq3nd2.png)
+{.border .shadow}
 
 ### Shared XSRF secret
 

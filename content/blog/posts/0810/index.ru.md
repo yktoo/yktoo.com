@@ -21,7 +21,7 @@ software: ymuse
 
 {{< fl "Ymuse" >}} — это программа-клиент для [Music Player Daemon](https://www.musicpd.org/).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png" "Ymuse в светлой и тёмной темах." >}}
+![Ymuse в светлой и тёмной темах.](https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png)
 
 ## Что нового
 

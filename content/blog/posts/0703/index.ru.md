@@ -26,7 +26,7 @@ series: coronavirus
 
 > Это сообщение от полиции и службы безопасности региона. Соблюдайте минимальную дистанцию в полтора метра, чтобы предотвратить распространение коронавируса.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m9k3jlswwrvy9byz8wgv.jpg" "Полицейский дрон. Кадр из видео NOS." >}}
+![Полицейский дрон. Кадр из видео NOS.](https://res.cloudinary.com/yktoo/image/upload/blog/m9k3jlswwrvy9byz8wgv.jpg)
 
 Осталось снабдить его водомётом и проблема массовых скоплений будет решена.
 
@@ -34,7 +34,7 @@ series: coronavirus
 
 Между тем, провинция Утрехт [сообщает](https://www.rtvutrecht.nl/nieuws/2029065/) о первых штрафах, выписанных по [новым, ужесточённым](0692) правилам.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1585394111/blog/vcz1yagwkpmg3nyfmzqh.jpg" "Запрет парковки в Soester Duinen. Фото: Gemeente Soest." >}}
+![Запрет парковки в Soester Duinen. Фото: Gemeente Soest.](https://res.cloudinary.com/yktoo/image/upload/v1585394111/blog/vcz1yagwkpmg3nyfmzqh.jpg)
 
 Произошло это в районе {{< fl "Soester Duinen" >}}, что находится в муниципалитете [Суста](0005). Хемента запретила парковку на въезде в лес, чтобы уменьшить количество посетителей, что некоторые проигнорировали — попав на штраф (о его размере не сообщается).
 
@@ -76,7 +76,7 @@ series: coronavirus
 
 Зарегистрировавшись на этом сайте, можно попросить либо предложить кому-либо помощь в непростых условиях повсеместной изоляции.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/twrm9h5ghyfzzabd3una.png" "Сайт gewoonmensendiemensenwillenhelpen.nl." >}}
+![Сайт gewoonmensendiemensenwillenhelpen.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/twrm9h5ghyfzzabd3una.png)
 
 Такой помощью может быть, например, выгул собаки или онлайн-урок для детей.
 

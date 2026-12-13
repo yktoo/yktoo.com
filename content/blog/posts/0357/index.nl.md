@@ -36,7 +36,7 @@ Dus als je je afvraagt hoe dit allemaal in elkaar zit, greep deze kans maar!
 
 Geloof het of niet, het is super eenvoudig om deze website te bouwen. Je hoeft alleen maar [Hugo te installeren](https://gohugo.io/getting-started/installing/), waarna `hugo` in de root van het project draaien:
 
-{{< imgfig "hugo-screencast.gif" "Zo simpel is dat!" >}}
+![Zo simpel is dat!](hugo-screencast.gif)
 
 Of je kunt ook `hugo server` uitvoeren om een locale webserver te starten met een volledige kopie van de website.
 

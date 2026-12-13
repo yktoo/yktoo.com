@@ -12,6 +12,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/7q0i5it9k87o3253.JPG"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7q0i5it9k87o3253.JPG" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7q0i5it9k87o3253.JPG)
 
 Секрет кроется, конечно, в тёплом одеяле. Зато спится просто замечательно!

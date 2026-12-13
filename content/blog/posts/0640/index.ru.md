@@ -23,7 +23,7 @@ imageCredit: "Фото: Bicanski/Pixnio."
 
 За развитием ситуации и статистикой заболеваемости по странам мира можно наблюдать по [интерактивной карте](https://gisanddata.maps.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6), обновляемой университетом Джонса Хопкинса:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sch97hrpmblecjrudmrq.png" "Карта распространения коронавируса." >}}
+![Карта распространения коронавируса.](https://res.cloudinary.com/yktoo/image/upload/blog/sch97hrpmblecjrudmrq.png)
 
 Более всего заболевших на данный момент в Европе имеет Италия — **322**.
 
@@ -39,7 +39,7 @@ imageCredit: "Фото: Bicanski/Pixnio."
 
 Бизнесмены не самой высокой морали пользуются ситуацией: цены на маски взлетели до небес.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702140632/blog/klaoywvkmnoefn8pdtq6.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702140632/blog/klaoywvkmnoefn8pdtq6.png)
 
 Причём под видом «противовирусных» продают практически бесполезные тканевые маски.
 
@@ -61,6 +61,6 @@ imageCredit: "Фото: Bicanski/Pixnio."
 
 Полиция предупреждает: возникшей шумихой уже пользуются грабители. Они приходят в дом под видом медработников, утверждая, что проводят исследование на предмет заражения коронавирусом.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702140658/blog/ooiaylswtatjrvpcac4z.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702140658/blog/ooiaylswtatjrvpcac4z.png)
 
 Будьте бдительны. И мойте руки.

@@ -16,7 +16,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/e6efjmfrwzmxegzcrmi7.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e6efjmfrwzmxegzcrmi7.jpg" "Биологическая шоколадная паста для младенцев от 8 месяцев." >}}
+![Биологическая шоколадная паста для младенцев от 8 месяцев.](https://res.cloudinary.com/yktoo/image/upload/blog/e6efjmfrwzmxegzcrmi7.jpg)
 
 ## Gouden Windei 2019
 

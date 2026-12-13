@@ -51,29 +51,29 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/v88b3iimmleulip3p5dk.
 
 Принтер поставляется в забавной коробке с изображением медведя и загадочной, непереводимой надписью {{< fl "Print you like, enjoy little happiness" >}} (передаю привет Гугль-транслейту). Сама коробка при этом чуть больше принтера:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/etqdcstdwplqtyxcilfb.jpg" "Термопринтер PeriPage A6 в упаковке." >}}
+![Термопринтер PeriPage A6 в упаковке.](https://res.cloudinary.com/yktoo/image/upload/blog/etqdcstdwplqtyxcilfb.jpg)
 
 Внутри помимо принтера лишь {{< fl "Micro USB" >}}-кабель для зарядки или подключения к компьютеру и книжечка с инструкцией на нескольких языках (включая русский):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v88b3iimmleulip3p5dk.jpg" "PeriPage A6 — комплект поставки." >}}
+![PeriPage A6 — комплект поставки.](https://res.cloudinary.com/yktoo/image/upload/blog/v88b3iimmleulip3p5dk.jpg)
 
 На верхнем торце принтера находятся кнопка включения и выходная щель с ножом для отрывания бумаги:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hcqmmiuaqwxb84gl5mbg.jpg" "PeriPage A6 — вид сверху." >}}
+![PeriPage A6 — вид сверху.](https://res.cloudinary.com/yktoo/image/upload/blog/hcqmmiuaqwxb84gl5mbg.jpg)
 
 На правом боку — порт {{< fl "Micro USB" >}}. Принтер оснащён собственным аккумулятором, который заряжается через этот порт. Также можно его подключить по {{< fl "USB" >}} к компьютеру и печатать по кабелю, почти как на обычном принтере.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nad6oxvtkkxtvxt41qhk.jpg" "PeriPage A6 — вид справа." >}}
+![PeriPage A6 — вид справа.](https://res.cloudinary.com/yktoo/image/upload/blog/nad6oxvtkkxtvxt41qhk.jpg)
 
 Это, собственно, всё, что у принтера есть снаружи.
 
 Чтобы открыть корпус, нужно сдвинуть его половинки относительно друг друга — откроется вид на термопечатающую головку (на фото слева) и резиновый ролик, протягивающий бумагу (справа):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sto7cvbh13imx4t9wefk.jpg" "PeriPage A6 изнутри." >}}
+![PeriPage A6 изнутри.](https://res.cloudinary.com/yktoo/image/upload/blog/sto7cvbh13imx4t9wefk.jpg)
 
 Установка бумаги крайне проста: нужно надеть рулон на пластиковую трубку и вложить в соответствующую ложбинку в недрах {{< fl "PeriPage" >}}, выпустив конец рулона наружу:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s3rfhisjwmo1mwp1bs5m.jpg" "Установка термобумаги в PeriPage A6." >}}
+![Установка термобумаги в PeriPage A6.](https://res.cloudinary.com/yktoo/image/upload/blog/s3rfhisjwmo1mwp1bs5m.jpg)
 
 После чего закрыть крышку.
 
@@ -83,7 +83,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/v88b3iimmleulip3p5dk.
 
 Разрешающая способность в **203** точки на дюйм (то есть **8** точек на миллиметр) позволяет печатать довольно качественную чёрно-белую графику. Также на нём можно распечатывать фото и другие полноцветные изображения в градациях серого, но результаты в данном случае оставляют желать много лучшего.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/amjt1dimmw01pgtyx1mt.jpg" "Результаты распечатки." >}}
+![Результаты распечатки.](https://res.cloudinary.com/yktoo/image/upload/blog/amjt1dimmw01pgtyx1mt.jpg)
 
 Печатает он к тому же весьма быстро, примерно сантиметр в секунду. Вот пример печати в действии:
 
@@ -103,7 +103,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/v88b3iimmleulip3p5dk.
 
 Длина одного рулона составляет около **5,5 м**, ширина **57 мм**, и [стоят](http://ali.pub/4gq5xf) они примерно **€ 10** за шесть штук.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kydluzvmxzqn1i3yonmp.jpg" "Рулоны с наклейками для термопринтера." >}}
+![Рулоны с наклейками для термопринтера.](https://res.cloudinary.com/yktoo/image/upload/blog/kydluzvmxzqn1i3yonmp.jpg)
 
 ## Мобильное приложение
 
@@ -111,11 +111,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/v88b3iimmleulip3p5dk.
 
 Приложение для {{< fl "Android" >}} почему-то имеет гигантский размер (около **80 МБ**). Оно простое в использовании и при этом довольно функциональное.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/msxr5rpu7gdjjmahzhre.png" "Мобильное приложение PeriPage." >}}
+![Мобильное приложение PeriPage.](https://res.cloudinary.com/yktoo/image/upload/blog/msxr5rpu7gdjjmahzhre.png)
 
 В нём можно распечатывать произвольный текст, картинки, создавать наклейки и т.п.:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fvfm3t5mukajifxbfdjy.png" "Мобильное приложение PeriPage." >}}
+![Мобильное приложение PeriPage.](https://res.cloudinary.com/yktoo/image/upload/blog/fvfm3t5mukajifxbfdjy.png)
 
 ## Выводы
 

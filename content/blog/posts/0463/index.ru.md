@@ -27,7 +27,7 @@ imageCredit: "Фото: hbieser/Pixabay."
 
 В целом ситуация по стране на начало октября {{< year 2019 "этого" >}} года выглядела так (данные [Rijkswaterstaat](http://publicaties.minienm.nl/documenten/wegenkaart-maximumsnelheden-op-rijkswegen-in-nederland-per-1-oktober-2019-wegenkaart-en-tekstversie-update-16-oktober-2019)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wunn7b8xei23xlvwtdqy.jpg" "Карта максимальной скорости на национальных дорогах по состоянию на 1.10.2019. Источник: Rijkswaterstaat." >}}
+![Карта максимальной скорости на национальных дорогах по состоянию на 1.10.2019. Источник: Rijkswaterstaat.](https://res.cloudinary.com/yktoo/image/upload/blog/wunn7b8xei23xlvwtdqy.jpg)
 
 В соответствии со вчерашним решением кабинета, максимальная скорость на *всех* дорогах не будет превышать **100 км/ч** в дневное время, то есть с **6:00** по **19:00**. Вне этого периода будет действовать тот же режим, что и сейчас (до **130 км/ч** в зависимости от трассы).
 
@@ -35,7 +35,7 @@ imageCredit: "Фото: hbieser/Pixabay."
 
 В новом раскладе в ночное время карта скоростей [будет](https://twitter.com/MinIenW/status/1194554307472961536) выглядеть так:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jf5w0dknxlbbcqnpxpnx.jpg" "Дороги с разрешённой скоростью 130 км/ч в ночное время. Источник: Rijkswaterstaat." >}}
+![Дороги с разрешённой скоростью 130 км/ч в ночное время. Источник: Rijkswaterstaat.](https://res.cloudinary.com/yktoo/image/upload/blog/jf5w0dknxlbbcqnpxpnx.jpg)
 
 Компании, занимающиеся выпуском дорожных знаков, тем временем оперативно [наращивают](https://nos.nl/video/2310183-flink-aanpoten-voor-fabrikant-verkeersborden.html) производственные мощности в ожидании резкого повышения спроса.
 

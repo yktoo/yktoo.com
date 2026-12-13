@@ -25,7 +25,7 @@ imageCredit: "Фото: Mark Wagtendonk/@KLM/Twitter."
 
 В то же время потребность в транспортировке товаров, особенно медицинского назначения, лишь выросла. Чтобы исправить ситуацию, {{< fl "KLM" >}} решила повторно ввести в эксплуатацию два {{< fl "Boeing 747 Combi" >}}. Они будут выполнять два еженедельных рейса в Пекин и три — в Шанхай.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nwzhqhrieaiy7zqs3tu8.jpg" "Boeing 747 Combi. Фото: Mark Wagtendonk/@KLM/Twitter." >}}
+![Boeing 747 Combi. Фото: Mark Wagtendonk/@KLM/Twitter.](https://res.cloudinary.com/yktoo/image/upload/blog/nwzhqhrieaiy7zqs3tu8.jpg)
 
 Благодаря этому авиакомпания планирует дополнительно перевозить около **250 т** груза в неделю. Полёты начнутся **13** апреля.
 
@@ -33,7 +33,7 @@ imageCredit: "Фото: Mark Wagtendonk/@KLM/Twitter."
 
 Новые грузовые рейсы дополнят существующее, существенно прореженное расписание, вступившее в силу **29** марта. Оно включает по два еженедельных рейса в Пекин и Шанхай и осуществляется Боингами **777** и **787**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1586436370/blog/glhqzbhb7mvdffyqqxbi.jpg" "Boeing 747 Combi. Фото: @KLM/Twitter." >}}
+![Boeing 747 Combi. Фото: @KLM/Twitter.](https://res.cloudinary.com/yktoo/image/upload/v1586436370/blog/glhqzbhb7mvdffyqqxbi.jpg)
 
 ## Списание
 

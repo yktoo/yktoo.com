@@ -26,7 +26,7 @@ series: beg-to-differ
 
 Но как только самолёт сел в Пулково, минимум треть соотечественников тут же подскочила, повытаскивала чемоданы с багажных полок и заполонила собой проход между креслами.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f4eqqtkiqhbsxkwauazx.jpg" "Фото для привлечения внимания, автор: [Orna Wachman/Pixabay](https://pixabay.com/photos/flight-airplane-passengers-plane-4516478/)." >}}
+![Фото для привлечения внимания, автор: [Orna Wachman/Pixabay](https://pixabay.com/photos/flight-airplane-passengers-plane-4516478/).](https://res.cloudinary.com/yktoo/image/upload/blog/f4eqqtkiqhbsxkwauazx.jpg)
 
 Бортпроводницы на английском попросили всех сесть обратно, так как им нужно было пройти по салону и раздать бланки анкет. Потом во второй раз, потом в третий. И что вы думаете, кто-нибудь сдвинулся с места? Соотечественники даже бровью не повели.
 

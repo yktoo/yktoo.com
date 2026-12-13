@@ -15,6 +15,6 @@ series: business
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gz8cannutwxngj9u1e62.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/gz8cannutwxngj9u1e62.jpg)
 
 Столько всего хорошего случилось за эти три года, и столько ещё предстоит!

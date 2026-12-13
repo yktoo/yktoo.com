@@ -25,7 +25,7 @@ There's a number of general rules that facilitate this task, but they only apply
 
 To simplify the learning a little, I've made a list of most common {{< fl "het" >}}-nouns. You can print it out on an A3 sheet and hang it, say, in the WC.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/c43je2m8dr0qe4pqer3x.png" "Dutch het-noun cheat sheet." >}}
+![Dutch het-noun cheat sheet.](https://res.cloudinary.com/yktoo/image/upload/blog/c43je2m8dr0qe4pqer3x.png)
 
 You can download the document in PDF using the button below.
 

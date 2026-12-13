@@ -18,7 +18,7 @@ places:
 
 **13 июля 2019** года всё стало официально:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/n3b9b8u7cza33324.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/n3b9b8u7cza33324.jpg)
 
 Церемония была проведена в самом красивом зале, что нам удалось найти: в муниципалитете города {{< fl "Zeist" >}}.
 

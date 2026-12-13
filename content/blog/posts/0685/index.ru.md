@@ -35,7 +35,7 @@ series: music
 
 ## Состав
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ctyvpnnlueinc6ry2uan.jpg" "Electric Outlet. Фото: Lion Music." >}}
+![Electric Outlet. Фото: Lion Music.](https://res.cloudinary.com/yktoo/image/upload/blog/ctyvpnnlueinc6ry2uan.jpg)
 
 * {{< fl "Marcus Deml" >}} — гитара
 * {{< fl "Frank Itt" >}} — бас

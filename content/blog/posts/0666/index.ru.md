@@ -29,7 +29,7 @@ imageCredit: "Фото: @jos_penninx/Twitter."
 
 Помимо этого, пришлось эвакуировать **950** жителей близлежащей деревни {{< fl "Wilp" >}} — их временно разместили в боулинг-центре.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1583863958/blog/nxyb9vhztoco5lfh06m6.jpg" "Немецкая Фау-1. Фото: EOD." >}}
+![Немецкая Фау-1. Фото: EOD.](https://res.cloudinary.com/yktoo/image/upload/v1583863958/blog/nxyb9vhztoco5lfh06m6.jpg)
 
 Всего в операции по обезвреживанию Фау-1 участвовало четыреста человек, половина из которых — полицейские.
 
@@ -41,7 +41,7 @@ imageCredit: "Фото: @jos_penninx/Twitter."
 
 Третий взрыватель был электрическим и за минувшие **75** лет потерял работоспособность, поэтому его оставили на месте.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zi8gxjblueipjd75xq35.jpg" "Фрагмент обезвреженной Фау-1. Фото: @jos_penninx/Twitter." >}}
+![Фрагмент обезвреженной Фау-1. Фото: @jos_penninx/Twitter.](https://res.cloudinary.com/yktoo/image/upload/blog/zi8gxjblueipjd75xq35.jpg)
 
 После этого ракета была разрезана на части и уничтожена на специальном полигоне.
 

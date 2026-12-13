@@ -23,49 +23,49 @@ places:
 
 Динанцы своим пивом (аббатством?) очень гордятся, у них даже и специальное кафе есть:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2vrx8xkbmbgx2300.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/2vrx8xkbmbgx2300.jpg)
 
 Пиво это, кстати, и впрямь замечательное (не сравнить с [Blanche de Namur](0145)), особенно тёмное, {{< fl "Leffe Brune" >}} — с очень богатым вкусом, правда, сладковатое. Да и вообще, я считаю бельгийское пиво самым лучшим из всего, что я когда-либо пробовал, мой фаворит — {{< fl "Palm" >}}, янтарное пиво. Впрочем, я отвлёкся.
 
 Динанская Цитадель (1821) заметно меньше намюрской, но зато в неё ведёт дорога с бесчисленным количеством ступенек.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s0w0kswlmntf1569.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/s0w0kswlmntf1569.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ox6zlhlapli10731.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ox6zlhlapli10731.jpg)
 
 К услугам ленивых есть канатная дорога, которая вмиг домчит вас до самой вершины. Так она выглядит, когда вы ещё внизу:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4i683qiljxmo2278.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/4i683qiljxmo2278.jpg)
 
 А вот так — когда уже вверху:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yu68rya49maq0382.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/yu68rya49maq0382.jpg)
 
 Ещё сверху можно получить традиционный обзор города:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4hyvlepkirv73003.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/4hyvlepkirv73003.jpg)
 
 Вид на перекрёсток рядом с церковью Богоматери:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pqb5gqh5o2j01123.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pqb5gqh5o2j01123.jpg)
 
 Всё остальное можно посмотреть, только заказав экскурсию (дурацкий бельгийский порядок), чего нем делать не хотелось.
 
 Спустившись к подножию горы, можно найти вышеупомянутую церковь Богоматери.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8bigb3jtd0qp1649.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8bigb3jtd0qp1649.jpg)
 
 Как гласит {{< wiki "Динан_(Бельгия)" "ru" "Википедия" >}}, она была построена в готическом стиле в XIII—XIV веках у подножия скалы на месте старой романской церкви, которая была уничтожена в 1227 упавшим обломком скалы, при этом погибло 36 человек.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gyi02cjtmwkx0630.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/gyi02cjtmwkx0630.jpg)
 
 В местных магазинах продаётся огромное печенье формата, близкого к А4:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/a0rs60fcdhyo0691.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/a0rs60fcdhyo0691.jpg)
 
 Река Маас (она же Мёз):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uv7bi9qegxss2972.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/uv7bi9qegxss2972.jpg)
 
 Живописненько, что и говорить.
 
@@ -73,7 +73,7 @@ places:
 
 Так можно, например, ненароком набрести на средневековый замок.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/b7iqq1b37hyd2929.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/b7iqq1b37hyd2929.jpg)
 
 Замок этот звать [Vêves](http://www.chateau-de-veves.be/) (говорят, что «он представляет собой один из самых характерных образцов военной архитектуры XV века»), но в нём были неприёмные часы, когда мы туда прибыли, так что с военной архитектурой ознакомиться не удалось, а жаль — судя по фотографиям, там внутри красиво.
 
@@ -83,13 +83,13 @@ places:
 
 Путь туда действительно долог и труден, в какой-то момент даже электроника может не выдержать и ей становится всё равно:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pxvchu2l1nwd2907.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pxvchu2l1nwd2907.jpg)
 
 Несмотря на все препятствия (а особенно чинимые «Гармином»), мы добрались до [Спа](http://www.spa-info.be/).
 
 Знаменитые купальни с минеральной водой там находятся на холме, но там вместо канатной дороги есть некое подобие лифта, двигающегося по рельсам.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/04hr67yy2r3l2001.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/04hr67yy2r3l2001.jpg)
 
 Кроме купален мы побывали на блошином рынке у подножия холма, заполненный всяким антиквариатом и просто старьём и никому не нужным барахлом. Впрочем, говорят, что если хорошо поискать, то можно найти что-нибудь полезное.
 

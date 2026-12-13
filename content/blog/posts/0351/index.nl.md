@@ -23,7 +23,7 @@ Dat betekent ook dat de bestaande RSS links gaan veranderen:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8l0mwo2k5qwz1414.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8l0mwo2k5qwz1414.jpg)
 
 De links moeten worden aangepast indien je een externe aggregator dienst gebruikt, zoals Feedly.
 

@@ -82,7 +82,7 @@ imageCredit: "Фото: KiraHundeDog/Pixabay."
 
 Единственное требование — нужно приложить к заявлению цифровую фотографию, никаких других документов для получения электронной визы не требуется.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eewytjouc9vrib4lxlgh.png" "Информация с сайта electronic-visa.kdmid.ru." >}}
+![Информация с сайта electronic-visa.kdmid.ru.](https://res.cloudinary.com/yktoo/image/upload/blog/eewytjouc9vrib4lxlgh.png)
 
 Самое удивительное в этом для меня то, что виза выдаётся **бесплатно**.
 
@@ -105,6 +105,6 @@ imageCredit: "Фото: KiraHundeDog/Pixabay."
 
 Наглядная инструкция с того же сайта:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tway9knc7mxoq4wj9bny.png" "Информация с сайта electronic-visa.kdmid.ru." >}}
+![Информация с сайта electronic-visa.kdmid.ru.](https://res.cloudinary.com/yktoo/image/upload/blog/tway9knc7mxoq4wj9bny.png)
 
 На мой взгляд, это очень здорово, особенно по сравнению с [традиционном процессом](0258) оформления визы в РФ.

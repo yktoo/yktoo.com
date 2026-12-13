@@ -21,18 +21,30 @@ Seriously, can you imagine a heavy snowfall covering [trees in full blossom](081
 
 The air temperature in the morning was around zero, and the snow was falling down on the petals.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m6gcmahqiknve4xstanm.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pfvwvneg8ikag0t35yew.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f5ln9yhi2aahahins8yt.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qa4adfbnon5eaj7oqhrc.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wa7wakbxj9bkzvuomcmy.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mja3xub4wqlctkhomal0.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qc6y0ejbthlkdtnblw92.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h1vjgkwixdq5zdbmxjuu.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ozjhhk6v2cdjgzjhsnsw.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eaf4iqlltnjnavc47zyg.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ractgzzblkdhrtdix0jp.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/aeysdmijtaiwxzosrmwt.jpg" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nlfhkwwgxyjejixllgmc.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/m6gcmahqiknve4xstanm.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pfvwvneg8ikag0t35yew.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/f5ln9yhi2aahahins8yt.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/qa4adfbnon5eaj7oqhrc.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/wa7wakbxj9bkzvuomcmy.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mja3xub4wqlctkhomal0.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/qc6y0ejbthlkdtnblw92.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/h1vjgkwixdq5zdbmxjuu.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ozjhhk6v2cdjgzjhsnsw.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/eaf4iqlltnjnavc47zyg.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ractgzzblkdhrtdix0jp.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/aeysdmijtaiwxzosrmwt.jpg)
+
+![](https://res.cloudinary.com/yktoo/image/upload/blog/nlfhkwwgxyjejixllgmc.jpg)
 
 This reminded me of Amersfoort a few years ago, when the summer changed [into winter and back](0063) within a couple of months.

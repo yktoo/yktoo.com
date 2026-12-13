@@ -27,7 +27,7 @@ imageCredit: "Фото: Levien Willemse/Wikimedia/CC-BY-SA 4.0."
 
 ## Шурд Шурдсма
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xv8wzfjmpjvqevo93q5w.jpg" "Шурд Шурдсма (Sjoerd Sjoerdsma). Фото: Levien Willemse/Wikimedia/CC-BY-SA 4.0." >}}
+![Шурд Шурдсма (Sjoerd Sjoerdsma). Фото: Levien Willemse/Wikimedia/CC-BY-SA 4.0.](https://res.cloudinary.com/yktoo/image/upload/blog/xv8wzfjmpjvqevo93q5w.jpg)
 
 Сам Шурдсма разочарован произошедшим и небезосновательно полагает, что это является следствием его острой критики в адрес Москвы:
 

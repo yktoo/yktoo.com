@@ -15,7 +15,7 @@ That moment when you find out the [official Riverside event page](https://www.ti
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tt5xi22iwoyx2843.png" "The page of Riverside show." >}}
+![The page of Riverside show.](https://res.cloudinary.com/yktoo/image/upload/blog/tt5xi22iwoyx2843.png)
 
 That's today and the tickets are still available!
 

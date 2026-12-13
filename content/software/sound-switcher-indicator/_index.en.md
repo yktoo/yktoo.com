@@ -24,12 +24,12 @@ seeAlso:
 
 This app shows an icon in the indicator area or the system tray (whatever is available in your desktop environment). Icon's menu allows you to switch the current sound input and output (i.e. *source* and *sink* in PulseAudio's terms, respectively) ports with just two clicks:
 
-{{< imgfig "screenshot.png" "Indicator's menu." >}}
+![Indicator's menu.](screenshot.png)
 
 You can configure various aspects of ports and devices displayed by the menu using the Preferences dialog:
 
-{{< imgfig "prefs-devices.png" "Preferences dialog." >}}
+![Preferences dialog.](prefs-devices.png)
 
 > Sound Switcher Indicator is being developed with a [free JetBrains License](/blog/posts/0359).
 >
-> {{< button "https://www.jetbrains.com/?from=SoundSwitcherIndicator" "![JetBrains logo](jetbrains.png)" >}}
+> {{< button "https://www.jetbrains.com/?from=SoundSwitcherIndicator" "<img src='/en/software/sound-switcher-indicator/jetbrains.png' alt='JetBrains logo'>" >}}

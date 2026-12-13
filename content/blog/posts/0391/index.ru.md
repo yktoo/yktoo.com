@@ -35,7 +35,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/mr3jbwdyujf01154.jpg"
 
 Трейлер может прицепляться позади велосипеда или сбоку — на манер мотоциклетной люльки, — но последний вариант я в реальной жизни не встречал ни разу. Думаю, это просто неудобно, так как велосипед становится намного шире.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mr3jbwdyujf01154.jpg" "Велоприцеп Twinny Load Hera." >}}
+![Велоприцеп Twinny Load Hera.](https://res.cloudinary.com/yktoo/image/upload/blog/mr3jbwdyujf01154.jpg)
 
 ### Оснащение
 
@@ -43,9 +43,9 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/mr3jbwdyujf01154.jpg"
 
 Сзади у него находится поворотная ручка и тормоз, упирающийся в покрышки и фиксирующий колёса. Также сзади расположен объёмистый карман, куда можно спрятать третье колесо (для использования в варианте коляски), дождевик и т.д.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pnvlwhk7n2mz2070.jpg" "Велоприцеп Twinny Load Hera, вид сзади." >}}
+![Велоприцеп Twinny Load Hera, вид сзади.](https://res.cloudinary.com/yktoo/image/upload/blog/pnvlwhk7n2mz2070.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g16q5kfvgg4b3537.jpg" "Противомоскитная сетка." >}}
+![Противомоскитная сетка.](https://res.cloudinary.com/yktoo/image/upload/blog/g16q5kfvgg4b3537.jpg)
 
 ### Крепление
 
@@ -53,7 +53,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/mr3jbwdyujf01154.jpg"
 
 Первый — кронштейн, перманентно устанавливаемый на велосипед. Спереди он закрепляется под откидной ножкой, сзади крепится хомутом к раме.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/n9yj7469rcj83661.jpg" "Крепление велоприцепа со стороны велика." >}}
+![Крепление велоприцепа со стороны велика.](https://res.cloudinary.com/yktoo/image/upload/blog/n9yj7469rcj83661.jpg)
 
 На кронштейн надевается второй элемент, металлическая штанга. Передний её конец представляет собой гибкую пружину, так что в точка соединения она может гнуться в обе стороны — это необходимо на поворотах. Фиксируется штанга на кронштейне с помощью шпильки — просто и удобно, устанавливается и разбирается конструкция за считанные секунды.
 
@@ -61,7 +61,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/mr3jbwdyujf01154.jpg"
 
 Третий элемент — крепление штанги со стороны трейлера.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ac2v9fpsrdld3209.jpg" "Крепление штанги к велоприцепу." >}}
+![Крепление штанги к велоприцепу.](https://res.cloudinary.com/yktoo/image/upload/blog/ac2v9fpsrdld3209.jpg)
 
 Тут соединение винтовое, разбирается чуть дольше — но это и требуется реже, в основном, для использования в режиме коляски. Аналогично предыдущему, есть здесь и дополнительная страховка ремнём.
 
@@ -69,7 +69,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/mr3jbwdyujf01154.jpg"
 
 Если отцепить штангу от прицепа и вставить дополнительное маленькое колёсико в гнездо в передней его части, то прицеп превращается в коляску. Очень удобная, надо сказать, опция.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i3t1dkad9w5j0505.jpg" "Велоприцеп в виде коляски." >}}
+![Велоприцеп в виде коляски.](https://res.cloudinary.com/yktoo/image/upload/blog/i3t1dkad9w5j0505.jpg)
 
 ## Опыт использования
 
@@ -88,17 +88,17 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/mr3jbwdyujf01154.jpg"
 
 «Бакфитс» бывает двухколёсный:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/55xe6e3cn7w61790.jpg" "Двухколёсный bakfiets." >}}
+![Двухколёсный bakfiets.](https://res.cloudinary.com/yktoo/image/upload/blog/55xe6e3cn7w61790.jpg)
 
 Минусы такой модели, во-первых, в большой длине (труднее парковаться), а во-вторых, непросто будет держать равновесие в момент остановки, например, на светофоре, с крупным выводком в баке.
 
 Встречаются и варианты с тремя колёсами — тогда он и короче, и устойчивей:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mt9qmoj14gva2619.jpg" "Трёхколёсный bakfiets." >}}
+![Трёхколёсный bakfiets.](https://res.cloudinary.com/yktoo/image/upload/blog/mt9qmoj14gva2619.jpg)
 
 В таких часто возят сразу двоих, троих, а то и четверых детей — сам видел не раз.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xjz8166c3d3r3355.jpg" "Бакфитс. Фото bakfiets.nl" >}}
+![Бакфитс. Фото bakfiets.nl](https://res.cloudinary.com/yktoo/image/upload/blog/xjz8166c3d3r3355.jpg)
 
 К минусам «бакфитса» можно также отнести несъёмность бака, довольно высокую цену (от полутора тысяч евро за новый) и его тяжесть/инерционность. Последнее облегчается добавлением электромотора, но цена при этом взлетает выше **€ 3 000**.
 

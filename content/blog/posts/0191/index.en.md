@@ -23,7 +23,7 @@ In a quarter of an hour we were approached by a Portugese lady in her fourties, 
 
 This is that Italian masterpiece called Fiat Punto we were surfing Algarve with:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nlby2sddb4xz2829.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/nlby2sddb4xz2829.jpg)
 
 So what about this car? It pinched my finger twice by its door handle, and I strongly believe it's not my fault. At least that had never happened to me before.
 
@@ -35,15 +35,15 @@ But Hertz did well, the car was nearly new, 30,000 km on the speedometer and alm
 
 You certainly noticed orange trees behind the car. If not, here they are:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q3a1q9ip3w0o2705.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/q3a1q9ip3w0o2705.jpg)
 
 For the first time in my life I saw them like that ([Canarian mandarines](ru;0151) don't count). The oranges are huge, bigger than my palm:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5cu09dzg7bmb1577.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5cu09dzg7bmb1577.jpg)
 
 Here are little ones, hardly recognisable as oranges:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g2ubvjsvuj1v2529.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/g2ubvjsvuj1v2529.jpg)
 
 We found those trees somewhere northwards of Albufeira. We didn't risk to try them though.
 

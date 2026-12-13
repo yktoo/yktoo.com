@@ -29,27 +29,27 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/t9weipsstxvqxf9aealx.
 
 Решение пришло с {{< fl "AliExpress" >}} в виде [Qi-зарядника повышенной дальности](https://www.aliexpress.com/item/1005001530537959.html) по цене около **€ 14** вместе с доставкой:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pw1cxsd6hmhkjxuvk59m.jpg" "Qi-зарядник повышенной дальности." >}}
+![Qi-зарядник повышенной дальности.](https://res.cloudinary.com/yktoo/image/upload/blog/pw1cxsd6hmhkjxuvk59m.jpg)
 
 Продавец заявляет о том, что зарядка будет работать при расстоянии до устройства аж до **20 мм**, и это очень похоже на правду.
 
 Дальнейшее было лишь делом техники. Я снял столешницу и закрепил под ней излучатель зарядника, приклеив его на подобранные по высоте резиновые прокладки так, чтобы он прижимался к стеклу столешницы снизу:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i4yubtqk5kwnuyqtimio.jpg" "Qi-зарядник по месту жительства." >}}
+![Qi-зарядник по месту жительства.](https://res.cloudinary.com/yktoo/image/upload/blog/i4yubtqk5kwnuyqtimio.jpg)
 
 Сам зарядник подключается к обычному {{< fl "USB" >}}-адаптеру:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vdnfqszwgw6ohr8mdqcp.jpg" "Qi-зарядник со снятой столешницей." >}}
+![Qi-зарядник со снятой столешницей.](https://res.cloudinary.com/yktoo/image/upload/blog/vdnfqszwgw6ohr8mdqcp.jpg)
 
 На столешнице нужно было отметить место, куда класть мобильник, поскольку снаружи никаких признаков наличия скрытой зарядки не наблюдается.
 
 Я использовал для этого металлизированный серебристый маркер, нарисовав концентрические круги точно над центром излучателя. Такая отметка и выглядит хорошо, и не стирается обычной тряпкой при уборке:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/iiylxappbe7olo04xzec.jpg" "Посадочное место для телефона." >}}
+![Посадочное место для телефона.](https://res.cloudinary.com/yktoo/image/upload/blog/iiylxappbe7olo04xzec.jpg)
 
 И вот всё готово: кладёшь мобильник в обозначенное место и он начинает заряжаться. Магия!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t9weipsstxvqxf9aealx.jpg" "Магическая беспроводная зарядка." >}}
+![Магическая беспроводная зарядка.](https://res.cloudinary.com/yktoo/image/upload/blog/t9weipsstxvqxf9aealx.jpg)
 
 Работает зарядник отлично, всегда распознаёт телефон и заряжает его с нуля за пару часов. Потребляемый им от адаптера ток составляет при этом около **1,5 А**.
 

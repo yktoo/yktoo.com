@@ -26,7 +26,7 @@ series: dutch-expressions
 
 В связи с чем далёкие от ханжества голландцы (и в этом они, безусловно, молодцы) запустили национальную программу под названием [Week van de lentekriebels](https://yktoo.me/xBz9RF) («Неделя весенней лихорадки») для сексуального просвещения детей и подростков.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1681560541/blog/r4udv0ywotpeveeyj3l2.jpg" "Week van de lentekriebels. Изображение: www.jggv.nl." >}}
+![Week van de lentekriebels. Изображение: [www.jggv.nl](https://www.jggv.nl).](https://res.cloudinary.com/yktoo/image/upload/v1681560541/blog/r4udv0ywotpeveeyj3l2.jpg)
 
 В течение недели детям от **4** лет и старше в рамках школьной программы рассказывают о различных аспектах и особенностях их тела, полового созревания, отношений, самооценки и т.п. Начиная с **2012** года секспросвет является *обязательной частью* программы начальной школы ({{< fl "basisonderwijs" >}}).
 

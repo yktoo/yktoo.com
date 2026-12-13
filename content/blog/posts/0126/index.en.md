@@ -17,6 +17,6 @@ And—here we go: at last ~~long-suffering~~ long-awaited [Google Music](http://
 
 The thing is, the platform is now only available in the USA. But as this is only verified during the registration, if you didn't happen to live in that country, a proxy will do the trick.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ljepeem9sx9q3247.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ljepeem9sx9q3247.png)
 
 Clouds mean no haste: in one day I've uploaded only a fourth of my treasures. But the mere fact Google have released a Linux version of the Music Manager app is remarkable. Thanks No-Evil Corp.

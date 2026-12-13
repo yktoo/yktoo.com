@@ -32,4 +32,4 @@ image: "https://img.youtube.com/vi/thBv6sJEr7c/maxresdefault.jpg"
 
 А вот видеоряд в вышеупомянутой версии песни «Наутилуса» мне показался довольно интересным — как гласят финальные титры, это кадры мультфильма «{{< wiki "The_Adventures_of_Prince_Achmed" "en" "Приключения принца Ахмеда" >}}» **1926** года.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tcnmnze2bv2w8dibfp7o.jpg" "Die Abenteuer des Prinzen Achmed." >}}
+![Die Abenteuer des Prinzen Achmed.](https://res.cloudinary.com/yktoo/image/upload/blog/tcnmnze2bv2w8dibfp7o.jpg)

@@ -20,7 +20,7 @@ places:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nvv2nd5qa6ov2356.jpg" "Ayreon Universe. Фото с сайта arjenlucassen.com." >}}
+![Ayreon Universe. Фото с сайта arjenlucassen.com.](https://res.cloudinary.com/yktoo/image/upload/blog/nvv2nd5qa6ov2356.jpg)
 
 Там же, в Фейсбуке он призвал подписаться на свой список рассылки (что ваш покорный слуга успешно провафлил) — подписавшимся должны были выслать специальную ссылку, по которой можно было купить билеты на сутки раньше.
 
@@ -30,7 +30,7 @@ places:
 
 На список рассылки я вовремя не подписался, но мне повезло-таки ухватить билет на дополнительное шоу. Вчера было полностью распродано и оно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5ahz2sj7s7d80068.jpg" "Ayreon Universe — все билеты распроданы. Фото со страницы Arjen Lucassen в Facebook." >}}
+![Ayreon Universe — все билеты распроданы. Фото со страницы Arjen Lucassen в Facebook.](https://res.cloudinary.com/yktoo/image/upload/blog/5ahz2sj7s7d80068.jpg)
 
 Итого **9000** билетов ушли [менее, чем за 48 часов](https://www.facebook.com/ArjenLucassenOfficial/videos/10153850665491152/). Концерт будет проводиться в клубе [013](http://www.013.nl/) в Тилбурге.
 

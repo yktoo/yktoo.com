@@ -18,7 +18,7 @@ The band is unique because Ramon is "legally blind", which was discovered when h
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t6n0g3zgttqskxveo5ot.jpg" "Ramon Gutierrez." >}}
+![Ramon Gutierrez.](https://res.cloudinary.com/yktoo/image/upload/blog/t6n0g3zgttqskxveo5ot.jpg)
 
 According to the [band's official page](https://andromidaofficial.com/), the musician started learning violin at the age of three and guitar when he was eleven. He was supervised by a teacher when learning violin, but guitar he has completely learned himself—and, naturally, by ear.
 

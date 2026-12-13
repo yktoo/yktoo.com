@@ -26,11 +26,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/s3v3c28lw46a3034.jpg"
 
 Поставляется он в традиционной для {{< fl "Xiaomi" >}} минималистично-белой картонной коробке.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s3v3c28lw46a3034.jpg" "Девайс в упаковке." >}}
+![Девайс в упаковке.](https://res.cloudinary.com/yktoo/image/upload/blog/s3v3c28lw46a3034.jpg)
 
 В комплекте, помимо штопора — довольно увесистого — инструкция на китайском, нож для срезания плёнки с горлышка и кабель {{< fl "USB — Micro USB" >}} для зарядки. Собственно {{< fl "USB" >}}-адаптера в коробке нет.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pim8zbe8n0uy0327.jpg" "Комплект поставки штопора." >}}
+![Комплект поставки штопора.](https://res.cloudinary.com/yktoo/image/upload/blog/pim8zbe8n0uy0327.jpg)
 
 ## Использование
 
@@ -50,7 +50,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/s3v3c28lw46a3034.jpg"
 
 Для зарядки его нужно подключить к любому {{< fl "USB" >}}-адаптеру, гнездо здесь стандарта {{< fl "Micro USB" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oavtltbtxfzo3584.jpg" "Зарядка штопора." >}}
+![Зарядка штопора.](https://res.cloudinary.com/yktoo/image/upload/blog/oavtltbtxfzo3584.jpg)
 
 Полностью заряжается он за пару часов.
 

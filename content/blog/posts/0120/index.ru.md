@@ -18,7 +18,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/swsq5tspffu93558.png"
 
 В теории установка не должна вызвать больших сложностей: всё, что нужно сделать, это купить Mac OS X Lion в магазине приложений Apple:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/swsq5tspffu93558.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/swsq5tspffu93558.png)
 
 <!--more-->
 
@@ -30,13 +30,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/swsq5tspffu93558.png"
 
 Загрузка трёх с половиной гигабайт на моём [не самом медленном](0100) соединении затянулась: по прошествии нескольких часов индикатор прогресса загрузки так и стоял в районе одной трети. Видимо, сервера Эппла имеют какие-то проблемы с поддержкой соединения, в связи с чем могу дать практический совет: откройте Network Utility, и как только счётчик загруженных пакетов останавливается, кликайте правой кнопкой на значке скачиваемого, выбирайте *Приостановить загрузку* и потом сразу *Возобновить загрузку* — данные тут же вновь начинают бодро литься по проводам — до следующей остановки:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cpc533l4dlv22763.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/cpc533l4dlv22763.png)
 
 Умеючи оперируя паузой, можно скачать весь Lion минут за пятнадцать.
 
 Но основная проблема поджидала дальше. Программа установки запустилась, недоверчиво спросила, согласен ли я с условиями лицензии, а потом огорошила известием, что мой диск использует схему разбиения MBR Partition Table, а ей непременно требуется GUID, а так она продолжать не согласна ни под каким видом. Проверить, какая у вашего диска схема разбиения можно с помощью Disk Utility:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r72lnznz9cvw1321.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/r72lnznz9cvw1321.png)
 
 Если там написано **GUID Partition Table**, как на скриншоте, то всё у вас будет хорошо. В противном случае нет иного выхода, кроме как переустанавливать систему, потому что при изменении схемы разбиения всё содержимое диска ступает прямиком в Лету. Честно говоря, я не помню, почему у меня была MBR; скорее всего мой компьютер поставлялся уже с ней.
 
@@ -44,19 +44,19 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/swsq5tspffu93558.png"
 
 Далее всё просто: устанавливается Mac OS 10.6 Snow Leopard, стандартным способом устанавливается обновление системы (загружается около 1 ГБ), в результате чего появляется Магазин приложений, в магазине вновь запускается загрузка Mac OS 10.7 Lion (поскольку она уже куплена мной, второй раз платить не требуется), с помощью вышеописанных трюков загрузка быстро доводится до конца, программа установки более не имеет ко мне претензий и соглашается установить новую версию системы. После перезагрузки видим рабочий стол с новой космической темой:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qqqgocxnc3q00837.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/qqqgocxnc3q00837.png)
 
 О возможностях и особенностях новой системы уже неоднократно рассказывалось. Среди прочего, в доке появляются ярлыки Mission Control, предоставляющий обзор всех рабочих столов:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/itbpoao2kuw12567.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/itbpoao2kuw12567.png)
 
 Панель запуска Launcher весьма напоминает iOS:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/go0nd3r2f3dm1454.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/go0nd3r2f3dm1454.png)
 
 При завершении работы можно указать, что в следующий раз необходимо восстановить все открытые приложения. Удобно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/y0x4c6kyaq4y2231.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/y0x4c6kyaq4y2231.png)
 
 ## Установка Ubuntu на iMac {#installing-ubuntu-on-imac}
 
@@ -68,7 +68,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/swsq5tspffu93558.png"
 
 После этого нужно вставить Ubuntu Live CD (я использовал Ubuntu 11.10 Oneiric Ocelot Beta 2), выбрать этот диск в меню rEFIt и установить Убунту на свободное место на HDD. Никаких проблем при этом не возникло, даже несмотря на то, что это бета-версия.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fbw3n61fxauc1869.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/fbw3n61fxauc1869.png)
 
 Единственная проблема состоит в том, что Убунту зависает при перезагрузке. Чтобы это исправить, нужно отредактировать файл `/etc/default/grub` (как `root`): строку
 
@@ -88,7 +88,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/swsq5tspffu93558.png"
 
     sudo apt-get install fglrx-updates
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/list9ll18x4s2174.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/list9ll18x4s2174.png)
 
 В бета-версии, конечно, уйма всяких кочек, ухабов и шероховатостей. Наиболее неустойчив Compiz, будем надеяться, к релизу основная функциональность будет отлажена.
 

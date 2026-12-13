@@ -17,12 +17,12 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/qj9hy5qycawsvgo0wkbv.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qj9hy5qycawsvgo0wkbv.jpg" "Worst trio." >}}
+![Worst trio.](https://res.cloudinary.com/yktoo/image/upload/blog/qj9hy5qycawsvgo0wkbv.jpg)
 
 Он (или она) это, естественно, переведёт с английского как «троица худших». Эффект усиливается изображением трёх гордых поваров вверху.
 
 А на самом-то деле это означает «колбасное трио» — нарезка из трёх сортов колбасы в одной упаковке.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ism1aymarx0bauxbigyz.jpg" "Worst trio." >}}
+![Worst trio.](https://res.cloudinary.com/yktoo/image/upload/blog/ism1aymarx0bauxbigyz.jpg)
 
 Всё-таки любопытно, намеренно это сделано или нет…

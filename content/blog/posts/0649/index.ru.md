@@ -21,7 +21,7 @@ imageCredit: "Кадр из видео NOS."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bxzlrmk67jedjpr8l4p1.jpg" "Ламборгини в канаве. Кадр из видео NOS." >}}
+![Ламборгини в канаве. Кадр из видео NOS.](https://res.cloudinary.com/yktoo/image/upload/blog/bxzlrmk67jedjpr8l4p1.jpg)
 
 По свидетельствам очевидцев, спорткар двигался по {{< fl "Communicatieweg" >}} в сторону {{< fl "A9" >}} и столкнулся с легковым автомобилем, после чего вылетел за пределы дороги и ~~приводнился~~ очутился в канаве.
 
@@ -33,6 +33,6 @@ imageCredit: "Кадр из видео NOS."
 
 Несколько позже пострадавшее транспортное средство извлекли из канавы с помощью автокрана. 
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vt4xaerxgmkz4kdjeroa.jpg" "Кадр из видео NOS." >}}
+![Кадр из видео NOS.](https://res.cloudinary.com/yktoo/image/upload/blog/vt4xaerxgmkz4kdjeroa.jpg)
 
 О нанесённом ущербе пока ничего не сообщается. А не везёт Ламборгини, конечно же, с водителями.

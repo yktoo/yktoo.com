@@ -21,8 +21,7 @@ series: business
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1673369372/blog/gdv8u1gud75ytdtx3xmb.jpg"
-"Типичная счастливая пользователька скидок. Фото: [StockSnap/Pixabay](https://pixabay.com/photos/girl-shopping-bags-standing-talking-2581913/)." >}}
+![Типичная счастливая пользователька скидок. Фото: [StockSnap/Pixabay](https://pixabay.com/photos/girl-shopping-bags-standing-talking-2581913/).](https://res.cloudinary.com/yktoo/image/upload/v1673369372/blog/gdv8u1gud75ytdtx3xmb.jpg)
 
 ## Исключения
 
@@ -32,7 +31,7 @@ series: business
 * Новые продукты, которые появились на рынке меньше **30** дней назад.
 * Скоропортящиеся продукты с указанием срока годности.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1673371069/blog/vgqoh8lu49urs3choxfn.jpg" "А бывает и так." >}}
+![А бывает и так.](https://res.cloudinary.com/yktoo/image/upload/v1673371069/blog/vgqoh8lu49urs3choxfn.jpg)
 
 ## Ценные правила
 

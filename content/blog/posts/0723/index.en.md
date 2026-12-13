@@ -19,7 +19,7 @@ This twentieth edition of [Musicellaneous](/series/music) presents the Australia
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wdporddok3d2s6crubxx.jpg" "Photo by Stephen Taranto/Facebook." >}}
+![Photo by Stephen Taranto/Facebook.](https://res.cloudinary.com/yktoo/image/upload/blog/wdporddok3d2s6crubxx.jpg)
 
 ## Music
 

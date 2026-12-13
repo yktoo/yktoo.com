@@ -18,7 +18,7 @@ The life in Holland, smooth in general, sometimes delivers nasty surprises.
 
 On the last Liberation Day (May 5, 2012), I was liberated from my wallet (and the wallet, respectively, from me). It was stolen in Utrecht, a very nice city otherwise, at the Central Station, in a Chinese restaurant called [Charlie Chiu's](http://www.charliechiu.nl/), where we decided to make a pit-stop before a long and exhausting shopping round.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8qfyhujyprxe0355.jpg" "Source: members.virtualtourist.com." >}}
+![Source: members.virtualtourist.com.](https://res.cloudinary.com/yktoo/image/upload/blog/8qfyhujyprxe0355.jpg)
 
 <!--more-->
 
@@ -36,13 +36,13 @@ First thing to do was informing the police, of course. Police precinct located a
 
 We got their address and started off for the Kroonstraat police station, about ten minutes walk from the station:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6zemyvkov0ye3327.jpg" "Source: Google Street View." >}}
+![Source: Google Street View.](https://res.cloudinary.com/yktoo/image/upload/blog/6zemyvkov0ye3327.jpg)
 
 Yet another victim of the same sort was waiting in the foyer: a lad who also lost his wallet, but it was nicked from his bike bag in a dark passage.
 
 A police officer invited us into her office and began taking down the evidence, {{< fl "Proces-verbaal" >}} in Dutch, with all the relevant details.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s7g7vj0fy4y31212.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/s7g7vj0fy4y31212.png)
 
 Recording all the details took more than an hour. The officer was very friendly and sympathising, and in other circumstances I would really have enjoyed it. She made all the necessary calls to have my stolen cards locked. She also called the restaurant and asked them to make sure the CCTV footage wouldn't get overwritten.
 
@@ -75,4 +75,4 @@ Relaxed Dutch atmosphere makes you now and then off your guard. But there's alwa
 
 The restaurant is now closed down, by the way.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uua5mapjduxj2022.jpg" "Source: www.winemaps.com." >}}
+![Source: [www.winemaps.com](https://www.winemaps.com).](https://res.cloudinary.com/yktoo/image/upload/blog/uua5mapjduxj2022.jpg)

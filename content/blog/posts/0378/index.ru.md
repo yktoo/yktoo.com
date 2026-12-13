@@ -23,7 +23,7 @@ places:
 
 Изначально ряд из трёх качелей был установлен на нижнем, нулевом этаже вокзала. Позже его переместили на первый этаж, где они и находятся по сей день.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/z3ytih4chx2l0619.jpg" "Качельный зарядник на три посадочных места." >}}
+![Качельный зарядник на три посадочных места.](https://res.cloudinary.com/yktoo/image/upload/blog/z3ytih4chx2l0619.jpg)
 
 ## Как оно работает?
 
@@ -31,25 +31,25 @@ places:
 
 От качательной энергии приводится в движение генератор:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ul4rhhvfwxlr2706.jpg" "Цепной привод генератора." >}}
+![Цепной привод генератора.](https://res.cloudinary.com/yktoo/image/upload/blog/ul4rhhvfwxlr2706.jpg)
 
 Генератор заряжает увесистый конденсатор на **1 {{< abbr "Ф" "фарад" >}}**, похожий на те, что ставят в цепь питания автомобильных сабвуферов.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hkau690fz4ab1356.jpg" "Конденсатор зарядника (1 Ф)." >}}
+![Конденсатор зарядника (1 Ф).](https://res.cloudinary.com/yktoo/image/upload/blog/hkau690fz4ab1356.jpg)
 
 Дальше где-то там, очевидно, спрятан стабилизатор на **5 вольт** и от него идут кабели с коннекторами {{< fl "USB Type C" >}} и {{< fl "Lightning" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r21am5e4w9hm2912.jpg" "Зарядные кабели." >}}
+![Зарядные кабели.](https://res.cloudinary.com/yktoo/image/upload/blog/r21am5e4w9hm2912.jpg)
 
 Когда пользователь начинает неистово качаться, бокс для телефона освещается благодарным зелёным — разумеется — светом:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/y37swklnrmag3178.jpg" "Подсветка зарядного бокса." >}}
+![Подсветка зарядного бокса.](https://res.cloudinary.com/yktoo/image/upload/blog/y37swklnrmag3178.jpg)
 
 ## Идея, конечно, хорошая…
 
 Штука, впрочем, в том, что зарядка идёт крайне медленно: нам за пять минут не удалось накачать и процента. Возможно, надо было качаться ещё неистовее, но тогда это уже немного другой аттракцион.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fonst1pzjg4m2546.jpg" "Качельный зарядник в действии." >}}
+![Качельный зарядник в действии.](https://res.cloudinary.com/yktoo/image/upload/blog/fonst1pzjg4m2546.jpg)
 
 Помимо малой энергоэффективности аттракциона, меня как айтишника смущает ещё одна вещь. Как знать, что находится по ту сторону кабеля? Там может висеть какой-нибудь девайс, внедряющий вам в телефон бэкдор при его подключении по {{< fl "USB" >}}. Или, скажем, [USB Killer](https://habr.com/ru/post/310442/) — в таком варианте, как здесь, это вообще проще простого. Внутри бокса, кстати, имеется наклейка: *«Вы используете это на свой страх и риск»*.
 

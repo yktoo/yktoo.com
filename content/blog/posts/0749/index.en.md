@@ -39,7 +39,7 @@ What's changed since the previous [2.3.0 release](0597):
 
 In the Preferences dialog the exterior border around the notebook has been removed, which made it look a bit better (borrowed from *Nautilus*):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ywpgistj83d0fdwyug3h.png" "Sound Switcher Indicator's Preferences dialog." >}}
+![Sound Switcher Indicator's Preferences dialog.](https://res.cloudinary.com/yktoo/image/upload/blog/ywpgistj83d0fdwyug3h.png)
 
 ## Ubuntu support
 

@@ -18,7 +18,7 @@ places:
 
 Gisteren, 17 december, heeft een [Rotary Santa Run](http://houten.rotarysantarun.nl/) in Houten plaatsgevonden. Voor maar **€10** kreeg iedere deelnemer een rood Santa Claus-kostuum, een paar drankvouchers en de mogelijkheid om deel te nemen aan een leuk en gezellig evenement. De opbrengst van de run gaat naar goede doelen, waaronder {{< fl "Jeugdsportfonds Houten" >}} en {{< fl "De Nierstichting" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qcvoj4angkpg0782.jpg" "Rotary Santa Run Houten: de start." >}}
+![Rotary Santa Run Houten: de start.](https://res.cloudinary.com/yktoo/image/upload/blog/qcvoj4angkpg0782.jpg)
 
 Rond twee uur 's middags verzamelden er ongeveer vijfhonderd Santa's van allerlei leeftijden op het centrale plein van ons Houten.
 
@@ -30,7 +30,7 @@ De afstand was vrij matig en voor iedereen haalbaar, **3,3 kilometer**. Hieronde
 
 Terwijl de kerstmannen de run liepen, waren de organisatoren met het uitpakken van medailles bezig:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5ziiimwcbwh72824.jpg" "Rotary Santa Run Houten." >}}
+![Rotary Santa Run Houten.](https://res.cloudinary.com/yktoo/image/upload/blog/5ziiimwcbwh72824.jpg)
 
 Ongeveer dertien minuten later bereikten de snelste lopers de eindstreep:
 

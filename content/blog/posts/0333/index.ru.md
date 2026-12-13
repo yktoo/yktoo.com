@@ -21,11 +21,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/gu9yw1wxrl101352.png"
 
 Одна вещь долго выводила меня из себя: очень медленный дефолтный автоповтор при удержании клавиш. Пришлось немало поискать, чтобы найти нужную настройку в {{< fl "Gnome Control Center" >}}: то, что в моём понимании как раз напрямую относится к устройству «клавиатура», гениальные разработчики Гнома запихнули в {{< fl "Universal Access" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gu9yw1wxrl101352.png" "Gnome Universal Access." >}}
+![Gnome Universal Access.](https://res.cloudinary.com/yktoo/image/upload/blog/gu9yw1wxrl101352.png)
 
 Здесь нужно кликнуть на неприметной надписи {{< fl "Repeat Keys" >}}: вам может показаться, что тогда {{< fl "On" >}} сменится на {{< fl "Off" >}}, но нет — вместо этого появится специальный диалог настроек автоповтора:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h4ufx9te7kcm3380.png" "Gnome: настройки автоповтора клавиш." >}}
+![Gnome: настройки автоповтора клавиш.](https://res.cloudinary.com/yktoo/image/upload/blog/h4ufx9te7kcm3380.png)
 
 Проблема, однако, в том, что как я ни крутил настройку {{< fl "Speed" >}}, лучше не становилось — даже наоборот, визуально автоповтор становился медленнее. Как вы думаете, почему? Мне потребовалось около месяца, чтобы наконец-то решить эту проблему.
 

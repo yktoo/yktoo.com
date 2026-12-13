@@ -19,7 +19,7 @@ series: coronavirus
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sp9mn9neqlchmtcezvgc.jpg" "Марк Рютте на пресс-конференции. Кадр из видео NOS." >}}
+![Марк Рютте на пресс-конференции. Кадр из видео NOS.](https://res.cloudinary.com/yktoo/image/upload/blog/sp9mn9neqlchmtcezvgc.jpg)
 
 ## Что меняется
 
@@ -35,7 +35,7 @@ series: coronavirus
 * Рекомендация «работать из дома, кроме случаев, когда это невозможно» заменяется на «работать из дома, если возможно, на работе при необходимости».
 * Отменяется обязательный карантин для вакцинированных, вернувшихся из зон высокого риска ({{< fl "hoogrisicogebieden" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ai08c2nkhqdvrwrwfxky.jpg" "«Соблюдай дистанцию в 1,5 м»." >}}
+![«Соблюдай дистанцию в 1,5 м».](https://res.cloudinary.com/yktoo/image/upload/blog/ai08c2nkhqdvrwrwfxky.jpg)
 
 ## Что остаётся
 

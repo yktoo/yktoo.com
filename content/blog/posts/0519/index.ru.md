@@ -22,7 +22,7 @@ imageCredit: "Фото: Picnic."
 
 И вот, в начале декабря {{< year 2019 "этого" >}} года супермаркет прислал мне емэйл о том, что моя очередь подошла:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gjpzpy02i59yzcki9fbh.png" "Письмо от Picnic." >}}
+![Письмо от Picnic.](https://res.cloudinary.com/yktoo/image/upload/blog/gjpzpy02i59yzcki9fbh.png)
 
 «Пикник» — во многих аспектах необычный сервис, и о его особенностях я, собственно, и хотел рассказать.
 
@@ -30,7 +30,7 @@ imageCredit: "Фото: Picnic."
 
 [Веб-сайт Picnic](https://picnic.app/) предлагает лишь самую общую информацию о компании и ответы на часто задаваемые вопросы. С недавних пор там также можно проверить, доставляет ли «Пикник» продукты в ваш район.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nb7lk82dz4aemh6ojkzz.png" "«Да, доставка в ваш район есть!»" >}}
+![«Да, доставка в ваш район есть!»](https://res.cloudinary.com/yktoo/image/upload/blog/nb7lk82dz4aemh6ojkzz.png)
 
 Больше ничего сделать на сайте нельзя, даже чтобы зарегистрироваться в сервисе, нужно установить мобильное приложение {{< fl "Picnic" >}}. Очевидно, что компания не хочет тратить ИТ-ресурсы на разработку веб-приложения, полностью сосредоточившись на создании мобильного.
 
@@ -44,7 +44,7 @@ imageCredit: "Фото: Picnic."
 
 Позволю себе приподнять эту завесу и показать, как выглядит приложение для тех, кто *уже*:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fd3xyfpoqbj4nu0wjzm2.jpg" "Мобильное приложение Picnic." >}}
+![Мобильное приложение Picnic.](https://res.cloudinary.com/yktoo/image/upload/blog/fd3xyfpoqbj4nu0wjzm2.jpg)
 
 В целом я могу заключить, что ассортимент продуктов {{< fl "Picnic" >}} достаточно обширен, чтобы сделать поход в обычный супермаркет ненужным.
 
@@ -62,7 +62,7 @@ imageCredit: "Фото: Picnic."
 
 Компания добавляет наценку в **€ 0,35** за пластиковые пакеты, в которых привозятся продукты (независимо от их количества). Они обязаны делать это в соответствии с общеевропейскими правилами, но если при следующей доставке пакеты им отдать, то эту сумму вернут.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nxmk2fq4zr3wejkyyryx.jpg" "Доставка продуктов Picnic.Фото: Picnic." >}}
+![Доставка продуктов Picnic.Фото: Picnic.](https://res.cloudinary.com/yktoo/image/upload/blog/nxmk2fq4zr3wejkyyryx.jpg)
 
 Аналогичная история с залогом за стеклянные и пластиковые бутылки ([statiegeld](/glossary/statiegeld)).
 
@@ -76,13 +76,13 @@ imageCredit: "Фото: Picnic."
 
 Это, пожалуй, самая заметная особенность «Пикника»: электрические грузовички, шныряющие здесь и там во всё возрастающих количествах — элегантные, экологичные, бесшумные.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pf0hkx3ickwkoripgpvg.jpg" "Электрокар доставки «Пикника». Фото: Picnic." >}}
+![Электрокар доставки «Пикника». Фото: Picnic.](https://res.cloudinary.com/yktoo/image/upload/blog/pf0hkx3ickwkoripgpvg.jpg)
 
 Таких машинок у компании уже около тысячи, и, судя по всему, будет намного больше.
 
 Молодцы, что тут можно ещё добавить: электромобили заметно выделяются из общего ряда, они не загрязняют окружающую среду, а стоимость доставки ими на пару порядков ниже, чем обычными грузовиками.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mmwsxwvm3ky6bq5s6yt2.jpg" "Электрокар доставки «Пикника». Фото: Picnic." >}}
+![Электрокар доставки «Пикника». Фото: Picnic.](https://res.cloudinary.com/yktoo/image/upload/blog/mmwsxwvm3ky6bq5s6yt2.jpg)
 
 ## Оптимизация маршрутов
 

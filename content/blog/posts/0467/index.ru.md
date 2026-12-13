@@ -21,7 +21,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/julxxibuvpibz1jmphyf.
 
 Инициативная [группа граждан](https://www.facebook.com/Demonstratie-van-130kmH-naar-100kmH-op-het-Malieveld-102121171255383/) на Фейсбуке организует [протест](https://www.facebook.com/events/2420153501567391/) **23** ноября в излюбленном месте всех демонстрантов: поле Маливелд в Гааге.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/julxxibuvpibz1jmphyf.jpg" "Страница инициаторов протеста в Facebook." >}}
+![Страница инициаторов протеста в Facebook.](https://res.cloudinary.com/yktoo/image/upload/blog/julxxibuvpibz1jmphyf.jpg)
 
 Участие в демонстрации уже подтвердило **2,6 тыс.** человек.
 

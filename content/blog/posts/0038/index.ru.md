@@ -21,15 +21,15 @@ places:
 
 Когда он уже в основном надут, включают горелку, и от тёплого воздуха шар начинает подниматься. В это время гондола пока прицеплена верёвками к машине.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/249heywjmdfp3475.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/249heywjmdfp3475.jpg)
 
 Потом в тесную гондолу набегают пассажиры:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i89gr92zlm7l2773.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/i89gr92zlm7l2773.jpg)
 
 Верёвку отцепляют и поддают ещё тёплого воздуха:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4v34zpcfvs6u2636.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/4v34zpcfvs6u2636.jpg)
 
 Потом час-полтора их гонит куда-нибудь ветром, после чего они снижаются и их подбирает машина сопровождения.
 
@@ -37,4 +37,4 @@ places:
 
 А снизу они тоже неплохо выглядят.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hvyydt5kj7uc1793.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/hvyydt5kj7uc1793.jpg)

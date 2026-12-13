@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1707733008/blog/evbnsyjh49j6rsxxrbcx.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1707733008/blog/evbnsyjh49j6rsxxrbcx.jpg)
 
 ## Что нового
 
@@ -34,7 +34,8 @@ software: comentario
 
 Когда обновление включено (а включено оно по умолчанию), любые изменения в комментах на текущей странице будут появляться сразу же, без перезагрузки страницы. Это касается новых комментариев, ответов на существующие комментарии, операций удаления и голосования, а также статуса «прилеплен» ({{< fl "sticky" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1707735208/blog/tlqnymgqp7rhz6tawdqn.gif" "Автозагрузка комментариев в действии." "border shadow" >}}
+![Автозагрузка комментариев в действии.](https://res.cloudinary.com/yktoo/image/upload/v1707735208/blog/tlqnymgqp7rhz6tawdqn.gif)
+{.border .shadow}
 
 Реализовано автообновление при помощи [веб-сокетов](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API), позволяющих пересылать сообщения между сервером {{< fl "Comentario" >}} и браузером в реальном времени.
 
@@ -48,7 +49,8 @@ software: comentario
 
 Также давно просили добавить панель инструментов в редакторе комментариев. С её помощью писать комментарии в [Markdown](https://docs.comentario.app/en/kb/markdown/) заметно проще:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1707736299/blog/pibra3v6kelxjjumzd8v.gif" "Панель инструментов редактора комментариев." "border shadow" >}}
+![Панель инструментов редактора комментариев.](https://res.cloudinary.com/yktoo/image/upload/v1707736299/blog/pibra3v6kelxjjumzd8v.gif)
+{.border .shadow}
 
 Эти кнопки позволяют отформатировать текст, вставить список, таблицу, цитату и т.д.
 
@@ -60,7 +62,7 @@ software: comentario
 
 Также в версии **3.3.0** чекбокс {{< fl "Comment anonymously" >}} был удалён и заменён на одноимённую кнопку в диалоге логина:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1707738659/blog/lknfv4mi0ts3hqr37mlx.png" "Кнопка «Comment anonymously» в диалоге логина." >}}
+![Кнопка «Comment anonymously» в диалоге логина.](https://res.cloudinary.com/yktoo/image/upload/v1707738659/blog/lknfv4mi0ts3hqr37mlx.png)
 
 Отныне не требуется отмечать этот чекбокс перед отправкой каждого комментария. После первого нажатия кнопки {{< fl "Comment anonymously" >}} в диалоге все последующие комменты будут отправляться анонимно. До тех пор, разумеется, пока вы не залогинитесь.
 
@@ -68,19 +70,21 @@ software: comentario
 
 Кнопка «Свернуть/Развернуть» была удалена, вместо неё теперь можно кликнуть по левому краю карточки с комментарием, чтобы свернуть или раскрыть его дочерние комменты (примерно как это сделано у {{< fl "Reddit" >}}):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1707737052/blog/dhry9bvfgheufz37mprj.gif" "Сворачивание кликом по левому краю." "border shadow" >}}
+![Сворачивание кликом по левому краю.](https://res.cloudinary.com/yktoo/image/upload/v1707737052/blog/dhry9bvfgheufz37mprj.gif)
+{.border .shadow}
 
 ### Опции правки и удаления
 
 Добавлено четыре новых настройки, контролирующих редактирование и удаление комментов ([#61](https://gitlab.com/comentario/comentario/-/issues/61)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1707737589/blog/kaxvnxf50k9oi87i29fd.png" "Новые опции редактирования и удаление комментариев." >}}
+![Новые опции редактирования и удаление комментариев.](https://res.cloudinary.com/yktoo/image/upload/v1707737589/blog/kaxvnxf50k9oi87i29fd.png)
 
 ### Кто удалил этот коммент?
 
 У удалённых комментариев теперь показывается, кто это сделал: автор или модератор ([#62](https://gitlab.com/comentario/comentario/-/issues/62)).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1707737843/blog/ovisaxoyas1i1cdkyeer.png" "Удалённый коммент." "border" >}}
+![Удалённый коммент.](https://res.cloudinary.com/yktoo/image/upload/v1707737843/blog/ovisaxoyas1i1cdkyeer.png)
+{.border}
 
 Данную информацию не всегда удаётся отобразить — это зависит от привилегий пользователя.
 

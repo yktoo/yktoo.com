@@ -20,7 +20,7 @@ places:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kmiiltyoz7zp2777.jpg" "Перекрёсток с поумневшим светофором. Фото из Google Street View." >}}
+![Перекрёсток с поумневшим светофором. Фото из Google Street View.](https://res.cloudinary.com/yktoo/image/upload/blog/kmiiltyoz7zp2777.jpg)
 
 А в чём, собственно, состоит его умность, спросите вы?
 
@@ -28,7 +28,7 @@ places:
 
 Так вот, возвращаясь к нашему светофору-интеллектуалу: водитель сможет увидеть, через сколько секунд загорится зелёный, с помощью *специального мобильного приложения*. Пока что новая суперфункция доступна только в [iOS-версии](https://itunes.apple.com/nl/app/verkeerplaza-verkeersinformatie/id510339308), которую я не в состоянии проверить по причине её отсутствия, но, согласно [сайту разработчиков](http://www.infoplaza.nl/archives/2420/), выглядит это примерно так:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k9ut6arelfi51013.jpg" "Как это должно выглядеть. Изображение www.infoplaza.nl." >}}
+![Как это должно выглядеть. Изображение [www.infoplaza.nl](https://www.infoplaza.nl).](https://res.cloudinary.com/yktoo/image/upload/blog/k9ut6arelfi51013.jpg)
 
 Никаких подробностей об используемых технологиях в сообщении не приводится, сообщается лишь что «{{< fl "Verkeerplaza" >}} — это первое приложение, связывающееся с умным светофором». Непонятно, подключается ли телефон к светофору напрямую (по {{< fl "Wi-Fi" >}} или {{< fl "Bluetooth" >}}) или же просто получает данные через интернет (что более правдоподобно).
 

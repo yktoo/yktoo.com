@@ -28,7 +28,7 @@ places:
 
 Кстати, я уже некоторое время назад купил внешний микрофон для своей камеры Sony NEX-5 (ECM-SST1), и наконец-то собирался опробовать его в деле:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r30jwqwu3fou1162.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/r30jwqwu3fou1162.jpg)
 
 Пытаться записывать видео на концертах со встроенным микрофоном — совершенно бессмысленное занятие, его динамического диапазона не хватает, и звук получается [отвратительным](http://www.youtube.com/watch?v=aeyCBqpXPQs).
 
@@ -36,15 +36,15 @@ places:
 
 Первыми были мои старые знакомые по [прошлому](0098) концерту в том же месте [Sin7sinS](http://www.sin7sins.com/), выступавшие на разогреве у Stream of Passion.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r0l0vb2y1tm10984.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/r0l0vb2y1tm10984.jpg)
 
 Та же неистовая вокалистка Lotus в той же розовой юбке. Но на этот раз в корсете.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xktul0obn85q0020.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/xktul0obn85q0020.jpg)
 
 А вот мужики несколько сменили прикид. Нет больше противогазов, притороченных к поясу, нет кожаных фартуков и дредов в пол. Минимализм, одним словом.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fa0861u4qkdq0323.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/fa0861u4qkdq0323.jpg)
 
 Песню под названием {{< fl "Pornstar Love" >}} из их последнего альбома {{< fl "Carnival of no Tomorrow" >}} я [записал](http://www.youtube.com/watch?v=Umwuk8DAm1c) на видео. Внешний микрофон, скажу я — это же совсем другое дело! Он почти не ловит низы (которые были супермощные и сотрясали все мои внутренние органы), но отлично записывает верхи, не перегружается и это по крайней мере можно слушать! (А без видео, кстати, вообще трудно представить, что эта группа исполняет.)
 
@@ -56,27 +56,27 @@ places:
 
 Группа примечательна в первую очередь своей вокалисткой Юдит Райнвелд ({{< fl "Judith Rijnveld" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/99k3smjlei0u1095.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/99k3smjlei0u1095.jpg)
 
 Юдит брюнетка, что нетипично для голландки. Зато по-голландски рослая и в характерных голландских сапогах.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1xc1vm52nxpz3599.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/1xc1vm52nxpz3599.jpg)
 
 Ещё группа примечательна наличием виолончелистки Маайке Пейтерсе ({{< fl "Maaike Peterse" >}}) с виолончелью и длинными светлыми волосами.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2f8l1ep7ihg33456.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/2f8l1ep7ihg33456.jpg)
 
 Вот их волосы в сравнении:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/y14xlrdgsmmn0105.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/y14xlrdgsmmn0105.jpg)
 
 В свободное от пения время Юдит использует волосы по прямому назначению:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fi521glj86di0449.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/fi521glj86di0449.jpg)
 
 Музыканты из Stream of Passion сбоку от сцены скептически наблюдают за происходящим.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/txp468zqftgw1636.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/txp468zqftgw1636.jpg)
 
 Я записал два номера Kingfisher Sky на видео.
 
@@ -96,17 +96,17 @@ places:
 
 Что я могу про неё сказать? Вокалистке не так повезло с внешностью, видимо, поэтому она в основном скрывалась в клубах дыма.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uj1xw5lki2jn0584.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/uj1xw5lki2jn0584.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1ektci6qyhnf1549.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/1ektci6qyhnf1549.jpg)
 
 Остальные музыканты ~~были субтильного телосложения~~ выпендривались как только могли.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3okxh6yaxp7t2459.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3okxh6yaxp7t2459.jpg)
 
 Вокалистка тоже не отставала.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g0z8rcajd3bm2128.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/g0z8rcajd3bm2128.jpg)
 
 Ну, а насчёт музыки… Autumn — группа двух аккордов. Музыканты выбирают пару аккордов, которые усердно чередуют на протяжении всей песни.
 
@@ -118,11 +118,11 @@ places:
 
 В перерыве между выступлениями устроили небольшой аукцион, выручка от которого, разумеется, направлялась на ту же цель. Аукцион вела та же Юдит из «Кингфишер Скай». Каждая группа представила по одному предмету, вот, например, крышка от барабана Sin7sinS:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p9zgh07zpkzw1665.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/p9zgh07zpkzw1665.jpg)
 
 А больше всего выручили за портрет вокалистки Stream of Passion Марселы Бовио на металле — € 70:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e2f9t7wg87s91383.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/e2f9t7wg87s91383.jpg)
 
 ## Stream of Passion {#stream-of-passion}
 
@@ -132,6 +132,6 @@ places:
 
 Ну да ладно, зато я сделал фото в обнимку с Марселой (с остальными стримофпэшеновцами в качестве фона). Оно того стоило.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i6na6etk2bho3597.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/i6na6etk2bho3597.jpg)
 
 К тому же 28 декабря я их вновь увижу. Следите за рекламой.

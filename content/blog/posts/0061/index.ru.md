@@ -30,11 +30,11 @@ places:
 
 Ну и, соответственно, я зачастил в наш 50-метровый бассейн [Sportfondsenbad Amersfoort](http://www.sro.nl/accommodaties/zwembaden/sportfondsenbad-amersfoort/). Поскольку в плавании я (как и в беге) полный дилетант, средняя скорость у меня была около 2 км/ч, и больше, чем на час, меня не хватало.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tmpjt7opf49g3273.jpg" "Sportfondsenbad Amersfoort. Фото NOS" >}}
+![Sportfondsenbad Amersfoort. Фото NOS](https://res.cloudinary.com/yktoo/image/upload/blog/tmpjt7opf49g3273.jpg)
 
 Потом мы купили абонемент в [Pellikaan](http://www.phrc.nl/) – огромный спортивный клуб, в 5 минутах езды на велике от нашего жилища. Плавательный бассейн там 25-метровый, и плавать 2 км мне было скучно. Так я плавно и переувлёкся бегом.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/di1j7t6wxuup3006.jpg" "Club Pellikaan Amersfoort. Фото их." >}}
+![Club Pellikaan Amersfoort. Фото их.](https://res.cloudinary.com/yktoo/image/upload/blog/di1j7t6wxuup3006.jpg)
 
 Какое длинное вступление получилось, однако.
 
@@ -44,7 +44,7 @@ places:
 
 Так я направился в присоветованный мне магазин сети [Run2Day](http://www.run2day.nl/), и, надо сказать, мне там действительно понравилось.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tedcxttiapym3102.jpg" "Run2Day Amersfoort. Фото из Google Street View." >}}
+![Run2Day Amersfoort. Фото из Google Street View.](https://res.cloudinary.com/yktoo/image/upload/blog/tedcxttiapym3102.jpg)
 
 Больше всего впечатлили две вещи.
 
@@ -54,7 +54,7 @@ places:
 
 Второй вещью было то, что продавцы там предлагают в процессе примерки недешёвых, прямо скажем, кроссовок побегать в них прямо по улице. Да-да, выходишь из магазина и просто так вот по улице в них шлёп-шлёп. Потом в других, третьих…
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/myk7p6rrhwri3132.jpg" "Это они: Asics Gel Nimbus 12." >}}
+![Это они: Asics Gel Nimbus 12.](https://res.cloudinary.com/yktoo/image/upload/blog/myk7p6rrhwri3132.jpg)
 
 В итоге я просто не мог огорчить этих вежливых людей отказом. Придётся бегать теперь, что сделаешь.
 

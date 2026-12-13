@@ -28,7 +28,10 @@ Since the latest [pre-release](0879):
 * For the first time in its history, the product has almost 100% end-to-end test coverage, which will guarantee every single change comes regression-free.
 * Numerous bugfixes as a result of the previous item.
 * The Dashboard has been redesigned: views and comments are now two distinct charts, pages and users feature new "background" charts:
-  {{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1700385664/blog/seyqgwcnbnqk44r30lb6.png" "The renewed Comentario Dashboard." "border shadow" >}}
+
+  ![The renewed Comentario Dashboard.](https://res.cloudinary.com/yktoo/image/upload/v1700385664/blog/seyqgwcnbnqk44r30lb6.png)
+  {.border .shadow}
+
 * Dropped support for the obsolete PostgreSQL **9.x**, added support for the version **16**.
 * Domain properties: added protocol dropdown for choosing between `http://` ↔ `https://`.
 * Profile: added website URL.

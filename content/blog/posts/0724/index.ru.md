@@ -22,13 +22,13 @@ places:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bnge9hoam6gqibtkgccm.jpg" "Школьники на борту Wylde Swan. Фото: Masterskip." >}}
+![Школьники на борту Wylde Swan. Фото: Masterskip.](https://res.cloudinary.com/yktoo/image/upload/blog/bnge9hoam6gqibtkgccm.jpg)
 
 {{< wiki "Сен-Мартен_(остров)" "ru" "Синт-Мартен" >}} расположен в Карибском море. Группа школьников намеревалась в течение шести недель посетить Наветренные острова, Ямайку и Кубу, попутно изучая природу и экологию, на парусной шхуне {{< wiki "Wylde Swan" "en" >}}.
 
 Но уже через пару недель Карибы накрыл коронавирусный кризис, после чего стало очевидно, что улететь домой им не удастся.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/czlizlauz1z2belquek5.jpg" "Шхуна Wylde Swan. Фото: Wikimedia." >}}
+![Шхуна Wylde Swan. Фото: Wikimedia.](https://res.cloudinary.com/yktoo/image/upload/blog/czlizlauz1z2belquek5.jpg)
 
 Тогда организаторы решили возвращаться в родной порт в [Харлингене](0207) на этом же корабле. Согласовав это решение с родителями подростков и основательно затарившись дизтопливом и провиантом на Сент-Люсии, «Дикий Лебедь» отправился через Атлантический океан в сторону Европы.
 
@@ -38,7 +38,7 @@ places:
 
 Сначала школьники называли себя «пиратами Карибского моря», но, когда горизонты раздвинулись, без ложной скромности сменили название на «Воины океана» ({{< fl "Warriors of the Ocean" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/y4p5v3wt9itfm78qthkf.jpg" "«Воины океана» за уроками. Фото: Masterskip." >}}
+![«Воины океана» за уроками. Фото: Masterskip.](https://res.cloudinary.com/yktoo/image/upload/blog/y4p5v3wt9itfm78qthkf.jpg)
 
 Как видно на фото выше, учёба не прекращается даже на борту — каждое утро они получают по три часа занятий, а остаток дня посвещён «приключенческому обучению» и наблюдению за окружающей природой: китами, дельфинами и т.д.
 
@@ -54,6 +54,6 @@ places:
 
 Лишь «человек в лунном скафандре» доставил на корабль свежие фрукты, рассказали они. Также «Лебедя» дозаправили, после чего он отправился в сторону Нидерландов.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wca6jrpfwhyytjeonazd.jpg" "На борту Wylde Swan. Фото: Masterskip." >}}
+![На борту Wylde Swan. Фото: Masterskip.](https://res.cloudinary.com/yktoo/image/upload/blog/wca6jrpfwhyytjeonazd.jpg)
 
 Если всё пройдёт по плану, **20-24** апреля (в зависимости от ветра) школьники прибудут в Харлинген.

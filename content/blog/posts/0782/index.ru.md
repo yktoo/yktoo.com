@@ -31,7 +31,8 @@ series: once.to
 
 Вчера мы [запустили](https://docs.once.to/en/blog/0007/) уникальный функционал — редактор правил, позволяющий создавать так называемые смарт-ссылки («умные» ссылки). Любую ссылку можно снабдить набором правил, которые будут изменять адрес назначения в зависимости от выбранных критериев: языка посетителя, его страны, браузера, операционной системы и т.д.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dnje6ta72j4uylznevci.png" "Пример правил смарт-ссылки в редакторе." "shadow" >}}
+![Пример правил смарт-ссылки в редакторе.](https://res.cloudinary.com/yktoo/image/upload/blog/dnje6ta72j4uylznevci.png)
+{.shadow}
 
 Более того, в каждое правило можно привнести элемент случайности, указав, с какой *вероятностью* оно должно браться на рассмотрение. Благодаря этому можно легко настроить {{< wiki "A/B-тестирование" >}} какой-либо посадочной страницы.
 
@@ -43,7 +44,8 @@ series: once.to
 
 Для любой короткой ссылки можно теперь задать пароль, который потребуется ввести посетителю для того, чтобы перейти на адрес назначения. Страница ввода пароля поддерживает автоопределение языка, что вы можете протестировать по ссылке [1e.to/password-protected](https://1e.to/password-protected) (пароль `secret`).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mduwaru8avauqnlfvyhj.png" "Страница ввода пароля для перехода по ссылке." "border shadow" >}}
+![Страница ввода пароля для перехода по ссылке.](https://res.cloudinary.com/yktoo/image/upload/blog/mduwaru8avauqnlfvyhj.png)
+{.border .shadow}
 
 ## Улучшения производительности
 
@@ -53,7 +55,8 @@ series: once.to
 
 К свойствам ссылки добавлена настройка, позволяющая игнорировать ботов и пауков при учёте статистики.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/snieln1oyt1yrsjs9zdh.png" "Опция игнорирования ботов." "border" >}}
+![Опция игнорирования ботов.](https://res.cloudinary.com/yktoo/image/upload/blog/snieln1oyt1yrsjs9zdh.png)
+{.border}
 
 Эта настройка включена по умолчанию.
 
@@ -61,7 +64,8 @@ series: once.to
 
 Многие страницы оптимизированы для отображения на экранах телефонов и планшетов. Например, [страница с метриками](https://docs.once.to/en/blog/0005/):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e21hj88fbrqayxfrige4.png" "Дашборд once.to на небольшом экране." "border shadow" >}}
+![Дашборд once.to на небольшом экране.](https://res.cloudinary.com/yktoo/image/upload/blog/e21hj88fbrqayxfrige4.png)
+{.border .shadow}
 
 ## Прочее
 

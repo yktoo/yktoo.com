@@ -30,11 +30,11 @@ glossary: statiegeld
 
 Необходимость взимания залога обычно указывается на этикетке:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kvmvlk8na7jg77e5fsic.jpg" "Выделено: «Бутылка с залогом»." >}}
+![Выделено: «Бутылка с залогом».](https://res.cloudinary.com/yktoo/image/upload/blog/kvmvlk8na7jg77e5fsic.jpg)
 
 Если правило на данную бутылку не распространяется, обычно не пишут ничего, хотя бывают и исключения:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/byvweenew5s9kcvldhwl.jpg" "Выделено: «Без залога»." >}}
+![Выделено: «Без залога».](https://res.cloudinary.com/yktoo/image/upload/blog/byvweenew5s9kcvldhwl.jpg)
 
 Залог для ящиков для бутылок законом не оговаривается, но магазины взимают и возвращают его по собственному решению: «половинный» ящик обходится в **€ 0,75**, обычный — в **€ 1,50**. Плюс, разумеется, залог за бутылки в нём: за ящик с **24** бутылками с вас возьмут в сумме **3,90** евро {{< fl "statiegeld" >}}.
 
@@ -44,7 +44,7 @@ glossary: statiegeld
 
 Каждый магазин, продающий продукты в такой таре, обязан принимать её обратно. Практически все супермаркеты используют для приёма пустых бутылок и ящиков специальные автоматы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h8hxyttpgqxqwo0roqcu.jpg" "Автоматы для приёма бутылок, неисправных ламп и масла для фритюра в супермаркете Jumbo. Фото: Tomra Systems/Wikimedia/CC-BY-SA 3.0." >}}
+![Автоматы для приёма бутылок, неисправных ламп и масла для фритюра в супермаркете Jumbo. Фото: Tomra Systems/Wikimedia/CC-BY-SA 3.0.](https://res.cloudinary.com/yktoo/image/upload/blog/h8hxyttpgqxqwo0roqcu.jpg)
 
 Автоматы сканируют каждую бутылку, проверяя либо её форму, либо штрих-код, и отвергают «незнакомые» бутылки.
 

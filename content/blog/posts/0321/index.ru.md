@@ -35,21 +35,21 @@ places:
 
 Несмотря на символическую цену, зал в {{< fl "De Boerderij" >}} был практически пуст. Возможно, дело в том, что в Нидерландах сейчас как раз школьные каникулы, и многие семьи уезжают из страны.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/aacxaqpumr8w2672.jpg" "Перед концертом." >}}
+![Перед концертом.](https://res.cloudinary.com/yktoo/image/upload/blog/aacxaqpumr8w2672.jpg)
 
 В и так не особо большом {{< fl "CreativeColors Zaal" >}} было от силы человек тридцать. Из них с десяток фоторепортёров (которым сама музыка была, похоже, до лампочки), изрядно задолбавших меня своими камерами-пушками, которыми они постоянно размахивали перед моим носом. И нет, это вовсе не зависть.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7xb2nadea1bs3093.jpg" "Публика в зале." >}}
+![Публика в зале.](https://res.cloudinary.com/yktoo/image/upload/blog/7xb2nadea1bs3093.jpg)
 
 В [одном из обзоров](http://rockmuzine.nl/2017/05/02/progressive-aspects-tour-met-wolverine-rain-en-oddland-daalt-neer-de-boerderrij/) этого шоу написано о двух сотнях зрителей, но даже по фото выше видно, что это чушь.
 
 ## Oddland {#oddland}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rlj6b9h1m5t62730.jpg" " Перед выступлением Oddland: семиструнки Sakari Ojanen." >}}
+![ Перед выступлением Oddland: семиструнки Sakari Ojanen.](https://res.cloudinary.com/yktoo/image/upload/blog/rlj6b9h1m5t62730.jpg)
 
 Для меня как для зрителя полупустой зал очень удобен: ходи и снимай где хочешь. Но для музыкантов (помню по своим выступлениям) это довольно неприятно. Даже суровые финны из [Oddland](http://www.oddlandband.com/) заметно переживали.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vsrnh9rw3lwl2368.jpg" "Oddland." >}}
+![Oddland.](https://res.cloudinary.com/yktoo/image/upload/blog/vsrnh9rw3lwl2368.jpg)
 
 Солист и фронтмен группы {{< fl "Sakari Ojanen" >}} предварил выступление предупреждением, что он недавно ~~пил, курил,~~ переболел и пару дней назад вообще говорить не мог, так что он заранее извиняется за возможные косяки.
 
@@ -59,17 +59,17 @@ places:
 
 Оба гитариста, {{< fl "Sakari Ojanen" >}} и {{< fl "Jussi Poikonen" >}}, используют семиструнные гитары. Обычно это делается для увеличения «басовитости» звучания, потому что седьмая струна почти перекрывает диапазон бас-гитары. В сочетании с баритоном {{< fl "Sakari" >}} звучит всё это изрядно ду́мово — басит так, что отдаётся аж где-то в желудочке.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zrlgr5ma2y8c2280.jpg" "Oddland: Jussi Poikonen и Sakari Ojanen." >}}
+![Oddland: Jussi Poikonen и Sakari Ojanen.](https://res.cloudinary.com/yktoo/image/upload/blog/zrlgr5ma2y8c2280.jpg)
 
 Мне их музыка напомнила «утяжелённый» {{< fl "Sieges Even" >}} (и {{< fl "Subsignal" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wtjsd22jjhod0022.jpg" "Oddland: Sakari Ojanen." >}}
+![Oddland: Sakari Ojanen.](https://res.cloudinary.com/yktoo/image/upload/blog/wtjsd22jjhod0022.jpg)
 
 Мускулистый и крайне серьёзный {{< fl "Joni Palmroth" >}} играет на пятиструнном басу, изредка дополняя картину то ли гроулинг-вокалом, то ли просто воплями.
 
 А вот момент, когда все трое играют тэппингом:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qpwn1wt8nngo1465.jpg" "Oddland: тэппинг." >}}
+![Oddland: тэппинг.](https://res.cloudinary.com/yktoo/image/upload/blog/qpwn1wt8nngo1465.jpg)
 
 В общем, моё резюме — группа весьма интересная, добавлю в свою слушательную копилку.
 
@@ -77,7 +77,7 @@ places:
 
 Этих ребят я слушаю где-то около года, и мне было очень любопытно увидеть их вживую. Материала у них не столь много: всего три альбома, причём последний из них — {{< fl "Inure" >}} — вышел, как объявил солист {{< fl "Cons Marg" >}}, за день до выступления.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vviunt2gje9g1226.jpg" "Until Rain." >}}
+![Until Rain.](https://res.cloudinary.com/yktoo/image/upload/blog/vviunt2gje9g1226.jpg)
 
 Концертный состав этой молодой команды довольно разношёрстный:
 
@@ -87,7 +87,7 @@ places:
 * {{< fl "Denis Efimenko" >}} — бас, Украина.
 * {{< fl "Matthew Vella" >}} — ударные, Мальта.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ipvmkwrit6p43042.jpg" "Until Rain: Theodore Amaxopoulos, Cons Marg, Matthew Vella, Denis Efimenko." >}}
+![Until Rain: Theodore Amaxopoulos, Cons Marg, Matthew Vella, Denis Efimenko.](https://res.cloudinary.com/yktoo/image/upload/blog/ipvmkwrit6p43042.jpg)
 
 {{< fl "Until Rain" >}} — весёлые и позитивные ребята, удостовериться в этом можно, посмотрев клип {{< fl "Because Something Might Happen" >}} из их нового альбома, с элементами страшилок и БДСМ:
 
@@ -95,21 +95,21 @@ places:
 
 Не могу не отметить вокал {{< fl "Cons Marg" >}}, обладающего очень широким диапазоном и легко берущего невероятно высокие ноты. Вот бы *Дрим Театру* такого вокалиста!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pf9as9uxrffe0393.jpg" "Until Rain: Cons Marg." >}}
+![Until Rain: Cons Marg.](https://res.cloudinary.com/yktoo/image/upload/blog/pf9as9uxrffe0393.jpg)
 
 С {{< fl "Theodore Amaxopoulos" >}} (30 лет), самым старшим участником группы, мне удалось пообщаться после концерта. Очень дружелюбный и положительный персонаж; я посетовал на малое количество зрителей, на что он ответил, что однажды они выступали для 11 человек, и что им не столь важна аудитория.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/09nmfx9lvp2n2534.jpg" "Until Rain: Theodore Amaxopoulos, Cons Marg." >}}
+![Until Rain: Theodore Amaxopoulos, Cons Marg.](https://res.cloudinary.com/yktoo/image/upload/blog/09nmfx9lvp2n2534.jpg)
 
 Верится в это, конечно, с трудом, но что правда, то правда — ребята отыграли программу на пять с плюсом. Ещё Теодор рассказал, что играет на гитаре с четырнадцати лет, в том числе и на акустике.
 
 Басист Денис Ефименко (29) выделяется своеобразной сценической пластикой, а также тем, что почему-то играет в варежках. Впрочем, насколько я могу судить, на качестве его игры это негативно нисколько не отражается.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1y0lx1q2rvw53406.jpg" "Until Rain: Denis Efimenko." >}}
+![Until Rain: Denis Efimenko.](https://res.cloudinary.com/yktoo/image/upload/blog/1y0lx1q2rvw53406.jpg)
 
 Поскольку публики почти не было, после выступления с музыкантами можно было свободно пообщаться. И даже сделать традиционное «фото в темноте» с группой — освещение в фойе клубов оставляет желать лучшего:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jr7d11a98u5y1462.jpg" "Автор в компании Until Rain." >}}
+![Автор в компании Until Rain.](https://res.cloudinary.com/yktoo/image/upload/blog/jr7d11a98u5y1462.jpg)
 
 ## Wolverine {#wolverine}
 
@@ -119,17 +119,17 @@ places:
 
 На вокалиста {{< fl "Stefan Zell" >}}, встретив его на улице, я бы, скорее всего, не обратил внимания.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/phb347i2ec531920.jpg" "Wolverine: Stefan Zell." >}}
+![Wolverine: Stefan Zell.](https://res.cloudinary.com/yktoo/image/upload/blog/phb347i2ec531920.jpg)
 
 Никаких тебе длинных хэйров или вычурных нарядов. Музыканты изрядно напоминают офисных работников.
 
 Клавишник {{< fl "Per Henriksson" >}}, выделяющийся внушительными бицепсами (респект от бывшего бодибилдера!), и басист {{< fl "Thomas Jansson" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hgh5ewueydj92580.jpg" "Wolverine: Per Henriksson и Thomas Jansson." >}}
+![Wolverine: Per Henriksson и Thomas Jansson.](https://res.cloudinary.com/yktoo/image/upload/blog/hgh5ewueydj92580.jpg)
 
 Невозмутимый гитарист {{< fl "Jonas Jonsson" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ujcsmm97mzm73251.jpg" "Wolverine: Jonas Jonsson." >}}
+![Wolverine: Jonas Jonsson.](https://res.cloudinary.com/yktoo/image/upload/blog/ujcsmm97mzm73251.jpg)
 
 В объектив ~~фотоаппарата~~ телефона, к сожалению, не попал ударник {{< fl "Marcus Losbjer" >}}.
 

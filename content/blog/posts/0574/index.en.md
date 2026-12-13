@@ -35,7 +35,7 @@ Because of the vocals, the music reminds me of *Disperse*. However, Sea in the S
 
 The band was formed in **2012** in Redwood City, San Francisco, California.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wab88yjv2odb9qaw9go9.jpg" "Photo by Sea in the Sky." >}}
+![Photo by Sea in the Sky.](https://res.cloudinary.com/yktoo/image/upload/blog/wab88yjv2odb9qaw9go9.jpg)
 
 * *Johan Guerra* — bass
 * *Rodney Dudum* — guitar

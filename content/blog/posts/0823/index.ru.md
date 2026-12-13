@@ -23,7 +23,7 @@ imageCredit: "Фото: [Ateo Blacked](https://t.me/c/1483183478/3044)."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rixa8csh1xrjnwpzc3pm.jpg" "Фото: [Ateo Blacked](https://t.me/c/1483183478/3044)." >}}
+![Фото: [Ateo Blacked](https://t.me/c/1483183478/3044).](https://res.cloudinary.com/yktoo/image/upload/blog/rixa8csh1xrjnwpzc3pm.jpg)
 
 > * Напасть Украина решила именно в тот момент, **когда Россия случайно стянула войска** к границе с Украиной и на территорию Беларуси.
 > * На Беларусь Украина тоже собиралась **напасть и воевать на два фронта** армией, которая сконцентрирована около ЛДНР.

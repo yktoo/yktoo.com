@@ -22,7 +22,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/nlby2sddb4xz2829.jpg"
 
 Вот это творение итальянского автопрома по прозвищу Fiat Punto, на котором мы бороздили просторы Алгарви:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nlby2sddb4xz2829.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/nlby2sddb4xz2829.jpg)
 
 Что я могу сказать про это авто? Оно дважды прищемило мне палец ручкой на дверце, причём мне кажется, что проблема не во мне. Ни с одной машиной, во всяком случае, такого не случалось.
 
@@ -34,15 +34,15 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/nlby2sddb4xz2829.jpg"
 
 Вы, безусловно, заметили апельсинные деревья позади машины. Что, нет? Ну так вот они:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q3a1q9ip3w0o2705.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/q3a1q9ip3w0o2705.jpg)
 
 Впервые видел их прямо вот так, живьём ([мандарины](0151) на Гран-Канарии не считаются). Причём апельсины исключительно крупные, крупнее ладони:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5cu09dzg7bmb1577.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5cu09dzg7bmb1577.jpg)
 
 Несовершеннолетние дети этих апельсинов выглядят совсем непохоже:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g2ubvjsvuj1v2529.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/g2ubvjsvuj1v2529.jpg)
 
 Мы наткнулись на эти кущи где-то в полях к северу от Албуфейры. Пробовать мы их, помня свой канарский опыт, не стали — мало ли что…
 

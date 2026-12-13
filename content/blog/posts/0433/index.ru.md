@@ -14,12 +14,12 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/gyrwvt7yxu0t2690.jpg"
 
 Вот если я вижу молоко, которое называется «Свежее завтра», то первая мысль, что у меня возникает: «А сегодня-то тогда какое?»
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gyrwvt7yxu0t2690.jpg" "Свежее, понимаешь, завтра." >}}
+![Свежее, понимаешь, завтра.](https://res.cloudinary.com/yktoo/image/upload/blog/gyrwvt7yxu0t2690.jpg)
 
 И следующий вопрос: при чём тут розы? Их молоком поливают? Или ими кормят коров?
 
 Ну или вот ещё:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oz7wjc7udb551423.jpg" "Рогалик может стать другом." >}}
+![Рогалик может стать другом.](https://res.cloudinary.com/yktoo/image/upload/blog/oz7wjc7udb551423.jpg)
 
 Глядя на эту надпись, я прямо чувствую одиночество её создателя. Представляю, как он, вернувшись с работы, пересказывавет рогалику события дня и жалуется на начальника…

@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1765275803/blog/uorjo9mfrrfc4n4boder.jpg" "Изображение: кибермозг." >}}
+![Изображение: кибермозг.](https://res.cloudinary.com/yktoo/image/upload/v1765275803/blog/uorjo9mfrrfc4n4boder.jpg)
 
 > <i class="fas fa-info-circle"></i> Вы можете подписаться на новости {{< fl "Comentario" >}} в [соответствующем блоге](/series/comentario) или через {{< rss-permalink "/series/comentario" "RSS" >}}.
 

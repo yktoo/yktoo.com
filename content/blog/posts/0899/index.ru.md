@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739777430/blog/zbfzyzr8ysfsbefeehhw.jpg" "Изображение: кибермозг." >}}
+![Изображение: кибермозг.](https://res.cloudinary.com/yktoo/image/upload/v1739777430/blog/zbfzyzr8ysfsbefeehhw.jpg)
 
 > <i class="fas fa-info-circle"></i> Вы можете подписаться на новости {{< fl "Comentario" >}} в [соответствующем блоге](/series/comentario) или через {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -34,13 +34,14 @@ software: comentario
 
 Встроенный {{< fl "Comentario" >}} теперь содержит ссылку `RSS` под текстовым полем `Добавить комментарий`, которая открывает всплывающее окно `RSS-лента комментариев`.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739778394/blog/wqfuxz2zuaebapwuzjdi.png" "Окно «RSS-лента комментариев» в Comentario." >}}
+![Окно «RSS-лента комментариев» в Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1739778394/blog/wqfuxz2zuaebapwuzjdi.png)
 
 Переключение флажков будет соответствующим образом обновлять отображаемый {{< fl "URL" >}} {{< fl "RSS" >}}-канала. Чтобы иметь возможность фильтровать комментарии по ответам, вам необходимо сначала войти в систему.
 
 В админке соответствующий {{< fl "URL" >}} {{< fl "RSS" >}}-ленты можно увидеть в свойствах домена и страницы домена — здесь доступна также опция фильтрации по автору:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739787973/blog/ri7xfk3rqonvjdll8xpb.png" "RSS-лента комментариев в свойствах страницы домена." "border shadow" >}}
+![RSS-лента комментариев в свойствах страницы домена.](https://res.cloudinary.com/yktoo/image/upload/v1739787973/blog/ri7xfk3rqonvjdll8xpb.png)
+{.border .shadow}
 
 Вышеперечисленные возможности включены по умолчанию, но их можно отключить и скрыть соответствующие элементы интерфейса при помощи параметра динамической конфигурации [Enable comment RSS feeds](https://docs.comentario.app/en/configuration/backend/dynamic/domain.defaults.comments.rss.enabled/) — отдельно для каждого домена.
 
@@ -52,13 +53,15 @@ software: comentario
 
 Владельцы сайтов могут использовать его для отображения количества комментариев на определенной странице, например, в записи блога. Вы можете увидеть его в действии в переключателе языков на [демо-сайте Comentario](https://demo.comentario.app/):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739779153/blog/m9ksszngwgqrmhpatbh9.png" "Виджет количества комментов в языковом меню." "border shadow" >}}
+![Виджет количества комментов в языковом меню.](https://res.cloudinary.com/yktoo/image/upload/v1739779153/blog/m9ksszngwgqrmhpatbh9.png)
+{.border .shadow}
 
 ### Приветственное сообщение в Дашборде
 
 Пользователи, только что зарегистрировавшие учетную запись, теперь увидят небольшое пояснение, что делать дальше, на панели Дашборда — вместо пустого экрана:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739779533/blog/fws9oeknqibz8ieda9je.png" "Приветственное сообщение в Дашборде." "border shadow" >}}
+![Приветственное сообщение в Дашборде.](https://res.cloudinary.com/yktoo/image/upload/v1739779533/blog/fws9oeknqibz8ieda9je.png)
+{.border .shadow}
 
 Надеюсь, это поможет хоть немного упростить процесс обучения.
 
@@ -66,7 +69,8 @@ software: comentario
 
 Если у вас много доменов, понять, с каким из них вы имеете дело в данный момент, может быть непросто. В этой версии выбранный домен, если таковой имеется, всегда будет отображаться первым в списке, независимо от текущей сортировки:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739779864/blog/pwhnexvnssky2anq35fk.png" "Выбранный домен всегда стоит на первом месте в списке." "border shadow" >}}
+![Выбранный домен всегда стоит на первом месте в списке.](https://res.cloudinary.com/yktoo/image/upload/v1739779864/blog/pwhnexvnssky2anq35fk.png)
+{.border .shadow}
 
 То же касается и фильтрации списка доменов, но только если выбранный домен проходит фильтр.
 
@@ -74,7 +78,8 @@ software: comentario
 
 [Страницы домена](https://docs.comentario.app/en/kb/domain-page/) получили отдельную страницу редактирования, с помощью которой вы можете изменять их свойства ([#148](https://gitlab.com/comentario/comentario/-/issues/148)). Благодаря этому интерфейс становится более последовательным; кроме того, таким образом можно отредактировать путь страницы (*использовать с осторожностью!*):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739780297/blog/gi6tqavz2y8mhydrq3ov.png" "Редактирование страницы домена." "border shadow" >}}
+![Редактирование страницы домена.](https://res.cloudinary.com/yktoo/image/upload/v1739780297/blog/gi6tqavz2y8mhydrq3ov.png)
+{.border .shadow}
 
 ### Назначение роли SSO-сервером
 
@@ -86,7 +91,8 @@ software: comentario
 
 При этом из Дашборда также пропадут вот эти красивые, разноцветные диаграммы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739781460/blog/ia9abmstsmdcp8zxsrgz.png" "Статистика просмотров страниц в Comentario." "border shadow" >}}
+![Статистика просмотров страниц в Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1739781460/blog/ia9abmstsmdcp8zxsrgz.png)
+{.border .shadow}
 
 ### Прочие изменения
 

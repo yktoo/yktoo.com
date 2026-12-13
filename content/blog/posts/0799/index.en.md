@@ -21,7 +21,7 @@ software: ymuse
 
 Ymuse is a client application for the [Music Player Daemon](https://www.musicpd.org/).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png" "Ymuse using a light and a dark theme." >}}
+![Ymuse using a light and a dark theme.](https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png)
 
 ## What's new
 
@@ -32,7 +32,7 @@ When it comes to visible changes, there's only one in this version: the Preferen
 * Switch to the Queue tab (enabled by default);
 * Start playback.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1637762165/blog/m4q41rd2klmfrcdft7nx.png" "The Automation tab." >}}
+![The Automation tab.](https://res.cloudinary.com/yktoo/image/upload/v1637762165/blog/m4q41rd2klmfrcdft7nx.png)
 
 There is also a couple of notable changes under the hood:
 

@@ -14,19 +14,19 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/7r9gj2byanw01912.jpg"
 
 Многочисленные обмены денег приносили порой любопытные артефакты, то ли случайно, то ли нет затесавшиеся в пачке донгов или ринггитов. Например, брунейский доллар с забавным прозрачным окошком в банкноте:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7r9gj2byanw01912.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7r9gj2byanw01912.jpg)
 
 <!--more-->
 
 Или вот, две тысячи индонезийских рупий:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7ep4do7ka8yw2975.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7ep4do7ka8yw2975.jpg)
 
 Это всё, по крайней мере, понятно и объяснимо — валют там в окрестностях Индокитая крутится множество, люди снуют через границы и меняют деньги.
 
 Но вот это:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ii3g3s9qc3om1184.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ii3g3s9qc3om1184.jpg)
 
 Всё по-взрослому: серийный номер, защита, водяные знаки.
 

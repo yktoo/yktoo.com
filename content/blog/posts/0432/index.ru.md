@@ -77,7 +77,7 @@ glossary: ns-business-card
 |{{< fl "OV Vrij" >}}      |Бесплатный проезд на всех видах ОТ (поезд, автобус, трамвай, метро) по всей стране.|**€ 370**|
 {.table-striped}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wpyw59bv1yu60150.png" "Выбор абонементов NS Business Card." >}}
+![Выбор абонементов NS Business Card.](https://res.cloudinary.com/yktoo/image/upload/blog/wpyw59bv1yu60150.png)
 
 ### Абонемент Traject Vrij
 
@@ -87,7 +87,7 @@ glossary: ns-business-card
 
 Вот пример расчёта стоимости абонемента между Хаутеном и Центральным вокзалом Амстердама:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cmfpu8zxom7r1384.png" "Абонемент Хаутен-Амстердам." >}}
+![Абонемент Хаутен-Амстердам.](https://res.cloudinary.com/yktoo/image/upload/blog/cmfpu8zxom7r1384.png)
 
 Стоит он, как видно, **€ 221** в месяц. Точно такой же абонемент на частное лицо обойдётся в **€ 301** — разница существенная.
 

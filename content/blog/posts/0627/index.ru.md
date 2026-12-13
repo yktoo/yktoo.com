@@ -17,20 +17,20 @@ imageCredit: "Фото: полиция Нидерландов."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dglugk7b3snpeapmcqyp.jpg" "Батарея, использованная во взрывном устройстве. Фото: полиция Нидерландов." >}}
+![Батарея, использованная во взрывном устройстве. Фото: полиция Нидерландов.](https://res.cloudinary.com/yktoo/image/upload/blog/dglugk7b3snpeapmcqyp.jpg)
 
 Как минимум в некоторых случаях батарея была извлечена из корпуса. Возможно, чтобы облегчить письмо.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xqlykjegygipmsaeolpi.jpg" "Батарея, использованная во взрывном устройстве. Фото: полиция Нидерландов." >}}
+![Батарея, использованная во взрывном устройстве. Фото: полиция Нидерландов.](https://res.cloudinary.com/yktoo/image/upload/blog/xqlykjegygipmsaeolpi.jpg)
 
 Также полиция обращает внимание на характерную «подпись» вымогателя, присутствовавшую в каждом таком письме и состоящую из горизонтальных черт и двух слэшей посередине:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/izwg5zwm5kbgrqio2jpb.jpg" "«Подпись» отправителя бомб. Фото: полиция Нидерландов." >}}
+![«Подпись» отправителя бомб. Фото: полиция Нидерландов.](https://res.cloudinary.com/yktoo/image/upload/blog/izwg5zwm5kbgrqio2jpb.jpg)
 
 Любого, кому такая подпись является знакомой, полиция просит выйти на связь.
 
 Также приводится фотография бумажного конверта, в который были помещены компоненты устройства — они напоминают те, в которых продают сувениры. Утверждается, что полиции известно их происхождение.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/n8tqxsdvrnqw6db1cn9a.jpg" "Конверт. Фото: полиция Нидерландов." >}}
+![Конверт. Фото: полиция Нидерландов.](https://res.cloudinary.com/yktoo/image/upload/blog/n8tqxsdvrnqw6db1cn9a.jpg)
 
 За информацию, которая поможет выйти на преступника, обещается награда в **€ 15 000**.

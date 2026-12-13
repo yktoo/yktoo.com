@@ -26,11 +26,12 @@ software: sound-switcher-indicator
 
 * В диалоге настроек программы появилась кнопка **Очистить конфигурацию…**, позволяющая удалить устаревшие конфигурационные записи из конфиг-файла ([#120](https://github.com/yktoo/indicator-sound-switcher/issues/120)).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jgmkziivefdavwynd204.png" "Диалог настроек Sound Switcher Indicator." >}}
+![Диалог настроек Sound Switcher Indicator.](https://res.cloudinary.com/yktoo/image/upload/blog/jgmkziivefdavwynd204.png)
 
 С её помощью можно сбросить настройки устройств в исходные, а также избавиться от настроек, потерявших актуальность.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vltdf3bwxlz9mjj6uesg.gif" "Очистка конфигурации в действии." "border shadow" >}}
+![Очистка конфигурации в действии.](https://res.cloudinary.com/yktoo/image/upload/blog/vltdf3bwxlz9mjj6uesg.gif)
+{.border .shadow}
 
 ## Поддержка Ubuntu в PPA
 

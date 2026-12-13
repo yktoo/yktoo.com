@@ -26,6 +26,7 @@ These days we're at a **100** stars [on GitHub](https://github.com/yktoo/ymuse) 
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sf7hvn8m5nmlpnppc0vv.png" "Ymuse snap package usage statistics." "border rounded" >}}
+![Ymuse snap package usage statistics.](https://res.cloudinary.com/yktoo/image/upload/blog/sf7hvn8m5nmlpnppc0vv.png)
+{.border .rounded}
 
 Ymuse has got more than a hundred commits and dozens of new features in the past year. And there will be more: the priorities lie now with the upgrade to Go **1.16** and the latest [gotk3](https://github.com/gotk3/gotk3) (which had lots of updates recently).

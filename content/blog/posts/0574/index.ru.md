@@ -35,7 +35,7 @@ series: music
 
 Образована команда была в **2012** году в Редвуд-сити, пригороде Сан-Франциско, штат Калифорния.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wab88yjv2odb9qaw9go9.jpg" "Фото: Sea in the Sky." >}}
+![Фото: Sea in the Sky.](https://res.cloudinary.com/yktoo/image/upload/blog/wab88yjv2odb9qaw9go9.jpg)
 
 * {{< fl "Johan Guerra" >}} — бас
 * {{< fl "Rodney Dudum" >}} — гитара

@@ -8,7 +8,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/8l0mwo2k5qwz1414.jpg"
 
 Some planned changes have been made to the blog.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8l0mwo2k5qwz1414.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8l0mwo2k5qwz1414.jpg)
 
 As it has matured, it moved to my own domain, and the new URL is: **blog.yktoo.com**.
 

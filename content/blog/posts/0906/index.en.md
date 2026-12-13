@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1786771782/z7yyhxnao0gllrbev8vz.jpg" "AI-generated image." >}}
+![AI-generated image.](https://res.cloudinary.com/yktoo/image/upload/v1786771782/z7yyhxnao0gllrbev8vz.jpg)
 
 > <i class="fas fa-info-circle"></i> You can follow relevant news in the [Comentario blog](/series/comentario) or via {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -47,7 +47,8 @@ Did you know…
 >! Snape kills Dumbledore
 ```
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1786774583/l8lihfcdk0mqmoabc7f1.png" "Comment with a spoiler." "border shadow" >}}
+![Comment with a spoiler.](https://res.cloudinary.com/yktoo/image/upload/v1786774583/l8lihfcdk0mqmoabc7f1.png)
+{.border .shadow}
 
 The hidden text is only revealed after the reader clicks on the corresponding button. There's a new toolbar button for inserting spoilers, and the whole feature can be switched off with the [`domain.defaults.markdown.spoilers.enabled`](https://docs.comentario.app/en/configuration/backend/dynamic/domain.defaults.markdown.spoilers.enabled/) dynamic configuration parameter.
 
@@ -69,7 +70,8 @@ This mainly helps single-page applications: switching the page ID, the language,
 
 The Dashboard gained a *Top performing domains* section ([#167](https://gitlab.com/comentario/comentario/-/issues/167)), giving instance owners a quick overview of where the activity actually is.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1786774946/ikiuzn9twwzkanptftxz.png" "Top performing domains." "border shadow" >}}
+![Top performing domains.](https://res.cloudinary.com/yktoo/image/upload/v1786774946/ikiuzn9twwzkanptftxz.png)
+{.border .shadow}
 
 ### Domain users
 

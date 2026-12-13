@@ -13,6 +13,6 @@ I've always wondered how those mile-long roadside hedges get trimmed. And recent
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f8oncwcs5r8w1309.jpg" "Self-propelled hedge trimmer." >}}
+![Self-propelled hedge trimmer.](https://res.cloudinary.com/yktoo/image/upload/blog/f8oncwcs5r8w1309.jpg)
 
 It turned out to be simple: just a regular tractor equipped with a *power arm* by the British manufacturer [McConnel](http://www.mcconnel.com/). A peculiar detail: since the tractor follows the road, a speed bump causes the trimmed hedge to have a same-shaped bulge at its top side.

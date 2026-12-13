@@ -19,12 +19,12 @@ software: yktools
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9cjzhcfabz7s1898.png" "Настройки мыши и тачпада." >}}
+![Настройки мыши и тачпада.](https://res.cloudinary.com/yktoo/image/upload/blog/9cjzhcfabz7s1898.png)
 
 Поэтому я, недолго думая, написал скрипт для включения/выключения тачпада, который можно повесить на любую кнопку средствами той же панели настроек, — я, например, назначил на <kbd>Fn</kbd>+<kbd>T</kbd>.
 
 Скрипт использует стандартную утилиту X11 `xinput`, он добавлен в мой репозиторий [yktools](https://github.com/yktoo/yktools) и называется вполне предсказуемо `touchpad-toggle`. При вызове он выводит стандартное уведомление о текущем состоянии тачпада:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/j5ws79r4oy5y2498.png" "Уведомления о включении/выключении." >}}
+![Уведомления о включении/выключении.](https://res.cloudinary.com/yktoo/image/upload/blog/j5ws79r4oy5y2498.png)
 
 Исходный код скрипта [доступен на GitHub](https://github.com/yktoo/yktools/raw/master/touchpad-toggle). В списке устройств ввода он находит первое, у которого есть в названии слово `touchpad`, и переключает его состояние на противоположное.

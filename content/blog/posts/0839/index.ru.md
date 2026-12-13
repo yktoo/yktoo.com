@@ -22,7 +22,7 @@ imageCredit: "Карикатура: Сергей Ёлкин/Радио Своб�
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ahoigvtdrxm3jno1oc8w.jpg" "Карикатура: Сергей Ёлкин/Радио Свобода." >}}
+![Карикатура: Сергей Ёлкин/Радио Свобода.](https://res.cloudinary.com/yktoo/image/upload/blog/ahoigvtdrxm3jno1oc8w.jpg)
 
 ## Импортозащемление
 

@@ -25,19 +25,19 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/rqlaiouvyancx5omttda.
 
 Выступление проходило в формате квартирника, хатой послужила квартира-мастерская художницы [Юлии Винтер](https://www.juliawinter.nl/) в Амстердаме.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h2vv7wbfebzhto24y8pa.jpg" "Явка любителей стихов." >}}
+![Явка любителей стихов.](https://res.cloudinary.com/yktoo/image/upload/blog/h2vv7wbfebzhto24y8pa.jpg)
 
 Там мы и лицезрели Каганова, со всех сторон окружённые творчеством художницы.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pqagtz2gxtftd22v6jwd.jpg" "Картина Юлии Винтер." >}}
+![Картина Юлии Винтер.](https://res.cloudinary.com/yktoo/image/upload/blog/pqagtz2gxtftd22v6jwd.jpg)
 
 Народу собралось человек с двадцать. Хозяйский кот, похоже, был в небольшом шоке от наплыва посетителей.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xvluk0lvxzc3leq2xky3.jpg" "Кто все эти люди?" >}}
+![Кто все эти люди?](https://res.cloudinary.com/yktoo/image/upload/blog/xvluk0lvxzc3leq2xky3.jpg)
 
 Вскоре последовали два часа стихов в драматическом исполнении автора, с небольшим антрактом.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s0p1pkusfuc7at6gtgdj.jpg" "Леонид Каганов и его двойник." >}}
+![Леонид Каганов и его двойник.](https://res.cloudinary.com/yktoo/image/upload/blog/s0p1pkusfuc7at6gtgdj.jpg)
 
 Помимо драматического таланта Леонида впечатляет его способность читать по памяти огромные поэмы, что он делает практически без запинки. Стиль этих поэм порой напоминает его тёзку, Леонида Филатова с его «Сказкой про Федота-стрельца».
 
@@ -45,7 +45,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/rqlaiouvyancx5omttda.
 
 Мы смеялись как ненормальные.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rqlaiouvyancx5omttda.jpg" "Леонид Каганов и автор этого блога." >}}
+![Леонид Каганов и автор этого блога.](https://res.cloudinary.com/yktoo/image/upload/blog/rqlaiouvyancx5omttda.jpg)
 
 ## Видео
 

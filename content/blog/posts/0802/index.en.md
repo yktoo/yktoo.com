@@ -19,7 +19,7 @@ You have never been outside since. Not that you wanted it anyway. You couldn't s
 
 You kept reiterating you're tired of that life and wouldn't want to go on; yet, in your inconsistent ways you'd always refuse to go to the hospital claiming you wouldn't survive that.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fxu7qq7edsn7nm2bkdgm.jpg" "**February 21, 1934** — **January 3, 2022**" >}}
+![**February 21, 1934** — **January 3, 2022**](https://res.cloudinary.com/yktoo/image/upload/blog/fxu7qq7edsn7nm2bkdgm.jpg)
 
 We all tried to be helpful but that made a little difference. It's hard to help someone when she's alone in this world and all her loved ones are either far away or gone.
 

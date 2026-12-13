@@ -13,7 +13,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/tyepttka0h6y3130.jpg"
 
 Набрёл тут давеча на симпатичный и удобный настольный адаптер с четырьмя USB-портами (суммарно отдаёт до **4800 мА**), розеткой на 220 В и подставкой под планшет, всё это по демократичной цене около **€ 15**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tyepttka0h6y3130.jpg" "USB-блок питания с розеткой и подставкой под планшет." >}}
+![USB-блок питания с розеткой и подставкой под планшет.](https://res.cloudinary.com/yktoo/image/upload/blog/tyepttka0h6y3130.jpg)
 
 Но вскоре обнаружилась у него одна мелкая неприятность — он издаёт довольно тихий, но в тишине хорошо различимый шум. Особенно без нагрузки, на холостом ходу.
 
@@ -25,18 +25,18 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/tyepttka0h6y3130.jpg"
 
 Завинчен девайс был саморезами с хитроумным трёхлучевым шлицем (выглядящим в точности как логотип [Yktoo Solutions](https://www.yktoo.solutions/)), но нас этим не остановить — я давно купил набор с битами всевозможных форм. Под крышкой довольно-таки просторно, сам USB-преобразователь на отдельной плате. Чтобы добраться до трансформатора, пришлось свинтить уголковый радиатор с микросхемы стабилизатора:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/42muufo8v0cz1853.jpg" "БП со снятой крышкой и радиатором." >}}
+![БП со снятой крышкой и радиатором.](https://res.cloudinary.com/yktoo/image/upload/blog/42muufo8v0cz1853.jpg)
 
 Вот он торчит, подлец:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l13kqdjntp9m2641.jpg" "Виновник торжества." >}}
+![Виновник торжества.](https://res.cloudinary.com/yktoo/image/upload/blog/l13kqdjntp9m2641.jpg)
 
 Дальше всё просто: берём клеевой пистолет и основательно заливаем трансформатор компаундом. Пока клей не застыл полностью, придаём ему благообразную форму с помощью металлической пластины, которую отлепляем уже после застывания клея:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2kv3u2alrhz32292.jpg" "Клей нанесён и сформован." >}}
+![Клей нанесён и сформован.](https://res.cloudinary.com/yktoo/image/upload/blog/2kv3u2alrhz32292.jpg)
 
 Вот, собственно, и вся процедура. Ставим уголковый радиатор на место:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/45jxpr01yehu0963.jpg" "Плата и радиатор зафиксированы." >}}
+![Плата и радиатор зафиксированы.](https://res.cloudinary.com/yktoo/image/upload/blog/45jxpr01yehu0963.jpg)
 
 Результаты лечения оказались весьма удовлетворительными: шум полностью не пропал, но стал намного тише, так что с закрытой крышкой его практически не слышно.

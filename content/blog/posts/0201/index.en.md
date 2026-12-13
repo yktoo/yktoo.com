@@ -26,4 +26,4 @@ The new version makes use of GTK+ 3 and the trendy GObject Introspection (GIRepo
 
 And, as usual, a picture just to draw your attention:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r9hxc85zqw5g0103.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/r9hxc85zqw5g0103.jpg)

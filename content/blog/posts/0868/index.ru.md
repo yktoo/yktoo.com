@@ -63,7 +63,7 @@ imageCredit: "Фото: Hans/Pixabay."
     При этом некоторые работодатели отмечают, что кандидатов нет. Рынок работника. Предприятия дважды повышали зарплату в 2022 году, увеличили компенсации на питание. Приходится биться за сотрудников, изобретая всё новые и новые плюшки, а толку нет.
 {{< /spoiler >}}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682353736/blog/upnvrxcxfdyjl9ljln9p.jpg" "Фото: [Hans/Pixabay](https://pixabay.com/photos/barbed-wire-mandrel-wire-danger-15/)." >}}
+![Фото: [Hans/Pixabay](https://pixabay.com/photos/barbed-wire-mandrel-wire-danger-15/).](https://res.cloudinary.com/yktoo/image/upload/v1682353736/blog/upnvrxcxfdyjl9ljln9p.jpg)
 
 ## Чужой среди своих
 

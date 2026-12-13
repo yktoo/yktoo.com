@@ -17,7 +17,7 @@ The turbulent two thousand sixteen has come to an end. The year that has brought
     <b>Happy <big>2017</big> to all the readers of this blog! I wish you lots of optimism, persistence and luck!</b>
 </p>
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/41diu1z68uu63471.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/41diu1z68uu63471.png)
 
 Following the tradition I'd like to look back on the last year—which has been quite positive on my part. So, in **2016** I managed to:
 

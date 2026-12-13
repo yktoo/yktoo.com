@@ -16,17 +16,17 @@ imageCredit: "Изображение: @driekusvierkant/Twitter."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702139166/blog/tnzknlkppskr40vwfx2j.png" "«У министра Кааг после совещания есть новость: У Нидерландов новый логотип для зарубежья. Стоимость: двести тысяч»" >}}
+![«У министра Кааг после совещания есть новость: У Нидерландов новый логотип для зарубежья. Стоимость: двести тысяч»](https://res.cloudinary.com/yktoo/image/upload/v1702139166/blog/tnzknlkppskr40vwfx2j.png)
 
 ## Тюльпан
 
 Первым делом отметили несимметричность стилизованного изображения тюльпана в буквах {{< fl "NL" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702139167/blog/aoxktynu8opvllkc7qvk.png" "«Тюльпан несимметричен. Повторяю. Тюльпан несимметричен»" >}}
+![«Тюльпан несимметричен. Повторяю. Тюльпан несимметричен»](https://res.cloudinary.com/yktoo/image/upload/v1702139167/blog/aoxktynu8opvllkc7qvk.png)
 
 Ну, делов-то!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702139169/blog/tkbylgjxb0g39aexnrsl.png" "«Таааак-с… Вот и исправили»" >}}
+![«Таааак-с… Вот и исправили»](https://res.cloudinary.com/yktoo/image/upload/v1702139169/blog/tkbylgjxb0g39aexnrsl.png)
 
 ## Типографика
 
@@ -45,7 +45,7 @@ imageCredit: "Изображение: @driekusvierkant/Twitter."
 * *{{< fl "N" >}} в {{< fl "Netherlands" >}} слишком мелкая*
 * *{{< fl "t" >}} короче, чем {{< fl "h" >}}»* 
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702139168/blog/ocpimfc6ab2z9uyfubsm.png" "«А если всё-таки выровнять красиво»" >}}
+![«А если всё-таки выровнять красиво»](https://res.cloudinary.com/yktoo/image/upload/v1702139168/blog/ocpimfc6ab2z9uyfubsm.png)
 
 ## Иные ассоциации
 
@@ -53,13 +53,13 @@ imageCredit: "Изображение: @driekusvierkant/Twitter."
 
 Сигарета:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702139167/blog/edoijfglnn0xvlpclsyu.png" "«Голландия, ваши лёгкие рады»" >}}
+![«Голландия, ваши лёгкие рады»](https://res.cloudinary.com/yktoo/image/upload/v1702139167/blog/edoijfglnn0xvlpclsyu.png)
 
 ## Корректировка
 
 Как же не придраться к орфографии?
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702139168/blog/dacbn8gbdydxopj9jhqn.png" "«Двести тысяч евро за отвратительный логотип, и при этом ещё и название страны неправильно написано. #THEnetherlands»" >}}
+![«Двести тысяч евро за отвратительный логотип, и при этом ещё и название страны неправильно написано. #THEnetherlands»](https://res.cloudinary.com/yktoo/image/upload/v1702139168/blog/dacbn8gbdydxopj9jhqn.png)
 
 ## Альтернативные варианты
 
@@ -67,20 +67,20 @@ imageCredit: "Изображение: @driekusvierkant/Twitter."
 
 Что-то в этом есть:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702139171/blog/v38athaujbfsirngbr7d.png" "«У Нидерландов новый логотип. Нидерландцы разгулялись. Я тоже нашла время»" >}}
+![«У Нидерландов новый логотип. Нидерландцы разгулялись. Я тоже нашла время»](https://res.cloudinary.com/yktoo/image/upload/v1702139171/blog/v38athaujbfsirngbr7d.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702139166/blog/haj186aob0wocnmwroro.png" "«Мою версию не приняли…»" >}}
+![«Мою версию не приняли…»](https://res.cloudinary.com/yktoo/image/upload/v1702139166/blog/haj186aob0wocnmwroro.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702139169/blog/ricywxrafbwhgc80gzhj.png" "«А ещё где-то можно проголосовать?»" >}}
+![«А ещё где-то можно проголосовать?»](https://res.cloudinary.com/yktoo/image/upload/v1702139169/blog/ricywxrafbwhgc80gzhj.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702139170/blog/avbj7wl3xaky9tbbgbt2.png" "«Ну а что? [Логотип] из голландских цветов!!»" >}}
+![«Ну а что? [Логотип] из голландских цветов!!»](https://res.cloudinary.com/yktoo/image/upload/v1702139170/blog/avbj7wl3xaky9tbbgbt2.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702139170/blog/uoi2uqzjslpjdrqozs3z.png" "«Я сделал лучшую версию, с кломпом!»" >}}
+![«Я сделал лучшую версию, с кломпом!»](https://res.cloudinary.com/yktoo/image/upload/v1702139170/blog/uoi2uqzjslpjdrqozs3z.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702139169/blog/trdjaty72biqwdpbebkh.png" "«Моё предложение для нового логотипа Нидерландов…»" >}}
+![«Моё предложение для нового логотипа Нидерландов…»](https://res.cloudinary.com/yktoo/image/upload/v1702139169/blog/trdjaty72biqwdpbebkh.png)
 
 ## Ну и, наконец…
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702139167/blog/dg3lmzresmnck2utimb2.png" "«Э-э-э… А с предыдущим-то логотипом что не так было?»" >}}
+![«Э-э-э… А с предыдущим-то логотипом что не так было?»](https://res.cloudinary.com/yktoo/image/upload/v1702139167/blog/dg3lmzresmnck2utimb2.png)
 
 Совершенно закономерный вопрос, я считаю!

@@ -31,7 +31,8 @@ I'll start off with the most exciting one.
 
 Yesterday we [launched](https://docs.once.to/en/blog/0007/) a truly unique function: the smart links and the corresponding Rule editor. Using the latter you can make any link change its destination address according to the visitor's language, country, operating system and so on.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dnje6ta72j4uylznevci.png" "Example smart link in the Rule editor." "shadow" >}}
+![Example smart link in the Rule editor.](https://res.cloudinary.com/yktoo/image/upload/blog/dnje6ta72j4uylznevci.png)
+{.shadow}
 
 Moreover, you can also add randomness to any rule by assigning it a certain *probability*. Using that it's very easy to set up {{< wiki "A/B testing" >}} for a landing page.
 
@@ -45,7 +46,8 @@ You can specify a password for any short link. The visitor will later need to pr
 
 The Password Required page supports language autodetection; you can test that by following this link: [1e.to/password-protected](https://1e.to/password-protected) (use `secret` for password).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mduwaru8avauqnlfvyhj.png" "The Password Required page for a shortened link." "border shadow" >}}
+![The Password Required page for a shortened link.](https://res.cloudinary.com/yktoo/image/upload/blog/mduwaru8avauqnlfvyhj.png)
+{.border .shadow}
 
 ## Performance improvements
 
@@ -55,7 +57,8 @@ Our [world's fastest](https://once.to/fast) URL shortener has just become even s
 
 Link properties have received an extra option for ignoring bots and crawlers when counting click stats.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/snieln1oyt1yrsjs9zdh.png" "Ignore bots option." "border" >}}
+![Ignore bots option.](https://res.cloudinary.com/yktoo/image/upload/blog/snieln1oyt1yrsjs9zdh.png)
+{.border}
 
 This option is enabled by default.
 
@@ -63,7 +66,8 @@ This option is enabled by default.
 
 Many pages have been further tuned up for phone and tablet screens. For instance, the [dashboard](https://docs.once.to/en/blog/0005/):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e21hj88fbrqayxfrige4.png" "once.to dashboard on a narrow screen." "border shadow" >}}
+![once.to dashboard on a narrow screen.](https://res.cloudinary.com/yktoo/image/upload/blog/e21hj88fbrqayxfrige4.png)
+{.border .shadow}
 
 ## Miscellaneous
 

@@ -31,7 +31,8 @@ series: once.to
 
 В **once.to** это [теперь возможно](https://docs.once.to/en/blog/0008/) для любой принадлежащей вам ссылки:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nvlcpiinrzrsggj4vtzl.png" "Кнопка сброса статистики в свойствах ссылки." "border shadow" >}}
+![Кнопка сброса статистики в свойствах ссылки.](https://res.cloudinary.com/yktoo/image/upload/blog/nvlcpiinrzrsggj4vtzl.png)
+{.border .shadow}
 
 Больше подробностей в [этом посте (англ.)](https://docs.once.to/en/blog/0008/).
 
@@ -41,7 +42,8 @@ series: once.to
 
 Вы [можете сделать это](https://docs.once.to/ru/kb/http-status-codes/) в диалоге Свойств ссылки:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gqzl0zdqstbou44ckfxj.png" "Поле выбора статус-кода HTTP в диалоге Свойств ссылки." "shadow" >}}
+![Поле выбора статус-кода HTTP в диалоге Свойств ссылки.](https://res.cloudinary.com/yktoo/image/upload/blog/gqzl0zdqstbou44ckfxj.png)
+{.shadow}
 
 Вам доступны для выбора следующие статус-коды:
 
@@ -57,7 +59,8 @@ series: once.to
 
 Короткие ссылки отныне можно теснее интегрировать с {{< fl "Google Analytics" >}} (или подобным сервисом аналитики) с помощью {{< fl "UTM" >}}-параметров. В диалоге Свойств ссылки появилась вкладка {{< fl "UTM builder" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v7rdsbkgi0qrrpd6jskf.png" "UTM-параметры в ссылке once.to." "shadow" >}}
+![UTM-параметры в ссылке once.to.](https://res.cloudinary.com/yktoo/image/upload/blog/v7rdsbkgi0qrrpd6jskf.png)
+{.shadow}
 
 При изменении значений {{< fl "UTM" >}}-параметров поле {{< fl "URL" >}}-адреса назначения будет автоматически обновлено, при этом значения всех прочих {{< fl "URL" >}}-параметров (если они есть), останутся прежними. И наоборот, при редактировании {{< fl "URL" >}} соответствующие поля на вкладке {{< fl "UTM builder" >}} будут автоматически обновляться.
 

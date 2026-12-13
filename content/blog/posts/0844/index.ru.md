@@ -15,7 +15,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/wlrzcdqldk77damzvfpr.
 
 {{< wiki "Arjen_Lubach" "nl" "Арьен Любах" >}}, нидерландский комик, регулярно (и очень талантливо) стебущийся над злободневными темами, [задался](https://yktoo.me/w976Ok) закономерным вопросом: если Путин может проводить референдум в чужой стране о присоединении её к России, то почему Голландия не может сделать то же самое?
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wlrzcdqldk77damzvfpr.jpg" "Все на референдум!" >}}
+![Все на референдум!](https://res.cloudinary.com/yktoo/image/upload/blog/wlrzcdqldk77damzvfpr.jpg)
 
 Вышло, как обычно, прекрасно — видео под катом.
 

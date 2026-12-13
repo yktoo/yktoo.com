@@ -18,7 +18,7 @@ On this same day, precisely two years ago—July 13, 2017—I've rolled my mouse
 
 It all became official on **July 13, 2019**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/n3b9b8u7cza33324.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/n3b9b8u7cza33324.jpg)
 
 The ceremony has been held at the most magnificent place we've managed to find, at {{< fl "Zeist" >}} city hall.
 

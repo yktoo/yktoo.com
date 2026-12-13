@@ -18,7 +18,7 @@ imageCredit: "Фото: Gerald Davison/Flickr/CC-BY-NC 2.0."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qousyqeggudlzhs2gkmo.jpg" "Демонстрация применения тазера полицией Северного Уэльса. Фото: Gerald Davison/Flickr/CC-BY-NC 2.0." >}}
+![Демонстрация применения тазера полицией Северного Уэльса. Фото: Gerald Davison/Flickr/CC-BY-NC 2.0.](https://res.cloudinary.com/yktoo/image/upload/blog/qousyqeggudlzhs2gkmo.jpg)
 
 Полицейские Роттердама, Зволле и Амерсфорта ранее провели испытания этого оружия и заключили, что риск для здоровья задержанного при их применении приемлем. Пока что остаётся открытым вопрос, допустимо ли использование электрошока против пациентов с нарушениями психики. 
 

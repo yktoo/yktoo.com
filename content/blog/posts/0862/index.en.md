@@ -30,7 +30,7 @@ At some point, Commento ceased to evolve. There was no single change over the la
 
 One day I felt I've had enough of Commento quirks, so I decided to develop an alternative (just like I did with the [Sound Switcher Indicator](/software/sound-switcher-indicator) and [Ymuse](/software/ymuse), which worked out just fine).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1680875488/blog/aymiialjtcr6gxvtlh7d.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1680875488/blog/aymiialjtcr6gxvtlh7d.png)
 
 ## Meet Comentario
 
@@ -54,7 +54,8 @@ So how is Comentario different from its predecessor Commento?
 
 Obviously, there's a huge list of changes resulting from the amount of work done.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1680877677/blog/qyoppijmu3zffyk9usah.png" "Comentario Administration UI." "border shadow" >}}
+![Comentario Administration UI.](https://res.cloudinary.com/yktoo/image/upload/v1680877677/blog/qyoppijmu3zffyk9usah.png)
+{.border .shadow}
 
 At this moment, Comentario offers at least the same functionality as Commento, or more. Here are some notable differences:
 

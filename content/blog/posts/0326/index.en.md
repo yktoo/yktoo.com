@@ -19,7 +19,7 @@ I'm not really into reviewing gadgets, but in this case it's worth doing it. Tod
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/89594ti5zeur0760.jpg" "Mi In-Ear Headphones Pro HD." >}}
+![Mi In-Ear Headphones Pro HD.](https://res.cloudinary.com/yktoo/image/upload/blog/89594ti5zeur0760.jpg)
 
 I ordered the headphones on *eBay* after a few pretty positive reviews I've heard. The specs looked quite attractive considering the price of only **€21** (shipping to the Netherlands included).
 
@@ -34,11 +34,11 @@ As the name suggests, it's *in-ear headphones*, and they feature a hybrid triple
 
 This effectively turns the earpiece into a three-band speaker, where each of the three frequency ranges (lows, middles and highs) is handled by a separate driver.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xzj3v19hdqzc3585.jpg" "The inside of the earphone." >}}
+![The inside of the earphone.](https://res.cloudinary.com/yktoo/image/upload/blog/xzj3v19hdqzc3585.jpg)
 
 All the external elements, i.e. the earpieces, the remote control and the jack, are made of metal, anodised aluminium alloy. This looks and feels great.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3te9opzurkh70051.jpg" "The headphones (Xiaomi's render)." >}}
+![The headphones (Xiaomi's render).](https://res.cloudinary.com/yktoo/image/upload/blog/3te9opzurkh70051.jpg)
 
 Black inserts are made of durable zircon sand blasting.
 
@@ -73,23 +73,23 @@ The headphones also have a somewhat low sensitivity of **98 dB**, which may pose
 
 The device is shipped in a sturdy cardboard box sealed in plastic.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i4vezjik6k4y3174.jpg" "The packaging." >}}
+![The packaging.](https://res.cloudinary.com/yktoo/image/upload/blog/i4vezjik6k4y3174.jpg)
 
 What's inside: a sturdy plastic box and a paper one with a carrying bag inside.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zimgh047toy53187.jpg" "The contents of the package." >}}
+![The contents of the package.](https://res.cloudinary.com/yktoo/image/upload/blog/zimgh047toy53187.jpg)
 
 Here's the net content of the package: a box, a bag and a user's manual in Chinese:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p6st8zgd9cjx0748.jpg" "The contents of the package." >}}
+![The contents of the package.](https://res.cloudinary.com/yktoo/image/upload/blog/p6st8zgd9cjx0748.jpg)
 
 The plastic box is pretty heavy. It contains headphones intricately wound around a silicone holder and three sets of replacement earbuds beneath it, in the sizes *XS*, *S*, and *L*. Including those already mounted (size *M*) it amounts to four and it should suffice to match any ears:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cu4peg55jnvq2801.jpg" "The plastic box and its contents." >}}
+![The plastic box and its contents.](https://res.cloudinary.com/yktoo/image/upload/blog/cu4peg55jnvq2801.jpg)
 
 It takes quite a bit of patience to unwind the cable carefully laid out along the grooves of the holder.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pusover65dr33416.jpg" "Silicone cable holder." >}}
+![Silicone cable holder.](https://res.cloudinary.com/yktoo/image/upload/blog/pusover65dr33416.jpg)
 
 But winding it back into the holder would obviously take an incredible amount of patience. Moreover, the designer's idea was that the box is to be kept in the carrying bag, judging by the size of the latter.
 
@@ -97,11 +97,11 @@ That leaves me with just one question: is there a human being in this world who 
 
 The earpiece itself looks very much like its rendered version, and leaves a good impression in terms of quality. The in-ear part is angled at 45°:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/aivxoij5sw442047.jpg" "The earpiece." >}}
+![The earpiece.](https://res.cloudinary.com/yktoo/image/upload/blog/aivxoij5sw442047.jpg)
 
 The full-metal remote control is located on the right headphone's cable (some **10 cm** below it) and features three buttons:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/c02bikgpw9f02197.jpg" "The remote control." >}}
+![The remote control.](https://res.cloudinary.com/yktoo/image/upload/blog/c02bikgpw9f02197.jpg)
 
 The buttons' functions when attached to my *Samsung Galaxy Note 4* are as follows, top to bottom:
 
@@ -113,7 +113,7 @@ There's also a microphone on the opposite side of the control.
 
 The wire ends with a 3.5-mm jack. It isn't angled, which I think is for the better as it reduces the risk of breaking it off.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o9e0hv4n8qu91967.jpg" "The jack." >}}
+![The jack.](https://res.cloudinary.com/yktoo/image/upload/blog/o9e0hv4n8qu91967.jpg)
 
 ## The sound {#sound}
 

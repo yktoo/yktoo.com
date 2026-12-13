@@ -16,12 +16,12 @@ The grass is still green though.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/venmqhtoozpdun1qcxnj.jpg" "Rime-covered grass." >}}
+![Rime-covered grass.](https://res.cloudinary.com/yktoo/image/upload/blog/venmqhtoozpdun1qcxnj.jpg)
 
 The sun is rising:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hp6ykp6cvyjfqza5jyvg.jpg" "Sunrise in Utrecht." >}}
+![Sunrise in Utrecht.](https://res.cloudinary.com/yktoo/image/upload/blog/hp6ykp6cvyjfqza5jyvg.jpg)
 
 I reckon it's cool to be a crane operator. You can make beautiful shots from up there:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gh3pylch6mwn1omz4a4f.jpg" "Above the mist. Photo: public." >}}
+![Above the mist. Photo: public.](https://res.cloudinary.com/yktoo/image/upload/blog/gh3pylch6mwn1omz4a4f.jpg)

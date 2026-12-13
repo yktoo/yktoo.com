@@ -15,7 +15,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/9frext482b6h0287.jpg"
 
 Сегодня я хочу поведать о старой как мир, но от этого не менее впечатляющей технике ~~тушения пожаров~~ размножения объектов (обычно людей, но это могут быть и котики, и лопаты) с помощью графического редактора. Эту технику часто называют {{< fl "multiplicity" >}}. С её помощью можно делать фотографии наподобие такой:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9frext482b6h0287.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/9frext482b6h0287.jpg)
 
 Поскольку я пользуюсь Линуксом, мой любимый графический редактор — Gimp, но то же самое можно сделать в любом другом, поддерживающем слои и маски.
 
@@ -23,7 +23,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/9frext482b6h0287.jpg"
 
 Приведённое выше фото с пятью копиями меня любимого требует довольно много кропотливого труда, так что я объясню на более простом примере, где меня два:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4bqpktotoh3a2524.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/4bqpktotoh3a2524.jpg)
 
 ## Шаг первый. Съёмка {#step-1}
 
@@ -43,31 +43,31 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/9frext482b6h0287.jpg"
 
 По сюжету я играл сам с собой в карты на балконе. Однако солнце в этот день то выходило, то пряталось за тучами, так что все фото получились с разной экспозицией. Я выбрал из них пару наиболее близких по этому параметру. Эту:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mnahht71g1kk0472.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mnahht71g1kk0472.jpg)
 
 И вот эту (между съёмками неплохо бы переодеваться, для усиления эффекта):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9iyz28arxn9u2215.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/9iyz28arxn9u2215.jpg)
 
 ## Шаг второй. Открываем фото в Gimp-е {#step-2}
 
 Фотографии надо расположить в виде слоёв одно над другим. Из них нужно выбрать одно, которое будет представлять собой основу (с большинством объектов), и поместить его в самый низ. Остальные будут сверху:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vhjpleoxo9p40370.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vhjpleoxo9p40370.png)
 
 ## Шаг третий. Добавляем маску слоя {#step-3}
 
 Кликаем правой кнопкой в списке слоёв на верхнем слое и выбираем **Add Layer Mask…**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u5f8mdnjvzth3232.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/u5f8mdnjvzth3232.png)
 
 В открывшемся диалоге выбираем **Black (full transparency)** и жмём **Add**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/by52tr2lbisl0473.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/by52tr2lbisl0473.png)
 
 В слое с картинкой рядом с его эскизом появляется миниатюра маски — изначально она чёрного цвета, как мы и задали. А значит, весь слой становится прозрачным и пропадает с общего изображения:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lk5shkgq24wx3544.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/lk5shkgq24wx3544.png)
 
 ## Шаг четвёртый. Редактируем маску {#step-4}
 
@@ -75,19 +75,19 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/9frext482b6h0287.jpg"
 
 Итак, проконтролируем, что мы редактируем именно маску, а не сам слой. Для этого нужно кликнуть на миниатюре маски, чтобы вокруг неё появилась белая рамка:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/z03vmfg4sqv61747.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/z03vmfg4sqv61747.png)
 
 Выбираем инструмент «Кисть» (**Paintbrush Tool**):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jm0otgd2k1xm1615.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/jm0otgd2k1xm1615.png)
 
 И начинаем рисовать белым (маска ведь изначально чёрная) в том месте, где «правый я» должен сидеть в кресле. Получается что-то типа такого:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q4mryzldl2wz1243.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/q4mryzldl2wz1243.png)
 
 Можно посмотреть, как выглядит получающаяся маска. Для этого нужно кликнуть правой кнопкой на слое и выбрать **Show Layer Mask** или просто нажать `Alt+M`. При этом рамка вокруг миниатюры маски становится зелёной:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fb5z0ppa5hp32922.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/fb5z0ppa5hp32922.png)
 
 Вот, собственно и вся хитрость, остальное — дело техники. Пользуясь белым и чёрным цветами (для переключения цвета фона и переднего плана пользуемся клавишей `X`), меняя размер и форму кисти, стараемся максимально аккуратно обрисовать требуемую фигуру.
 
@@ -95,10 +95,10 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/9frext482b6h0287.jpg"
 
 Он выглядит следующим образом:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0xrphxou0oyf0422.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0xrphxou0oyf0422.png)
 
 А соответствующая ему маска так:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/c4exti8502z31155.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/c4exti8502z31155.png)
 
 Теперь остаётся только экспортировать изображение в JPG (**File → Export**) и отправляться удивлять своих друзей «Вконтакте».

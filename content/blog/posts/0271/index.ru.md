@@ -15,7 +15,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/m0hlofsuprnc0117.png"
 
 Также я попытался добавить к ним аккорды — там, где смог вспомнить. Впрочем, процесс этот ещё не окончен (но надо поторопиться, пока ещё не совсем забыл). Аккорды можно «включить» нажатием кнопки на странице песни:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m0hlofsuprnc0117.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/m0hlofsuprnc0117.png)
 
 <!--more-->
 
@@ -33,4 +33,4 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/m0hlofsuprnc0117.png"
 
 Вот ещё из архивного, 2003 год:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qj1q5db54vbf2030.jpg" "Утомлённый франкфуртским солнцем рокер." >}}
+![Утомлённый франкфуртским солнцем рокер.](https://res.cloudinary.com/yktoo/image/upload/blog/qj1q5db54vbf2030.jpg)

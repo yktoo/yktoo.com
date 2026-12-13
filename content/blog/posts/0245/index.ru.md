@@ -25,11 +25,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/86mnqmphp1711609.jpg"
 
 Камера смонтирована на этаком «колене» с двумя шарнирами, позволяющими закреплять её на верхнем ребре телевизора в различных положениях:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/86mnqmphp1711609.jpg" "ТВ-камера Samsung VG-STC4000 с открытым объективом." >}}
+![ТВ-камера Samsung VG-STC4000 с открытым объективом.](https://res.cloudinary.com/yktoo/image/upload/blog/86mnqmphp1711609.jpg)
 
 В ней также имеется стереомикрофон и механическая шторка, которой можно закрывать объектив, когда она не используется.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2bndmmaqrcjp1363.jpg" "ТВ-камера Samsung VG-STC4000 с закрытым объективом." >}}
+![ТВ-камера Samsung VG-STC4000 с закрытым объективом.](https://res.cloudinary.com/yktoo/image/upload/blog/2bndmmaqrcjp1363.jpg)
 
 Максимальное разрешение камеры 1920×1080. Она используется, помимо прочего, для:
 
@@ -40,17 +40,17 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/86mnqmphp1711609.jpg"
 
 Когда камера активна, на ней загорается синий светодиод.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bkl2fpevuoi80019.jpg" "Индикатор активности камеры." >}}
+![Индикатор активности камеры.](https://res.cloudinary.com/yktoo/image/upload/blog/bkl2fpevuoi80019.jpg)
 
 ## One Connect Box (он же Evolution Kit) {#evolution-kit}
 
 Чудно́е устройство под названием {{< fl "One Connect Box" >}} или {{< fl "UHD Evolution Kit" >}}, модель [SEK-2500U](http://www.samsung.com/us/video/tvs-accessories/SEK-2500U/ZA) позволяет перенести на себя все остальные провода, само подключаясь к телевизору единственным кабелем.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pyg5xlwd0lqp2671.jpg" "Samsung SEK-2500U UHD Evolution Kit, вид спереди." >}}
+![Samsung SEK-2500U UHD Evolution Kit, вид спереди.](https://res.cloudinary.com/yktoo/image/upload/blog/pyg5xlwd0lqp2671.jpg)
 
 Помимо набора тех же, в общем-то, [коннекторов, что и на самом ТВ](0244), Evolution Kit поддерживает HDMI 2.0, {{< wiki "HDCP" "ru" "HDCP" >}} 2.2 (DRM-технологию от Intel), мобильный интерфейс {{< wiki "Mobile_High-Definition_Link" "ru" "MHL" >}} 3.0 и кодек H.265 (HEVC, который вроде бы уже и так [поддерживается](0247) этой моделью телевизора).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r66hpelhrufc2450.jpg" "Samsung SEK-2500U UHD Evolution Kit, вид сзади." >}}
+![Samsung SEK-2500U UHD Evolution Kit, вид сзади.](https://res.cloudinary.com/yktoo/image/upload/blog/r66hpelhrufc2450.jpg)
 
 Стоит это счастье немало — около четырёхсот евро.
 
@@ -58,7 +58,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/86mnqmphp1711609.jpg"
 
 [Samsung VG-KDB2000](http://www.samsung.com/us/video/tvs-accessories/VG-KBD2000/ZA) — обычная Bluetooth-клавиатура, но со специфичными написями для Smart TV и некоторыми дополнительными кнопками:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/19f7nkd4y1ec2838.jpg" "Bluetooth-клавиатура Samsung VG-KBD2000." >}}
+![Bluetooth-клавиатура Samsung VG-KBD2000.](https://res.cloudinary.com/yktoo/image/upload/blog/19f7nkd4y1ec2838.jpg)
 
 Также здесь имеется встроенный тачпад. Стоит, как и камера, около ста евро.
 
@@ -68,13 +68,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/86mnqmphp1711609.jpg"
 
 В комплекте с телевизором идут две пары активных 3D-очков [SSG-5100GB](http://www.samsung.com/us/video/tvs-accessories/SSG-5100GB/ZA):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cntuh96tb8vx3639.jpg" "3D-очки Samsung SSG-5100GB." >}}
+![3D-очки Samsung SSG-5100GB.](https://res.cloudinary.com/yktoo/image/upload/blog/cntuh96tb8vx3639.jpg)
 
 При необходимости можно докупить ещё, рекомендуемая Самсунгом цена — 25 евро. Очки активные, работают от одной батарейки CR2025, которой, как утверждается, хватает на 150 часов просмотра фильмов. Перед первым использованием их необходимо собрать, так как дужки упакованы отдельно от «тельца».
 
 Включаются очки нажатием крохотной белой кнопки сверху — кнопка начинает светиться зелёным цветом, очки подключаются к телевизору, и на экране появляется соответствующее уведомление.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/iv6m5w2a2ake1674.jpg" "Уведомление о подключении 3D-очков." >}}
+![Уведомление о подключении 3D-очков.](https://res.cloudinary.com/yktoo/image/upload/blog/iv6m5w2a2ake1674.jpg)
 
 Просматривать 3D-видео полагается с расстояния от двух до шести метров.
 

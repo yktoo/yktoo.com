@@ -34,11 +34,11 @@ imageCredit: "Фото: Jordan Rowland/Unsplash."
 
 Также хорошо заметна корреляция со страной происхождения; выходцам из Сирии, Эритреи и Сомали приходится тяжелее всего.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uhqyzui7mchoxobwhku1.svg" "Процент домохозяйств с низким доходом по странам происхождения. Источник: CBS." >}}
+![Процент домохозяйств с низким доходом по странам происхождения. Источник: CBS.](https://res.cloudinary.com/yktoo/image/upload/blog/uhqyzui7mchoxobwhku1.svg)
 
 ## Должно стать лучше
 
 Центральное бюро планирования, однако, ожидает, что доля домохозяйств за чертой бедности снизится в {{< year 2019 "этом" >}} году до **7,4%**, а в {{< yearn 2020 "следующем" >}} — до **6,6%**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xix5mhkkm5iqt8boocpy.svg" "Риск оказаться за чертой бедности (графики разорваны из-за пересмотра методики оценки доходов). Источник: CBS." >}}
+![Риск оказаться за чертой бедности (графики разорваны из-за пересмотра методики оценки доходов). Источник: CBS.](https://res.cloudinary.com/yktoo/image/upload/blog/xix5mhkkm5iqt8boocpy.svg)
 

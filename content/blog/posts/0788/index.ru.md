@@ -23,7 +23,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/mkwesrmbluxrbc1eqsmj.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mkwesrmbluxrbc1eqsmj.png" "Сертификат CKAD." >}}
+![Сертификат CKAD.](https://res.cloudinary.com/yktoo/image/upload/blog/mkwesrmbluxrbc1eqsmj.png)
 
 ## Цены
 
@@ -58,7 +58,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/mkwesrmbluxrbc1eqsmj.
 Демо-версию экзамена при желании можно пройти второй раз, но вопросы там будут все те же самые. Правильность решения заданий оценивается по нескольким пунктам автоматизированными проверками: на существование подов, сервисов, на содержимое файлов и т.п. Поскольку время на нём было неограниченно, я решал все задания досконально, и управился примерно за два с половиной часа — с максимальным результатом, **98/98**.
 
 {{< spoiler "Пример результатов пробного теста" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gtgistxyjqygdma09rua.png" "Фрагмент результатов пробного экзамена." >}}
+![Фрагмент результатов пробного экзамена.](https://res.cloudinary.com/yktoo/image/upload/blog/gtgistxyjqygdma09rua.png)
 {{< /spoiler >}}
 
 ## Реальный экзамен
@@ -85,7 +85,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/mkwesrmbluxrbc1eqsmj.
 
 Так или иначе, экзамен я сдал с первого раза, результат — **98** баллов (наверное, из **100**). Для прохождения же достаточно было **66**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sjfxbdvgu872ueu0ovb5.png" "Результаты моего экзамена CKAD." >}}
+![Результаты моего экзамена CKAD.](https://res.cloudinary.com/yktoo/image/upload/blog/sjfxbdvgu872ueu0ovb5.png)
 
 ## Советы
 
@@ -95,7 +95,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/mkwesrmbluxrbc1eqsmj.
 
 Заранее заготовьте меню с закладками на конкретные примеры кода в документации по {{< fl "Kubernetes" >}} и положите это меню на панель закладок, чтобы в два клика открывать требуемое. Моё меню выглядело так:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ac1wwuqrxwsrubwp9xul.png" "Моё меню закладок для экзамена CKAD." >}}
+![Моё меню закладок для экзамена CKAD.](https://res.cloudinary.com/yktoo/image/upload/blog/ac1wwuqrxwsrubwp9xul.png)
 
 Здесь были все три разрешённых адреса, но по факту мне понадобилась только документация, а {{< fl "GitHub" >}} и блог не пригодились — но это, видимо, зависит от заданий.
 
@@ -123,7 +123,7 @@ complete -o default -F __start_kubectl k
 
 На экзамене нельзя пользоваться *никакими* сторонними файлами или записями, поэтому вышеприведённое нужно заучить наизусть. Самую последнюю команду, кстати, заучивать необязательно: её можно получить, набрав `kubectl completion bash | tail` — эта строчка будет в самом конце, нужно будет лишь скопировать её часть до буквы `k`:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nennnwkzqx193w6k5t6g.png" "Как получить команду для автодополнения алиаса `k`." >}}
+![Как получить команду для автодополнения алиаса `k`.](https://res.cloudinary.com/yktoo/image/upload/blog/nennnwkzqx193w6k5t6g.png)
 
 Ну и, главное, после сохранения файла не забудьте применить эти изменения в текущей сессии с помощью:
 

@@ -22,12 +22,12 @@ imageCredit: "Фото: Marco Verch/Flickr/CC-BY 2.0."
 
 **17** вышеупомянутых магазинов перестроят в супермаркеты {{< fl "Jumbo" >}}. О каких конкретно городах идёт речь, должно проясниться в течение ближайших полутора лет. Представитель {{< fl "HEMA" >}} сообщил, что в каждом конкретном случае они будут изучать план соответствующего торгового центра и советоваться с собственниками помещения.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fglb0er945kbgq8s2prh.jpg" "Магазин HEMA. Фото: Marco Verch/Flickr/CC-BY 2.0." >}}
+![Магазин HEMA. Фото: Marco Verch/Flickr/CC-BY 2.0.](https://res.cloudinary.com/yktoo/image/upload/blog/fglb0er945kbgq8s2prh.jpg)
 
 В ноябре две торговые сети [объявили](https://nos.nl/artikel/2309595-hema-kiest-voor-jumbo-en-zet-albert-heijn-aan-de-kant.html) о начале сотрудничества, в рамках которого они, помимо прочего, собираются продавать в своих магазинах товары партнёра. У {{< fl "HEMA" >}} имеются значительные долги, и, уступая часть филиалов {{< fl "Jumbo" >}}, они надеются поправить своё положение.
 
 Также {{< fl "HEMA" >}} станет на ближайшие четыре года одним из спонсоров команды конькобежцев и велогонщиков {{< fl "Team Jumbo Visma" >}}, рассчитывая тем самым повысить узнаваемость свой марки в других странах.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zrwyyxkn5jntsl6mkg1s.jpg" "Супермаркет Jumbo. Фото: Maurits90/Wikimedia/Public domain." >}}
+![Супермаркет Jumbo. Фото: Maurits90/Wikimedia/Public domain.](https://res.cloudinary.com/yktoo/image/upload/blog/zrwyyxkn5jntsl6mkg1s.jpg)
 
 {{< fl "Jumbo" >}} с **650** филиалами является второй по величине сетью супермаркетов в Нидерландах, уступая лишь {{< fl "Albert Heijn" >}}. У {{< fl "HEMA" >}} **750** магазинов в **13** странах.

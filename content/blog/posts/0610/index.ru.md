@@ -27,7 +27,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/aikido/qjurutfuvc0rvq
 
 Семинар длился три часа, каждый из троих учителей вёл в течение часа.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/aikido/qjurutfuvc0rvqgcd7dq.jpg" "Слева направо: Jan Thesing, Tom Dijkman, René Habraken." >}}
+![Слева направо: Jan Thesing, Tom Dijkman, René Habraken.](https://res.cloudinary.com/yktoo/image/upload/blog/aikido/qjurutfuvc0rvqgcd7dq.jpg)
 
 Все трое очень опытные, но при этом заметно разные и по телосложению, и по стилю. Очень любопытно наблюдать за различиями в исполнении техник.
 
@@ -41,7 +41,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/aikido/qjurutfuvc0rvq
 
 Семинар проводился в спорткомплексе {{< fl "SportQube" >}}, очень современном и удобном. Явка составила человек пятьдесят.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/aikido/e4jeh6gkt5zrvonzo0xh.jpg" "Групповое фото после семинара. Фото: Tom Dijkman." >}}
+![Групповое фото после семинара. Фото: Tom Dijkman.](https://res.cloudinary.com/yktoo/image/upload/blog/aikido/e4jeh6gkt5zrvonzo0xh.jpg)
 
 ## Фото
 

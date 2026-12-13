@@ -19,7 +19,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/89594ti5zeur0760.jpg"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/89594ti5zeur0760.jpg" "КДПВ: Mi In-Ear Headphones Pro HD." >}}
+![КДПВ: Mi In-Ear Headphones Pro HD.](https://res.cloudinary.com/yktoo/image/upload/blog/89594ti5zeur0760.jpg)
 
 Наушники я заказал на {{< fl "eBay" >}} после того, как услышал о них несколько очень положительных отзывов. Заявленные характеристики при цене всего лишь около **€21** (вместе с пересылкой в Нидерланды) выглядели любопытно.
 
@@ -34,11 +34,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/89594ti5zeur0760.jpg"
 
 Использование такой конструкции фактически превращает наушник в трёхполосный излучатель, где каждый диапазон (низы, средние и верха) обслуживается отдельным драйвером.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xzj3v19hdqzc3585.jpg" "Наушник изнутри." >}}
+![Наушник изнутри.](https://res.cloudinary.com/yktoo/image/upload/blog/xzj3v19hdqzc3585.jpg)
 
 Все внешние элементы — сами наушники, пульт управления и штеккер — сделаны из металла, анодированного алюминиевого сплава, что очень хорошо выглядит и приятно на ощупь.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3te9opzurkh70051.jpg" "Наушники (рендер Xiaomi)." >}}
+![Наушники (рендер Xiaomi).](https://res.cloudinary.com/yktoo/image/upload/blog/3te9opzurkh70051.jpg)
 
 Чёрные вставки-крышечки сделаны из долговечного и прочного циркониевого стекла.
 
@@ -73,23 +73,23 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/89594ti5zeur0760.jpg"
 
 Поставляется устройство в крепкой картонной коробке, запаянной в пластик. Упаковке явно уделено особое внимание — премиальный продукт, все дела.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i4vezjik6k4y3174.jpg" "Коробка наушников." >}}
+![Коробка наушников.](https://res.cloudinary.com/yktoo/image/upload/blog/i4vezjik6k4y3174.jpg)
 
 Внутри пластиковый бокс с собственно наушниками и картонная коробочка, в которой лежит чехол.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zimgh047toy53187.jpg" "Содержимое коробки." >}}
+![Содержимое коробки.](https://res.cloudinary.com/yktoo/image/upload/blog/zimgh047toy53187.jpg)
 
 Вот всё, что идёт в комплекте: бокс, чехол и инструкция на китайском:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p6st8zgd9cjx0748.jpg" "Комплект поставки." >}}
+![Комплект поставки.](https://res.cloudinary.com/yktoo/image/upload/blog/p6st8zgd9cjx0748.jpg)
 
 В довольно увесистом боксе из толстого пластика лежат хитроумно накрученные на силиконовый держатель наушники, а под ним — три комплекта сменных насадок ({{< fl "XS" >}}, {{< fl "S" >}} и {{< fl "L" >}}). Включая те, что на наушниках ({{< fl "M" >}}), получается целых четыре типоразмера на уши любых габаритов:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cu4peg55jnvq2801.jpg" "Пластиковый бокс и его содержимое." >}}
+![Пластиковый бокс и его содержимое.](https://res.cloudinary.com/yktoo/image/upload/blog/cu4peg55jnvq2801.jpg)
 
 Требуется немало терпения, чтобы размотать провод, уложенный в канавки держателя.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pusover65dr33416.jpg" "Силиконовый держатель." >}}
+![Силиконовый держатель.](https://res.cloudinary.com/yktoo/image/upload/blog/pusover65dr33416.jpg)
 
 Но чтобы его столь же красиво намотать обратно, терпение потребуется просто дьявольское (ангельское). Судя по размерам прилагаемого чехла, мысль конструкторов состояла в том, что наушники будут вкладываться в него именно в боксе.
 
@@ -97,11 +97,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/89594ti5zeur0760.jpg"
 
 Сам наушник выглядит очень похоже на рендер, качество исполнения действительно на высоте. Насадка-вкладыш располагается под углом в 45° к корпусу:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/aivxoij5sw442047.jpg" "Наушник." >}}
+![Наушник.](https://res.cloudinary.com/yktoo/image/upload/blog/aivxoij5sw442047.jpg)
 
 Пульт, также изготовленный из анодированного алюминия и расположенный на проводе правого наушника (около **10 см** ниже него), имеет три кнопки:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/c02bikgpw9f02197.jpg" "Пульт." >}}
+![Пульт.](https://res.cloudinary.com/yktoo/image/upload/blog/c02bikgpw9f02197.jpg)
 
 При подключении к моему {{< fl "Samsung Galaxy Note 4" >}} функции кнопок такие, сверху вниз:
 
@@ -113,7 +113,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/89594ti5zeur0760.jpg"
 
 Увенчан провод длиной чуть больше метра 3,5-миллиметровым штеккером. Штеккер прямой, что, на мой взгляд, лучше загнутого — меньше шансов его ненароком поломать.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o9e0hv4n8qu91967.jpg" "Штеккер." >}}
+![Штеккер.](https://res.cloudinary.com/yktoo/image/upload/blog/o9e0hv4n8qu91967.jpg)
 
 ## Звучание {#sound}
 

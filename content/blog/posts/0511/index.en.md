@@ -80,7 +80,7 @@ The e-visa service is available for nationals of the following countries:
 
 All you need to do to get hold of an e-visa is fill out an application form on the [MFA website](https://evisa.kdmid.ru/en-US) not later than **4** days before entry, and attach your digital photo to it. No other documents are needed.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rkrxiwihc5yjtn06gkuk.png" "Source: electronic-visa.kdmid.ru." >}}
+![Source: electronic-visa.kdmid.ru.](https://res.cloudinary.com/yktoo/image/upload/blog/rkrxiwihc5yjtn06gkuk.png)
 
 What I find the most surprising in this story is that this servce is **free of charge**.
 
@@ -103,6 +103,6 @@ According to the website of the ministry of foreign affairs:
 
 A walk-through from the same website:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nqjcfghh9txrs9d8oztc.png" "Source: electronic-visa.kdmid.ru." >}}
+![Source: electronic-visa.kdmid.ru.](https://res.cloudinary.com/yktoo/image/upload/blog/nqjcfghh9txrs9d8oztc.png)
 
 I think it's a great news, especially when you compare this procedure to the hassle of the [regular application process](0258) for a Russian visa.

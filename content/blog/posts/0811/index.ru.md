@@ -34,4 +34,5 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/n2c84ahuezw8was1foqt.
 
 Не знаю, сколько продержится Украина, от всей души желаю везения и храбрости её защитникам. А организаторам позорной братоубийственной войны — поскорее очутиться на скамье подсудимых в Гааге.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/n2c84ahuezw8was1foqt.png" "" "shadow" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/n2c84ahuezw8was1foqt.png)
+{.shadow}

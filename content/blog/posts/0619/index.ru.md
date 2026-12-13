@@ -29,7 +29,7 @@ imageCredit: "Фото: treinreizigers.nl."
 
 Ещё одним немаловажным отличием от предыдущих испытаний было то, что ранее поездом управлял машинист при помощи различных автоматизированных систем, в этот же раз полностью рулила автоматика. Машинист при этом лишь контролировал ситуацию.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/plw0w1vm4rueul6pa7sf.jpg" "Поезд Arriva. Фото: treinreizigers.nl." >}}
+![Поезд Arriva. Фото: treinreizigers.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/plw0w1vm4rueul6pa7sf.jpg)
 
 ## Потенциал
 

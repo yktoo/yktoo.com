@@ -15,7 +15,7 @@ places:
 
 Насмотревшись [всякого](0146), в последний день мы решили заехать в раскрученный замок с совершенно небельгийским названием Райнхардштайн ([Reinhardstein](http://www.reinhardstein.net/), по-французски {{< fl "Château de Reinhardstein" >}}, по-немецки {{< fl "Burg Reinhardstein" >}}). Замок этот был построен в 1354 году вассалом герцога Люксембурга Венцеля I, которого звали Райнхард Вемский ({{< fl "Reinhard von Weismes" >}}) — отсюда и название, у люксембуржцев с этим строго.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/15plm9roumqp0814.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/15plm9roumqp0814.jpg)
 
 <!--more-->
 
@@ -31,27 +31,27 @@ places:
 
 Справедливый суд, он же здание администрации поселения:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w7u9y7jck6go3350.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/w7u9y7jck6go3350.jpg)
 
 Гид подолгу останавливался в каждой комнате и рассказывал подробности каждой детали в ней на своём франкоголландском. Например, почему одежду хранили в сундуках, когда платяных шкафов ещё не изобрели: чтобы не мялась. Потом один ~~умник~~ изобретатель изобрёл сундук на подставке, чтобы было проще её доставать.
 
 Предложил детям померять шлемы того времени:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0e8rahehs1gm1071.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0e8rahehs1gm1071.jpg)
 
 Я поднял один из этих шлемов — он вытягивает килограмм на пятнадцать, не меньше.
 
 Это помещение для отправления церковной службы (как оно называется?):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fr7a1hcuoq970796.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/fr7a1hcuoq970796.jpg)
 
 Всё очень такое каменное, даже туалет, который, кстати, построен прямо над ручьём:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1g7uh6azgqol1477.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/1g7uh6azgqol1477.jpg)
 
 Не самое уютное жильё, надо признать, хотя посмотреть очень интересно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hqxd5c7w0g270778.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/hqxd5c7w0g270778.jpg)
 
 Это была последняя наша остановка на пути домой (ура-ура!).
 

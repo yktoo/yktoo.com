@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1795525849/rtppqnhigpb6ulurqi9j.jpg" "Изображение: кибермозг." >}}
+![Изображение: кибермозг.](https://res.cloudinary.com/yktoo/image/upload/v1795525849/rtppqnhigpb6ulurqi9j.jpg)
 
 > <i class="fas fa-info-circle"></i> Вы можете подписаться на новости {{< fl "Comentario" >}} в [соответствующем блоге](/series/comentario) или через {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -45,7 +45,8 @@ software: comentario
 
 Капчи реализованы в виде [расширений домена](https://docs.comentario.app/en/configuration/frontend/domain/extensions/), наряду с уже существующими проверками на спам и токсичность. На домене одновременно может быть активна только одна капча. По умолчанию, если активировать любой из доступных провайдеров, она защищает комментирование без регистрации и регистрацию комментаторов.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1795535283/ut58wkkrdo1jfwzdpf1k.png" "Google reCAPTCHA v2 во встроенном Comentario (для разнообразия — на испанском)." "border shadow" >}}
+![Google reCAPTCHA v2 во встроенном Comentario (для разнообразия — на испанском).](https://res.cloudinary.com/yktoo/image/upload/v1795535283/ut58wkkrdo1jfwzdpf1k.png)
+{.border .shadow}
 
 #### Proof of work
 
@@ -59,7 +60,8 @@ software: comentario
 
 Вход в систему тоже защищён, но адаптивно: капча требуется только после [определённого количества неудачных попыток входа](https://docs.comentario.app/en/configuration/backend/dynamic/auth.captcha.login.afterfailures/) подряд (по умолчанию трёх) — как в админке, так и в виджете комментариев. Если капча не настроена, используется {{< fl "Proof of work" >}}, работающая без какой-либо настройки. В результате подбор паролей становится дорогим задолго до блокировки учётной записи, что, в свою очередь, позволяет ослабить лимит блокировки, чтобы никто не мог заблокировать пользователя, просто вводя неверные пароли.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1795535283/poq1vfi22hpr5tp9bcaz.png" "Cloudflare Turnstile, вызванный после нескольких неудачных попыток входа." "border shadow" >}}
+![Cloudflare Turnstile, вызванный после нескольких неудачных попыток входа.](https://res.cloudinary.com/yktoo/image/upload/v1795535283/poq1vfi22hpr5tp9bcaz.png)
+{.border .shadow}
 
 ### Метки экземпляров
 
@@ -69,7 +71,8 @@ software: comentario
 comentario --instance.label=demo --instance.colour=green
 ```
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1795535676/y4gelakpx9cbaf4pda8k.png" "Так теперь раскрашена [демо-админка](https://edge.comentario.app/) Comentario." "border shadow" >}}
+![Так теперь раскрашена [демо-админка](https://edge.comentario.app/) Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1795535676/y4gelakpx9cbaf4pda8k.png)
+{.border .shadow}
 
 Кроме того, у каждой страницы админки теперь есть собственный заголовок ({{< fl "title" >}}), так что ориентироваться во вкладках и истории браузера стало проще.
 

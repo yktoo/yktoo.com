@@ -46,13 +46,13 @@ places:
 
 Сообщали, что в связи с очередями около двухсот человек в день пропускали свои рейсы. Нам, впрочем, крупно повезло, что на стойке регистрации {{< fl "Bulgaria Air" >}} не было вообще никого, в отличие от многих других компаний. Но уже на досмотр стояло несколько сотен человек.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m5hgirys8gt12476.jpg" "Схипхол: очередь на досмотр." >}}
+![Схипхол: очередь на досмотр.](https://res.cloudinary.com/yktoo/image/upload/blog/m5hgirys8gt12476.jpg)
 
 Потом был паспортный контроль — поскольку Болгария не входит в Шенгенскую зону. Причём граждане ЕС проходят через этакий киоск самообслуживания, где компьютер сканирует твой паспорт и сверяет его с твоей же физиономией, — занимает это всё считанные минуты, а все остальные стоят в обычной очереди к пограничникам, что длится около получаса.
 
 Нам повезло, на посадку мы едва поспели, несмотря на то, что приехали за два часа до вылета.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2ivo32tg1chr0851.jpg" "Самолёт Bulgaria Air." >}}
+![Самолёт Bulgaria Air.](https://res.cloudinary.com/yktoo/image/upload/blog/2ivo32tg1chr0851.jpg)
 
 Самолёт попался нам явно не первой молодости. Видимо, {{< fl "Bulgaria Air" >}} — компания не из богатых.
 
@@ -62,70 +62,70 @@ places:
 
 Аэропорт в Софии построен с размахом, вокруг него — зелёные поля с какими-то загадочными письменами. То ли послания инопланетянам, то ли просто слегка обветшавший ландшафтный дизайн.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ge2lduho16881116.jpg" "Софийская аэропортовая письменность." >}}
+![Софийская аэропортовая письменность.](https://res.cloudinary.com/yktoo/image/upload/blog/ge2lduho16881116.jpg)
 
 Едва ступив за порог здания, сразу замечаешь гору с заснеженной вершиной — это {{< wiki "Витоша" "ru" "Витоша" >}}. Зрелище для нас, голландцев, зело непривычное.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0dlosh3d45gr1425.jpg" "Витоша." >}}
+![Витоша.](https://res.cloudinary.com/yktoo/image/upload/blog/0dlosh3d45gr1425.jpg)
 
 ## Софийский метрополитен {#sofia-metro}
 Очень удобно то, что между аэропортом и Софией ходит обычное метро, всего 25-30 минут — и ты в центре. Билет стоит 1,60 лева (**€0,80**).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/njkd56dim5xy0395.jpg" "Софийский метрополитен." >}}
+![Софийский метрополитен.](https://res.cloudinary.com/yktoo/image/upload/blog/njkd56dim5xy0395.jpg)
 
 Поезда метро сильно напоминают российские, особенно интерьером. Меня поразило почти полное отсутствие людей как на станциях, так и в поездах, хотя прилетели мы в понедельник днём.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qfmegov3lp0c2670.jpg" "Поезд метро." >}}
+![Поезд метро.](https://res.cloudinary.com/yktoo/image/upload/blog/qfmegov3lp0c2670.jpg)
 
 Бюджетный экспресс-ремонт трещин в линолеуме:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uiqm4b1ojkac3543.jpg" "Пол в поезде метро." >}}
+![Пол в поезде метро.](https://res.cloudinary.com/yktoo/image/upload/blog/uiqm4b1ojkac3543.jpg)
 
 ## Болгарский язык {#language}
 
 Болгарский очень смешной из-за того, что алфавит в нём точно такой же, как у нас — а слова ну очень другие.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tv0gnzmoplra1205.jpg" "«Натисни»." >}}
+![«Натисни».](https://res.cloudinary.com/yktoo/image/upload/blog/tv0gnzmoplra1205.jpg)
 
 {{< fl "Погледни" >}}-ка:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/twe3rcecftjp1901.jpg" "«Погледни»." >}}
+![«Погледни».](https://res.cloudinary.com/yktoo/image/upload/blog/twe3rcecftjp1901.jpg)
 
 Наушники по-болгарски {{< fl "слушалки" >}}, а очки — {{< fl "очила" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gz1sgc2h8u8o3565.jpg" "«Застраховки»." >}}
+![«Застраховки».](https://res.cloudinary.com/yktoo/image/upload/blog/gz1sgc2h8u8o3565.jpg)
 
 Ну и так далее. {{< fl "Книжарница" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/25qii1qls8570119.jpg" "«Книжарница»." >}}
+![«Книжарница».](https://res.cloudinary.com/yktoo/image/upload/blog/25qii1qls8570119.jpg)
 
 Просьба ничего не спирать:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jcjjgo2oc2wg2937.jpg" "«Не спирай»." >}}
+![«Не спирай».](https://res.cloudinary.com/yktoo/image/upload/blog/jcjjgo2oc2wg2937.jpg)
 
 Зона прибытия:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zl799n035zns3549.jpg" "«Зона пристигащи»." >}}
+![«Зона пристигащи».](https://res.cloudinary.com/yktoo/image/upload/blog/zl799n035zns3549.jpg)
 
 {{< fl "Етажна собственость" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/d7qn55tcdyib3668.jpg" "«Етажна собственость»." >}}
+![«Етажна собственость».](https://res.cloudinary.com/yktoo/image/upload/blog/d7qn55tcdyib3668.jpg)
 
 Задорно оформленные уличные контейнеры для мусора, просто загляденье:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4b4hybyf9o3e2414.jpg" "«Ям пластмаса и метал»." >}}
+![«Ям пластмаса и метал».](https://res.cloudinary.com/yktoo/image/upload/blog/4b4hybyf9o3e2414.jpg)
 
 {{< fl "Алкохоландия" >}} напомнила мне о том, откуда я приехал.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rse7bl1d4svx2092.jpg" "«Алкохоландия»." >}}
+![«Алкохоландия».](https://res.cloudinary.com/yktoo/image/upload/blog/rse7bl1d4svx2092.jpg)
 
 И у них тут фронты, которые спасают страну от чего-то или кого-то.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wupy7w8dypiz1255.jpg" "«НФСБ»." >}}
+![«НФСБ».](https://res.cloudinary.com/yktoo/image/upload/blog/wupy7w8dypiz1255.jpg)
 
 А ещё здесь есть Река. Великая болгарская река Владайя, {{< fl "Владайска река" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ax0daiut0dfp1413.jpg" "Великая река Владайя." >}}
+![Великая река Владайя.](https://res.cloudinary.com/yktoo/image/upload/blog/ax0daiut0dfp1413.jpg)
 
 ## Наследие {#legacy}
 
@@ -133,27 +133,27 @@ places:
 
 Например, здесь есть бездомные люди и бродячие собаки.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hcc0u3qktji11890.jpg" "А я лягу, прилягу." >}}
+![А я лягу, прилягу.](https://res.cloudinary.com/yktoo/image/upload/blog/hcc0u3qktji11890.jpg)
 
 Изредка попадаются российские машины. Кстати, не знаю, почему на одних машинах написано «Полиция», а на других «Жандармерия». Разные ведомства?
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rixl2tdcwo5p2243.jpg" "Жандармы на «Нивах»." >}}
+![Жандармы на «Нивах».](https://res.cloudinary.com/yktoo/image/upload/blog/rixl2tdcwo5p2243.jpg)
 
 Не советское, но соцнаследие, памятник {{< wiki "Trabant" "ru" "Трабанту" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q7a9uzzebxd82203.jpg" "Памятник Трабанту." >}}
+![Памятник Трабанту.](https://res.cloudinary.com/yktoo/image/upload/blog/q7a9uzzebxd82203.jpg)
 
 В сувенирных магазинах частенько попадаются пошлые футболки на тему российской действительности.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hpfqzhbn7ta53026.jpg" "Их не догонят." >}}
+![Их не догонят.](https://res.cloudinary.com/yktoo/image/upload/blog/hpfqzhbn7ta53026.jpg)
 
 Увидев эти футболки, я поинтересовался у продавщицы, как здесь относятся к месьё Путину. Ответ был вполне ожидаемый: без особой приязни.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w0ofgxs1cl432764.jpg" "Кабели." >}}
+![Кабели.](https://res.cloudinary.com/yktoo/image/upload/blog/w0ofgxs1cl432764.jpg)
 
 Ещё здесь очень много сувениров на тему роз: розовое масло, мыло, духи и так далее.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nlc3pfqcojy22981.jpg" "Розовели розовые розы." >}}
+![Розовели розовые розы.](https://res.cloudinary.com/yktoo/image/upload/blog/nlc3pfqcojy22981.jpg)
 
 В целом болгары производят впечатление намного более приветливых людей, нежели наши с вами соотечественники. Охотно помогают, когда у них что-то спрашиваешь, хотя большинство по-английски не говорят. Старшее поколение довольно неплохо понимает и говорит по-русски, но молодёжь — совсем нет. Так же и я на слух его почти не воспринимаю, хотя написанное по-болгарски прочитать довольно просто.
 
@@ -163,7 +163,7 @@ places:
 
 К началу нового тысячелетия правительство страны сделало городу подарок в виде позолоченной статуи Святой Софии, покровительницы города.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eeejdasq2mu11002.jpg" "Статуя Святой Софии." >}}
+![Статуя Святой Софии.](https://res.cloudinary.com/yktoo/image/upload/blog/eeejdasq2mu11002.jpg)
 
 Церковь, однако, имела серьёзные возражения по поводу духовного статуса изваянной женщины, учитывая её немного слишком откровенный наряд. Но поскольку отказываться от подарков не принято, статуя так и возвышается в центре столицы, хотя мнения о том, кто же это на самом деле, разнятся.
 
@@ -173,29 +173,29 @@ places:
 
 А посмотреть там есть на что.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nf4cqy9vtvme0047.jpg" "Сердика." >}}
+![Сердика.](https://res.cloudinary.com/yktoo/image/upload/blog/nf4cqy9vtvme0047.jpg)
 
 Значительная часть этого подземного комплекса была отреставрирована, и порой сложно сказать, что из этого является оригинальным. Кирпичная кладка, во всяком случае, современная.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/98f72c4z70q32005.jpg" "Сердика." >}}
+![Сердика.](https://res.cloudinary.com/yktoo/image/upload/blog/98f72c4z70q32005.jpg)
 
 Это сорокаметровый фрагмент центральной улицы, называвшейся {{< fl "Cardo Maximus" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t8rzua2dzszu2241.jpg" "Сердика. Cardo Maximus." >}}
+![Сердика. Cardo Maximus.](https://res.cloudinary.com/yktoo/image/upload/blog/t8rzua2dzszu2241.jpg)
 
 Бродя среди руин, сразу вспоминаешь Рим, где тоже прямо посреди города лежат обломки древних колонн и портиков. Только масштаб здесь, конечно, поменьше.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r2fh1scdhh970742.jpg" "Сердика." >}}
+![Сердика.](https://res.cloudinary.com/yktoo/image/upload/blog/r2fh1scdhh970742.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4zpihbw8cn043317.jpg" "Сердика." >}}
+![Сердика.](https://res.cloudinary.com/yktoo/image/upload/blog/4zpihbw8cn043317.jpg)
 
 Чтобы обеспечить приток света к подземным реликвиям, в проспекте Независимости построили три огромных выпуклых окна. Лувр — не Лувр, но смотрится это очень симпатично.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0skn5xlhb9wo1979.jpg" "Окна в Сердику." >}}
+![Окна в Сердику.](https://res.cloudinary.com/yktoo/image/upload/blog/0skn5xlhb9wo1979.jpg)
 
 Изнутри это выглядит так:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qt1ymazenv1j1495.jpg" "Сердика изнутри." >}}
+![Сердика изнутри.](https://res.cloudinary.com/yktoo/image/upload/blog/qt1ymazenv1j1495.jpg)
 
 ## Храмы {#churches}
 
@@ -205,103 +205,103 @@ places:
 
 Там же, напротив Святой Софии, находится церковь {{< wiki "Собор_Святой_Недели_(София)" "ru" "Святой Недели" >}} ({{< fl "Света Неделя" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/klaqmyumxr872632.jpg" "Собор Святой Недели." >}}
+![Собор Святой Недели.](https://res.cloudinary.com/yktoo/image/upload/blog/klaqmyumxr872632.jpg)
 
 В современной истории собор печально известен тем, что в 1925 году радикальное крыло болгарской компартии устроило здесь взрыв, стремясь убить как можно больше военных и политиков, собравшихся на отпевание генерала Константина Георгиева. Тогда погибло более ста человек.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xfhn16igsr372209.jpg" "Собор Святой Недели." >}}
+![Собор Святой Недели.](https://res.cloudinary.com/yktoo/image/upload/blog/xfhn16igsr372209.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9tz94lfegw7w0177.jpg" "Внутри собора Святой Недели." >}}
+![Внутри собора Святой Недели.](https://res.cloudinary.com/yktoo/image/upload/blog/9tz94lfegw7w0177.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7odgew5wmh082458.jpg" "Внутри собора Святой Недели." >}}
+![Внутри собора Святой Недели.](https://res.cloudinary.com/yktoo/image/upload/blog/7odgew5wmh082458.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r0jo86hxbup60724.jpg" "Внутри собора Святой Недели." >}}
+![Внутри собора Святой Недели.](https://res.cloudinary.com/yktoo/image/upload/blog/r0jo86hxbup60724.jpg)
 
 ### Ротонда Святого Георгия
 
 Ещё один знаменитый храм, а также старейшая церковь Софии: {{< wiki "Ротонда_Святого_Георгия" "ru" "ротонда Св. Георгия" >}}, построенная аж в **IV** веке.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ktov0dy3j94y3021.jpg" "Ротонда Св. Георгия." >}}
+![Ротонда Св. Георгия.](https://res.cloudinary.com/yktoo/image/upload/blog/ktov0dy3j94y3021.jpg)
 
 Ротонда означает церковь круглой формы. Для своего почтенного возраста в **1600** с лишком лет она, надо отметить, неплохо сохранилась.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/379ifrktdd6s3559.jpg" "Ротонда Св. Георгия." >}}
+![Ротонда Св. Георгия.](https://res.cloudinary.com/yktoo/image/upload/blog/379ifrktdd6s3559.jpg)
 
 Крохотная церковь окружена со всех сторон зданиями, в частности, резиденцией Президента страны (о которой ниже).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k130v48436ci1442.jpg" "Ротонда Св. Георгия." >}}
+![Ротонда Св. Георгия.](https://res.cloudinary.com/yktoo/image/upload/blog/k130v48436ci1442.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/teegm7yi1aw72282.jpg" "Ротонда Св. Георгия." >}}
+![Ротонда Св. Георгия.](https://res.cloudinary.com/yktoo/image/upload/blog/teegm7yi1aw72282.jpg)
 
 Прямо напротив ротонды удобно расположился ночной клуб «Арбат».
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6z7ogxpeuv7a1746.jpg" "Парикмахерская и ночной клуб напротив ротонды." >}}
+![Парикмахерская и ночной клуб напротив ротонды.](https://res.cloudinary.com/yktoo/image/upload/blog/6z7ogxpeuv7a1746.jpg)
 
 ### Храм Святой Параскевы
 
 Крохотная церковь Св. Параскевы (Петки), построенная в 1241 году, расположена в непосредственной близости от вышеупомянутой Сердики, и, подобно ей, находится ниже уровня улиц.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/30jymohh1xfx0400.jpg" "Церковь Св. Петки." >}}
+![Церковь Св. Петки.](https://res.cloudinary.com/yktoo/image/upload/blog/30jymohh1xfx0400.jpg)
 
 Более того, это здание с очень любопытной кладкой из разноцветных камней ещё и утоплено в землю. Храм был построен во время османского ига, и в то время правила запрещали христианам возводить храмы выше, чем мусульманин (да, именно мусульманин) на коне.
 
 Ещё она являет собой классический пример официального ~~идиотизма~~ вандализма: около входа повешен кондиционер, заметно уродующий лик храма.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hzij6b2fpmea0254.jpg" "Церковь Св. Петки." >}}
+![Церковь Св. Петки.](https://res.cloudinary.com/yktoo/image/upload/blog/hzij6b2fpmea0254.jpg)
 
 Внутри смогут поместиться от силы человек десять.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s2yhp8wh9rhy1339.jpg" "Церковь Св. Петки: внутреннее убранство." >}}
+![Церковь Св. Петки: внутреннее убранство.](https://res.cloudinary.com/yktoo/image/upload/blog/s2yhp8wh9rhy1339.jpg)
 
 Также внутри находится традиционная церковная лавка. В которой продают инструкцию по бессмертию.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rnhndf43yht00849.jpg" "Церковь Св. Петки." >}}
+![Церковь Св. Петки.](https://res.cloudinary.com/yktoo/image/upload/blog/rnhndf43yht00849.jpg)
 
 ### Собор Александра Невского
 
 Сравнительно современный {{< wiki "Храм-памятник_Александра_Невского" "ru" "Кафедральный Собор Александра Невского" >}} был построен в 1908 году в качестве благодарности русской армии, тридцатью годами ранее освободившей Софию от турков.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fd2hz03xmrwe1974.jpg" "Собор Александра Невского." >}}
+![Собор Александра Невского.](https://res.cloudinary.com/yktoo/image/upload/blog/fd2hz03xmrwe1974.jpg)
 
 Этот самый крупный храм Софии, изначально названный в честь русского полководца, впоследствии несколько раз переименовывался — в ритме с колебаниями общественного мнения о Российской державе, но в итоге всё-таки носит его имя.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0tbom9yp6kqe2297.jpg" "Собор Александра Невского." >}}
+![Собор Александра Невского.](https://res.cloudinary.com/yktoo/image/upload/blog/0tbom9yp6kqe2297.jpg)
 
 Рядом с собором я увидел не то сумасшедшего, не то религиозного фанатика (что, в общем-то, одно и то же), стоящего на коленях и голосящего благим матом на всю округу что-то на болгарском.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/j6yahiqzttzq2566.jpg" "Городской сумасшедший." >}}
+![Городской сумасшедший.](https://res.cloudinary.com/yktoo/image/upload/blog/j6yahiqzttzq2566.jpg)
 
 Вход в многочисленные церкви Софии бесплатен, но для фотосъёмки обычно требуется купить разрешение. За его наличием строго следит дьячок, резво подскакивающий к пытающимся сделать фото и вежливо просящий это надлежащим образом оформить. Для данного храма такса составляет **10 лв** (**€5**).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bqabazeqhkh82192.jpg" "Разрешение на фотосъёмку." >}}
+![Разрешение на фотосъёмку.](https://res.cloudinary.com/yktoo/image/upload/blog/bqabazeqhkh82192.jpg)
 
 Внушительно:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kc2i5hradddu1274.jpg" "Внутри Александро-Невского собора." >}}
+![Внутри Александро-Невского собора.](https://res.cloudinary.com/yktoo/image/upload/blog/kc2i5hradddu1274.jpg)
 
 Главный купол имеет высоту в 45 метров.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ptvf2j9pi7w50524.jpg" "Собор Александра Невского: главный купол." >}}
+![Собор Александра Невского: главный купол.](https://res.cloudinary.com/yktoo/image/upload/blog/ptvf2j9pi7w50524.jpg)
 
 Вообще говоря, новостройки подобно этой, несмотря на размеры, почему-то производят меньше впечатления, чем многовековые реликвии.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/07ijtpdktixh1889.jpg" "Собор Александра Невского: витражи." >}}
+![Собор Александра Невского: витражи.](https://res.cloudinary.com/yktoo/image/upload/blog/07ijtpdktixh1889.jpg)
 
 Болгарский язык в основном довольно читаем, но всё с какими-то причудами.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jj71ugkp2e2n1354.jpg" "Собор Александра Невского: «Управление на храма»." >}}
+![Собор Александра Невского: «Управление на храма».](https://res.cloudinary.com/yktoo/image/upload/blog/jj71ugkp2e2n1354.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/482zg2h1gqi92037.jpg" "Собор Александра Невского: свечи." >}}
+![Собор Александра Невского: свечи.](https://res.cloudinary.com/yktoo/image/upload/blog/482zg2h1gqi92037.jpg)
 
 Я часто обращаю внимание на решётки ворот, мне всегда интересно, как рождаются такие вот затейливые орнаменты. А особенно как их изготавливают.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/j1boi1ra7r962291.jpg" "Собор Александра Невского: решётка ворот." >}}
+![Собор Александра Невского: решётка ворот.](https://res.cloudinary.com/yktoo/image/upload/blog/j1boi1ra7r962291.jpg)
 
 ### Мечеть Баня Баши
 
 {{< wiki "Мечеть_Баня_Баши" "ru" "Мечеть Баня Баши" >}}, центральная городская мечеть, была построена в **XVI** веке, в период османского ига. Это единственная действующая мечеть в Софии, одна из немногих уцелевших после того, как турки были побеждены.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/644nfgh3suv32247.jpg" "Мечеть Баня Баши." >}}
+![Мечеть Баня Баши.](https://res.cloudinary.com/yktoo/image/upload/blog/644nfgh3suv32247.jpg)
 
 ## Фонтаны, цветы и львы {#fountains-flowers-lions}
 
@@ -311,63 +311,63 @@ places:
 
 Перед {{< wiki "Национальный_театр_Ивана_Вазова" "ru" "Национальным театром Ивана Вазова" >}} принимает душ совершенно нагая девушка.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sxms7pb6f1l92082.jpg" "Фонтан у Национального театра Ивана Вазова." >}}
+![Фонтан у Национального театра Ивана Вазова.](https://res.cloudinary.com/yktoo/image/upload/blog/sxms7pb6f1l92082.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/iwcppc86rus80632.jpg" "Фонтан у Национального театра Ивана Вазова." >}}
+![Фонтан у Национального театра Ивана Вазова.](https://res.cloudinary.com/yktoo/image/upload/blog/iwcppc86rus80632.jpg)
 
 И сиреневые тюльпаны, последний писк цветочной моды:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ci8sp39o7uqj2623.jpg" "Цветы у Национального театра Ивана Вазова." >}}
+![Цветы у Национального театра Ивана Вазова.](https://res.cloudinary.com/yktoo/image/upload/blog/ci8sp39o7uqj2623.jpg)
 
 Сам Национальный театр, главный театр страны и одна из достопримечательностей города, содержится в отличном состоянии:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8bwu72g9oohq2888.jpg" "Национальный театр Ивана Вазова." >}}
+![Национальный театр Ивана Вазова.](https://res.cloudinary.com/yktoo/image/upload/blog/8bwu72g9oohq2888.jpg)
 
 Меня вообще поразила чистота и ухоженность улиц Софии — нигде ни соринки. Но вот с тротуарами, особенно вне центра, часто беда — плитка то провалена, то вздыблена, а то и вообще качается под ногами. Но в целом для такой вовсе небогатой страны инфраструктура, по-моему, на должном уровне. Учитывая, к примеру, что вот на эту модную жёлтую брусчатку, которой вымощен центр города, им много лет назад пришлось взять кредит:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1mcpkjypmdo50962.jpg" "Жёлтая брусчатка на пр. Независимости." >}}
+![Жёлтая брусчатка на пр. Независимости.](https://res.cloudinary.com/yktoo/image/upload/blog/1mcpkjypmdo50962.jpg)
 
 В связи с этой брусчаткой у горожан в ходу шутка про {{< wiki "Дорога,_вымощенная_жёлтым_кирпичом" "ru" "страну Оз" >}}. Но шутки шутками, а муниципалитет тот кредит до сих пор выплачивает.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v1lfzsyzjdi31351.jpg" "Жёлтая брусчатка на бульваре Витоша." >}}
+![Жёлтая брусчатка на бульваре Витоша.](https://res.cloudinary.com/yktoo/image/upload/blog/v1lfzsyzjdi31351.jpg)
 
 ### Городской исторический музей
 
 Но вернёмся к нашим фонтанам. Музей истории города тоже содержится в изумительном состоянии:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6l52wznbnj862089.jpg" "Городской исторический музей." >}}
+![Городской исторический музей.](https://res.cloudinary.com/yktoo/image/upload/blog/6l52wznbnj862089.jpg)
 
 Отдельно отмечу клумбу с сиреневыми тюльпанами. И, разумеется, фонтан:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2xnyw7xqez870698.jpg" "Фонтан перед музеем." >}}
+![Фонтан перед музеем.](https://res.cloudinary.com/yktoo/image/upload/blog/2xnyw7xqez870698.jpg)
 
 ### Резиденция Президента Болгарии
 
 Ранее упоминавшаяся резиденция Президента Болгарии — весьма, кстати, скромная:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ju6a4wx2andy2664.jpg" "Резиденция Президента Болгарии." >}}
+![Резиденция Президента Болгарии.](https://res.cloudinary.com/yktoo/image/upload/blog/ju6a4wx2andy2664.jpg)
 
 Перед ней денно и нощно стоят с невозмутимым видом два молодца. В былые времена, говорят, эти гвардейцы были самыми завидными женихами во всём городе, потому что они обязаны были быть высокими и стройными, и зарплата у них тоже была высокая ~~и стройная~~. Но у девушек, желающих связать свою судьбу с одним из них, была одна административная трудность — кандитатура невесты рассматривалась официальной комиссией в течение полугода, после чего выносился вердикт, может ли данный брак состояться.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w70odzdqdpcj0928.jpg" "Резиденция Президента Болгарии: гвардейцы." >}}
+![Резиденция Президента Болгарии: гвардейцы.](https://res.cloudinary.com/yktoo/image/upload/blog/w70odzdqdpcj0928.jpg)
 
 Перед резиденцией — конечно же — фонтан. С крутящимися форсунками, красиво заплетающими струи воды:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/frig8qa2f7a53508.jpg" "Фонтан перед резиденцией Президента." >}}
+![Фонтан перед резиденцией Президента.](https://res.cloudinary.com/yktoo/image/upload/blog/frig8qa2f7a53508.jpg)
 
 Кроме фонтана перед зданием стояла большая толпа телерепортёров. Как нам объяснили, население города против чего-то протестует, а репортёры это всё, стало быть, доблестно освещают.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/epargd8u7mh33007.jpg" "Резиденция Президента Болгарии: репортёры." >}}
+![Резиденция Президента Болгарии: репортёры.](https://res.cloudinary.com/yktoo/image/upload/blog/epargd8u7mh33007.jpg)
 
 Но в тот момент перед резиденцией, не считая репортёров, не было ни души.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/omo9kknjyito3060.jpg" "Резиденция Президента Болгарии: репортёры." >}}
+![Резиденция Президента Болгарии: репортёры.](https://res.cloudinary.com/yktoo/image/upload/blog/omo9kknjyito3060.jpg)
 
 ### Парк НДК
 
 Самая высокая концентрация фонтанов, однако, в парке Национального Дворца Культуры, НДК. Сначала, как водится, достопримечательность, как вы думаете, что это?
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/diod6okdnvtt1850.jpg" "Достопримечательность." >}}
+![Достопримечательность.](https://res.cloudinary.com/yktoo/image/upload/blog/diod6okdnvtt1850.jpg)
 
 Это вовсе не то, что вы подумали — если вы вообще что-нибудь об этой достопримечательности подумали.
 
@@ -375,83 +375,83 @@ places:
 
 И фонтаны, конечно, тоже имеются — они идут вдоль всей аллеи до самого́ Национального Дворца Культуры.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u2fz62buaik91807.jpg" "Фонтаны перед НДК." >}}
+![Фонтаны перед НДК.](https://res.cloudinary.com/yktoo/image/upload/blog/u2fz62buaik91807.jpg)
 
 И цветы, да, много цветов. Здесь почему-то не тюльпаны.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ffh34ccbc85h1200.jpg" "Цветы перед НДК." >}}
+![Цветы перед НДК.](https://res.cloudinary.com/yktoo/image/upload/blog/ffh34ccbc85h1200.jpg)
 
 Смотрится всё это, за исключением памятника, по-моему, неплохо.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qlpfq0hpbkbr3548.jpg" "Фонтаны перед НДК." >}}
+![Фонтаны перед НДК.](https://res.cloudinary.com/yktoo/image/upload/blog/qlpfq0hpbkbr3548.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4bl24d3aqi2x3524.jpg" "Фонтаны перед НДК." >}}
+![Фонтаны перед НДК.](https://res.cloudinary.com/yktoo/image/upload/blog/4bl24d3aqi2x3524.jpg)
 
 Фонтанов вдоль аллеи софийцам показалось мало, и они решили ещё добавить один, большой. В правильную погоду из правильного места на нём можно увидеть радугу:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wuttu49n25sk3311.jpg" "Главфонтан перед НДК и радуга." >}}
+![Главфонтан перед НДК и радуга.](https://res.cloudinary.com/yktoo/image/upload/blog/wuttu49n25sk3311.jpg)
 
 Там же в парке стоит ещё один загадочный, трудно идентифицируемый монумент. Он вроде бы состоит из букв, а вроде бы и нет:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6qxmllot1ehx1571.jpg" "Помятник незнамо чему." >}}
+![Помятник незнамо чему.](https://res.cloudinary.com/yktoo/image/upload/blog/6qxmllot1ehx1571.jpg)
 
 В вечернее время фонтаны в парке подсвечиваются:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7sxhxw0e194d2805.jpg" "Фонтаны ночью." >}}
+![Фонтаны ночью.](https://res.cloudinary.com/yktoo/image/upload/blog/7sxhxw0e194d2805.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l3kze3dgg71x3468.jpg" "Фонтаны ночью." >}}
+![Фонтаны ночью.](https://res.cloudinary.com/yktoo/image/upload/blog/l3kze3dgg71x3468.jpg)
 
 ### Георгий Победоносец
 
 Георгий Победоносец, повергающий ~~покемона~~ змия:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/me1k8jg5yqs02938.jpg" "Георгий Победоносец." >}}
+![Георгий Победоносец.](https://res.cloudinary.com/yktoo/image/upload/blog/me1k8jg5yqs02938.jpg)
 
 Вместо фонтана тут так, фонтанчик, из которого любят утолять жажду голуби:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t1uaz9du5uqv3090.jpg" "Пьющий голубь." >}}
+![Пьющий голубь.](https://res.cloudinary.com/yktoo/image/upload/blog/t1uaz9du5uqv3090.jpg)
 
 ### Национальная библиотека Кирилла и Мефодия
 
 Больше всего цветов, по-моему, у здания {{< wiki "Национальная_библиотека_Святых_Кирилла_и_Мефодия" "ru" "Национальной библиотеки" >}}. Городские власти постарались на славу:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1moeor574kj20410.jpg" "Национальная библиотека Кирилла и Мефодия." >}}
+![Национальная библиотека Кирилла и Мефодия.](https://res.cloudinary.com/yktoo/image/upload/blog/1moeor574kj20410.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uiwgsgnieqgs2346.jpg" "Цветы." >}}
+![Цветы.](https://res.cloudinary.com/yktoo/image/upload/blog/uiwgsgnieqgs2346.jpg)
 
 ### Памятник Неизвестному Солдату
 
 Ещё один артефакт советской эпохи, но уже не такой страшный — Памятник Неизвестному Солдату:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/d3ubukvc3ele3513.jpg" "Памятник Неизвестному Солдату." >}}
+![Памятник Неизвестному Солдату.](https://res.cloudinary.com/yktoo/image/upload/blog/d3ubukvc3ele3513.jpg)
 
 Роль фонтана в этот раз играет Вечный огонь:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/czlgo10qfyso3509.jpg" "Памятник Неизвестному Солдату: вечный огонь." >}}
+![Памятник Неизвестному Солдату: вечный огонь.](https://res.cloudinary.com/yktoo/image/upload/blog/czlgo10qfyso3509.jpg)
 
 И здесь без сиреневых тюльпанов не обошлось:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cfnngu8ox0ap0767.jpg" "Памятник Неизвестному Солдату: цветы." >}}
+![Памятник Неизвестному Солдату: цветы.](https://res.cloudinary.com/yktoo/image/upload/blog/cfnngu8ox0ap0767.jpg)
 
 Неподалёку расположен какой-то археологический экспонат, описания которого я, к сожалению, не нашёл. Он расположен несколько ниже уровня улицы и накрыт изумительно сделанным стеклянным куполом. Просто {{< fl "Apple Store" >}} какой-то, ей-богу!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/shq2227wpasb3369.jpg" "Стеклянный купол над экспонатом." >}}
+![Стеклянный купол над экспонатом.](https://res.cloudinary.com/yktoo/image/upload/blog/shq2227wpasb3369.jpg)
 
 А вот то, что под куполом:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4l6ed604uwm81396.jpg" "Экспонат." >}}
+![Экспонат.](https://res.cloudinary.com/yktoo/image/upload/blog/4l6ed604uwm81396.jpg)
 
 Сделано это настолько красиво и аккуратно, что просто восхищение берёт!
 
 А вот ещё один болгарский фетиш: лев. Львы здесь везде — даже национальная валюта зовётся «лев»:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wyawc2xu0vut2862.jpg" "Лев у Памятника Неизвестному Солдату." >}}
+![Лев у Памятника Неизвестному Солдату.](https://res.cloudinary.com/yktoo/image/upload/blog/wyawc2xu0vut2862.jpg)
 
 Львы стоят и перед Дворцом Правосудия, перед которым тоже было много репортёров:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uxhc7elfj9pa0618.jpg" "Дворец Правосудия." >}}
+![Дворец Правосудия.](https://res.cloudinary.com/yktoo/image/upload/blog/uxhc7elfj9pa0618.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/20ixvcb1m6zi3439.jpg" "Дворец Правосудия." >}}
+![Дворец Правосудия.](https://res.cloudinary.com/yktoo/image/upload/blog/20ixvcb1m6zi3439.jpg)
 
 ## Free Sofia Tour {#free-sofia-tour}
 
@@ -459,7 +459,7 @@ places:
 
 Мы узнали об этой экскурсии совершенно случайно, спросив у проходящей мимо процессии, и на следующий день не преминули ей воспользоваться. На следующий день мы пришли к 11:00, и народу набралось столько, что нас разбили на две группы. Нашим гидом был молодой парень со смешным именем Славян ([Slavyan Kanovsky](https://www.facebook.com/slavyan)).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nr3zon8buqbn2093.jpg" "Free Sofia Tour: Славян." >}}
+![Free Sofia Tour: Славян.](https://res.cloudinary.com/yktoo/image/upload/blog/nr3zon8buqbn2093.jpg)
 
 Вот по такой табличке, которую он держит в руках, вы можете опознать этот тур, придя в к означенному времени к Дворцу Правосудия.
 
@@ -467,15 +467,15 @@ places:
 
 Славян повёл нашу группу по маршруту, попутно рассказывая самые разнообразные факты из истории Софии. Рассказчик он отличный и с хорошим чувством юмора.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tcrd4e1ztuc73295.jpg" "Free Sofia Tour." >}}
+![Free Sofia Tour.](https://res.cloudinary.com/yktoo/image/upload/blog/tcrd4e1ztuc73295.jpg)
 
 Несколько раз он проводил викторину: задавал вопрос и тому, кто первый ответил правильно, давал конфету.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eima20rdr4oi3640.jpg" "Free Sofia Tour." >}}
+![Free Sofia Tour.](https://res.cloudinary.com/yktoo/image/upload/blog/eima20rdr4oi3640.jpg)
 
 Кульминацией экскурсии стало импровизированная постановка на тему новейшей истории страны, с туристами в качестве актёров (включая и вашего покорногу слугу):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cjw7gvsadd9m3511.jpg" "Free Sofia Tour." >}}
+![Free Sofia Tour.](https://res.cloudinary.com/yktoo/image/upload/blog/cjw7gvsadd9m3511.jpg)
 
 Если вы понимаете английский и вам интересно, [вот видео](/video/tracks/z_MYNcTPmww) действа.
 
@@ -489,128 +489,129 @@ places:
 
 Вместо билетёра на входе нас встретило вот это мохнатое существо, судя по всему, постоянно проживающее на территории музея и деловито расхаживающее среди пушек и танков.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s5oidxvrpmb01100.jpg" "Военно-исторический кот." >}}
+![Военно-исторический кот.](https://res.cloudinary.com/yktoo/image/upload/blog/s5oidxvrpmb01100.jpg)
 
 Ниже будет много фотографий военной техники, для ценителей.
 
 Не вполне военный, до довольно исторический «Трабант 601», символ вступления страны в НАТО в 2004 году:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w8ath86y7cxp2112.jpg" "Трабант 601." >}}
+![Трабант 601.](https://res.cloudinary.com/yktoo/image/upload/blog/w8ath86y7cxp2112.jpg)
 
 Танк **Т-34-85**, 1994 год. Масса 32 т, скорость на шоссе до 55 км/ч, запас хода 360 км:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rbm9hg00e8nn0336.jpg" "Танк Т-34-85." >}}
+![Танк Т-34-85.](https://res.cloudinary.com/yktoo/image/upload/blog/rbm9hg00e8nn0336.jpg)
 
 85-мм зенитное орудие **52-К**, 1939 год. Масса 4,3 т, калибр 85 мм, дальнобойность: горизонтальная 9&nbsp;000 м, вертикальная 15&nbsp;600 м, вес снаряда 9,54 кг:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zpzr38kwauf21344.jpg" "Зенитное орудие 52-К." >}}
+![Зенитное орудие 52-К.](https://res.cloudinary.com/yktoo/image/upload/blog/zpzr38kwauf21344.jpg)
 
 Гусеничный бульдозер **БАТ-1М**, 1960-е годы. Масса 27,5 т, скорость на шоссе до 36 км/ч, запас хода 500 км.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1oev4l51ik2g0805.jpg" "Гусеничный бульдозер БАТ-1М." >}}
+![Гусеничный бульдозер БАТ-1М.](https://res.cloudinary.com/yktoo/image/upload/blog/1oev4l51ik2g0805.jpg)
 
 Транспортер-амфибия ПТС, 1965 год. Масса 22,7 т, скорость на шоссе до 42 км/ч, на воде 10-12 км/ч, запас хода 300 км.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/drudgw3zspmn2114.jpg" "Транспортер-амфибия ПТС." >}}
+![Транспортер-амфибия ПТС.](https://res.cloudinary.com/yktoo/image/upload/blog/drudgw3zspmn2114.jpg)
 
 А вот это любопытная штука, раньше я не знал, что такие существуют: траншейная машина **БТМ-1М**, СССР, 1959 г. Предназначена для выкапывания и закапывания окопов. Масса 27,5 т, скорость на шоссе до 36 км/ч, запас хода 450 км.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ckjcfog63i9h1983.jpg" "Траншейная машина БТМ-1М." >}}
+![Траншейная машина БТМ-1М.](https://res.cloudinary.com/yktoo/image/upload/blog/ckjcfog63i9h1983.jpg)
 
 Миниатюрный танк **Hotchkiss H-39**, Франция, 1939 год. Масса 12 т, скорость на шоссе до 36 км/ч, запас хода 150 км:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/damf513kx1bk0153.jpg" "Танк Hotchkiss H-39." >}}
+![Танк Hotchkiss H-39.](https://res.cloudinary.com/yktoo/image/upload/blog/damf513kx1bk0153.jpg)
 
 Танк **Škoda LT-35**, Чехословакия, 1935 год. Масса 10,5 т, скорость на шоссе до 34 км/ч, запас хода 190 км:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6poynq97irgj3589.jpg" "Танк Škoda LT-35." >}}
+![Танк Škoda LT-35.](https://res.cloudinary.com/yktoo/image/upload/blog/6poynq97irgj3589.jpg)
 
 60-мм самоходная миномётная установка **FN 4 RM 62 / F.AB**, 1962 год. Калибр 60 мм, масса 8,8 т, скорострельность 20-25 выс./мин., дальность до 1&nbsp;700 м, макс. скорость 110 км/ч, запас хода 600 км:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8ribq53qgewg1489.jpg" "Самоходная миномётная установка FN 4 RM 62 / F.AB." >}}
+![Самоходная миномётная установка FN 4 RM 62 / F.AB.](https://res.cloudinary.com/yktoo/image/upload/blog/8ribq53qgewg1489.jpg)
 
 Передвижной радиовысотомер **ПРВ-11 «Вершина»**, 1961 год. Длина волны 8-10 см, дальность обнаружения до 400 км, макс. высота объекта 85 км, точность 500 м:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qwcmfii9mda80633.jpg" "Передвижной радиовысотомер ПРВ-11 «Вершина»." >}}
+![Передвижной радиовысотомер ПРВ-11 «Вершина».](https://res.cloudinary.com/yktoo/image/upload/blog/qwcmfii9mda80633.jpg)
 
 Станция наведения **СНР 1С32** зенитно-ракетного комплекса **2К11М СА-4 «Круг»-М1**, 1974 год. Масса 24 т, дальность обнаружения до 150 км, дальность перехвата от 115 км, макс. скорость 35 км/ч, запас хода 780 км:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xsgh3supv6b82366.jpg" "Станция наведения СНР 1С32." >}}
+![Станция наведения СНР 1С32.](https://res.cloudinary.com/yktoo/image/upload/blog/xsgh3supv6b82366.jpg)
 
 Самоходная пусковая установка **КС-41 2П24** зенитно-ракетного комплекса **2К11М СА-4 «Круг»-М1**, 1974 год. Масса 24 т, вес ракеты 2,6 т, вес боеголовки 150 кг, макс. скорость ракеты 1000 м/с, дальность 45 км, диапазон высот поражения 150-23&nbsp;500 м, макс. скорость установки 35 км/ч, запас хода 780 км:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vk7lt4h92g882333.jpg" "Самоходная пусковая установка КС-41 2П24." >}}
+![Самоходная пусковая установка КС-41 2П24.](https://res.cloudinary.com/yktoo/image/upload/blog/vk7lt4h92g882333.jpg)
 
 Индукционный миноискатель **ДИМ-М**, 1960 год. Полный привод, глубина обнаружения мин 0,25 м, размер области поиска 0,7×2,2 м, скорость в режиме поиска 10 км/ч, макс. скорость 100 км/ч, запас хода 420 км:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/feasybgznd491855.jpg" "Индукционный миноискатель ДИМ-М." >}}
+![Индукционный миноискатель ДИМ-М.](https://res.cloudinary.com/yktoo/image/upload/blog/feasybgznd491855.jpg)
 
 Передвижной кодовый неоновый светомаяк **КНС-4П**, 1964 год. Полный привод, вес 7,5 т, режимы работы: кодовый (сигналами Морзе) и постоянный:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8ry3lbh8b54k1410.jpg" "Неоновый светомаяк КНС-4П." >}}
+![Неоновый светомаяк КНС-4П.](https://res.cloudinary.com/yktoo/image/upload/blog/8ry3lbh8b54k1410.jpg)
 
 Учебно-боевой истребитель **МиГ-23 УБ**, 1976 год. Взлётная масса 18 т, потолок 18 тыс. м, макс. скорость 2400 км/ч, дальность полёта 2000 км:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cwxt9kg63dy51211.jpg" "Истребитель МиГ-23 УБ." >}}
+![Истребитель МиГ-23 УБ.](https://res.cloudinary.com/yktoo/image/upload/blog/cwxt9kg63dy51211.jpg)
 
 Учебно-боевой истребитель **МиГ-21 УМ**, 1974 год. Взлётная масса 9,3 т, потолок 18&nbsp;200 м, макс. скорость 2230 км/ч, дальность полёта 1420 км:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0vw4a23oyo771032.jpg" "Истребитель МиГ-21 УМ." >}}
+![Истребитель МиГ-21 УМ.](https://res.cloudinary.com/yktoo/image/upload/blog/0vw4a23oyo771032.jpg)
 
 Многоцелевой истребитель **Tornado GR-1B**, Германия, 1978 год. Взлётная масса 27 т, потолок 15&nbsp;000 м, макс. скорость 2,2 М (~2400 км/ч), дальность полёта 3890 км:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o86j1xhw8rph2942.jpg" "Истребитель Tornado GR-1B." >}}
+![Истребитель Tornado GR-1B.](https://res.cloudinary.com/yktoo/image/upload/blog/o86j1xhw8rph2942.jpg)
 
 Многоцелевой истребитель **МиГ-21 БИС**, 1983 год. Взлётная масса 10,4 т, потолок 17&nbsp;500 м, макс. скорость 2175 км/ч, дальность полёта 1470 км:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vll367kptvbj2601.jpg" "Истребитель МиГ-21 БИС." >}}
+![Истребитель МиГ-21 БИС.](https://res.cloudinary.com/yktoo/image/upload/blog/vll367kptvbj2601.jpg)
+
 И ещё один:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7w4jp0pk6kz62765.jpg" "Истребитель МиГ-21 БИС." >}}
+![Истребитель МиГ-21 БИС.](https://res.cloudinary.com/yktoo/image/upload/blog/7w4jp0pk6kz62765.jpg)
 
 Учебный самолёт **L-29 Dolphin**, Чехословакия, 1964 год. Взлётная масса 3540 кг, потолок 11&nbsp;000 м, макс. скорость 655 км/ч, дальность полёта 900 км:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mox4h82a9ssb0777.jpg" "Самолёт L-29 Dolphin." >}}
+![Самолёт L-29 Dolphin.](https://res.cloudinary.com/yktoo/image/upload/blog/mox4h82a9ssb0777.jpg)
 
 Боевой вертолёт **Ми-24 д/б**, 1979 год. Взлётная масса 11,5 т, потолок 5&nbsp;000 м, макс. скорость 330 км/ч, дальность полёта 1000 км:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/scsgcml7pg8s2013.jpg" "Вертолёт Ми-24 д/б." >}}
+![Вертолёт Ми-24 д/б.](https://res.cloudinary.com/yktoo/image/upload/blog/scsgcml7pg8s2013.jpg)
 
 Транспортный вертолёт **Ми-8**, 1973 год. Взлётная масса 12 т, потолок 4&nbsp;500 м, макс. скорость 250 км/ч, дальность полёта 465 км:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nm5e1z9fhrqu2950.jpg" "Вертолёт Ми-8." >}}
+![Вертолёт Ми-8.](https://res.cloudinary.com/yktoo/image/upload/blog/nm5e1z9fhrqu2950.jpg)
 
 А вот этот шарик красивого голубого цвета — плавучая морская мина **Б-38**, 1938 год. Заряд — 150 кг тротила:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9gu4mf1pptu63525.jpg" "Плавучая морская мина Б-38." >}}
+![Плавучая морская мина Б-38.](https://res.cloudinary.com/yktoo/image/upload/blog/9gu4mf1pptu63525.jpg)
 
 Ещё плавучие морские мины начала **XX** века, использовавшиеся в Балканской (1912-13) и Первой мировой (1915-18) войнах:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6yb1jik0wfly0614.jpg" "Морские мины." >}}
+![Морские мины.](https://res.cloudinary.com/yktoo/image/upload/blog/6yb1jik0wfly0614.jpg)
 
 А вот это нам знакомо, это же {{< wiki "Кломпы" "ru" "кломпы" >}}! Просто очень большие.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/45gvugazt35i0946.jpg" "Мегакломпы." >}}
+![Мегакломпы.](https://res.cloudinary.com/yktoo/image/upload/blog/45gvugazt35i0946.jpg)
 
 Корабельные орудия:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kwqrfdujz09l0025.jpg" "Корабельные орудия." >}}
+![Корабельные орудия.](https://res.cloudinary.com/yktoo/image/upload/blog/kwqrfdujz09l0025.jpg)
 
 Самоходные пусковые установки:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1esxcugr66kn3138.jpg" "Самоходные пусковые установки." >}}
+![Самоходные пусковые установки.](https://res.cloudinary.com/yktoo/image/upload/blog/1esxcugr66kn3138.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gwu5mw047k0r1259.jpg" "Пусковая установка." >}}
+![Пусковая установка.](https://res.cloudinary.com/yktoo/image/upload/blog/gwu5mw047k0r1259.jpg)
 
 Современные орудия:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hqe4f76bf2dg1490.jpg" "Современные орудия." >}}
+![Современные орудия.](https://res.cloudinary.com/yktoo/image/upload/blog/hqe4f76bf2dg1490.jpg)
 
 И исторические:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dga00lp5mdjg3301.jpg" "Исторические орудия." >}}
+![Исторические орудия.](https://res.cloudinary.com/yktoo/image/upload/blog/dga00lp5mdjg3301.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fgjr1cdliqhp2547.jpg" "Крепостное 90-мм орудие, 1799 г." >}}
+![Крепостное 90-мм орудие, 1799 г.](https://res.cloudinary.com/yktoo/image/upload/blog/fgjr1cdliqhp2547.jpg)
 
 Уфф. По-моему, это самый длинный пост за всю историю этого блога.
 

@@ -35,7 +35,7 @@ It's time to fulfil my promise and publish a review of my "[inflatable treasure]
 
 A traditionally sober white cardboard box (which was slightly beaten during shipping):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8glbicne1nyh2849.jpg" "Pump in the packaging." >}}
+![Pump in the packaging.](https://res.cloudinary.com/yktoo/image/upload/blog/8glbicne1nyh2849.jpg)
 
 Fortunately the pump itself was perfectly fine and not damaged.
 
@@ -48,13 +48,13 @@ The contents of the packaging:
 * Storage pouch with an accessory section
 * User manual in Chinese (not on this photo)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/243bztuyv3h52136.jpg" "The contents of the box." >}}
+![The contents of the box.](https://res.cloudinary.com/yktoo/image/upload/blog/243bztuyv3h52136.jpg)
 
 ## Controls
 
 Anyone who ever owned an {{< wiki "iPod Classic" >}} will definitely experience déjà-vu looking at this one:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ylguy3luey6i3652.jpg" "Xiaomi Mijia pump." >}}
+![Xiaomi Mijia pump.](https://res.cloudinary.com/yktoo/image/upload/blog/ylguy3luey6i3652.jpg)
 
 Well, as someone once said, *"good artists borrow, ~~Chinese~~ great artists steal."*
 
@@ -67,11 +67,11 @@ The front panel features a large white-LED screen and a five-button ring below i
 
 The upper side contains a pressure tube, which is to be inserted with its free end into the red-marked hole in times when not in use. There's also a bright white LED in the middle serving as a flash-light.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xl8g3i4fvrwv2881.jpg" "Top view." >}}
+![Top view.](https://res.cloudinary.com/yktoo/image/upload/blog/xl8g3i4fvrwv2881.jpg)
 
 The bottom side features a Micro USB charging port with a rubber cover, and another white LED next to it used to indicate charging or power-on status.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1p4lxlpxhtvv0919.jpg" "Bottom view: the charging port and the power indicator." >}}
+![Bottom view: the charging port and the power indicator.](https://res.cloudinary.com/yktoo/image/upload/blog/1p4lxlpxhtvv0919.jpg)
 
 These are all controls this device has.
 
@@ -81,7 +81,7 @@ I find Xiaomi designs principles quite appealing. They clearly focus on ensuring
 
 For example, there's no power button here. The device powers on automatically as soon as you pull the tube's nozzle out of the storage hole. Conversely, it goes off once you put the nozzle back in:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7s9pzp2ceoq60821.jpg" "Automatic power control on tube pull-out." >}}
+![Automatic power control on tube pull-out.](https://res.cloudinary.com/yktoo/image/upload/blog/7s9pzp2ceoq60821.jpg)
 
 Other controls are just as intuitive.
 
@@ -97,25 +97,25 @@ This is the default power-up mode of the pump, in which you can choose a pressur
 
 Range: **30** through **65** psi.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0dia9k0gfhbs1940.jpg" "Bike tyre mode." >}}
+![Bike tyre mode.](https://res.cloudinary.com/yktoo/image/upload/blog/0dia9k0gfhbs1940.jpg)
 
 ### Motorbike tyre mode
 
 Range: **1,8** through **3** bar.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9s1tvc5vlduh2607.jpg" "Motorbike tyre mode." >}}
+![Motorbike tyre mode.](https://res.cloudinary.com/yktoo/image/upload/blog/9s1tvc5vlduh2607.jpg)
 
 ### Car tyre mode
 
 Range: **1,8** through **3,5** bar.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m9w7yaeek14q0543.jpg" "Car tyre mode." >}}
+![Car tyre mode.](https://res.cloudinary.com/yktoo/image/upload/blog/m9w7yaeek14q0543.jpg)
 
 ### Football mode
 
 Range: **4** through **16** psi.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5iqjtl1ruq8f0662.jpg" "Football mode." >}}
+![Football mode.](https://res.cloudinary.com/yktoo/image/upload/blog/5iqjtl1ruq8f0662.jpg)
 
 ### Starting and stopping the inflation
 
@@ -125,7 +125,7 @@ In order to start pumping you press the button in the centre, but be prepared—
 
 The nozzle mounted on the inflation tube's end fits a standard car tyre valve; there's also a bike valve adapter you can screw onto it. If you happen to use it often, you can simply keep it on as it fits the storage hole perfectly.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jvh3dpiao5tp3288.jpg" "Bike valve adapter." >}}
+![Bike valve adapter.](https://res.cloudinary.com/yktoo/image/upload/blog/jvh3dpiao5tp3288.jpg)
 
 ## Video demonstration
 

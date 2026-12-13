@@ -18,7 +18,7 @@ series: music
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t6n0g3zgttqskxveo5ot.jpg" "Ramon Gutierrez." >}}
+![Ramon Gutierrez.](https://res.cloudinary.com/yktoo/image/upload/blog/t6n0g3zgttqskxveo5ot.jpg)
 
 Согласно [официальной странице](https://andromidaofficial.com/) проекта, музыкант с трёх лет учился играть на скрипке, а с одиннадцати — на гитаре. Игре на скрипке он учился с преподавателем, а гитару он освоил полностью самостоятельно и, разумеется, на слух.
 

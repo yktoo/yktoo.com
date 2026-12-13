@@ -18,12 +18,12 @@ Some laptops have a special key combination for it, but my {{< fl "Dell XPS 13\"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9cjzhcfabz7s1898.png" "Mouse and touchpad settings." >}}
+![Mouse and touchpad settings.](https://res.cloudinary.com/yktoo/image/upload/blog/9cjzhcfabz7s1898.png)
 
 So I wrote this script, which toggles the touchpad every time you run it. You can assign it to a desired key combination using the same Control Center, for example, I've linked it to <kbd>Fn</kbd>+<kbd>T</kbd>.
 
 The script makes use of the standard X11 utility `xinput`. You can find it in my [yktools](https://github.com/yktoo/yktools) repository under the logical name  `touchpad-toggle`. Once run, it'll display a standard desktop notification about the current state of the touchpad:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/j5ws79r4oy5y2498.png" "Touchpad toggle notifications." >}}
+![Touchpad toggle notifications.](https://res.cloudinary.com/yktoo/image/upload/blog/j5ws79r4oy5y2498.png)
 
 The script's source code is [available on GitHub](https://github.com/yktoo/yktools/raw/master/touchpad-toggle). It scans the list of input devices, picks the first one having `touchpad` in its name, and toggles its state.

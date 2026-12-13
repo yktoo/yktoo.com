@@ -20,7 +20,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/julep2izai923151.png"
 
 Всемогущий Интернет подсказал недорогое решение в духе тысячелетия с изящным названием «[Logitech Wireless Speaker Adapter for Bluetooth® audio devices](http://www.logitech.com/en-au/special-offers/bundles/devices/8087)»:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/julep2izai923151.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/julep2izai923151.png)
 
 <!--more-->
 
@@ -30,29 +30,29 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/julep2izai923151.png"
 
 В магазине оно стоит около € 30, поставляется в пластиковой упаковке:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w8fl86qdghiu0838.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/w8fl86qdghiu0838.jpg)
 
 Устройство небольшое, вот оно в сравнении с 9-вольтовой батарейкой:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mov2i4p9vyfv3022.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mov2i4p9vyfv3022.jpg)
 
 Вид сзади:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ldctqfextcva2604.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ldctqfextcva2604.jpg)
 
 У Logitech Wireless Speaker Adapter два равноценных (скорее всего, включенных параллельно) стереовыхода: 2xRCA и 3,5-мм-джек. Блок питания внешний.
 
 Вид сверху:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lam7rv55glka2737.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/lam7rv55glka2737.jpg)
 
 Вид снизу:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qtgqm1dsz5li1667.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/qtgqm1dsz5li1667.jpg)
 
 Вот полная комплектация устройства, инструкция, блок питания, кабель 3,5-мм—2xRCA (поскольку у адаптера есть и 3,5-мм-, и RCA-выходы, одним и тем же кабелем можно также подключать его и к 3,5-мм-джеку, и к RCA):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1oz34aa2yasq1573.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/1oz34aa2yasq1573.jpg)
 
 ## Подключение {#getting-started}
 
@@ -60,8 +60,8 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/julep2izai923151.png"
 
 После этого заходим в **Настройки системы** → **Bluetooth** и спариваем компьютер с **(DA)Logitech Adapter**, предварительно нажав кнопку «Connect» на самом адаптере (при этом лампочка на нём начинает мигать как сумасшедшая):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sza276dc8wit0374.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/sza276dc8wit0374.png)
 
 Когда соединение установлено, достаточно просто выбрать выход **(DA)Logitech Adapter** в настройках звука, чтобы перенаправить вывод на него:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w87phut2bn6m1330.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/w87phut2bn6m1330.png)

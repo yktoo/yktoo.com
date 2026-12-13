@@ -23,13 +23,13 @@ imageCredit: "Фото: IKEA."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wvquke0fqitjwgdgzuqo.jpg" "Щелочные батарейки ALKALISK. Фото: IKEA." >}}
+![Щелочные батарейки ALKALISK. Фото: IKEA.](https://res.cloudinary.com/yktoo/image/upload/blog/wvquke0fqitjwgdgzuqo.jpg)
 
 Суммарно по всему миру в **2020** году {{< fl "IKEA" >}} продала **300 млн** щелочных батареек. Как утверждает компания, **50** циклов перезарядки аккумулятора эквивалентно одной утилизированной батарейке по воздействию на окружающую среду.
 
 По её оценкам, если *все* её клиенты перейдут на использование аккумуляторов, заряжая их по **50** раз, это сэкономит **5000 т** токсичных отходов в год. При этом официальный ресурс аккумуляторов {{< fl "LADDA" >}} составляет **500** циклов заряда-разряда, то есть на порядок больше.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/d7j8dur3de5bosbz3woi.jpg" "Щелочные батарейки ALKALISK AA." >}}
+![Щелочные батарейки ALKALISK AA.](https://res.cloudinary.com/yktoo/image/upload/blog/d7j8dur3de5bosbz3woi.jpg)
 
 Все последние годы в форм-факторе {{< fl "AA" >}}/{{< fl "AAA" >}} я использовал практически только {{< fl "ALKALISK" >}}. Однако, [как пишут](https://yktoo.me/8MJKKp), качество и ёмкость этих батареек — некогда [одни из лучших](https://yktoo.me/0DA0qO) на рынке —  в последние годы заметно снизились.
 

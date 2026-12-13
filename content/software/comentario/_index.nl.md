@@ -23,7 +23,8 @@ Je kunt het eenvoudig in je website inbouwen, zodat je lezers commentaar kunnen 
 
 Je kunt het in actie zien op de [demopagina](https://demo.comentario.app/).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1700385664/blog/seyqgwcnbnqk44r30lb6.png" "Comentario Dashboard." "border shadow" >}}
+![Comentario Dashboard.](https://res.cloudinary.com/yktoo/image/upload/v1700385664/blog/seyqgwcnbnqk44r30lb6.png)
+{.border .shadow}
 
 ## Aan de slag
 

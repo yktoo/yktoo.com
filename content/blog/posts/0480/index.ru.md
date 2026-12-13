@@ -26,7 +26,7 @@ series: music
 
 {{< fl "Arch Echo" >}} — группа очень молодая и с примечательно молодым составом. Она была образована в **2016** году в Нашвилле, штат Теннесси.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/auz52abozigjxccr4hva.jpg" "Arch Echo. Фото со страницы команды в Facebook." >}}
+![Arch Echo. Фото со страницы команды в Facebook.](https://res.cloudinary.com/yktoo/image/upload/blog/auz52abozigjxccr4hva.jpg)
 
 * {{< fl "Richie Martinez" >}} — ударные
 * {{< fl "Joe Calderone" >}} — бас

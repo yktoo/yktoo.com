@@ -15,4 +15,4 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/vigef45co14d2613.jpg"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vigef45co14d2613.jpg" "Как не надо упаковывать посылки." >}}
+![Как не надо упаковывать посылки.](https://res.cloudinary.com/yktoo/image/upload/blog/vigef45co14d2613.jpg)

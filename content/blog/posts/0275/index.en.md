@@ -22,4 +22,4 @@ So far four new tracks are available, all of them pertain to the sky for some re
 
 Stay tuned for more.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/y1u9th8ot4n42861.jpg" "The sky is on fire." >}}
+![The sky is on fire.](https://res.cloudinary.com/yktoo/image/upload/blog/y1u9th8ot4n42861.jpg)

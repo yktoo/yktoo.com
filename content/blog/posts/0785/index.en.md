@@ -31,7 +31,8 @@ Sometimes you want to clean up and start over again. When it comes to a link's s
 
 In **once.to** it's [possible now](https://docs.once.to/en/blog/0008/) for any link you own.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nvlcpiinrzrsggj4vtzl.png" "The Reset stats button in Link details." "border shadow" >}}
+![The Reset stats button in Link details.](https://res.cloudinary.com/yktoo/image/upload/blog/nvlcpiinrzrsggj4vtzl.png)
+{.border .shadow}
 
 Read [this post](https://docs.once.to/en/blog/0008/) for more details.
 
@@ -41,7 +42,8 @@ In certain cases you might want to override the standard behaviour of **once.to*
 
 You [can do that](https://docs.once.to/en/blog/0010/) using the Link properties dialog:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gqzl0zdqstbou44ckfxj.png" "HTTP status code dropdown in the Link properties dialog." "shadow" >}}
+![HTTP status code dropdown in the Link properties dialog.](https://res.cloudinary.com/yktoo/image/upload/blog/gqzl0zdqstbou44ckfxj.png)
+{.shadow}
 
 The supported status codes are:
 
@@ -57,7 +59,8 @@ Refer to [once.to documentation](https://docs.once.to/en/kb/http-status-codes/) 
 
 You can now better integrate your links with Google Analytics (or a similar service) by applying UTM parameters to your links. The Link properties dialog has been enhanced with the so-called **UTM builder**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v7rdsbkgi0qrrpd6jskf.png" "The UTM builder of once.to." "shadow" >}}
+![The UTM builder of once.to.](https://res.cloudinary.com/yktoo/image/upload/blog/v7rdsbkgi0qrrpd6jskf.png)
+{.shadow}
 
 Modifying the parameters will update the Target URL accordingly, keeping other parameters (if any) intact. And vice versa, every change to the Target URL will be reflected in the UTM builder fields.
 

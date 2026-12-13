@@ -37,7 +37,7 @@ series: music
 
 Все участники проекта — профессиональные музыканты, выигрывавшие в своё время различные призы, в основном, в сфере классической музыки и джаза.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ylf4ykscx69s6cefjyc5.jpg" "" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ylf4ykscx69s6cefjyc5.jpg)
 
 * {{< fl "Herbie Langhans" >}} — вокал
 * {{< fl "Dilenya Mar" >}} — вокал

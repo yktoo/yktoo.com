@@ -21,7 +21,7 @@ glossary: ideal
 
 Система [iDEAL](https://www.ideal.nl/) была впервые запущена в **2005** году, но тогда ей мало кто пользовался. В {{< yearp 2018 "прошлом" >}} же году через неё провели полмиллиарда транзакций, что немало для страны с **17**-миллионным населением. Две трети из их числа были выполнены с мобильного.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qlc9mlbe6eryqgzbcwbl.png" "Количество транзакций, проведённых через iDEAL. Источник: инфографика ideal.nl." >}}
+![Количество транзакций, проведённых через iDEAL. Источник: инфографика ideal.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/qlc9mlbe6eryqgzbcwbl.png)
 
 ## Без СМС и регистрации
 
@@ -42,7 +42,7 @@ glossary: ideal
 
 Когда покупатель выбирает на сайте способ оплаты {{< fl "iDEAL" >}}, он должен выбрать свой банк:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tpelccpxy2x4mqfcmr9h.png" "Выбор банка для оплаты. Изображение: ideal.nl." >}}
+![Выбор банка для оплаты. Изображение: ideal.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/tpelccpxy2x4mqfcmr9h.png)
 
 После чего он попадает в привычное окружение своего онлайн-банка, где авторизуется и завершает платёж.
 

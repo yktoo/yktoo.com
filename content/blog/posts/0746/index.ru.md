@@ -21,7 +21,7 @@ imageCredit: "Фото: Sarah Richter/Pixabay."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bi4qxonvpey9ohpnxom6.jpg" "Фото: Sarah Richter/Pixabay." >}}
+![Фото: Sarah Richter/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/bi4qxonvpey9ohpnxom6.jpg)
 
 ## Оплачиваемый отпуск
 

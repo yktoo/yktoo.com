@@ -22,13 +22,13 @@ Ik zou willen beginnen met de omstandigheden die me tot mijn besluit hebben aang
 
 Ik ben van mening dat je beter spijt kunt hebben van wat je wel hebt gedaan, dan van wat je niet hebt gedaan, en na alle [voor- en nadelen](ru;0309) te hebben afgewogen ben ik ermee begonnen. Op 1 oktober 2016 is mijn *eenmanszaak* geboren bij de [Kamer van Koophandel](https://www.kvk.nl/). De bevalling is prettig en makkelijk verlopen en het pasgeboren bedrijf kreeg de naam **Yktoo Solutions**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/29qxi5jq3ilc0481.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/29qxi5jq3ilc0481.png)
 
 In principe kan je voor elke handelsnaam kiezen die geen verwarring oplevert, niet op een andere handelsnaam lijkt en geen onjuiste indruk wekt over de eigenaar of de omvang van het bedrijf. Je mag je bedrijf bijvoorbeeld niet "Janssen en Zoon" noemen als je geen Janssen heet, of "Paradise Cleaning Industries" als je privé schoonmaker bent.
 
 Mijn bedrijfsnaam was prima in orde. Het woord *solutions* komt vaak voor bij ICT-consulting. Ik heb ook de domeinnaam `yktoo.solutions` geregistreerd (veel mensen reageren verbaasd dat zo'n {{< wiki "Topleveldomein" "nl" "TLD" >}} bestaat) en er een eenvoudige [website](https://www.yktoo.solutions/) voor ontwikkeld. Het is uiteraard zo prettig om je pasgeboren zaak te koesteren en te verzorgen.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/71f5vydx1e672802.jpg" "Visitekaartjes Yktoo Solutions." >}}
+![Visitekaartjes Yktoo Solutions.](https://res.cloudinary.com/yktoo/image/upload/blog/71f5vydx1e672802.jpg)
 
 ## Leren is allesbeslissend {#learning}
 
@@ -46,21 +46,21 @@ Elke paar maanden organiseert de KvK een gratis *Startersdag*. Naast de KvK zelf
 
 Afgelopen november ben ik naar zo'n evenement in Utrecht geweest.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ckggz1nifg4j3612.jpg" "KvK Startersdag." >}}
+![KvK Startersdag.](https://res.cloudinary.com/yktoo/image/upload/blog/ckggz1nifg4j3612.jpg)
 
 ## "De Digitale Werkplaats" {#digitale-werkplaats}
 
 En in december was ik door Google uitgenodigd voor een ander seminar dat [De Digitale Werkplaats](https://digitalewerkplaats.withgoogle.com/) heette.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bto45v4vedut3418.jpg" "Google's Digitale Werkplaats: deelnemers badge." >}}
+![Google's Digitale Werkplaats: deelnemers badge.](https://res.cloudinary.com/yktoo/image/upload/blog/bto45v4vedut3418.jpg)
 
 Google doet veel om "zoekalfabetisme" en natuurlijk ook hun reclamediensten te promoten onder website eigenaren.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rykg8jz4udcr1415.jpg" "Google's Digitale Werkplaats." >}}
+![Google's Digitale Werkplaats.](https://res.cloudinary.com/yktoo/image/upload/blog/rykg8jz4udcr1415.jpg)
 
 Er werden een aantal lezingen over uiteenlopende onderwerpen gegeven: het bouwen van goede websitenavigatie, het gebruiken van de Webmaster's Tools en Google Analytics, hoe je kunt adverteren enz. De lezingen waren in het Nederlands want alle sprekers waren Nederlanders die speciaal voor dat evenement uit Google's ontwikkelcentrum in het Ierse Dublin kwamen.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ppckgu1d3spl3646.jpg" "'Een succesvolle website.'" >}}
+!['Een succesvolle website.'](https://res.cloudinary.com/yktoo/image/upload/blog/ppckgu1d3spl3646.jpg)
 
 ## Blijf leren! {#keep-learning}
 

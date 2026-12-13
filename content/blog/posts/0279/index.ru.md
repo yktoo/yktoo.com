@@ -14,7 +14,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/oh0atpl6y6l70386.jpg"
 
 Только что вернулся из Амерсфорта, где довольно успешно пробежал полумарафон — **21,1 км**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oh0atpl6y6l70386.jpg" "Медаль марафона." >}}
+![Медаль марафона.](https://res.cloudinary.com/yktoo/image/upload/blog/oh0atpl6y6l70386.jpg)
 
 Погода, надо сказать, стояла жаркая — 27 °C в тени. По голландским меркам это неимоверная жара, а на небе — ни облачка, так что временами чувствуешь себя как на гриле.
 
@@ -26,22 +26,22 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/oh0atpl6y6l70386.jpg"
 
 Что примечательно, участников было почти столько же.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/te0oxag1vmx71457.jpg" "Перед стартом." >}}
+![Перед стартом.](https://res.cloudinary.com/yktoo/image/upload/blog/te0oxag1vmx71457.jpg)
 
 По ту сторону старта:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q407xnxps7ir2744.jpg" "Старт." >}}
+![Старт.](https://res.cloudinary.com/yktoo/image/upload/blog/q407xnxps7ir2744.jpg)
 
 Самыми первыми стартовали двое инвалидов на специальных трёхколёсных колясках:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m0k85xnsylrk2428.jpg" "Инвалиды на старте." >}}
+![Инвалиды на старте.](https://res.cloudinary.com/yktoo/image/upload/blog/m0k85xnsylrk2428.jpg)
 
 Народу в центре было, как обычно, очень много, но организация отличная.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fdh6q1nyez0f3033.jpg" "Амерсфорт." >}}
+![Амерсфорт.](https://res.cloudinary.com/yktoo/image/upload/blog/fdh6q1nyez0f3033.jpg)
 
 Всем добежавшим вручали медаль (на фото вверху), бутылку с водой и полукилограммовое ведёрко с йогуртом «Campina» — эта компания была главным спонсором марафона.
 
 Несмотря на жару, мне всё очень понравилось. Бегать классно — всем рекомендую!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jxkjgs308q1x2608.jpg" "Аффтар рекомендует." >}}
+![Аффтар рекомендует.](https://res.cloudinary.com/yktoo/image/upload/blog/jxkjgs308q1x2608.jpg)

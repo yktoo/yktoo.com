@@ -24,6 +24,6 @@ An application indicator for Linux with the following functionality:
 
 Here's a screenshot:
 
-{{< imgfig "screenshot.png" "Indicator's menu." >}}
+![Indicator's menu.](screenshot.png)
 
 Interested? Read [how to install](https://github.com/yktoo/indicator-docker/blob/master/INSTALL) the indicator.

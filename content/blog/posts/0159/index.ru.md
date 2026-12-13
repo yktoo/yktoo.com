@@ -25,4 +25,4 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/vkislm2ybd250448.jpg"
 
 Ну так вот, возвращаясь к «Nederland is vol»: как может быть иначе, если список родившихся в несколько раз больше списка почивших?
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vkislm2ybd250448.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vkislm2ybd250448.jpg)

@@ -42,7 +42,7 @@ All in all, it will definitely be a valuable addition to your music collection.
 
 ## Line-up
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tnrv0pp3a4v89up9jakk.jpg" "Photo by 7for4." >}}
+![Photo by 7for4.](https://res.cloudinary.com/yktoo/image/upload/blog/tnrv0pp3a4v89up9jakk.jpg)
 
 * {{< fl "Wolfgang Zenk" >}} — guitar
 * {{< fl "Markus Grützner" >}} — bass

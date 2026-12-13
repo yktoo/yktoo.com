@@ -34,7 +34,7 @@ places:
 
 Сначала мешало то, что для посещения Великобритании требуется отдельная виза — она не входит в {{< wiki "Шенгенская_зона" "ru" "Шенгенскую зону" >}} (а скоро и вообще Евросоюз покинет). Два года назад вместе с [гражданством Нидерландов](0219) я получил и право свободного въезда в Туманный Альбион, но как-то останавливали безумные цены на гостиницы. В конце концов, подвернулась возможность очень дёшево слетать на выходные и столь же дёшево остановиться в хостеле в самом центре города. Ведь лучше поздно, чем никогда.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4y0h9d4toj732810.jpg" "Биг-Бен." >}}
+![Биг-Бен.](https://res.cloudinary.com/yktoo/image/upload/blog/4y0h9d4toj732810.jpg)
 
 Самое непривычное и классное — что все кругом говорят на английском, причём на нормальном, человеческом, правильном английском, а не на хромом голландско-индийско-славянском диалекте, как у нас. Особенно офигеваешь от лондонского акцента, который просто невозможно подделать, в отличие от, например, американского. У меня, во всяком случае, не получается. К слову, этот акцент может быть совершенно невразумительным — я несколько раз слышал объявления в метро, в которых от силы смог понять пару слов.
 
@@ -44,36 +44,36 @@ places:
 
 Не знаю, как у других, но у меня левостороннее движение ломает все приобретённые в течение жизни шаблоны. Когда я ненароком бросал взгляд на проезжую часть, мне всякий раз казалось, что сейчас случится авария из-за того, что машины едут по встречной. Переходя улицу, машинально смотришь влево, хотя нужно-то как раз вправо! Таких, как я, видимо, немало, поэтому на большинстве перекрёстков в центре Лондона у края проезжей части написаны указания: «смотри вправо» и «смотри влево»:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fmzcd3o2y1qk2924.jpg" "Смотри в оба!" >}}
+![Смотри в оба!](https://res.cloudinary.com/yktoo/image/upload/blog/fmzcd3o2y1qk2924.jpg)
 
 В особо запущенных случаях призывают смотреть в обе стороны:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s70lxjgp37se2605.jpg" "«Смотрите в обе стороны»." >}}
+![«Смотрите в обе стороны».](https://res.cloudinary.com/yktoo/image/upload/blog/s70lxjgp37se2605.jpg)
 
 Автотранспорт в стране, соответственно, праворульный. Включая учебные машины:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/evirs67i7ohp2574.jpg" "Учебная праворульная машина." >}}
+![Учебная праворульная машина.](https://res.cloudinary.com/yktoo/image/upload/blog/evirs67i7ohp2574.jpg)
 
 Множество пешеходных переходов оснащено вот таким монструозным устройством с кнопкой для переключения на зелёный.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7u7okfbj6uvx1232.jpg" "Инструкция по пользованию пешеходным переходом." >}}
+![Инструкция по пользованию пешеходным переходом.](https://res.cloudinary.com/yktoo/image/upload/blog/7u7okfbj6uvx1232.jpg)
 
 В целом регулирование дорожного движения тут какое-то очень конкретное, командно-приказное, не оставляющее простора для творчества. Жуть.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kp03wccccwdx0784.jpg" "«Когда горит красный, ждите ЗДЕСЬ»." >}}
+![«Когда горит красный, ждите ЗДЕСЬ».](https://res.cloudinary.com/yktoo/image/upload/blog/kp03wccccwdx0784.jpg)
 
 
 ## Телефонная будка {#phone-box}
 
 Британская культурная икона №1: {{< wiki "Красная_телефонная_будка" "ru" "красная телефонная будка" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7zr1msnard652870.jpg" "Красная телефонная будка, даже две сразу." >}}
+![Красная телефонная будка, даже две сразу.](https://res.cloudinary.com/yktoo/image/upload/blog/7zr1msnard652870.jpg)
 
 У будки даже есть свой [собственный сайт](http://www.the-telephone-box.co.uk/). В центре перед каждой такой будкой стоит очередь желающих в ней ~~с глупым видом~~ сфотографироваться, но чуть подальше они стоят совершенно свободными.
 
 Иногда икону модернизируют, приспосабливая к более насущным нуждам:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kzwmxouk9quc2877.jpg" "Телефонный банкомат." >}}
+![Телефонный банкомат.](https://res.cloudinary.com/yktoo/image/upload/blog/kzwmxouk9quc2877.jpg)
 
 По мне так это кощунство — этакое с иконами вытворять, пусть бы лучше стояли как есть.
 
@@ -81,31 +81,31 @@ places:
 
 Не менее красный и столь же широко известный лондонский дабл-деккер, двухэтажный автобус:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m9pmef4vcvzx2369.jpg" "Двухэтажный лондонский автобус." >}}
+![Двухэтажный лондонский автобус.](https://res.cloudinary.com/yktoo/image/upload/blog/m9pmef4vcvzx2369.jpg)
 
 Почти все автобусы в городе двухэтажные, за очень редкими исключениями. Но далеко не все красные, нередко встречаются и всякие отклонения:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8ie6dmqypw9v1553.jpg" "Автобус-Фендер." >}}
+![Автобус-Фендер.](https://res.cloudinary.com/yktoo/image/upload/blog/8ie6dmqypw9v1553.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xbipfqkdslgv1367.jpg" "Маковый автобус." >}}
+![Маковый автобус.](https://res.cloudinary.com/yktoo/image/upload/blog/xbipfqkdslgv1367.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ht5y0h12ed330477.jpg" "Индонезийско-девушковый автобус." >}}
+![Индонезийско-девушковый автобус.](https://res.cloudinary.com/yktoo/image/upload/blog/ht5y0h12ed330477.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/d2oxcvn9hkqj3067.jpg" "Автобус-непонятно-что." >}}
+![Автобус-непонятно-что.](https://res.cloudinary.com/yktoo/image/upload/blog/d2oxcvn9hkqj3067.jpg)
 
 Актуальное для таких автобусов предупреждение:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xscesn9ki4ty1189.jpg" "«Низкие деревья»." >}}
+![«Низкие деревья».](https://res.cloudinary.com/yktoo/image/upload/blog/xscesn9ki4ty1189.jpg)
 
 ## Лондонское такси-кэб {#cab}
 
 Ещё одна лондонская суперклассика, такси {{< wiki "The_London_Taxi_Company" "en" "London Taxis International" >}}, {{< fl "LTI" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/epyctrk61zce0172.jpg" "Лондонское такси LTI TX4." >}}
+![Лондонское такси LTI TX4.](https://res.cloudinary.com/yktoo/image/upload/blog/epyctrk61zce0172.jpg)
 
 Те, кто смотрел сериал «Шерлок», знают, что в таких такси порой скрывается ого-го что! Кэбы тоже встречаются всяких разных расцветок, но подавляющее большинство всё-таки чёрные.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p4fh3sb3hjqn1108.jpg" "И ещё LTI TX4." >}}
+![И ещё LTI TX4.](https://res.cloudinary.com/yktoo/image/upload/blog/p4fh3sb3hjqn1108.jpg)
 
 Встретить эту марку где-нибудь за пределами Великобритании, насколько мне известно, практически невозможно.
 
@@ -113,149 +113,149 @@ places:
 
 Кому как, а для меня Лондон с детства был, прежде всего, родиной Шерлока Холмса. Дом, про который я читал, когда мне было лет десять, на самом деле существует!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/b53i23ovvpnx0156.jpg" "Дом на Бейкер-стрит 221B." >}}
+![Дом на Бейкер-стрит 221B.](https://res.cloudinary.com/yktoo/image/upload/blog/b53i23ovvpnx0156.jpg)
 
 Ну ладно, это, конечно, не дом из повестей Конан-Дойля. Но это реальный музей вымышленного персонажа.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3enhycl2kmrq1591.jpg" "Сувенирная лавка Музея Шерлока Холмса." >}}
+![Сувенирная лавка Музея Шерлока Холмса.](https://res.cloudinary.com/yktoo/image/upload/blog/3enhycl2kmrq1591.jpg)
 
 В лавке рядом с музеем продаётся всякая всячина, хоть как-то относящаяся к делу. Настольные игры, среди которых {{< fl "Cluedo" >}} по мотивам сериала «Шерлок» с Камбербэтчем и Фрименом:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/56plq6p49hf92017.jpg" "Лавка музея Шерлока Холмса: настольные игры." >}}
+![Лавка музея Шерлока Холмса: настольные игры.](https://res.cloudinary.com/yktoo/image/upload/blog/56plq6p49hf92017.jpg)
 
 Сувениры (и опять телефонные будки, двухэтажные автобусы, кэбы, биг-бены…):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p7q3x1wgsplt2416.jpg" "Лавка музея Шерлока Холмса: сувениры." >}}
+![Лавка музея Шерлока Холмса: сувениры.](https://res.cloudinary.com/yktoo/image/upload/blog/p7q3x1wgsplt2416.jpg)
 
 Среди различных разновидностей Холмсов с Ватсонами есть и советская киноклассика, портреты Ливанова и Соломина на матрёшках:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s58p1kc05plt1858.jpg" "Лавка музея Шерлока Холмса: Рина Зелёная, Василий Ливанов, Виталий Соломин." >}}
+![Лавка музея Шерлока Холмса: Рина Зелёная, Василий Ливанов, Виталий Соломин.](https://res.cloudinary.com/yktoo/image/upload/blog/s58p1kc05plt1858.jpg)
 
 Брошюры на разных языках, великий и могучий на первом месте:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p8fnmvtm1xa31281.jpg" "Лавка музея Шерлока Холмса: брошюры." >}}
+![Лавка музея Шерлока Холмса: брошюры.](https://res.cloudinary.com/yktoo/image/upload/blog/p8fnmvtm1xa31281.jpg)
 
 Пол в лавке, судя по всему, аутентичный. Деревянный, вытертый и очень скрипучий.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/j9b6rwqjlx7z3183.jpg" "Лавка музея Шерлока Холмса: пол." >}}
+![Лавка музея Шерлока Холмса: пол.](https://res.cloudinary.com/yktoo/image/upload/blog/j9b6rwqjlx7z3183.jpg)
 
 Это всё, конечно, туристическая чепуха, но такая улица и вправду существует. В наши дни на ней есть даже {{< wiki "Бейкер-стрит_(станция_метро)" "ru" "станция метро" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/znthbdjq5b263600.jpg" "Станция метро «Бейкер-стрит»." >}}
+![Станция метро «Бейкер-стрит».](https://res.cloudinary.com/yktoo/image/upload/blog/znthbdjq5b263600.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7sck7sm02w5d3244.jpg" "Станция метро «Бейкер-стрит»: скамейки." >}}
+![Станция метро «Бейкер-стрит»: скамейки.](https://res.cloudinary.com/yktoo/image/upload/blog/7sck7sm02w5d3244.jpg)
 
 «Бейкер-стрит» принадлежит к числу оригинальных станций лондонской подземки, открывшихся в 1863 году:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h1a6aio0356h2389.jpg" "Станция метро «Бейкер-стрит»: открыта в 1863 — отреставрирована в 1983." >}}
+![Станция метро «Бейкер-стрит»: открыта в 1863 — отреставрирована в 1983.](https://res.cloudinary.com/yktoo/image/upload/blog/h1a6aio0356h2389.jpg)
 
 Прямо перед входом в неё стоит памятник Холмсу:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/y1et2yghb5hr3091.jpg" "Статуя Шерлока Холмса." >}}
+![Статуя Шерлока Холмса.](https://res.cloudinary.com/yktoo/image/upload/blog/y1et2yghb5hr3091.jpg)
 
 ## Лондонский метрополитен {#tube}
 
 И вот мы плавно переходим к {{< wiki "Лондонский_метрополитен" "ru" "метрополитену" >}}, он же «подземка» ({{< fl "London Underground" >}}), он же просто «труба» ({{< fl "Tube" >}}). Лондонская подземка является старейшей в мире: как я упомянул выше, первая линия была запущена в **1863 году**. Её символ, красный круг с синим прямоугольником посередине, уже сам по себе стал классикой.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h4172qofpunb2279.jpg" "Лондонский метрополитен, станция Chancery Lane." >}}
+![Лондонский метрополитен, станция Chancery Lane.](https://res.cloudinary.com/yktoo/image/upload/blog/h4172qofpunb2279.jpg)
 
 Стильные информационные дисплеи, показывающие статус разных линий метрополитена — в них логотип даже подсвечивается:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xwj6s8qzp8zp0233.jpg" "Информационный дисплей." >}}
+![Информационный дисплей.](https://res.cloudinary.com/yktoo/image/upload/blog/xwj6s8qzp8zp0233.jpg)
 
 Поезда в лондонском метро, вполне современные, бывают просторные, нормального размера:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ivm7sz8y2s781143.jpg" "Поезд метро нормального размера." >}}
+![Поезд метро нормального размера.](https://res.cloudinary.com/yktoo/image/upload/blog/ivm7sz8y2s781143.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3o97xzeigk1u2108.jpg" "Поезд метро нормального размера." >}}
+![Поезд метро нормального размера.](https://res.cloudinary.com/yktoo/image/upload/blog/3o97xzeigk1u2108.jpg)
 
 Но, видимо, там, где размеры туннеля не позволяют их пускать, ходят поезда с очень узкими и низкими вагонами.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0ecuq1trr9hq3016.jpg" "Поезд метро ненормального размера." >}}
+![Поезд метро ненормального размера.](https://res.cloudinary.com/yktoo/image/upload/blog/0ecuq1trr9hq3016.jpg)
 
 Высота потолка здесь от силы 190 см — ездить в них высоким людям, должно быть, адская мука. Да и в плечах такие вагоны в час пик наверняка очень жмут.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tp7w4jobkj1o1199.jpg" "Поезд метро ненормального размера." >}}
+![Поезд метро ненормального размера.](https://res.cloudinary.com/yktoo/image/upload/blog/tp7w4jobkj1o1199.jpg)
 
 Лондонское метро очень разветвлённое, состоит из **11 линий**; переходы между линиями довольно запутанные и замороченные, с множеством коридоров, лестниц, эскалаторов.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/d9xjvchkve3n2232.jpg" "Лестница в метро." >}}
+![Лестница в метро.](https://res.cloudinary.com/yktoo/image/upload/blog/d9xjvchkve3n2232.jpg)
 
 Характерная особенность лестниц «Трубы»: край каждой ступеньки накрыт металлической пластиной.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/whuaklz1uzu71234.jpg" "Ступеньки лестницы лондонского метро." >}}
+![Ступеньки лестницы лондонского метро.](https://res.cloudinary.com/yktoo/image/upload/blog/whuaklz1uzu71234.jpg)
 
 Ну и, конечно, левостороннее движение — даже для пешеходов:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p03utigy6dez2872.jpg" "«Держитесь левой стороны»." >}}
+![«Держитесь левой стороны».](https://res.cloudinary.com/yktoo/image/upload/blog/p03utigy6dez2872.jpg)
 
 Впрочем, бывает и наоборот:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s2w0rvrs96qc2034.jpg" "«Держитесь правой стороны»." >}}
+![«Держитесь правой стороны».](https://res.cloudinary.com/yktoo/image/upload/blog/s2w0rvrs96qc2034.jpg)
 
 ## Вестминстер {#westminster}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bg2swwgukj3u3197.jpg" "«Добро пожаловать в Вестминстер»." >}}
+![«Добро пожаловать в Вестминстер».](https://res.cloudinary.com/yktoo/image/upload/blog/bg2swwgukj3u3197.jpg)
 
 Вновь выбираемся на поверхность. **Биг-Бен** — как много в этом звуке… Есть ли в мире часов что-то ещё более классическое и узнаваемое, чем это восьмизвучие, проигрываемое Биг-Беном («Подмосковные вечера» не в счёт)?
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/122k9wqphdwk2244.jpg" "Биг-Бен." >}}
+![Биг-Бен.](https://res.cloudinary.com/yktoo/image/upload/blog/122k9wqphdwk2244.jpg)
 
 {{< wiki "Биг-Бен" "ru" "Биг-Бен" >}} ({{< fl "Big Ben" >}}), он же *Башня Елизаветы*, является частью {{< wiki "Вестминстерский_дворец" "ru" "Вестминстерского дворца" >}} ({{< fl "Palace of Westminster" >}}), стоящего на берегу Темзы. Мост неподалёку тоже носит логичное название «Вестминстерского»:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zsgtwa5umytr0264.jpg" "Вестминстерские мост и дворец, а также Биг-Бен." >}}
+![Вестминстерские мост и дворец, а также Биг-Бен.](https://res.cloudinary.com/yktoo/image/upload/blog/zsgtwa5umytr0264.jpg)
 
 Каждые четверть часа с башни раздаются столь знакомые звуки боя, радующие туристов. В парке напротив дворца туристов встречает статуя Черчилля. Я сейчас как раз смотрю сериал {{< fl "The Crown" >}}, и сразу же узнал этот силуэт:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uj84b7revbjq0184.jpg" "Сэр Уинстон Черчилль." >}}
+![Сэр Уинстон Черчилль.](https://res.cloudinary.com/yktoo/image/upload/blog/uj84b7revbjq0184.jpg)
 
 Тут же, поодаль, находится {{< wiki "Вестминстерское_аббатство" "ru" "Вестминстерское аббатство" >}} ({{< fl "Westminster Abbey" >}}) — грандиозное готическое сооружение, с не менее грандиозной очередью туристов перед ним:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/90j1b464stj03135.jpg" "Вестминстерское аббатство." >}}
+![Вестминстерское аббатство.](https://res.cloudinary.com/yktoo/image/upload/blog/90j1b464stj03135.jpg)
 
 ## Сент-Джеймсский парк {#st-james}
 
 {{< wiki "Сент-Джеймсский_парк" "ru" "Сент-Джеймсский парк" >}} ({{< fl "St. James's Park" >}}) в декабре выглядит немножко голо, но всё равно живописно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1g2c99wdooa23282.jpg" "Сент-Джеймсский парк." >}}
+![Сент-Джеймсский парк.](https://res.cloudinary.com/yktoo/image/upload/blog/1g2c99wdooa23282.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9hh6kt4qhxvw3200.jpg" "Сент-Джеймсский парк." >}}
+![Сент-Джеймсский парк.](https://res.cloudinary.com/yktoo/image/upload/blog/9hh6kt4qhxvw3200.jpg)
 
 Этот королевский парк славится всякой живностью: белками, норовящими что-нибудь стырить у туристов, пока они умиляются и целятся своими фотоаппаратами:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ql1yfam8rbmg2827.jpg" "Сент-Джеймсский парк и нахальная белка." >}}
+![Сент-Джеймсский парк и нахальная белка.](https://res.cloudinary.com/yktoo/image/upload/blog/ql1yfam8rbmg2827.jpg)
 
 Пеликанами, которых строго запрещено кормить и которые горделиво курсируют по водам озера:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vfxiduv7hk9y2685.jpg" "Сент-Джеймсские пеликаны." >}}
+![Сент-Джеймсские пеликаны.](https://res.cloudinary.com/yktoo/image/upload/blog/vfxiduv7hk9y2685.jpg)
 
 И прочими гусями-лебедями.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kdwo2p4r9p4f2211.jpg" "«Джордж, тут этот странный тип с камерой, что ему надо?»" >}}
+![«Джордж, тут этот странный тип с камерой, что ему надо?»](https://res.cloudinary.com/yktoo/image/upload/blog/kdwo2p4r9p4f2211.jpg)
 
 ## Букингемский дворец {#buckingham}
 
 Прямо за королевским парком расположен не менее королевский {{< wiki "Букингемский_дворец" "ru" "Букингемский дворец" >}} ({{< fl "Buckingham Palace" >}}) — официальная резиденция королевы. В глаза сразу бросается золочёная решётка Канадских ворот ({{< wiki "Canada_Gate" "en" "Canada Gate" >}}), одного из входов в {{< wiki "Грин-парк" "ru" "Грин-парк" >}} ({{< fl "Green Park" >}}):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/padnbo4pgifu0907.jpg" "Канадские ворота." >}}
+![Канадские ворота.](https://res.cloudinary.com/yktoo/image/upload/blog/padnbo4pgifu0907.jpg)
 
 А также хитроумные клумбы перед ними:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4qm2h564s81c3331.jpg" "Клумбы перед Букингемским дворцом." >}}
+![Клумбы перед Букингемским дворцом.](https://res.cloudinary.com/yktoo/image/upload/blog/4qm2h564s81c3331.jpg)
 
 Каждый день в 11:30 (в осенне-зимний период — по нечётным дням) здесь проводится торжественная церемония смены караула. Перед дворцом собирается огромная толпа желающих это увидеть.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/idrt9wwx71hz3297.jpg" "Букингемский дворец." >}}
+![Букингемский дворец.](https://res.cloudinary.com/yktoo/image/upload/blog/idrt9wwx71hz3297.jpg)
 
 Полицейские направляют потоки людей, чтобы они не находились на пути кортежа.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/imo4eqnfaycu2103.jpg" "Букингемский дворец." >}}
+![Букингемский дворец.](https://res.cloudinary.com/yktoo/image/upload/blog/imo4eqnfaycu2103.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u0y9kjt2dkdo0274.jpg" "Букингемский дворец." >}}
+![Букингемский дворец.](https://res.cloudinary.com/yktoo/image/upload/blog/u0y9kjt2dkdo0274.jpg)
 
 Зрители стоят на каждом доступном пятачке. Движение автомобилей на время прохода гвардейцев перекрывают.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/x36d3dsngdwz1682.jpg" "Букингемский дворец." >}}
+![Букингемский дворец.](https://res.cloudinary.com/yktoo/image/upload/blog/x36d3dsngdwz1682.jpg)
 
 Смотреть церемонию до конца я, к сожалению, не мог — у меня был билет на определённое время на «Лондонский глаз», о котором расскажу в следующей серии.
 

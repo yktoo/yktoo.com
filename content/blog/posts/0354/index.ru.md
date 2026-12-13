@@ -17,7 +17,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1709304297/blog/hkdwzp6fu
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1709304297/blog/hkdwzp6fucfcmhoz8dz7.jpg" "Подписанное Соглашение о климате. Фото ©EZK / Valerie Kuypers." >}}
+![Подписанное Соглашение о климате. Фото ©EZK / Valerie Kuypers.](https://res.cloudinary.com/yktoo/image/upload/v1709304297/blog/hkdwzp6fucfcmhoz8dz7.jpg)
 
 Для тех, кто не может осилить 250 страниц официального текста, Министерство экономики и климата предлагает выжимку «[(Более) 70 вопросов по Соглашению о климате](https://www.rijksoverheid.nl/binaries/rijksoverheid/documenten/publicaties/2019/06/28/het-klimaatakkoord-in-meer-dan-70-vragen/Het+Klimaatakkoord+in+%28meer+dan%29+70+vragen_28juni2019.pdf)» (PDF), освещающую его основные положения.
 

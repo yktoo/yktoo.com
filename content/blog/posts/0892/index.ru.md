@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1716551682/blog/nglvr7hasxqcky6ydixu.jpg" "Киберизображение." >}}
+![Киберизображение.](https://res.cloudinary.com/yktoo/image/upload/v1716551682/blog/nglvr7hasxqcky6ydixu.jpg)
 
 ## Что нового
 
@@ -30,13 +30,15 @@ software: comentario
 
 В Дашборде теперь дополнительно показывается количество написанных вами комментов и количество страниц с ними:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1716552541/blog/j6g0brxiachzz0gfpdaq.png" "Новые метрики в Дашборде Comentario." "border shadow" >}}
+![Новые метрики в Дашборде Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1716552541/blog/j6g0brxiachzz0gfpdaq.png)
+{.border .shadow}
 
 ### Анимированные заглушки
 
 Если загрузка комментов на странице длится дольше обычного (например, из-за медленного соединения), пользователь увидит анимированные заглушки («плейсхолдеры»), сигнализирующие о том, что загрузка в процессе, — вместо пустой страницы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1716555645/blog/i6y2yg9smrihziwblyza.gif" "Анимированные плейсхолдеры при загрузке комментов." "border shadow" >}}
+![Анимированные плейсхолдеры при загрузке комментов.](https://res.cloudinary.com/yktoo/image/upload/v1716555645/blog/i6y2yg9smrihziwblyza.gif)
+{.border .shadow}
 
 Желаю вам, конечно же, никогда их не увидеть.
 
@@ -46,13 +48,15 @@ software: comentario
 
 В версии **3.8.0** эта проблема решена следующим способом: {{< fl "Comentario" >}} запрашивает специальный одноразовый токен, который впоследствии передаётся в админку и используется там для входа в тот же аккаунт.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1716554338/blog/ym91p7ibhbemwyemoyag.png" "Кнопка редактирования профиля." "border shadow" >}}
+![Кнопка редактирования профиля.](https://res.cloudinary.com/yktoo/image/upload/v1716554338/blog/ym91p7ibhbemwyemoyag.png)
+{.border .shadow}
 
 ### Проверка новой версии
 
 Если стала доступна более новая версия {{< fl "Comentario" >}}, [суперпользователи](https://docs.comentario.app/en/kb/permissions/superuser/) теперь увидят бэдж-уведомление в боковой панели, а в разделе {{< fl "Static configuration" >}} — ссылку на соответствующую страницу релиза:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1716554851/blog/nivou4ypbo5eppg9ogxk.png" "Менеджер конфигурации и уведомление об обновлении." "border shadow" >}}
+![Менеджер конфигурации и уведомление об обновлении.](https://res.cloudinary.com/yktoo/image/upload/v1716554851/blog/nivou4ypbo5eppg9ogxk.png)
+{.border .shadow}
 
 Теперь вы всегда будете в курсе новых фич и исправлений.
 
@@ -60,7 +64,8 @@ software: comentario
 
 Если пользователь пытается открыть страницу с комментариями на неверно сконфигурированном сайте, и {{< fl "Comentario" >}} не смог правильно стартовать, то вместо непонятного фрагмента {{< fl "JSON" >}} ему теперь отобразится недвусмысленное сообщение:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1716555148/blog/jgb5cvliwy5qlyyq3nd2.png" "Загрузка Comentario не удалась." "border shadow" >}}
+![Загрузка Comentario не удалась.](https://res.cloudinary.com/yktoo/image/upload/v1716555148/blog/jgb5cvliwy5qlyyq3nd2.png)
+{.border .shadow}
 
 ### XSRF secret
 

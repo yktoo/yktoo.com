@@ -24,7 +24,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1686850929/blog/oii2c4xxt
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1686850929/blog/oii2c4xxtm0ack1cjma0.jpg" "В жизни всегда есть место оптимизму." >}}
+![В жизни всегда есть место оптимизму.](https://res.cloudinary.com/yktoo/image/upload/v1686850929/blog/oii2c4xxtm0ack1cjma0.jpg)
 
 Ему вторит и министр финансов Силуанов (видимо, обитает в той же вселенной), хотя при этом и слегка ему противоречит:
 

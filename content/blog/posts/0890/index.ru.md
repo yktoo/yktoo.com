@@ -22,4 +22,4 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1722007496/blog/vki7f58tt
 
 Ну, и *пятничное хокку* Акунина в тему:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1711715007/blog/ewagyxnbii4mgrvi0wdj.jpg" "«Пятничное хокку» Бориса Акунина за 22 марта." >}}
+![«Пятничное хокку» Бориса Акунина за 22 марта.](https://res.cloudinary.com/yktoo/image/upload/v1711715007/blog/ewagyxnbii4mgrvi0wdj.jpg)

@@ -26,13 +26,13 @@ When leaving my house I usually check the weather forecast for today and if ther
 
 **InfoPi** is essentially a display connected to a minuscule single-board computer [Raspberry Pi](https://www.raspberrypi.org/). The computer runs a tiny web server and the Chrome browser in the kiosk mode. The display is mounted behind a mirror (which hangs next to the front door), and here's how it all looks like:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mppchq6tdmwm1119.jpg" "InfoPi hiding in a mirror." >}}
+![InfoPi hiding in a mirror.](https://res.cloudinary.com/yktoo/image/upload/blog/mppchq6tdmwm1119.jpg)
 
 On the photo above you can also spot a motion sensor (tucked behind the mirror). It allows for the screen to only turn on once someone gets interested in it, thus avoiding wasting the energy.
 
 This is the display in close-up:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f64uyzrh4mnb2515.png" "The InfoPi display." >}}
+![The InfoPi display.](https://res.cloudinary.com/yktoo/image/upload/blog/f64uyzrh4mnb2515.png)
 
 The current implementation displays the following pieces of information (left to right, top to bottom):
 
@@ -54,11 +54,11 @@ A while ago I bought a thin 24 inch LED display **LG 24MP47** (IPS panel with 19
 
 Here's the display with the cover and the control unit taken off:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uyw2wekja1kt0586.jpg" "LG 24MP47 monitor without the control board." >}}
+![LG 24MP47 monitor without the control board.](https://res.cloudinary.com/yktoo/image/upload/blog/uyw2wekja1kt0586.jpg)
 
 And this is the cover:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/783fwg1az6az0054.jpg" "Control unit cover." >}}
+![Control unit cover.](https://res.cloudinary.com/yktoo/image/upload/blog/783fwg1az6az0054.jpg)
 
 The control board, which carries the DC socket, an HDMI input etc., is connected to the panel controller via a flat cable of about four centimetres width.
 
@@ -66,27 +66,27 @@ The mirror (dimensions 50×140 cm) is hanging on the meter cupboard's ({{< fl "m
 
 So let's start off with a pristine {{< fl "meterkast" >}} door:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rhrbzcgam1sj0469.jpg" "Meter cupboard a.k.a. meterkast." >}}
+![Meter cupboard a.k.a. meterkast.](https://res.cloudinary.com/yktoo/image/upload/blog/rhrbzcgam1sj0469.jpg)
 
 Drill a few holes for panel mount screws and cut a cable slit:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l8e0mm4vld2c1178.jpg" "Slit for the controller cable." >}}
+![Slit for the controller cable.](https://res.cloudinary.com/yktoo/image/upload/blog/l8e0mm4vld2c1178.jpg)
 
 Then, armed with patience, fix the panel on the door and connect it to the cable, while trying really hard to not accidentally ruin the whole thing:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mwt49387q5h22944.jpg" "The LED panel is successfully mounted." >}}
+![The LED panel is successfully mounted.](https://res.cloudinary.com/yktoo/image/upload/blog/mwt49387q5h22944.jpg)
 
 The original mount brace is to be fixed on the inner side of the door, after which the control unit can be also put in place:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gx4svr0mhebf0253.jpg" "Control unit on the inner side." >}}
+![Control unit on the inner side.](https://res.cloudinary.com/yktoo/image/upload/blog/gx4svr0mhebf0253.jpg)
 
 Finally the original cover is replaced and the cables are arranged nicely, making it all look almost professional:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/876wagj0hjtc3647.jpg" "The back cover is replaced." >}}
+![The back cover is replaced.](https://res.cloudinary.com/yktoo/image/upload/blog/876wagj0hjtc3647.jpg)
 
 The Raspberry Pi is mounted inside the cupboard and connected to DC power (Micro USB), display (HDMI) and network (Ethernet). The monitor's DC adapter is plugged via a wireless receiver controlled by the motion sensor mentioned above:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cdyhvaxzae7w3489.jpg" "The brain, the heart and the lungs of InfoPi." >}}
+![The brain, the heart and the lungs of InfoPi.](https://res.cloudinary.com/yktoo/image/upload/blog/cdyhvaxzae7w3489.jpg)
 
 ## Mirrorware {#mirror}
 
@@ -102,45 +102,45 @@ Any mirror has at least two protective layers, one of regular paint and one of c
 
 **Step no. 2:** put a layer of regular sticky tape along the inside of the rectangle to make peeling off of the silicone somewhat easier.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2xvpo12lumvr0351.jpg" "Sticky tape along the inside of the rectangle." >}}
+![Sticky tape along the inside of the rectangle.](https://res.cloudinary.com/yktoo/image/upload/blog/2xvpo12lumvr0351.jpg)
 
 **Step no. 3:** carefully put the silicone exactly over the rectangle borders, trying to keep the same thickness.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xbpwvroqtao21672.jpg" "Silicone curb." >}}
+![Silicone curb.](https://res.cloudinary.com/yktoo/image/upload/blog/xbpwvroqtao21672.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7czr67opn4qm1015.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7czr67opn4qm1015.jpg)
 
 **Step no. 4:** let the silicone cure a few hours, carefully cut it along the rectangle border and remove the inner side together with the sticky tape:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r0ptishlz47j3656.jpg" "Silicone is removed." >}}
+![Silicone is removed.](https://res.cloudinary.com/yktoo/image/upload/blog/r0ptishlz47j3656.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5y04cl7hs8jy1856.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5y04cl7hs8jy1856.jpg)
 
 **Step no. 5:** very carefully pour acetone into the tray we've made:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g38d1kwq929t3269.jpg" "Pour acetone." >}}
+![Pour acetone.](https://res.cloudinary.com/yktoo/image/upload/blog/g38d1kwq929t3269.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zdkt34qvn6u83291.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/zdkt34qvn6u83291.jpg)
 
 Blimey, it's leaking! But it's okay.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0zyaxwa4m9gd1075.jpg" "Leakage." >}}
+![Leakage.](https://res.cloudinary.com/yktoo/image/upload/blog/0zyaxwa4m9gd1075.jpg)
 
 **Step no. 6:** be patient for the next few days, periodically stirring and refilling the acetone. It's also be a good idea to cover the tray to prevent vapourising. After about a week the paint loosens and can be carefully scraped off with a PVC scraped. Which reveals the copper paint, as expected:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wg3nr6hzn6cy1631.jpg" "The first scratches!" >}}
+![The first scratches!](https://res.cloudinary.com/yktoo/image/upload/blog/wg3nr6hzn6cy1631.jpg)
 
 **Step no. 7:** scrape all what can be scraped, removing paint flakes from time to time and pour more acetone. At this stage I found out there's yet another, dark protective layer:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nklphbsr1bmo1198.jpg" "Second and third protective layers." >}}
+![Second and third protective layers.](https://res.cloudinary.com/yktoo/image/upload/blog/nklphbsr1bmo1198.jpg)
 
 **Step no. 8:** the last layer is to be washed with acetone for another few days:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nmcgx1755uue0002.jpg" "Last protective layer." >}}
+![Last protective layer.](https://res.cloudinary.com/yktoo/image/upload/blog/nmcgx1755uue0002.jpg)
 
 **Step no. 9:** remove that last protective layer as soon as it's submissive enough. This can be better done using paper of cloth wipes to minimise the risk of damaging the reflective layer:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/muglpwsbqr3q2754.jpg" "Only the reflective layer is left." >}}
+![Only the reflective layer is left.](https://res.cloudinary.com/yktoo/image/upload/blog/muglpwsbqr3q2754.jpg)
 
 **Step no. 10:** remove the remaining silicone, trying not to damage the surface it's stuck to.
 

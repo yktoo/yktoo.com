@@ -12,6 +12,6 @@ Met deze publicatie start ik een blog over mijn leven in **Nederland**. Het verh
 
 <!--more-->
 
-{{< imgfig "bye-russia.png" >}}
+![](bye-russia.png)
 
 Nieuwe blogposts komen erbij in hoeverre ik vrije tijd heb.

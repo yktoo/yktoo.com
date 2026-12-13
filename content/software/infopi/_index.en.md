@@ -20,7 +20,7 @@ My own implementation was crafted for *Raspberry Pi* running [Raspbian](https://
 
 This is how the information display looks like:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wnaauxybvl1limkdx8mi.jpg" "Screenshot of the application" >}}
+![Screenshot of the application](https://res.cloudinary.com/yktoo/image/upload/blog/wnaauxybvl1limkdx8mi.jpg)
 
 ## Getting started
 

@@ -20,7 +20,7 @@ imageCredit: "Фото: ©RVD/Wesley de Wit."
 
 На полном серьёзе, такие вот вопросы присылают в редакцию журнала {{< fl "Quest" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ggd5hty2pkwxivxwzhce.jpg" "Вырезка из журнала Quest, номер от ноября 2019 г." >}}
+![Вырезка из журнала Quest, номер от ноября 2019 г.](https://res.cloudinary.com/yktoo/image/upload/blog/ggd5hty2pkwxivxwzhce.jpg)
 
 Ответ журнала:
 
@@ -32,6 +32,6 @@ imageCredit: "Фото: ©RVD/Wesley de Wit."
 
 На фото ниже — трое дочерей Виллема-Александра и Максимы. Насколько мне известно, в настоящий момент ни одна из них не проявляет вышеупомянутых наклонностей.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tktbftn5phaq5hbvgggz.jpg" "Слева направо: принцессы Ариане, Амалия, Алексия. Фото: ©RVD/Wesley de Wit." >}}
+![Слева направо: принцессы Ариане, Амалия, Алексия. Фото: ©RVD/Wesley de Wit.](https://res.cloudinary.com/yktoo/image/upload/blog/tktbftn5phaq5hbvgggz.jpg)
 
 Старшая из троих Амалия должна будет взойти на трон после своего отца.

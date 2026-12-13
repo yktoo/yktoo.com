@@ -22,7 +22,7 @@ places:
 
 ## Антверпен {#antwerp}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wi4s25c2o3z60518.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/wi4s25c2o3z60518.jpg)
 
 <!--more-->
 
@@ -30,7 +30,7 @@ places:
 
 Что же до упомянутого исторического центра, то там есть впечатляющие, в основном, при вечернем освещении, вещи.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pscbmu1s0fcn1578.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pscbmu1s0fcn1578.jpg)
 
 Кроме того, здесь проходит множество музыкальных мероприятий: рок- и джаз-концерты (в том числе и бесплатные), различные шоу и выступления, но всё это подразумевает свободу от мелкого, но подрастающего поколения, чего мы были лишены.
 
@@ -38,81 +38,81 @@ places:
 
 Недалеко от центральной площади, на набережной, расположен небольшой парк аттракционов с большим колесом обозрения.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/x1qndtbs6vrm0856.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/x1qndtbs6vrm0856.jpg)
 
 Оно, в отличие от тех, что я видел, крутится весьма быстро и останавливается, когда нужно кого-то посадить или высадить. Кабинки закрываются от ветра стеклянными дверьми, а за €50 можно арендовать кабинку с отоплением и шампанским.
 
 Ещё тем вечером мы прогуливались по доку под названием {{< fl "Willemdok" >}}, и мне захотелось сфотографировать этот вид. Как только я приладил фотоаппарат и сделал снимок, из пришвартованной лодки выскочил хозяин и стал мне что-то втирать про его privacy и гражданские права. Я его уверил, что для меня его прайваси священна, вот подтверждение:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zi9cw37yzsv01699.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/zi9cw37yzsv01699.jpg)
 
 Поняв, что договориться со мной не удастся, мужик заскочил в лодку и зашторил все окна. Правильно — раз уж так переживает.
 
 ## Гент {#ghent}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m2uy0k3ioqr22982.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/m2uy0k3ioqr22982.jpg)
 
 Гент ({{< fl "Ghent" >}}) уже был ближе к теме. Городок поменьше и почище. Было холодно, и масштабной прогулки не получилось.
 
 Из того, что мы увидели, примечательным был замок графов Фландрии, построенный аж в 1180 г., с любопытной паутинкой в углу, предназначение которой, как я подозреваю, в укреплении стен:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gq81grau3fc41153.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/gq81grau3fc41153.jpg)
 
 Ещё одно любопытное место — улица {{< fl "Werregarenstraat" >}}. Это единственная улица в городе, где граффити официально разрешено, и граффитисты там отрываются по полной:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v4p9kikv2s3x1452.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/v4p9kikv2s3x1452.jpg)
 
 Вечером мы встретили в нашей гостинице русских туристов, пару из Архангельска. Они нам поведали о своих странствиях и невзгодах в Бельгии (например, о штрафе за неправильную парковку — обычное дело, т.&nbsp;к. разобраться в европейских правилах парковки с непривычки непросто), а также помогли определиться с выбором города, который мы посмотрим в последний день. Среди кандидатов были Мехелен ({{< fl "Mechelen" >}}), Брюгге ({{< fl "Brugge" >}}) и Брюссель. Поскольку нас интересовала в основном красивая архитектура, место было выбрано быстро.
 
 ## Брюгге {#bruges}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8mz2n2g2rktz0079.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8mz2n2g2rktz0079.jpg)
 
 Вышеупомянутых туристов сподвиг на поездку фильм «Залечь на дно в Брюгге» ({{< fl "In Bruges" >}}, так себе фильмец, по-моему). И действительно, он впечатляет, что косвенно подтверждают полчища туристов на его улицах:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9q0lr6ju7nma1614.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/9q0lr6ju7nma1614.jpg)
 
 Их столько, что даже за едой очереди:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/j2a5fbzt8p3d0078.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/j2a5fbzt8p3d0078.jpg)
 
 Замёрзшие каналы ослепительно красивы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zn5aq3wti6yx1027.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/zn5aq3wti6yx1027.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0xcvqvvj7t0y0519.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0xcvqvvj7t0y0519.jpg)
 
 В галерее проходит выставка очень смешных кошек:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ybejxt6jit1e1122.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ybejxt6jit1e1122.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5izibqdyx61e2212.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5izibqdyx61e2212.jpg)
 
 На самое высокое здание — башню высотой 107 метров — мы не попали, так как в очереди там пришлось бы стоять с час, если не больше.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vr4529lpp4e31273.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vr4529lpp4e31273.jpg)
 
 Исторические здания, каналы, мощёные булыжником улицы, как принято писать в путеводителях, «создают неповторимый колорит старой Европы».
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/a3tqa8koybhp1707.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/a3tqa8koybhp1707.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bv6ll9dh5rba3447.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/bv6ll9dh5rba3447.jpg)
 
 Привожу здесь некоторое количество фотографий, которые этот колорит передают лишь частично. Highly, как говорится, recommended.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/smwtesqtivss0061.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/smwtesqtivss0061.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gx5g9623y1a51077.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/gx5g9623y1a51077.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/usp9v778lsuq0356.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/usp9v778lsuq0356.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1kg7pa9tb0s12359.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/1kg7pa9tb0s12359.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nrfd7dk7tal81880.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/nrfd7dk7tal81880.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mo7sablx9cjf2645.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mo7sablx9cjf2645.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l1bb1e0y92tq3129.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/l1bb1e0y92tq3129.jpg)
 
 В целом от поездки в Бельгию впечатление осталось положительное — во многом благодаря именно Брюгге. Из неприятного было неважное состояние бельгийских дорог и трудности с парковкой в центре (или хотя бы недалеко от него).
 

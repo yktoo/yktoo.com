@@ -15,7 +15,7 @@ I have to admit that the Russian Post has well earned its popular nickname "Hell
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/new4gypsrl3s0309.png" "This must be Russian Post logo. Source: novayagazeta.ru." >}}
+![This must be Russian Post logo. Source: novayagazeta.ru.](https://res.cloudinary.com/yktoo/image/upload/blog/new4gypsrl3s0309.png)
 
 This summer I was visiting Russia, as usual, to meet my family and friends in Tyumen. There was, however, a difference in my status. Since I'm now a [Dutch citizen](0219), I needed a Russian visa (obtaining which is a [whole other story](0258)).
 

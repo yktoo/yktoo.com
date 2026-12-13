@@ -37,7 +37,7 @@ Even our five-year-old daughter is now used to video calls with her teachers, al
 
 Last April the world's fastest URL shortener [once.to](https://yktoo.me/TSdloX) entered [public beta](0772), and went [fully live](0785) in July. We've developed a zillion features, including those not present elsewhere, such as the [Rule editor](https://docs.once.to/en/blog/0020/) and the [URL Explorer](0797).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/prtnr42tgnggyvoy5k7n.png" "The URL Explorer of once.to." >}}
+![The URL Explorer of once.to.](https://res.cloudinary.com/yktoo/image/upload/blog/prtnr42tgnggyvoy5k7n.png)
 
 That said, we have even more features planned for the future!
 
@@ -49,7 +49,7 @@ This year began with [street snowboarding](0768) for the lack of any other oppor
 
 As I write this post, we're finishing it also snowboarding — this time for real, in the Austrian Sölden, a place I've [visited](/tags/sölden) more than once.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uikfngabr8hi8wkfe7zh.jpg" "Sölden, Austria." >}}
+![Sölden, Austria.](https://res.cloudinary.com/yktoo/image/upload/blog/uikfngabr8hi8wkfe7zh.jpg)
 
 It's worth a separate post describing how we made it here. As of the **15<sup>th</sup>** of December Austria has tightened its coronavirus rules by introducing a mandatory 10-day self-isolation period for those coming from the Netherlands. As soon as we'd got the news we hastily packed and left at once, two days ahead of schedule. And we pulled it off!
 
@@ -69,7 +69,7 @@ We visited **Dubai** (UAE) in April-May. We'll remember it for its scorching hea
 
 There was also a lot of unusual or unintelligible things, like the outside eating and drinking ban.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wmmkfusbi5uh7z4iul76.jpg" "Dubai's ban." >}}
+![Dubai's ban.](https://res.cloudinary.com/yktoo/image/upload/blog/wmmkfusbi5uh7z4iul76.jpg)
 
 ### Russia
 
@@ -87,11 +87,11 @@ Last October we quite spontaneously decided to go to the Canary Islands. We'd be
 
 I've been there back in **2012**, and it's pretty much the same today, save for mandatory facemasks: the friendly locals, the food, and the affordable prices.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/quzfaadrnq1q3kwyfrll.jpg" "Maspalomas, Gran Canaria." >}}
+![Maspalomas, Gran Canaria.](https://res.cloudinary.com/yktoo/image/upload/blog/quzfaadrnq1q3kwyfrll.jpg)
 
 Back then I failed to reach its highest peak, {{< fl "Pico de Las Nieves" >}}, due to the International Rally Challenge standing in my way every time I tried. So I managed to fix that now!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ivzixhh70uzhdurzp9ju.jpg" "Pico de Las Nieves, Gran Canaria." >}}
+![Pico de Las Nieves, Gran Canaria.](https://res.cloudinary.com/yktoo/image/upload/blog/ivzixhh70uzhdurzp9ju.jpg)
 
 It occurred to me there's a reason the Canary Islands are such a popular place to retire among EU citizens. Perhaps I'd also like to get old at this place for its eternal summer, the Atlantic and all-you-can-eat restaurants. Is there anything else to wish?
 
@@ -101,7 +101,7 @@ Jokes aside, I'm grateful to the Dutch government for its sensible approach to f
 
 Indoor sport was banned several times over the past year, therefore I resorted to running outside three times a week as an alternative. In **2021** I've beaten my own record by having run **1233 km**. Because I tried really hard to stick to my running schedule even when away from home, it sometimes resulted in pretty exotic running routes, like from {{< fl "Bilzen" >}} to {{< fl "Visé" >}} in Belgium (that's exactly my favourite distance of **20 km**).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kf2jz3blc68xcx4g78ea.jpg" "Belgium, somewhere between Bilzen and Visé." >}}
+![Belgium, somewhere between Bilzen and Visé.](https://res.cloudinary.com/yktoo/image/upload/blog/kf2jz3blc68xcx4g78ea.jpg)
 
 My wife would usually accompany me on inline skates and lately we started to take our daughter with us, on a bike. They'd normally break off and go back home after **5-10 km**, but a couple of times she's been able to finish the whole **20 km** route. Which is not bad for a five-year-old in my opinion.
 
@@ -111,7 +111,7 @@ At the moment I miss aikido a lot, hopefully the current ban for indoor sport wi
 
 Last but not least, in August I upgraded my biggest gadget [Toyota Prius PHV 2014](0329) to the newest model (**2020**).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vft8l9fjhq3kjeyrej5p.jpg" "Toyota Prius PHV (2020 model). Photo by Vauxford/Wikimedia/CC-BY-SA 4.0." >}}
+![Toyota Prius PHV (2020 model). Photo by Vauxford/Wikimedia/CC-BY-SA 4.0.](https://res.cloudinary.com/yktoo/image/upload/blog/vft8l9fjhq3kjeyrej5p.jpg)
 
 Firstly, it's a beauty.
 
@@ -119,6 +119,6 @@ And secondly, I'm a devoted Prius fan. It's my fourth Prius and I loved all of t
 
 ## Happy New Year
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g8ralmbvdesw7r6enbiz.jpg" "Image by Gordon Johnson/Pixabay." >}}
+![Image by Gordon Johnson/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/g8ralmbvdesw7r6enbiz.jpg)
 
 That's about it. I wish all the readers of my blog a happy, an optimistic, a healthy, and a lucky **2022**! We'll make it through!

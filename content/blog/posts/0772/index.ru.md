@@ -24,7 +24,7 @@ series: once.to
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hsrz3lvxzubnlp4yjzbf.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/hsrz3lvxzubnlp4yjzbf.png)
 
 ## Сокращатель ссылок
 
@@ -56,11 +56,11 @@ series: once.to
 
 Девиз нашего сервиса [once.to](https://once.to/once) — **Самые быстрые короткие ссылки в мире** — подтверждается [сравнением производительности](https://once.to/fast) с другими, пока ещё более популярными, аналогами.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/adbyy2vbx5wexge1dtfx.svg" "Пропускная способность once.to в сравнении с аналогичными сервисами." >}}
+![Пропускная способность once.to в сравнении с аналогичными сервисами.](https://res.cloudinary.com/yktoo/image/upload/blog/adbyy2vbx5wexge1dtfx.svg)
 
 Почему это важно? Как известно, поисковые системы [понижают медленные сайты](https://developers.google.com/web/updates/2018/07/search-ads-speed) в своей выдаче. И не зря: по [статистике](https://www.thinkwithgoogle.com/consumer-insights/consumer-trends/mobile-site-load-time-statistics/) Гугла, примерно половина (!) посетителей «отваливается» и уходит с сайта, если он открывается дольше трёх секунд:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1617274911/blog/derdrpazmsbyojyupfeu.png" "Процент ушедших пользователей, если сайт открывается больше 3 секунд. Источник: Google." >}}
+![Процент ушедших пользователей, если сайт открывается больше 3 секунд. Источник: Google.](https://res.cloudinary.com/yktoo/image/upload/v1617274911/blog/derdrpazmsbyojyupfeu.png)
 
 Ну как, вы ещё хотите пользоваться {{< fl "t.ly" >}}, перенаправление у которого занимает [в среднем 2,81 с](https://once.to/fast) (и это *только перенаправление* на ваш сайт)?
 
@@ -103,7 +103,7 @@ series: once.to
 * Полноценная поддержка мобильных устройств.
 * Кое-какая [документация](https://docs.once.to/ru/) (тут ещё предстоит много работы).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xdfx7qliv8emldv3qqib.png" "Дашборд once.to." >}}
+![Дашборд once.to.](https://res.cloudinary.com/yktoo/image/upload/blog/xdfx7qliv8emldv3qqib.png)
 
 ## Куда стремимся
 

@@ -26,7 +26,7 @@ series: dutch-expressions
 
 > находиться в трудном положении, попасть в неприятную ситуацию
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h9kuery0p8qin8hlutbi.jpg" "Фото: PIRO4D/Pixabay." >}}
+![Фото: PIRO4D/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/h9kuery0p8qin8hlutbi.jpg)
 
 ## Аналоги
 

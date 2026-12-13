@@ -22,7 +22,7 @@ Those of you who happen to author pictures and publish them on the Internet, mus
 
 One of the most obvious ways to do that is watermarking pictures by adding your URL, name, copyright and/or copyleft. An average Joe would open his favourite image editor, click the Text tool and write a magnificent message for the generations to come.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fkv6pf3brey13219.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/fkv6pf3brey13219.jpg)
 
 <!--more-->
 

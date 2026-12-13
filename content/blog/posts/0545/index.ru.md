@@ -23,7 +23,7 @@ imageCredit: "Фото: Arek Socha/Pixabay."
 
 Один из самых удобных и надёжных источников в данном вопросе — [сайт ANWB](https://www.anwb.nl/auto/banden/winterbanden).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pgsowwxzw2fcwvruxk8z.jpg" "Зима. Фото: Arek Socha/Pixabay." >}}
+![Зима. Фото: Arek Socha/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/pgsowwxzw2fcwvruxk8z.jpg)
 
 ## Германия
 
@@ -36,7 +36,7 @@ imageCredit: "Фото: Arek Socha/Pixabay."
 * За неиспользование зимней резины в зимних условиях полагается штраф, который может быть увеличен, если это вызвало помехи движению других машин.
 * Цепи противоскольжения **обязательны** в горной местности при наличии соответствующего знака (круглая табличка голубого цвета с изображением шины с цепями), также допускается применение цепей из пластика, если они соответствуют нормам. Максимальная скорость при использовании цепей — **50 км/ч**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yvn8nwwmjabvgolzj31a.jpg" "Дорожный знак об использовании цепей противоскольжения. Фото: Tubantia/Wikimedia/CC-BY-SA 3.0." >}}
+![Дорожный знак об использовании цепей противоскольжения. Фото: Tubantia/Wikimedia/CC-BY-SA 3.0.](https://res.cloudinary.com/yktoo/image/upload/blog/yvn8nwwmjabvgolzj31a.jpg)
 
 ## Австрия
 
@@ -49,7 +49,7 @@ imageCredit: "Фото: Arek Socha/Pixabay."
 * Цепи противоскольжения **обязательны** при наличии соответствующего знака (круглая табличка голубого цвета с изображением шины с цепями). Применение цепей из пластика (пока что) **не допускается**. Максимальная скорость при использовании цепей — **50 км/ч**.
 * Цепи противоскольжения можно использовать лишь на дорогах, (почти) целиком покрытых снегом и/или наледью.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nk7bt2q0ah490216.jpg" "Цепи противоскольжения." >}}
+![Цепи противоскольжения.](https://res.cloudinary.com/yktoo/image/upload/blog/nk7bt2q0ah490216.jpg)
 
 ## Франция
 

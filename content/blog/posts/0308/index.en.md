@@ -31,7 +31,7 @@ In the ideal world every development environment matches the production one, at 
 
 ## Docker containers {#docker}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/b8chd0gh72xj3154.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/b8chd0gh72xj3154.png)
 
 Using a virtual machine is a possible solution to this problem, but there are issues, too: setting it up can be laborious, it's demanding in terms of RAM and CPU performance, but—most of all—it's hardly reproducible on another machine. That is, of course, unless you copy over the entire virtual disk, which is time consuming, expensive and eventually impractical.
 

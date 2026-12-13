@@ -22,7 +22,7 @@ On March 19, 2016 I've [passed](0273) my first dan {{< wiki "Aikikai" "en" "Aiki
 
 Fast forward a year and a half, on **July 7<sup>th</sup>, 2018** I was fortunate to have qualified for the **second dan** (*nidan*) before Marc Jongsten at [Aikido Centrum Leiden](https://aikidoleiden.nl/).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/znswu5xs9fft2640.jpg" "Photo from the July 7<sup>th</sup> seminar. I'm at the bottom right." >}}
+![Photo from the July 7<sup>th</sup> seminar. I'm at the bottom right.](https://res.cloudinary.com/yktoo/image/upload/blog/znswu5xs9fft2640.jpg)
 
 Obviously I couldn't refrain from filming this notable event:
 
@@ -32,15 +32,15 @@ The exam consisted of two parts: a proper aikido test which verified how well on
 
 I've passed that exam. In December same year a nidan certificate has arrived:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nwlx7tuf97210832.jpg" "The presentation of the certificate." >}}
+![The presentation of the certificate.](https://res.cloudinary.com/yktoo/image/upload/blog/nwlx7tuf97210832.jpg)
 
 This document looks very much like the previous one, with the word {{< fl "shodan" >}} ({{< fl "初段" >}}) replaced with {{< fl "nidan" >}} ({{< fl "弐段" >}}):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t054atyczr6q1664.jpg" "Second dan Aikikai certificate." >}}
+![Second dan Aikikai certificate.](https://res.cloudinary.com/yktoo/image/upload/blog/t054atyczr6q1664.jpg)
 
 It's the first time I noticed it's not entirely hand-written as some, printed, characters have a slightly different tint.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5zffhkdqin932996.jpg" "After the certificate handing." >}}
+![After the certificate handing.](https://res.cloudinary.com/yktoo/image/upload/blog/5zffhkdqin932996.jpg)
 
 Some more seminar photos:
 

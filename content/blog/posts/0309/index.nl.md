@@ -27,7 +27,7 @@ Er waren echter een aantal dingen om rekening mee te houden en daar wil ik mee b
 
 > Om eventuele misverstanden te voorkomen wil ik benadrukken dat het onderstaande uitsluitend op **Nederland** betrekking heeft.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9lgcssabu4ms0482.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/9lgcssabu4ms0482.jpg)
 
 ## Nadelen {#contra}
 

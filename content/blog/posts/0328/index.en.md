@@ -29,7 +29,7 @@ The band has played 28 shows in April and May in their [Towards the Blue Horizon
 
 I happened to witness one of them held at {{< fl "De Boerderij" >}} club in Zoetermeer. The same place I've watched [Wolverine et al.](0321) just a month ago. Though this time the show was sold out and the venue was packed.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6wucusfcfj9j1524.jpg" "De Boerderij." >}}
+![De Boerderij.](https://res.cloudinary.com/yktoo/image/upload/blog/6wucusfcfj9j1524.jpg)
 
 And to me it doesn't make any sense, why the attendance was so poor the previous time as I don't think *Wolverine*'s music is any less interesting than Riverside's.
 
@@ -37,7 +37,7 @@ Anyway, I guess a big deal of Riverside's popularity is linked to Mariusz's dist
 
 This time I was yet again prohibited from taking my camera with me (looks like this rule is enforced somewhat arbitrarily), and I had to resort to my mobile for pictures.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/126lh3xg0t801455.jpg" "Riverside." >}}
+![Riverside.](https://res.cloudinary.com/yktoo/image/upload/blog/126lh3xg0t801455.jpg)
 
 I also managed to film the first two songs, but was approached by the security at the end of *Second Life Syndrome* and asked to stop recording.
 
@@ -47,21 +47,21 @@ Even on the video you can see the incredible vibe the band creates, as well as h
 
 During the tour the guitar part was taken care of by {{< fl "Maciej Meller" >}}, an old friend of Mariusz's, and it sounded quite authentic. I wouldn't be able to tell the difference by listening.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rspd2dec1ahh1980.jpg" "Riverside: Maciej Meller and Mariusz Duda." >}}
+![Riverside: Maciej Meller and Mariusz Duda.](https://res.cloudinary.com/yktoo/image/upload/blog/rspd2dec1ahh1980.jpg)
 
 In one of the songs Mariusz played an acoustic guitar instead of bass (if you can see that on the photo):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h8elqb7ea23z2634.jpg" "Riverside: Mariusz Duda playing in acoustics." >}}
+![Riverside: Mariusz Duda playing in acoustics.](https://res.cloudinary.com/yktoo/image/upload/blog/h8elqb7ea23z2634.jpg)
 
 Mariusz also mentioned about his warm feelings for Holland, just like [Plini](0317#plini) and [Wolverine](0321#wolverine) before. Which is fair enough considering that Riverside's popularity rocketed after their performance at the Progpower festival in the Dutch Baarlo. And, of course, the fact the show had been sold out was flattering for the musicians.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jykrtkg32kij2285.jpg" "Riverside." >}}
+![Riverside.](https://res.cloudinary.com/yktoo/image/upload/blog/jykrtkg32kij2285.jpg)
 
 The gig was professionally filmed by numerous cameras (like the one on the left on the photo above), so I expect the official video will become available soon.
 
 To conclude: I really enjoyed them playing so I'm definitely going to see them again.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7yicuf1cssax0914.jpg" "Riverside." >}}
+![Riverside.](https://res.cloudinary.com/yktoo/image/upload/blog/7yicuf1cssax0914.jpg)
 
 ---
 

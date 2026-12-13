@@ -25,10 +25,10 @@ imageCredit: "Фото: [@PaulSmeulders/Twitter](https://twitter.com/PaulSmeulde
 
 Около сотни человек, собравшиеся на площади, выражали своё несогласие со всем сразу: коронавирусной изоляцией, {{< fl "5G" >}} и вакцинацией!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l3alytjskim0d0chg8wo.jpg" "Протест против всех. Фото: [@PaulSmeulders/Twitter](https://twitter.com/PaulSmeulders/status/1255086713443102720)." >}}
+![Протест против всех. Фото: [@PaulSmeulders/Twitter](https://twitter.com/PaulSmeulders/status/1255086713443102720).](https://res.cloudinary.com/yktoo/image/upload/blog/l3alytjskim0d0chg8wo.jpg)
 
 Я считаю, присутствующим стоило также решительно осудить пребывание американцев на Луне, план Даллеса и нелепый миф о том, что Земля круглая.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kfgaps5q3qeqedpnfmcp.jpg" "Нет 5G и коронавирусу! Фото: [@PaulSmeulders/Twitter](https://twitter.com/PaulSmeulders/status/1255086713443102720)." >}}
+![Нет 5G и коронавирусу! Фото: [@PaulSmeulders/Twitter](https://twitter.com/PaulSmeulders/status/1255086713443102720).](https://res.cloudinary.com/yktoo/image/upload/blog/kfgaps5q3qeqedpnfmcp.jpg)
 
 Фотографии сделаны Полом Смеулдерсом ({{< fl "Paul Smeulders" >}}), представителем партии {{< fl "GroenLinks" >}}.

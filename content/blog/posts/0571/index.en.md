@@ -16,7 +16,7 @@ This is pretty neat and looks as follows:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/do5e6yvsyl0shba3emy2.jpg" "My work place." >}}
+![My work place.](https://res.cloudinary.com/yktoo/image/upload/blog/do5e6yvsyl0shba3emy2.jpg)
 
 Such a setup is also convenient since it allows you to grab and carry your laptop after disconnecting a couple of cables.
 
@@ -48,7 +48,7 @@ I've eventually managed to find an almost perfect, but also a slightly quirky, s
 
 The laptop's BIOS has the **Wake on AC** switch. Once activated, the laptop will power on every time you connect the power adapter to AC or, alternatively, its DC cable to the laptop:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qcdogrn0h2eamp6rcsve.jpg" "Dell XPS 13 9343 BIOS settings." >}}
+![Dell XPS 13 9343 BIOS settings.](https://res.cloudinary.com/yktoo/image/upload/blog/qcdogrn0h2eamp6rcsve.jpg)
 
 Bingo! But pulling the AC plug from mains or, rather, the DC plug from the laptop isn't that great an option. It may lead to a loose connection over time.
 
@@ -56,6 +56,6 @@ When at home, my laptop is powered by a back-up power adapter I've bought at Ali
 
 With the help of a soldering iron and a wire cutter I've inserted a flip switch from an old IKEA lamp into the adapter's **DC** cable:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rnthrctwxyyaklq4k4nu.jpg" "Power swith on the laptop's DC cord." >}}
+![Power swith on the laptop's DC cord.](https://res.cloudinary.com/yktoo/image/upload/blog/rnthrctwxyyaklq4k4nu.jpg)
 
 That's about it! Now all you need to turn your laptop on is flip the switch twice. Works as a charm!

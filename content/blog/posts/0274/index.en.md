@@ -21,7 +21,7 @@ This spring is full of sporting activities. First [aikido](0273) (I hope my cert
 
 As I [mentioned](0266), the event was to happen on March 28, on the second day of the Easter, which is a public holiday here in Holland. It's the second edition of [De Halve van de Haar](http://www.dehalvevandehaar.nl/), and half marathon (**21.1 km**) was the longest distance available.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g4iojmxzvy3v1266.jpg" "The medal is actually grey, it's the light that tints it." >}}
+![The medal is actually grey, it's the light that tints it.](https://res.cloudinary.com/yktoo/image/upload/blog/g4iojmxzvy3v1266.jpg)
 
 [Last time](0266) the distance was only a half of that (10.5 km), and I remember myself looking at the half-marathoners after having finished and being happy I wasn't among them. In fact, I could hardly imagine how one can run such a distance.
 
@@ -41,15 +41,15 @@ Back to the half marathon, we've had there difficulties too.
 
 There was a total of [**1117** participants](http://evenementen.uitslagen.nl/2016/dehalvevandehaar/uitslag.php?on=1&p=1&tl=nl) in the half marathon, which is quite a few for such a limited space. Stumbling along in the crowd I didn't even spot where exactly the start line lay.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1yo5b401f0mt1712.jpg" "The start of the half marathon." >}}
+![The start of the half marathon.](https://res.cloudinary.com/yktoo/image/upload/blog/1yo5b401f0mt1712.jpg)
 
 If you forget the wind, the day was very bright and fairly warm.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9efvo0o3fnrc0256.jpg" "Running with the crowd." >}}
+![Running with the crowd.](https://res.cloudinary.com/yktoo/image/upload/blog/9efvo0o3fnrc0256.jpg)
 
 According to the {{< wiki "Beaufort_scale" "en" "Wikipedia" >}}, winds of 7 Beaufort cause waves up to 5.5 metres high. Luckily, not in this little pond as they would have washed us all away.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fb1nx4np5nq20855.jpg" "Photographed on the run." >}}
+![Photographed on the run.](https://res.cloudinary.com/yktoo/image/upload/blog/fb1nx4np5nq20855.jpg)
 
 It becomes much easier to run once the runners spread along the road. As always, lots of spectators watched at the roadside and gave the runners pep-talk. Once a woman shouted {{< fl "\"Kom op Dmitry, doorzetten!\"" >}} ("Come on Dmitry, press ahead!"). I stared at her in a momentary astonishment, trying to remember who she was, until I realised I had my name printed on the number.
 
@@ -57,15 +57,15 @@ At another spot I overheard a man, disappointed at the lack of response from the
 
 The route consisted of two almost identical laps of about 10 km, leading around the gardens of the [De Haar castle](ru;0012).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vskpxsf2o89x1402.png" "The track of the half marathon." >}}
+![The track of the half marathon.](https://res.cloudinary.com/yktoo/image/upload/blog/vskpxsf2o89x1402.png)
 
 After all, what doesn't kill us, makes us stronger. I've made it to the finish line.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ks6tgyd8n2511862.jpg" "The last stretch." >}}
+![The last stretch.](https://res.cloudinary.com/yktoo/image/upload/blog/ks6tgyd8n2511862.jpg)
 
 As it turned out later, my results were missing on the website because the time registration point at the finish line failed to read my number. A representative of the timing company inferred I pressed my hand against the number when pushing the stopwatch button, thus blocking the RFID signal. He calculated my total time based on the last measurement, which happened 600 metres before the finish, and it amounted to **2:01:46**, however according to my stopwatch it should be **2:01:03** (which is fair enough as I've did my best covering the last stretch). But okay, the difference is not that big anyway.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/n4syn9nj47a73237.png" "My results." >}}
+![My results.](https://res.cloudinary.com/yktoo/image/upload/blog/n4syn9nj47a73237.png)
 
 So I've earned the [730th place](http://evenementen.uitslagen.nl/2016/dehalvevandehaar/details.php?t=&s=4528), which is not brilliant, but not too bad either, considering the gale. Certainly there's a lot of room for improvement.
 

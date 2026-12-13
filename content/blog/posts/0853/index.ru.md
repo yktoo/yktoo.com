@@ -27,4 +27,4 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1670914105/blog/vxm07qddn
 
 Но нет, все делают вид, что так и надо.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1670914105/blog/vxm07qddnx5aiefbl88b.jpg" "Идёт *****." >}}
+![Идёт *****.](https://res.cloudinary.com/yktoo/image/upload/v1670914105/blog/vxm07qddnx5aiefbl88b.jpg)

@@ -26,7 +26,7 @@ series: ymuse
 
 Основным новшеством является отображение обложки альбома в плеере, рядом с наименованием трека.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1597326567/blog/vx7vpdn1lrskop110ts6.png" "Ymuse 0.14 — отображение обложки альбома." >}}
+![Ymuse 0.14 — отображение обложки альбома.](https://res.cloudinary.com/yktoo/image/upload/v1597326567/blog/vx7vpdn1lrskop110ts6.png)
 
 Его можно отключить в настройках программы; по умолчанию отображение включено.
 
@@ -43,7 +43,7 @@ series: ymuse
 
 Также добавлена задержка применения настроек плеера. Изменения применяются теперь через секунду, а не после каждой буквы или клика:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/glusxmlp663hpfseq0py.gif" "Задержка применения настроек Ymuse." >}}
+![Задержка применения настроек Ymuse.](https://res.cloudinary.com/yktoo/image/upload/blog/glusxmlp663hpfseq0py.gif)
 
 ## Установка
 

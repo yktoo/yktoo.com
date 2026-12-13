@@ -28,13 +28,13 @@ I've had a great time, and the turn-out was even larger than expected.
 
 The event has been held at the headquarters of [Eonics](https://eonics.nl/) in the Hague.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/apxgknmkowxczspfbkkw.jpg" "Hugo presentation. Photo: ©Marcus Wagenaar/Eonics." >}}
+![Hugo presentation. Photo: ©Marcus Wagenaar/Eonics.](https://res.cloudinary.com/yktoo/image/upload/blog/apxgknmkowxczspfbkkw.jpg)
 
 The topic evoked quite a bit of interest among the audience, which I do understand.
 
 As soon as I discovered Hugo myself, I couldn't help a wish to reimplement *yktoo.com* in a static form a short while after.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eefhm9cygxypvi8qhore.jpg" "Hugo presentation. Photo: ©Marcus Wagenaar/Eonics." >}}
+![Hugo presentation. Photo: ©Marcus Wagenaar/Eonics.](https://res.cloudinary.com/yktoo/image/upload/blog/eefhm9cygxypvi8qhore.jpg)
 
 ## Workshop
 
@@ -42,8 +42,9 @@ After a short break for a meal ({{< fl "lekker" >}}, as usual) the participants 
 
 They were requested to build a portfolio website for a fictitious press agency named *Acme Press*, which was selling photographs to news agencies and bloggers. The portfolio items were to be properly classified by tags and authors.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nlgactyuewzko24pwhok.jpg" "Static site generation workshop." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l3vhijw3o8islzoplocz.jpg" "Static site generation workshop. Photo: ©Marcus Wagenaar/Eonics." >}}
+![Static site generation workshop.](https://res.cloudinary.com/yktoo/image/upload/blog/nlgactyuewzko24pwhok.jpg)
+
+![Static site generation workshop. Photo: ©Marcus Wagenaar/Eonics.](https://res.cloudinary.com/yktoo/image/upload/blog/l3vhijw3o8islzoplocz.jpg)
 
 This was, by the way, my first presentation in Dutch, which ~~I survived~~ turned out to be comprehensible enough according to the feedback that I got.
 

@@ -21,7 +21,7 @@ imageCredit: "Фото: Dieter Ludwig Scharnagl/Pixabay."
 
 После этого собранная вода может при необходимости спущена в канализацию, но не быстрее, чем один литр/м² в час. Также допускается использовать эту воду для других целей, например, для туалетных бачков.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1583501032/blog/album/seefauyyfpnk4mutgljx.jpg" "Дожди в Нидерландах не редкость. Фото: Dieter Ludwig Scharnagl/Pixabay." >}}
+![Дожди в Нидерландах не редкость. Фото: Dieter Ludwig Scharnagl/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/v1583501032/blog/album/seefauyyfpnk4mutgljx.jpg)
 
 Основными причинами для введения нового правила называются растущее количество атмосферных осадков и то, что значительная часть территории является частной собственностью.
 

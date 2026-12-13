@@ -18,7 +18,7 @@ Say, I've been using the **Foscam C1** webcam for a couple of years, one that lo
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ymvghmzu32zbjqzuintb.jpg" "Foscam C1 webcam." >}}
+![Foscam C1 webcam.](https://res.cloudinary.com/yktoo/image/upload/blog/ymvghmzu32zbjqzuintb.jpg)
 
 I've bought back in the day it not only because it was reasonably priced, but mainly thanks to the fact you can play its video stream with any {{< fl "RTSP" >}}-capable player, for example, [VLC](https://www.videolan.org/vlc/). All you need is to open the following address:
 

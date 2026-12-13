@@ -16,7 +16,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/wkuszkoe57fu3242.jpg"
 
 Так, бутылка Dimple 0,7 15-летней выдержки стоит около €28, в то время как в Германии нормальная цена в супермаркете — € 20­­–22.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wkuszkoe57fu3242.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/wkuszkoe57fu3242.jpg)
 
 Примерно такое отношение и с ценами на вино.
 
@@ -24,12 +24,12 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/wkuszkoe57fu3242.jpg"
 
 Самое лучшее вино из тех, что мне попадалось на сегодняшний день, {{< fl "Rioja Berberana Crianza 2007" >}}, можно найти в супермаркете (правда, его нужно поискать), за 6 евро:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h73se4k7u9yd2406.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/h73se4k7u9yd2406.jpg)
 
 Практически такое же {{< fl "Rioja Lagunilla Crianza 2007" >}} продаётся за € 7, но по акции у нас вторая бутылка бесплатно, т.е. получается € 3,50 за штуку:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/d6dyeah3q8d11139.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/d6dyeah3q8d11139.jpg)
 
 Более дешёвые вина стоят здесь 2–3 евро за бутылку. Даже пафосное {{< fl "Valdepeñas Gran Reserva 2005" >}} в дешёвых магазинах типа {{< fl "Lidl" >}} можно купить за пять евро:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/axpmcntgo8j82563.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/axpmcntgo8j82563.jpg)

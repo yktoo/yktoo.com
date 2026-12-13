@@ -36,7 +36,7 @@ imageCredit: "Фото: EenVandaag."
 
 В Нидерландах хлорохин [производится](https://eenvandaag.avrotros.nl/item/medicijn-uit-zeewolde-nu-onderdeel-van-voorlopig-behandeladvies-coronavirus/) в единственном месте, на фабрике {{< fl "Ace Pharmaceuticals" >}} в Зеволде ({{< fl "Zeewolde" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/abguv5fdnrohelkbfjzr.jpg" "Хлорохин, производимый фабрикой Ace Pharmaceuticals. Фото: EenVandaag." >}}
+![Хлорохин, производимый фабрикой Ace Pharmaceuticals. Фото: EenVandaag.](https://res.cloudinary.com/yktoo/image/upload/blog/abguv5fdnrohelkbfjzr.jpg)
 
 Со слов директора фабрики, они без труда могут снабдить хлорохином все **17 млн** нидерландцев, а также, если потребуется, и остальную Европу.
 

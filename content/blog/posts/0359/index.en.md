@@ -17,7 +17,7 @@ image: intellij-about.jpg
 
 <!--more-->
 
-{{< imgfig "intellij-about.jpg" "Intellij IDEA 2019.2 Ultimate." >}}
+![Intellij IDEA 2019.2 Ultimate.](intellij-about.jpg)
 
 A license is always issued for one year, with a possible extension should the project still qualify for their [OS Support Program](https://www.jetbrains.com/community/opensource/?from=SoundSwitcherIndicator) requirements.
 

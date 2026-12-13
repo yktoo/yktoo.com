@@ -42,7 +42,7 @@ series: music
 
 ## Состав
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tnrv0pp3a4v89up9jakk.jpg" "Фото: 7for4." >}}
+![Фото: 7for4.](https://res.cloudinary.com/yktoo/image/upload/blog/tnrv0pp3a4v89up9jakk.jpg)
 
 * {{< fl "Wolfgang Zenk" >}} — гитара
 * {{< fl "Markus Grützner" >}} — бас

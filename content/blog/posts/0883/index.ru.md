@@ -23,7 +23,7 @@ imageCredit: "Изображение: ИИ."
 
 Тут, главное не перепутать: ХАМАС, талибы и «Хезболла» — «вменяемые люди», по [выражению](https://yktoo.me/LKB9Jo) Лаврова. Акунин — террорист и экстремист.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702913504/blog/rah6cizwkxzk4xslw2bi.jpg" "Все на шабаш!" >}}
+![Все на шабаш!](https://res.cloudinary.com/yktoo/image/upload/v1702913504/blog/rah6cizwkxzk4xslw2bi.jpg)
 
 Такими темпами и до публичных казней на площадях, похоже, недолго.
 

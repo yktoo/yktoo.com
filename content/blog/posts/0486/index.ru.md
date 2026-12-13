@@ -18,17 +18,17 @@ imageCredit: "Фото: Dan Counsell/Unsplash."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gcwqkr9bfiib7urex6um.svg" "Средний рост нидерландских мужчин и женщин по годам. Источник: отчёт CBS." >}}
+![Средний рост нидерландских мужчин и женщин по годам. Источник: отчёт CBS.](https://res.cloudinary.com/yktoo/image/upload/blog/gcwqkr9bfiib7urex6um.svg)
 
 Также за период с **1981** по **2018** годы вырос и средний вес жителя Нидерландов:
 
 * Мужчины потяжелели на **2,3 кг** до **85 кг**;
 * Женщины — вдвое больше, на **4,7 кг** до **72 кг**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/y01b2iz3hulhcqqerwxb.svg" "Средний вес нидерландских мужчин и женщин по годам. Источник: отчёт CBS." >}}
+![Средний вес нидерландских мужчин и женщин по годам. Источник: отчёт CBS.](https://res.cloudinary.com/yktoo/image/upload/blog/y01b2iz3hulhcqqerwxb.svg)
 
 В отчёте отмечается, что нормальное распределение здесь не соблюдается из-за большого количества случаев избыточного веса (правая часть гистограммы), особенно среди мужчин:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xj3mknpsdskfbhpr4fxa.svg" "Распределение среднего веса нидерландцев. Источник: отчёт CBS." >}}
+![Распределение среднего веса нидерландцев. Источник: отчёт CBS.](https://res.cloudinary.com/yktoo/image/upload/blog/xj3mknpsdskfbhpr4fxa.svg)
 
 Отчёт был подготовлен {{< fl "CBS" >}} на основе данных, предоставленных самими респондентами.

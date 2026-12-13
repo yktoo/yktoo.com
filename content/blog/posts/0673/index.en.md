@@ -20,7 +20,7 @@ It's quite surprising how low-profile he is considering the number of musicians 
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/imoemk6pqglvwwmjsrds.jpg" "Photo by Widek." >}}
+![Photo by Widek.](https://res.cloudinary.com/yktoo/image/upload/blog/imoemk6pqglvwwmjsrds.jpg)
 
 ## Music
 

@@ -32,27 +32,27 @@ imageCredit: "Цветочно-ягодный букет в руках авто�
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ld9f9unxzip1uzo7mfge.jpg" "Цветочно-ягодный букет в руках автора." >}}
+![Цветочно-ягодный букет в руках автора.](https://res.cloudinary.com/yktoo/image/upload/blog/ld9f9unxzip1uzo7mfge.jpg)
 
 В ассортименте — весь возможный диапазон букетов, от классических фруктово-ягодно-цветочных, наподобие такого:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/al5lpk8ijrgunkvn0iin.jpg" "Фруктово-ягодно-цветочный букет." >}}
+![Фруктово-ягодно-цветочный букет.](https://res.cloudinary.com/yktoo/image/upload/blog/al5lpk8ijrgunkvn0iin.jpg)
 
 Или такого, подаренного на **8** марта, с соответствующей надписью на специально напечатанном прянике:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ifvwxdh2p7cj6juipnme.jpg" "Букет к 8 марта." >}}
+![Букет к 8 марта.](https://res.cloudinary.com/yktoo/image/upload/blog/ifvwxdh2p7cj6juipnme.jpg)
 
 До менее традиционных, с участием овощей:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gbbimnye0ocdoybenvf8.jpg" "Фруктово-овощной букет." >}}
+![Фруктово-овощной букет.](https://res.cloudinary.com/yktoo/image/upload/blog/gbbimnye0ocdoybenvf8.jpg)
 
 Или орехов, как вот этот свадебный букет:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jn1zfyikshowoy94ksph.jpg" "Свадебный ореховый букет." >}}
+![Свадебный ореховый букет.](https://res.cloudinary.com/yktoo/image/upload/blog/jn1zfyikshowoy94ksph.jpg)
 
 Или даже вот такого, со сладостями — такие часто дарят детям:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pnn6ldqrv5stzsicn8od.jpg" "Детский шоколадный букет." >}}
+![Детский шоколадный букет.](https://res.cloudinary.com/yktoo/image/upload/blog/pnn6ldqrv5stzsicn8od.jpg)
 
 ## Как это делается
 
@@ -68,15 +68,15 @@ imageCredit: "Цветочно-ягодный букет в руках авто�
 
 Помимо необычного содержимого, в таких букетах открывается широкий простор для игры с цветом и формой. Вот, например, идеальный подарок ко [Дню Короля](/glossary/koningsdag), который отмечается **27** апреля:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bzrkaykfcibugab0junh.jpg" "Букет ко Дню Короля." >}}
+![Букет ко Дню Короля.](https://res.cloudinary.com/yktoo/image/upload/blog/bzrkaykfcibugab0junh.jpg)
 
 Помимо букетов, в ассортименте [LekkerBouquet.nl](https://1e.to/lbqt) есть также корзинки разных размеров:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kqqja1jmcba2sks8vlho.jpg" "Корзинка с фруктами и орехами." >}}
+![Корзинка с фруктами и орехами.](https://res.cloudinary.com/yktoo/image/upload/blog/kqqja1jmcba2sks8vlho.jpg)
 
 И даже вот такие миниатюры:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fgl2r466vhjzrly3cnrm.jpg" "Букет от LekkerBouquet.nl" >}}
+![Букет от LekkerBouquet.nl](https://res.cloudinary.com/yktoo/image/upload/blog/fgl2r466vhjzrly3cnrm.jpg)
 
 ## Жмите лайк
 

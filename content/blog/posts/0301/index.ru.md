@@ -18,7 +18,7 @@ places:
 
 Вчера, 17 декабря, в Хаутене состоялся благотворительный рождественский забег Санта-Клаусов [Rotary Santa Run](http://houten.rotarysantarun.nl/). Каждый из участвующих получил за скромный взнос в **€10** (бо́льшая часть которого пойдёт в пользу организаций {{< fl "Jeugdsportfonds Houten" >}} и {{< fl "De Nierstichting" >}}) красный костюм Санта-Клауса, пару купонов на бесплатный напиток, а также возможность поучаствовать в хорошем, полезном и весёлом деле.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qcvoj4angkpg0782.jpg" "Rotary Santa Run Houten: старт." >}}
+![Rotary Santa Run Houten: старт.](https://res.cloudinary.com/yktoo/image/upload/blog/qcvoj4angkpg0782.jpg)
 
 Всего на центральной площади нашего Хаутена собралось около пятисот Санта-Клаусов всех возможных возрастов.
 
@@ -30,7 +30,7 @@ places:
 
 Пока Санта-Клаусы бегают, организаторы распаковывают коробки с медалями:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5ziiimwcbwh72824.jpg" "Rotary Santa Run Houten." >}}
+![Rotary Santa Run Houten.](https://res.cloudinary.com/yktoo/image/upload/blog/5ziiimwcbwh72824.jpg)
 
 Спустя минут тринадцать первые Санты финишируют:
 

@@ -15,7 +15,7 @@ places:
 
 Саграда Фамилия ({{< fl "Sagrada Família" >}}) или {{< wiki "Храм_Святого_Семейства_(Барселона)" "ru" "Храм Святого Семейства" >}} — вне сомнения самый знаменитый и выдающийся проект Антонио Гауди.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ug2zo2sqxcbx1364.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ug2zo2sqxcbx1364.jpg)
 
 <!--more-->
 
@@ -29,45 +29,45 @@ places:
 
 Здесь поражает просто всё. Поражает масштаб здания — оно огромное, пока что построены лишь 120-метровые колонны, в завершённом виде оно будет увенчано башней Иисуса высотой 170 м. До окончания строительства ещё очень далеко, всё здание в лесах и под присмотром нескольких башенных кранов.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mtcr00gesivs1777.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mtcr00gesivs1777.jpg)
 
 ## Фасад Рождества {#nativity-facade}
 
 Рельефы фасадов поражают обилием деталей и тонкостью исполнения. Восточный фасад, фасад Рождества ({{< fl "façana del Naixement" >}}), выглядит особенно витиевато и состоит из трёх порталов, символизирующих три добродетели, Надежду, Веру и Милосердие:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bdak5vtpxxp13496.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/bdak5vtpxxp13496.jpg)
 
 Гауди решил построить этот фасад первым, чтобы с самого начала придать храму более привлекательный вид, и в 1930 году он был завершён. Не знаю даже, что впечатляет сильнее — искусность строителей или ~~извращённость~~ изощрённость фантазии, это придумавшей.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/iztx4ls410kh2311.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/iztx4ls410kh2311.jpg)
 
 Рельефы изображают сцены, относящиеся к рождению Христа:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vtr64simdbkz1400.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vtr64simdbkz1400.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4m8ftcxn4wm40124.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/4m8ftcxn4wm40124.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/29syadf2exc63332.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/29syadf2exc63332.jpg)
 
 В оформлении, конечно же, использованы любимые Гауди элементы естественной природы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/21bunvqrc8lg0699.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/21bunvqrc8lg0699.jpg)
 
 ## Фасад Страстей {#passions-facade}
 
 И напротив, подчёркнуто прямолинейно-аскетичный фасад Страстей ({{< fl "façana de la Passió" >}}), расположенный с западной стороны, со Спасителем, апостолами и сценами из Тайной вечери, поцелуя Иуды и пр., по замыслу автора, должен был наводить страх на зрителя, подчёркивая драматизм изображённых событый.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7x2xjzbm7lga0353.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7x2xjzbm7lga0353.jpg)
 
 Он был возведён сравнительно недавно (строительство башен завершено в 1976 году) и, по-моему, фигуры чем-то неуловимо напоминают роботов из «Трансформеров»:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g15krqi40ry60392.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/g15krqi40ry60392.jpg)
 
 На фасаде Страстей расположены главные ворота храма с цитатами из Библии на разных языках:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ewhtb4mtfftm1085.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ewhtb4mtfftm1085.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k0nd5pshmv1f0140.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/k0nd5pshmv1f0140.jpg)
 
 С южной стороны здания всё ещё строится фасад Славы ({{< fl "façana de la Glòria" >}}), и до его завершения пока что далеко.
 
@@ -75,60 +75,60 @@ places:
 
 Но даже больше поражает внутренняя архитектура церкви. Огромные, высокие своды.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/35dtddvmmmha1016.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/35dtddvmmmha1016.jpg)
 
 Знаменитые колонны храма, выполненные в виде стволов деревьев, уникальное творение Гауди, имеют исключительно сложную форму, образованную пересечением поверхностей самых разных форм: квадратные в основании, далее переходящие в восьмиугольник, шестнадцатиугольник и, наконец, в круг — после чего разветвляются в три, и каждая из этих трёх потом ещё в несколько:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pr7nxsk8c4c22253.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pr7nxsk8c4c22253.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3x8s6kl0k0l61781.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3x8s6kl0k0l61781.jpg)
 
 Очень необычные элементы оформления, «медальоны» с подсветкой вкупе с тихой далёкой музыкой создают совершенно неземное ощущение.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zohakh3716ge3624.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/zohakh3716ge3624.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nsv9oqabcpvb1520.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/nsv9oqabcpvb1520.jpg)
 
 Подсветка и оформление в целом сделаны, на мой дилетантский взгляд, с исключительным вкусом.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kjjk9gjsoq4i3348.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/kjjk9gjsoq4i3348.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h7zdhcenkwj01181.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/h7zdhcenkwj01181.jpg)
 
 На ум непроизвольно приходят какие-то инопланетные образы из «Звёздных войн».
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0wthhh8cnb4v3158.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0wthhh8cnb4v3158.jpg)
 
 Мне кажется, это можно разглядывать бесконечно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/72efwfsed7372955.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/72efwfsed7372955.jpg)
 
 Куда ни бросишь взгляд — замечаешь что-нибудь новое. Например, вот эта арка и перила балкона под витражами:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3t5f1d3y05072751.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3t5f1d3y05072751.jpg)
 
 Изящная винтовая лестница в углу:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/24t7vo377tii0471.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/24t7vo377tii0471.jpg)
 
 Портики, колоннады, балкончики, своды, мостики и переходы. Я, конечно, полный дилетант, но мне кажется, что это здание — настоящий учебник по архитектуре.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ta4p0swo03dq2495.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ta4p0swo03dq2495.jpg)
 
 Центральный свод высотой 60 м:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bl42hnmn5j3i0596.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/bl42hnmn5j3i0596.jpg)
 
 Гуляя по храму, я неожиданно обнаружил, что здесь есть и довольно высокий подземный этаж. Там, видимо, в это время шла служба:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5qysq1tyyxh71925.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5qysq1tyyxh71925.jpg)
 
 Храм со скучной, северной стороны. Ящерицы и змеи на стенах тоже наверняка что-то символизируют:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fgrvfn0gwv3p1049.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/fgrvfn0gwv3p1049.jpg)
 
 Ну и, конечно, всякому храму положены охранники ~~(а то вдруг всякие в балаклавах набегут)~~:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mug83l38qbqt3072.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mug83l38qbqt3072.jpg)
 
 Далее: [Часть 4. Парк Гуэля](0165)

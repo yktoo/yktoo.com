@@ -12,22 +12,22 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/3k17iyc7q7e43220.jpg"
 
 И вот, я, наконец собрался. За идеи я не прошу с издательства ровным счётом ничего.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3k17iyc7q7e43220.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3k17iyc7q7e43220.jpg)
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kwfrmt7fg11i2553.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/kwfrmt7fg11i2553.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fnb8qgs0ph353155.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/fnb8qgs0ph353155.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1if0xwxukyzm3539.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/1if0xwxukyzm3539.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zovygmtc4t632295.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/zovygmtc4t632295.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6uvesmmjgbr91956.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/6uvesmmjgbr91956.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/j5jkev3y9lin1635.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/j5jkev3y9lin1635.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6zriexmjq2n82258.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/6zriexmjq2n82258.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dbg196w6balr1823.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/dbg196w6balr1823.jpg)

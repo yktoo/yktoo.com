@@ -25,11 +25,11 @@ Furthermore, this TV would *only* recognise specific USB cameras by Samsung (the
 
 The camera is mounted on a knee-like stand with two joints, which allows securing it on the top edge of the TV at a desired pitch:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/86mnqmphp1711609.jpg" "Samsung VG-STC4000 camera with the open shutter." >}}
+![Samsung VG-STC4000 camera with the open shutter.](https://res.cloudinary.com/yktoo/image/upload/blog/86mnqmphp1711609.jpg)
 
 It's also equipped with a stereo mike and a mechanical shutter, which covers its watching eye when not in use, should you be worried about your privacy.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2bndmmaqrcjp1363.jpg" "Samsung VG-STC4000 camera with the closed shutter." >}}
+![Samsung VG-STC4000 camera with the closed shutter.](https://res.cloudinary.com/yktoo/image/upload/blog/2bndmmaqrcjp1363.jpg)
 
 The maximal resolution is 1920×1080. The camera is used, among other things, for the following:
 
@@ -40,18 +40,18 @@ The maximal resolution is 1920×1080. The camera is used, among other things, fo
 
 A blue LED indicates that the camera is active.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bkl2fpevuoi80019.jpg" "LED activity indicator." >}}
+![LED activity indicator.](https://res.cloudinary.com/yktoo/image/upload/blog/bkl2fpevuoi80019.jpg)
 
 
 ## One Connect Box (a.k.a. Evolution Kit) {#evolution-kit}
 
 A bizarre device named *One Connect Box* or *UHD Evolution Kit*, model [SEK-2500U](http://www.samsung.com/us/video/tvs-accessories/SEK-2500U/ZA) allows one to transfer all the TV connections onto this external box, whereas it only needs a single cable to connect itself to the TV.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pyg5xlwd0lqp2671.jpg" "Samsung SEK-2500U UHD Evolution Kit, front view." >}}
+![Samsung SEK-2500U UHD Evolution Kit, front view.](https://res.cloudinary.com/yktoo/image/upload/blog/pyg5xlwd0lqp2671.jpg)
 
 In addition to the same [connectors already available](0244) on the TV, the Evolution Kit supports HDMI 2.0, {{< wiki "High-bandwidth_Digital_Content_Protection" "en" "HDCP" >}} 2.2 (Intel's version of DRM technology), the {{< wiki "Mobile_High-Definition_Link" "en" "MHL" >}} 3.0 mobile AV interface and the H.265 codec (a.k.a. HEVC, which is already [available](0247) in this TV).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r66hpelhrufc2450.jpg" "Samsung SEK-2500U UHD Evolution Kit, rear view." >}}
+![Samsung SEK-2500U UHD Evolution Kit, rear view.](https://res.cloudinary.com/yktoo/image/upload/blog/r66hpelhrufc2450.jpg)
 
 The price tag is staggering four hundred euros.
 
@@ -59,7 +59,7 @@ The price tag is staggering four hundred euros.
 
 [Samsung VG-KDB2000](http://www.samsung.com/us/video/tvs-accessories/VG-KBD2000/ZA) is a regular Bluetooth keyboard, with a few Smart TV-specific labels and additional keys:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/19f7nkd4y1ec2838.jpg" "Samsung VG-KBD2000 Bluetooth keyboard." >}}
+![Samsung VG-KBD2000 Bluetooth keyboard.](https://res.cloudinary.com/yktoo/image/upload/blog/19f7nkd4y1ec2838.jpg)
 
 It also features a tiny touchpad. The price is, like with the camera, about a hundred euros.
 
@@ -69,13 +69,13 @@ As I mentioned in the [previous part](0244), the TV also supports standard USB a
 
 Out-of-the-box the TV has two pairs of active 3D glasses type [SSG-5100GB](http://www.samsung.com/us/video/tvs-accessories/SSG-5100GB/ZA):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cntuh96tb8vx3639.jpg" "Samsung SSG-5100GB 3D glasses." >}}
+![Samsung SSG-5100GB 3D glasses.](https://res.cloudinary.com/yktoo/image/upload/blog/cntuh96tb8vx3639.jpg)
 
 If you need more, you can by them at some 25 euros per pair. The glasses are active and require a CR2025 battery, which, according to Samsung, should last for 150 hours of operation. Before first use one has to assemble it, since the arms are detached from the body.
 
 To switch the glasses on, you push the tiny white button at the top—the button lights green, and the TV displays a connection notification.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/iv6m5w2a2ake1674.jpg" "3D glasses connection notification." >}}
+![3D glasses connection notification.](https://res.cloudinary.com/yktoo/image/upload/blog/iv6m5w2a2ake1674.jpg)
 
 The viewing distance is two to six metres (6.6—20 ft) from the screen.
 

@@ -24,7 +24,7 @@ places:
 
 On December 28, 2012 the Dutch progressive metal band **Stream of Passion**, lead by the splendid Marcela Bovio, gave a festive Christmas/New Year's Eve gig.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/iwfitxlr7lt71371.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/iwfitxlr7lt71371.jpg)
 
 <!--more-->
 
@@ -32,19 +32,19 @@ The gig took place at a traditionally small venue, this time at [Tivoli](http://
 
 The guest no. one: violinist Ben Mathot from the legendary prog metal band [Ayreon](http://www.arjenlucassen.com/content/arjens-projects/ayreon/) (on the left):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k333o2r7nub50845.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/k333o2r7nub50845.jpg)
 
 Ben's violin was gorgeous. However Marcela demonstrated she wasn't born yesterday either:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0rz5gi76ncnq2561.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0rz5gi76ncnq2561.jpg)
 
 The guest no. two was Marjan Welman from [Autumn](http://www.autumn-band.com/). [Last time](ru;0170) they didn't really impress me, but as a duo they sound just perfectly.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ww3jejjnrtcq1284.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ww3jejjnrtcq1284.jpg)
 
 The third guest was Charlotte Wessels from [Delain](http://www.delain.nl/). We'll come back to her in a bit.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bk5p28l2n3161517.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/bk5p28l2n3161517.jpg)
 
 There was also Daniel de Jongh from [Textures](http://texturesband.com/), but it wasn't really my cup of tea. Even Marcela introduced him with: "Here's Daniel from the band… what's the name again… Textures" (that was a joke of course). Although their music I find interesting. Marcela sang their track Awake (which was played unplugged), but without Daniel for some reason:
 
@@ -54,7 +54,7 @@ How Ben masters the violin, is really impressive.
 
 Marcela made up her mind after a while.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2iypa197qvqg2739.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/2iypa197qvqg2739.jpg)
 
 She performed Summertime from George Gershwin's opera Porgy and Bess:
 
@@ -62,11 +62,11 @@ She performed Summertime from George Gershwin's opera Porgy and Bess:
 
 One can notice the high notes are difficult for her.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ncd4h4r7znae0857.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ncd4h4r7znae0857.jpg)
 
 Who I liked a lot was [Damian Wilson](http://www.damian-wilson.net/), old and new singer in [Threshold](http://www.thresh.net/) and a lot of other projects: Ayreon, Headspace, Star One, Landmarq, Gary Hughes, English Rock Ensemble, Guy Fletcher, Aina, After Forever, Mostly Autumn, Praying Mantis, he also played the lead role in the musical {{< fl "Les Misérables" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bfp7b8m5osnh0502.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/bfp7b8m5osnh0502.jpg)
 
 He's an extremely positive guy, with a broad vocal range and a strong voice. The whole gang played one of Ayreon's hits Into the Black Hole:
 
@@ -74,41 +74,41 @@ He's an extremely positive guy, with a broad vocal range and a strong voice. The
 
 That's a masterpiece, no comment required. I can only concur with Johan van Stratum (bass):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7cnyh72jkhd12583.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7cnyh72jkhd12583.jpg)
 
 Stephan Schultz' play also stands out:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dcyo6sb4zgl11101.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/dcyo6sb4zgl11101.jpg)
 
 Some more photos:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6kkeojfzvgkx3330.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/6kkeojfzvgkx3330.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s1ng7kfyylpz0230.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/s1ng7kfyylpz0230.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mslho2hh4mkd0677.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mslho2hh4mkd0677.jpg)
 
 At the end of the show Damian came up with the idea of a stage dive.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wt0eyq3ycwmg3017.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/wt0eyq3ycwmg3017.jpg)
 
 He invited Charlotte to join the dive, but wouldn't want to do it all at once. "If we jump together, he said, they'll only catch you."
 
 So Charlotte jumped, or rather lay on the hands, mostly masculine naturally:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t194ydxgzqnh0891.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/t194ydxgzqnh0891.jpg)
 
 After a bit of crowd surfing (everyone wanted to touch the beauty), she asked the crowd to bring her down:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u9zz0p795pb70073.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/u9zz0p795pb70073.jpg)
 
 Now it was Damian's turn. He jumped and dove right into the sea of hands:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8fj20qoedfyj0080.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8fj20qoedfyj0080.jpg)
 
 But we managed.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5f2uf7omfsce3616.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5f2uf7omfsce3616.jpg)
 
 I've shot quite some videos at the gig. My place was near by the stage, so the quality is reasonable, and it's all in HD:
 

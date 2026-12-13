@@ -21,7 +21,7 @@ imageCredit: "Фото: [Ulrike Leone/Pixabay](https://pixabay.com/photos/solar-
 
 Если быть точным, предполагается установить ставку {{< abbr "НДС" "Налог на добавленную стоимость" >}} в **0%**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bf7ujdgtb1tsdxaugjwm.jpg" "Солнечные панели на крыше дома. Фото: [Ulrike Leone/Pixabay](https://pixabay.com/photos/solar-system-roof-power-generation-2939560/)." >}}
+![Солнечные панели на крыше дома. Фото: [Ulrike Leone/Pixabay](https://pixabay.com/photos/solar-system-roof-power-generation-2939560/).](https://res.cloudinary.com/yktoo/image/upload/blog/bf7ujdgtb1tsdxaugjwm.jpg)
 
 Смысл этого изменения в том, что ни продажа, ни услуги по установке солнечных панелей (и, вероятно, сопутствующего оборудования) фактически не будут облагаться НДС, благодаря чему их стоимость уменьшится в **1,21** раз. Что немало — например, в [моём случае](0387) сумма налога составила около **€ 750**.
 

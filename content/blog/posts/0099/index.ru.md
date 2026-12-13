@@ -8,7 +8,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/xdf5ddbkbkwy2248.png"
 
 В продолжение [темы о внимательности](0048): на днях всем в почтовые ящики опять пришло уведомление, на этот раз о земляных работах.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xdf5ddbkbkwy2248.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/xdf5ddbkbkwy2248.png)
 
 <!--more-->
 

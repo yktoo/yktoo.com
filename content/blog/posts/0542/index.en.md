@@ -18,7 +18,7 @@ Happy Friday everyone! This seventh edition of [Musicellaneous](/series/music) f
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qre07qixugajhgwbx5sj.jpg" "Yvette Young." >}}
+![Yvette Young.](https://res.cloudinary.com/yktoo/image/upload/blog/qre07qixugajhgwbx5sj.jpg)
 
 Yvette is from San Jose, California. She released her first album, **Acoustics EP**, in **2014**, and to date she has recorded four solo albums, four albums with **Covet**, plus the **Ares** single.
 

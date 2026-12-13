@@ -16,7 +16,7 @@ Alex Exler [considers](http://exler.ru/blog/item/10711/) 1000 rubles (€ 25) fo
 
 For example, Dimple 0.7 15 year old would cost you around €28, whereas in Germany you could buy one in a supermarket for only € 20­­–22.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wkuszkoe57fu3242.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/wkuszkoe57fu3242.jpg)
 
 About the same picture is with wine prices.
 
@@ -24,12 +24,12 @@ But even Dutch rip-off is no close match to Russian prices.
 
 The best wine I've tasted up to now, {{< fl "Rioja Berberana Crianza 2007" >}}, you can buy for 6 euro from a supermarket:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h73se4k7u9yd2406.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/h73se4k7u9yd2406.jpg)
 
 Almost the same {{< fl "Rioja Lagunilla Crianza 2007" >}} costs € 7, but it's on sale now so you have two for the price of one, i.e. € 3.50 a bottle:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/d6dyeah3q8d11139.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/d6dyeah3q8d11139.jpg)
 
 Cheaper wines are 2–3 euros per bottle. Even the pretentious {{< fl "Valdepeñas Gran Reserva 2005" >}} in a discounter like {{< fl "Lidl" >}} costs only five euros:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/axpmcntgo8j82563.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/axpmcntgo8j82563.jpg)

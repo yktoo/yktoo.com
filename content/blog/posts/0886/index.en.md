@@ -18,11 +18,11 @@ So I decided to make my own drinking calendar.
 <!--more-->
 
 {{< spoiler "Original calendar from Reddit" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704618152/blog/p9kvmzjyowbzrsiym31x.jpg" "Drinking calendar from the Reddit post." >}}
+![Drinking calendar from the Reddit post.](https://res.cloudinary.com/yktoo/image/upload/v1704618152/blog/p9kvmzjyowbzrsiym31x.jpg)
 {{< /spoiler >}}
 
 I've been keeping a daily diary for about seven years now, in which I also noted my alcohol consumption. Luckily my chart isn't nearly as colourful as in the [original posting](https://yktoo.me/gw8ghN). I hardly ever drink more than two drinks a day (a drink equals ca. **14 g** of ethanol, which is about a can of beer or **150 ml** of wine), and I never blacked out in my life.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704616447/blog/rxylpm79bi7yyak6rjx1.png" "My drinking calendar 2023." >}}
+![My drinking calendar 2023.](https://res.cloudinary.com/yktoo/image/upload/v1704616447/blog/rxylpm79bi7yyak6rjx1.png)
 
 There's clearly some room for improvement: my target consumption is one or two drinks per two weeks. The sober/drinking days ratio is currently just above **3:1**. I can't see any pattern otherwise, save for a slight increase during holidays.

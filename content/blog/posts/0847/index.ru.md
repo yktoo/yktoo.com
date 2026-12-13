@@ -19,7 +19,7 @@ series: dutch-expressions
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/to38nv2cxdg0one8vm2f.jpg" "Кстати, о коровах. Фото: [Pixabay/Pexels](https://www.pexels.com/photo/nature-animal-agriculture-cow-36347/)." >}}
+![Кстати, о коровах. Фото: [Pixabay/Pexels](https://www.pexels.com/photo/nature-animal-agriculture-cow-36347/).](https://res.cloudinary.com/yktoo/image/upload/blog/to38nv2cxdg0one8vm2f.jpg)
 
 ## Значение
 

@@ -17,7 +17,7 @@ imageCredit: "Фото: legaalrijden.nl"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1683564618/blog/zykfxgdwgeeksdxp7qmb.jpg" "Перед началом пробега. Фото: legaalrijden.nl" >}}
+![Перед началом пробега. Фото: legaalrijden.nl](https://res.cloudinary.com/yktoo/image/upload/v1683564618/blog/zykfxgdwgeeksdxp7qmb.jpg)
 
 ## Митинг-пробег
 

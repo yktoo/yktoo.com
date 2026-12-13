@@ -28,7 +28,7 @@ series: dutch-expressions
 
 Любопытный факт: у этого увлекательного занятия имеется научное название: {{< wiki "тассеография" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/txounkjat3n1enkgruac.jpg" "Тассеограф бытовой. Фото: mehmet uzut/Unsplash." >}}
+![Тассеограф бытовой. Фото: mehmet uzut/Unsplash.](https://res.cloudinary.com/yktoo/image/upload/blog/txounkjat3n1enkgruac.jpg)
 
 Для менее искушённых и скептиков аналогами фразы {{< fl "dat is koffiedik kijken" >}} могут являться:
 

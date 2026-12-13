@@ -31,39 +31,39 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/pgzzjcg5fpuk0569.jpg"
 
 На площади Дам, перед музеем восковых фигур Тюссо, всегда что-нибудь происходит. Пускают мыльные пузыри на радость детям, зарабатывая копеечку:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qxe1njhc8bgn0006.jpg" "Площадь Дам." >}}
+![Площадь Дам.](https://res.cloudinary.com/yktoo/image/upload/blog/qxe1njhc8bgn0006.jpg)
 
 Из нового я заметил, что по всему центру развесили предупреждающие плакаты. Бросать мусор мимо урны обойдётся в **140 евро**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fqm5a9daloma3011.jpg" "Мусор в урну, иначе штраф € 140." >}}
+![Мусор в урну, иначе штраф € 140.](https://res.cloudinary.com/yktoo/image/upload/blog/fqm5a9daloma3011.jpg)
 
 Такой же штраф за ~~недержание~~ нетерпение:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5m13qv7vcuzo0785.jpg" "Помочиться на улице тоже обойдётся в € 140." >}}
+![Помочиться на улице тоже обойдётся в € 140.](https://res.cloudinary.com/yktoo/image/upload/blog/5m13qv7vcuzo0785.jpg)
 
 Забавнее всего то, что использование знаменитых *мужских* уличных туалетов, по сути представляющее точно такое же «справление нужды в общественном месте», нарушением не считается!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nhzbhujvkj240571.jpg" "Амстердамский сексистский уличный туалет." >}}
+![Амстердамский сексистский уличный туалет.](https://res.cloudinary.com/yktoo/image/upload/blog/nhzbhujvkj240571.jpg)
 
 Полиция. Все полицийские машины, фургоны, мотоциклы и даже велосипеды в Нидерландах имеют вот такую косую розово-синюю полосатую раскраску (а лошади — почему-то нет):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qw6zc4634zbl3181.jpg" "Полицейская машина." >}}
+![Полицейская машина.](https://res.cloudinary.com/yktoo/image/upload/blog/qw6zc4634zbl3181.jpg)
 
 Повсюду символика с тремя крестами, берущими начало на гербе города:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fx9hhnf3862a3243.jpg" "×××-скамейка." >}}
+![×××-скамейка.](https://res.cloudinary.com/yktoo/image/upload/blog/fx9hhnf3862a3243.jpg)
 
 Разноцветье.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ccos2k777yyn2061.jpg" "Макарони." >}}
+![Макарони.](https://res.cloudinary.com/yktoo/image/upload/blog/ccos2k777yyn2061.jpg)
 
 Площадь {{< wiki "Nieuwmarkt" "en" >}} — название означает по-голландски «Новый рынок». Построена в **1614 году**, наглядно демонстрируя, насколько бессмысленно использовать слово «новый» в названиях. По случаю солнечной погоды все уличые кафе битком:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u2iar9ptbb1s1798.jpg" "Nieuwmarkt, «Новый рынок»." >}}
+![Nieuwmarkt, «Новый рынок».](https://res.cloudinary.com/yktoo/image/upload/blog/u2iar9ptbb1s1798.jpg)
 
 Тут же припаркован электромобиль {{< fl "Renault Twizy" >}}, для Европы весьма характерно сочетание старины и современности.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7f3p5nyyyrbv1041.jpg" "Renault Twizy." >}}
+![Renault Twizy.](https://res.cloudinary.com/yktoo/image/upload/blog/7f3p5nyyyrbv1041.jpg)
 
 Очень стильно выглядят названия мостов прямо на перилах:
 
@@ -82,50 +82,50 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/pgzzjcg5fpuk0569.jpg"
 
 Квартал Красных фонарей чуть менее, чем полностью состоит, помимо собственно красных окон со жрицами платной любви, из [кофешопов](0362), ресторанов, сувенирных лавок и секс-шопов.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7mqv49i2opg81341.jpg" "Амстердамский «Мулин руж»." >}}
+![Амстердамский «Мулин руж».](https://res.cloudinary.com/yktoo/image/upload/blog/7mqv49i2opg81341.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1ik6o8b33p372429.jpg" "Бар в здании 1685 года." >}}
+![Бар в здании 1685 года.](https://res.cloudinary.com/yktoo/image/upload/blog/1ik6o8b33p372429.jpg)
 
 На Цветочном рынке всё в угоду (драг-)туристам. Семена конопли для домашней культивации — три штуки за десятку (правда, с опечаткой):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/x4ck90re0bmq1874.jpg" "Набор начинающего марихуановода." >}}
+![Набор начинающего марихуановода.](https://res.cloudinary.com/yktoo/image/upload/blog/x4ck90re0bmq1874.jpg)
 
 Привет, Россия! Витрина русской лавки с матрёшками:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/liw1dqeshihi0093.jpg" "Русский магазинчик «Priwet Rossia»." >}}
+![Русский магазинчик «Priwet Rossia».](https://res.cloudinary.com/yktoo/image/upload/blog/liw1dqeshihi0093.jpg)
 
 А это уже голландский юмор: {{< fl "Als ik toch sneuvel dan bij Heuvel" >}} — «Если я погибну, так уж чтобы в {{< fl "Heuvel" >}}»:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rr2a5lk90gbc0490.jpg" "Бар «Heuvel»." >}}
+![Бар «Heuvel».](https://res.cloudinary.com/yktoo/image/upload/blog/rr2a5lk90gbc0490.jpg)
 
 В парке на Площади музеев ({{< fl "Museumplein" >}}), где также находится Государственный музей ({{< fl "Rijksmuseum" >}}), лето просто в полном разгаре:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u2jvh6mdkx930180.jpg" "Rijksmuseum/Museumplein." >}}
+![Rijksmuseum/Museumplein.](https://res.cloudinary.com/yktoo/image/upload/blog/u2jvh6mdkx930180.jpg)
 
 Дети и взрослые плещутся в фонтанах:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vd6x6tba0gs91067.jpg" "Rijksmuseum/Museumplein." >}}
+![Rijksmuseum/Museumplein.](https://res.cloudinary.com/yktoo/image/upload/blog/vd6x6tba0gs91067.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w4r0imhj1i4v2056.jpg" "Rijksmuseum/Museumplein." >}}
+![Rijksmuseum/Museumplein.](https://res.cloudinary.com/yktoo/image/upload/blog/w4r0imhj1i4v2056.jpg)
 
 Гигантская сказочная тварь в местном саду:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5y02clsqoapz2771.jpg" "Rijksmuseum/Museumplein." >}}
+![Rijksmuseum/Museumplein.](https://res.cloudinary.com/yktoo/image/upload/blog/5y02clsqoapz2771.jpg)
 
 Какой-то из этих двух домов не вполне трезв:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kkf3449sql2y3625.jpg" "Кренимся." >}}
+![Кренимся.](https://res.cloudinary.com/yktoo/image/upload/blog/kkf3449sql2y3625.jpg)
 
 В силу свободы нравов, Амстердам очень популярен для девичников и мальчишников. Компания жениха в футболках «Йаппи, ещё 20 холостяцких дней»:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u4h4fq5pnbcc1624.jpg" "Мальчишник." >}}
+![Мальчишник.](https://res.cloudinary.com/yktoo/image/upload/blog/u4h4fq5pnbcc1624.jpg)
 
 Ещё немного Амстердама:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/el13axqderpk1439.jpg" "Амстердам, отель." >}}
+![Амстердам, отель.](https://res.cloudinary.com/yktoo/image/upload/blog/el13axqderpk1439.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/x2nkj69i7a503306.jpg" "Амстердам: Anno Domini 1890." >}}
+![Амстердам: Anno Domini 1890.](https://res.cloudinary.com/yktoo/image/upload/blog/x2nkj69i7a503306.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k6z5knoz4jpl1753.jpg" "Типичная амстердамская нетуристическая улица." >}}
+![Типичная амстердамская нетуристическая улица.](https://res.cloudinary.com/yktoo/image/upload/blog/k6z5knoz4jpl1753.jpg)
 
 Всех с Днём знаний!

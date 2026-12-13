@@ -20,7 +20,7 @@ imageCredit: "Фото: ©NOS.nl."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1659692955/blog/tflusiyv1uogygpvwahq.jpg" "Фото: ©NOS.nl." >}}
+![Фото: ©NOS.nl.](https://res.cloudinary.com/yktoo/image/upload/v1659692955/blog/tflusiyv1uogygpvwahq.jpg)
 
 ## Двухголовое, шестилапое и двухвостое
 
@@ -34,6 +34,6 @@ imageCredit: "Фото: ©NOS.nl."
 
 Продолжительность жизни таких черепах составляет в среднем **50** лет, но в данном случае всё, конечно, довольно сложно. Одно можно сказать наверняка: в дикой природе она навряд ли бы прожила долго, так как у неё два мозга и они могут хотеть разного. Есть и положительный нюанс: наедаться она должна вдвое быстрее!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/new4gypsrl3s0309.png" "Настоящий логотип «Почты России». Источник: novayagazeta.ru." >}}
+![Настоящий логотип «Почты России». Источник: novayagazeta.ru.](https://res.cloudinary.com/yktoo/image/upload/blog/new4gypsrl3s0309.png)
 
 Я считаю, «Почте России» стоит выкупить зверя.

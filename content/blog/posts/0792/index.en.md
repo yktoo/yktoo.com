@@ -33,11 +33,11 @@ If we're talking **Gnome** (for example, a stock **Ubuntu**), there's the [Chara
 
 It allows you to browse emojis and other characters, arranged in groups. When you click on a character, you'll get a popup that allows you to copy it to the clipboard (there's still a question why fly-agaric is filed under "Food & Drink" though):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hinhtjs8fwuyfmeswzvn.gif" "Gnome Characters." >}}
+![Gnome Characters.](https://res.cloudinary.com/yktoo/image/upload/blog/hinhtjs8fwuyfmeswzvn.gif)
 
 Even better, you can filter emojis by name here:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mvtwvjn6n4ilkaju7mja.png" "Filter in Gnome Characters." >}}
+![Filter in Gnome Characters.](https://res.cloudinary.com/yktoo/image/upload/blog/mvtwvjn6n4ilkaju7mja.png)
 
 ## Character Map
 
@@ -55,7 +55,7 @@ sudo apt install gucharmap
 
 This one is more suitable for searching for various letters and symbols rather than emojis; its search feature is also a bit hacky for you need to be exact in your search query.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mbkibtq93kcppns4famm.png" "Character Map (`gucharmap`)." >}}
+![Character Map (`gucharmap`).](https://res.cloudinary.com/yktoo/image/upload/blog/mbkibtq93kcppns4famm.png)
 
 ## Compose key for advanced typing
 
@@ -77,11 +77,11 @@ sudo apt install gnome-tweaks
 
 Having installed and started **Tweaks**, navigate to *Keyboard & Mouse* and click the button next to *Compose Key*:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qvpqsshuyboixnig4jmu.png" "Compose Key setting in Gnome Tweaks." >}}
+![Compose Key setting in Gnome Tweaks.](https://res.cloudinary.com/yktoo/image/upload/blog/qvpqsshuyboixnig4jmu.png)
 
 You'll get a number of options to choose from. My personal preference is right <kbd>Alt</kbd>, as it's both convenient and not conflicting with other shortcuts I'm using.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/go9lrixq5cmugbjem2kz.png" "Compose Key selection in Gnome Tweaks." >}}
+![Compose Key selection in Gnome Tweaks.](https://res.cloudinary.com/yktoo/image/upload/blog/go9lrixq5cmugbjem2kz.png)
 
 Once you've assigned the compose key, you'll be able to build up lots of different characters.
 
@@ -178,7 +178,7 @@ Good news is that these combinations can usually be typed in any order, and they
 
 There's a nice bonus to compose typing that the characters show up on screen as you type, and turn into the final character once it's finished.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/elcnj8hy1esl9tbgld32.gif" "Example of compose text typing." >}}
+![Example of compose text typing.](https://res.cloudinary.com/yktoo/image/upload/blog/elcnj8hy1esl9tbgld32.gif)
 
 Should you wish to cancel the Compose mode after hitting the compose key, simply press <kbd>Esc</kbd>.
 
@@ -190,7 +190,7 @@ You enter the character by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd
 
 Here's an example of putting an accent above a Cyrillic {{< fl "е́" >}} — which is supposed to be achieved by combining the letter {{< fl "е" >}} with the *Combining Acute Accent* (code `301`), and not by typing the Latin `é` instead:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ngdeit5oghnqu2idwvgt.gif" "Example of typing an Acute Accent (`U+0301`) using code entry." >}}
+![Example of typing an Acute Accent (`U+0301`) using code entry.](https://res.cloudinary.com/yktoo/image/upload/blog/ngdeit5oghnqu2idwvgt.gif)
 
 ## That's it
 

@@ -25,7 +25,7 @@ imageCredit: "Фото: [Orna Wachman/Pixabay](https://pixabay.com/photos/flight
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f4eqqtkiqhbsxkwauazx.jpg" "Фото: [Orna Wachman/Pixabay](https://pixabay.com/photos/flight-airplane-passengers-plane-4516478/)." >}}
+![Фото: [Orna Wachman/Pixabay](https://pixabay.com/photos/flight-airplane-passengers-plane-4516478/).](https://res.cloudinary.com/yktoo/image/upload/blog/f4eqqtkiqhbsxkwauazx.jpg)
 
 Более того, всё это будет чуть ли не бесплатно:
 
@@ -45,7 +45,7 @@ imageCredit: "Фото: [Orna Wachman/Pixabay](https://pixabay.com/photos/flight
 
 ## Цена вопроса
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f2ofdt7ukgxea2n4o963.jpg" "5G-пикосота ZTE." >}}
+![5G-пикосота ZTE.](https://res.cloudinary.com/yktoo/image/upload/blog/f2ofdt7ukgxea2n4o963.jpg)
 
 Собственно, сомнений в том, что авиакомпании быстро организуют мобильную связь на борту, нет: стоят пикосоты сущие копейки (пара сотен евро), стоимость спутникового терминала типа {{< fl "Starlink" >}} тоже ненамного выше.
 

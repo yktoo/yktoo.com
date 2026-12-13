@@ -15,11 +15,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/s9yn6d2vjzjgrltrtqin.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ifufwj4kokzkeleyqgqk.jpg" "Супер-гипер-мегачоризо." >}}
+![Супер-гипер-мегачоризо.](https://res.cloudinary.com/yktoo/image/upload/blog/ifufwj4kokzkeleyqgqk.jpg)
 
 Длина колбаски ни много ни мало **115 см**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s9yn6d2vjzjgrltrtqin.jpg" "Супер-гипер-мегачоризо." >}}
+![Супер-гипер-мегачоризо.](https://res.cloudinary.com/yktoo/image/upload/blog/s9yn6d2vjzjgrltrtqin.jpg)
 
 И, кстати, сразу нож в комплекте, как в [былые времена](0062).
 

@@ -13,4 +13,4 @@ places:
 
 Обнаружено в Амстердаме, в торговом центре [Amsterdamse Poort](http://www.amsterdamsepoort.nl/):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3blr4h7nffqz2923.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3blr4h7nffqz2923.jpg)

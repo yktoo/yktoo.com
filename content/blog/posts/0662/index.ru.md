@@ -27,7 +27,7 @@ imageCredit: "Кадр из видео NOS."
 
 Акцию организовала {{< fl "Werkgroep Waarheidsvinding MH17" >}} («Рабочая группа по выяснению обстоятельств крушения {{< fl "MH17" >}}»), утверждающая, что российская сторона намеренно искажает факты, фальсифицирует свидетельства и скрывает важных свидетелей.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o16b3nzu9mkqkzh9azhd.jpg" "298 стульев у Посольства РФ. Кадр из видео NOS." >}}
+![298 стульев у Посольства РФ. Кадр из видео NOS.](https://res.cloudinary.com/yktoo/image/upload/blog/o16b3nzu9mkqkzh9azhd.jpg)
 
 Данный протест у Посольства РФ проводится уже в третий раз.
 
@@ -35,7 +35,7 @@ imageCredit: "Кадр из видео NOS."
 
 ## Рейс MH17
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ezmrmtqnbozupd0hgzfv.jpg" "Монумент памяти жертвам крушения MH17 в Vijfhuizen." >}}
+![Монумент памяти жертвам крушения MH17 в Vijfhuizen.](https://res.cloudinary.com/yktoo/image/upload/blog/ezmrmtqnbozupd0hgzfv.jpg)
 
 В катастрофе, произошедшей **17.07.2014** над Украиной, погибло **298** человек, из них **196** нидерландцев.
 

@@ -18,7 +18,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/z6jodg5ukriv0433.png"
 
 Есть у них и минусы — высокая цена (тут навряд ли можно чем-то помочь) и ограниченный ресурс работы (точнее, количество циклов перезаписи, поскольку в режиме чтения они могут работать сколь угодно долго). И хотя у современных SSD количество циклов перезаписи измеряется миллионами, всё же имеет смысл адаптировать систему к работе с этим типом накопителя, продлив его жизнь и ускорив работу системы в целом.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/z6jodg5ukriv0433.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/z6jodg5ukriv0433.png)
 
 Довольно много полезных советов дано на [сайте Debian](https://wiki.debian.org/SSDOptimization), я расскажу о том, что я поменял в своей системе (Ubuntu 14.10 Utopic Unicorn).
 

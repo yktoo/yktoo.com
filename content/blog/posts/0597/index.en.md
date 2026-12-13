@@ -29,7 +29,7 @@ When you click it, a key selection dialog will be presented, which you can also 
 
 Here's what it looks like:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tb1ostp0z4dmsgqybrhv.gif" "Global keyboard shortcut selection in the Preference dialog of Sound Switcher Indicator." >}}
+![Global keyboard shortcut selection in the Preference dialog of Sound Switcher Indicator.](https://res.cloudinary.com/yktoo/image/upload/blog/tb1ostp0z4dmsgqybrhv.gif)
 
 In the case the chosen key combo is already mapped to another port, it will be cleared there and remapped to the current one.
 

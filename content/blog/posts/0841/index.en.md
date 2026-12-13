@@ -20,7 +20,8 @@ It's an **online dictionary** helping you decipher all those tricky Dutch abbrev
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ajvqgs03hri2zyi8wsob.png" "Dutch abbreviation dictionary afk.best." "border rounded" >}}
+![Dutch abbreviation dictionary afk.best.](https://res.cloudinary.com/yktoo/image/upload/blog/ajvqgs03hri2zyi8wsob.png)
+{.border .rounded}
 
 The website [afk.best](https://afk.best/en/) has been recently updated (I've upgraded [Bootstrap](https://getbootstrap.com/) from version **4** to **5** in case you're interested). I also keep adding new abbreviations I come across now and then.
 

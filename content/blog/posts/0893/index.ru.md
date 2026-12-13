@@ -21,7 +21,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1722343200/blog/lmvroqjhgrgvsrcprvwy.jpg" "Киберизображение." >}}
+![Киберизображение.](https://res.cloudinary.com/yktoo/image/upload/v1722343200/blog/lmvroqjhgrgvsrcprvwy.jpg)
 
 ## Что нового
 
@@ -35,7 +35,8 @@ software: comentario
 
 В их числе, например, {{< fl "LinkedIn" >}}, который теперь можно легко [добавить](https://docs.comentario.app/en/configuration/idps/linkedin/) в качестве внешнего провайдера аутентификации.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1722345304/blog/ecwylpv1aoj8bnxx8h0i.png" "Настройка логина в Comentario через LinkedIn." "border shadow" >}}
+![Настройка логина в Comentario через LinkedIn.](https://res.cloudinary.com/yktoo/image/upload/v1722345304/blog/ecwylpv1aoj8bnxx8h0i.png)
+{.border .shadow}
 
 В [документации](https://docs.comentario.app/) подробно разъясняется, как можно сконфигурировать [логин через LinkedIn](https://docs.comentario.app/en/configuration/idps/linkedin/), а также через любого другого [стандартного OIDC-провайдера](https://docs.comentario.app/en/configuration/idps/oidc/).
 
@@ -45,7 +46,8 @@ software: comentario
 
 Желаемая тема оформления задаётся при помощи [атрибута `theme`](https://docs.comentario.app/en/configuration/embedding/comments-tag/theme/) тега `<comentario-comments>`. Её даже можно менять на лету, примером чего является [демо-сайт Comentario](https://demo.comentario.app/):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1722346861/blog/ep6lf7msn4hrx6vzvegg.gif" "Переключение между светлой и тёмной темами в Comentario." "border shadow" >}}
+![Переключение между светлой и тёмной темами в Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1722346861/blog/ep6lf7msn4hrx6vzvegg.gif)
+{.border .shadow}
 
 ### Миграция с Commento++
 
@@ -57,7 +59,8 @@ software: comentario
 
 В данном релизе добавлена целая пачка иконок всех размеров, а также файлов `manifest`, необходимых для правильного отображения {{< fl "Comentario" >}} во всех популярных браузерах и операционных системах. Правильность всего этого хозяйства удостоверена при помощи [RealFaviconGenerator](https://realfavicongenerator.net/favicon_checker?protocol=http&site=comentario.app):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1722347831/blog/a66ivwylletqedoslqri.png" "Результаты анализа метаданных Comentario." "border shadow" >}}
+![Результаты анализа метаданных Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1722347831/blog/a66ivwylletqedoslqri.png)
+{.border .shadow}
 
 ### Образы Docker
 

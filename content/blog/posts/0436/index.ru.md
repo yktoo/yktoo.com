@@ -19,7 +19,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/f2rs1fnau7lh1150.jpg"
 
 В этом рейтинге Нидерланды находятся на **седьмом** месте, и упоминаются они, помимо обычных майско-апрельских праздников, в связи с **75**-летием освобождения во Второй мировой войне и с фестивалем Евровидение-**2020**, который [пройдёт](0365) в Роттердаме.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f2rs1fnau7lh1150.jpg" "Роттердам, Markthal." >}}
+![Роттердам, Markthal.](https://res.cloudinary.com/yktoo/image/upload/blog/f2rs1fnau7lh1150.jpg)
 
 ## Аруба
 
@@ -29,7 +29,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/f2rs1fnau7lh1150.jpg"
 
 Синт-Николас, также называемый «городом Восходящего Солнца», упоминается как место проведения карнавалов и фестивалей.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bobycg1l5c970549.jpg" "Аруба. Фото: Helmut Mueller/Pixabay." >}}
+![Аруба. Фото: Helmut Mueller/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/bobycg1l5c970549.jpg)
 
 ## Топ-10
 

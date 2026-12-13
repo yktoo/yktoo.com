@@ -23,7 +23,7 @@ And today's report is about the Finnish symphonic metal legend [Nightwish](http:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o7901lq40j5r2170.jpg" "This Nightwish is on fire." >}}
+![This Nightwish is on fire.](https://res.cloudinary.com/yktoo/image/upload/blog/o7901lq40j5r2170.jpg)
 
 The lads were rocking the scene on the 19<sup>th</sup> and 20<sup>th</sup> of November at the [Heineken Music Hall](http://www.heineken-music-hall.nl/), in Amsterdam. They were supported by a couple of other big names: [Amorphis](http://amorphis.net/) and [Arch Enemy](http://www.archenemy.net/).
 
@@ -39,27 +39,27 @@ The weather was typical for Holland in November: cold, damp, with an occasional 
 
 Most of the spectators rushed to the stage as soon as they got in, which is fair enough since you don't spend hours standing in line for nothing. But since the *Heineken Music Hall* is a big venue, we managed to land somewhere in the third row.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zsuxywr93wa22578.jpg" "The stage before Amorphis." >}}
+![The stage before Amorphis.](https://res.cloudinary.com/yktoo/image/upload/blog/zsuxywr93wa22578.jpg)
 
 The first band {{< wiki "Amorphis" "en" "Amorphis" >}} were from Finland, and being active since 1990, it's older than the headliners. Genre: Progressive/Melodic Death Metal.
 
 The vocalist {{< wiki "Tomi_Joutsen" "en" "Tomi Joutsen" >}} is fronting the band since 2005. Remarkable for his tattoos and a fancy microphone with an advanced hand grip system (suitable for a three-hander).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8d8tvmc55xas2831.jpg" "Amorphis, the vocalist Tomi Joutsen." >}}
+![Amorphis, the vocalist Tomi Joutsen.](https://res.cloudinary.com/yktoo/image/upload/blog/8d8tvmc55xas2831.jpg)
 
 A good grip is apparently important to keep the mike stable under Tomi's powerful vocal. The same goes for the gloves, I'm using them too when lifting weights.
 
 The keyboardist {{< fl "Santeri Kallio" >}} is hiding somewhere at the back (I didn't even spot him for a while), and further to the right you can see one of the founders of the band the lead guitarist {{< wiki "Esa_Holopainen" "en" "Esa Holopainen" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8h0bwi583mek1223.jpg" "Amorphis: Santeri Kallio, Tomi Joutsen, Esa Holopainen." >}}
+![Amorphis: Santeri Kallio, Tomi Joutsen, Esa Holopainen.](https://res.cloudinary.com/yktoo/image/upload/blog/8h0bwi583mek1223.jpg)
 
 {{< fl "Niclas Etelävuori" >}} on the bass and the drummer {{< fl "Jan Rechberger" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9ffbo3nc0xzp0031.jpg" "Amorphis: Niclas Etelävuori & Jan Rechberger." >}}
+![Amorphis: Niclas Etelävuori & Jan Rechberger.](https://res.cloudinary.com/yktoo/image/upload/blog/9ffbo3nc0xzp0031.jpg)
 
 On the left there's another veteran, {{< wiki "Tomi_Koivusaari" "en" "Tomi Koivusaari" >}}, playing the rhythm guitar since the band's first day:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/j8b7ogc2znng3144.jpg" "Amorphis: Tomi Koivusaari, Niclas Etelävuori, Jan Rechberger." >}}
+![Amorphis: Tomi Koivusaari, Niclas Etelävuori, Jan Rechberger.](https://res.cloudinary.com/yktoo/image/upload/blog/j8b7ogc2znng3144.jpg)
 
 Below is a video of {{< fl "Sacrifice" >}}:
 
@@ -71,7 +71,7 @@ The Swedish death metal band {{< wiki "Arch_Enemy" "en" "Arch Enemy" >}} are kno
 
 Its most prominent feature is undoubtedly the blue-haired Canadian vocalist {{< wiki "Alissa_White-Gluz" "en" "Alissa White-Gluz" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/otmoygzahz0t2119.jpg" "Arch Enemy: Michael Amott and Alissa White-Gluz." >}}
+![Arch Enemy: Michael Amott and Alissa White-Gluz.](https://res.cloudinary.com/yktoo/image/upload/blog/otmoygzahz0t2119.jpg)
 
 So this sweet little girl appears on the stage and then begins this:
 
@@ -79,79 +79,79 @@ So this sweet little girl appears on the stage and then begins this:
 
 The purpose of the blue hair is, naturally, that:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4k73q0yytxc21194.jpg" "Arch Enemy: a headbanging class by Alissa White-Gluz." >}}
+![Arch Enemy: a headbanging class by Alissa White-Gluz.](https://res.cloudinary.com/yktoo/image/upload/blog/4k73q0yytxc21194.jpg)
 
 This officially *Swedish* band consists of a Canadian vocalist (who loves to march with an Arch Enemy flag around the stage) and a couple of American guitarists {{< wiki "Michael_Amott" "en" "Michael Amott" >}} and {{< wiki "Jeff_Loomis" "en" "Jeff Loomis" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oa156u4gmqnd0086.jpg" "Arch Enemy: Michael Amott, Jeff Loomis and a girl with a flag." >}}
+![Arch Enemy: Michael Amott, Jeff Loomis and a girl with a flag.](https://res.cloudinary.com/yktoo/image/upload/blog/oa156u4gmqnd0086.jpg)
 
 And only two Swedes: {{< wiki "Sharlee_D'Angelo" "en" "Sharlee D'Angelo" >}} on the bass and the drummer {{< wiki "Daniel_Erlandsson" "en" "Daniel Erlandsson" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/z13cgqts1jxp1398.jpg" "Arch Enemy: Left to right: Michael Amott, Sharlee D'Angelo, Alissa White-Gluz." >}}
+![Arch Enemy: Left to right: Michael Amott, Sharlee D'Angelo, Alissa White-Gluz.](https://res.cloudinary.com/yktoo/image/upload/blog/z13cgqts1jxp1398.jpg)
 
 Don't know why, but Amott is always looking like he's either high or about to faint. Or both.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2oxe9z0fzi1z1170.jpg" "Arch Enemy: Michael Amott, drummer Daniel Erlandsson at the back." >}}
+![Arch Enemy: Michael Amott, drummer Daniel Erlandsson at the back.](https://res.cloudinary.com/yktoo/image/upload/blog/2oxe9z0fzi1z1170.jpg)
 
 Alissa White-Gluz, apart from her hair colour and vocal, is remarkable for her love for the F-word (and its derivatives), which in her speech is about every other word.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/iqt0qwf7j8201630.jpg" "F***ing Alissa White-Gluz!" >}}
+![F***ing Alissa White-Gluz!](https://res.cloudinary.com/yktoo/image/upload/blog/iqt0qwf7j8201630.jpg)
 
 The program was about fifty minutes long, with a traditional bow and a selfie with the audience in the end.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k1hdjjlhnktl1290.jpg" "Arch Enemy: everyone's got their own hairstyle." >}}
+![Arch Enemy: everyone's got their own hairstyle.](https://res.cloudinary.com/yktoo/image/upload/blog/k1hdjjlhnktl1290.jpg)
 
 Another tradition, that involves throwing picks and drumsticks into the crowd, came as a surprise to the author of these lines. While I was diverted by something else, a drumstick launched by Mr. Erlandsson has landed on my head. I've been lucky to stay unhurt and have grabbed the heavily splintered piece of wood:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wtpaqa1xsj001691.jpg" "My dangerous haul by Daniel Erlandsson and 666 BPM." >}}
+![My dangerous haul by Daniel Erlandsson and 666 BPM.](https://res.cloudinary.com/yktoo/image/upload/blog/wtpaqa1xsj001691.jpg)
 
 ## Nightwish {#nightwish}
 
 Right after Arch Enemy's departure the curtain was lowered, and the preparations for {{< wiki "Nightwish" "en" "Nightwish" >}}'s performance began. Nineteen years on, the Finnish band is massively popular worldwide, and their name is nowadays a synonym for 'symphonic metal legend'. The hall was absolutely packed.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uv6iimdp3zoi1878.jpg" "Nightwish: we're down there, near the stage." >}}
+![Nightwish: we're down there, near the stage.](https://res.cloudinary.com/yktoo/image/upload/blog/uv6iimdp3zoi1878.jpg)
 
 Wall displays were warning the audience about the 'use of pyrotechnics and concussions' during the show, but no one seemed to have paid attention. So the explosion that opened the show came as a big surprise for everyone.
 
 The Dutch vocalist {{< wiki "Floor_Jansen" "en" "Floor Jansen" >}} is with the band since 2013. I should have seen here four years ago with [Pagan's Mind](ru;0136), but she didn't show up then:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/x4fye1qehtqc0958.jpg" "Nightwish: Floor Jansen." >}}
+![Nightwish: Floor Jansen.](https://res.cloudinary.com/yktoo/image/upload/blog/x4fye1qehtqc0958.jpg)
 
 The founders of the band: the keyboardist {{< wiki "Tuomas_Holopainen" "en" "Tuomas Holopainen" >}} and the funny looking guitarist {{< wiki "Emppu_Vuorinen" "en" "Emppu Vuorinen" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qpjan5a4tpzg2780.jpg" "Nightwish: Tuomas Holopainen and Emppu Vuorinen." >}}
+![Nightwish: Tuomas Holopainen and Emppu Vuorinen.](https://res.cloudinary.com/yktoo/image/upload/blog/qpjan5a4tpzg2780.jpg)
 
 The bassist {{< wiki "Marco_Hietala" "en" "Marco Hietala" >}} is also a singer. With his fishtail beard he looks a lot like a dwarf from a tale. He also loves face-pulling:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ghgszuvohdrc1706.jpg" "Nightwish: Marco Hietala and Floor Jansen." >}}
+![Nightwish: Marco Hietala and Floor Jansen.](https://res.cloudinary.com/yktoo/image/upload/blog/ghgszuvohdrc1706.jpg)
 
 He also plays a doubleneck guitar sometimes.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ugl18n2wj24t2721.jpg" "Nightwish: Marco Hietala and his doubleneck." >}}
+![Nightwish: Marco Hietala and his doubleneck.](https://res.cloudinary.com/yktoo/image/upload/blog/ugl18n2wj24t2721.jpg)
 
 The stage's *entourage* makes clear the magnitude of the band's popularity. Synth and mike stands look like fantasy sculptures or branches of a tree:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5co3srb3j8161987.jpg" "Nightwish: Tuomas Holopainen." >}}
+![Nightwish: Tuomas Holopainen.](https://res.cloudinary.com/yktoo/image/upload/blog/5co3srb3j8161987.jpg)
 
 By the way, the stand above is very practical in the sense it's equipped with a wine bottle holder. Sir Tuomas would take a sip from that bottle every now and then, hiding behind the stand. Either to relieve the stress or for the inspiration, I guess.
 
 Besides sculptures, the band had a huge screen as a backdrop:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ndtcaotizyhv0067.jpg" "Nightwish: screen backdrop." >}}
+![Nightwish: screen backdrop.](https://res.cloudinary.com/yktoo/image/upload/blog/ndtcaotizyhv0067.jpg)
 
 Floor, who's some six+ feet tall, is highly prominent on-stage. They look funny side-by-side with Emppu, who is only 1.65 meters:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k4ljxuiehbeu3149.jpg" "Nightwish: Floor Jansen and Emppu Vuorinen." >}}
+![Nightwish: Floor Jansen and Emppu Vuorinen.](https://res.cloudinary.com/yktoo/image/upload/blog/k4ljxuiehbeu3149.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nk1vhi5z6gi33571.jpg" "Nightwish: Floor Jansen." >}}
+![Nightwish: Floor Jansen.](https://res.cloudinary.com/yktoo/image/upload/blog/nk1vhi5z6gi33571.jpg)
 
 The oldest member of the band, the British {{< wiki "Troy_Donockley" "en" "Troy Donockley" >}} (51), prefers to keep low profile. In his 35 year career he has played with a huge number of bands and musicians (including [Arjen Lucassen](0250)'s *Ayreon*):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/iayrr9p1fddw2364.jpg" "Nightwish: Troy Donockley." >}}
+![Nightwish: Troy Donockley.](https://res.cloudinary.com/yktoo/image/upload/blog/iayrr9p1fddw2364.jpg)
 
 He's best known for his playing of Uilleann pipes, which connects amazingly beautiful to the sound of *Nightwish*.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jcgq6bciaxm40609.jpg" "Nightwish: Floor Jansen and Troy Donockley." >}}
+![Nightwish: Floor Jansen and Troy Donockley.](https://res.cloudinary.com/yktoo/image/upload/blog/jcgq6bciaxm40609.jpg)
 
 For instance, here's *I Want My Tears Back* featuring his solo:
 
@@ -159,39 +159,39 @@ For instance, here's *I Want My Tears Back* featuring his solo:
 
 And, last but not least, the drummer {{< wiki "Kai_Hahto" "en" "Kai Hahto" >}}—I was really impressed by his performance:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mmmbt6a8nm7q2628.jpg" "Nightwish: Kai Hahto." >}}
+![Nightwish: Kai Hahto.](https://res.cloudinary.com/yktoo/image/upload/blog/mmmbt6a8nm7q2628.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qfh18rdqbrw32484.jpg" "Nightwish: Marco Hietala and Kai Hahto." >}}
+![Nightwish: Marco Hietala and Kai Hahto.](https://res.cloudinary.com/yktoo/image/upload/blog/qfh18rdqbrw32484.jpg)
 
 The most impressive part was, of course, the fire-show. A lot of flamethrowers were producing streams of fire with the music.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lxbo4rbl7f8t2680.jpg" "Flamethrowers." >}}
+![Flamethrowers.](https://res.cloudinary.com/yktoo/image/upload/blog/lxbo4rbl7f8t2680.jpg)
 
 At the place where we stood we could feel the heat produced by these flames:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f3ecli42d4os2941.jpg" "Flamethrowers." >}}
+![Flamethrowers.](https://res.cloudinary.com/yktoo/image/upload/blog/f3ecli42d4os2941.jpg)
 
 There were also flamethrowers at the back of the stage. The firestreams they created were sometimes about thirty feet long:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mklnjf92ge901958.jpg" "A long-range flamethrower." >}}
+![A long-range flamethrower.](https://res.cloudinary.com/yktoo/image/upload/blog/mklnjf92ge901958.jpg)
 
 Furthermore, there were also firework machines occasionally spitting out firecrackers.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ax5oyoj0dfnu0581.jpg" "Fireworks." >}}
+![Fireworks.](https://res.cloudinary.com/yktoo/image/upload/blog/ax5oyoj0dfnu0581.jpg)
 
 At a certain moment the flames at the back turned red.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sr3eogl9m21u2452.jpg" "Nightwish: Floor and the red flame." >}}
+![Nightwish: Floor and the red flame.](https://res.cloudinary.com/yktoo/image/upload/blog/sr3eogl9m21u2452.jpg)
 
 And at the very end there fell black and white confetti from above. It was collected from our clothes by other spectators.
 
 All in all, the effects were great.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/994mud99rxj01025.jpg" "Nightwish: Tuomas Holopainen." >}}
+![Nightwish: Tuomas Holopainen.](https://res.cloudinary.com/yktoo/image/upload/blog/994mud99rxj01025.jpg)
 
 The closing piece was *The Greatest Show On Earth* (which is about 24 minutes long). The audience was ecstatic…
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/65bjn3s23n3q0652.jpg" "Nightwish: The Greatest Show On Earth." >}}
+![Nightwish: The Greatest Show On Earth.](https://res.cloudinary.com/yktoo/image/upload/blog/65bjn3s23n3q0652.jpg)
 
 I've recorded its first part:
 
@@ -199,43 +199,43 @@ I've recorded its first part:
 
 More photos of *Nightwish*:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tjgrikl90whp1988.jpg" "Nightwish: Floor Jansen." >}}
+![Nightwish: Floor Jansen.](https://res.cloudinary.com/yktoo/image/upload/blog/tjgrikl90whp1988.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tq6avhawn80k1103.jpg" "Nightwish: Marco Hietala." >}}
+![Nightwish: Marco Hietala.](https://res.cloudinary.com/yktoo/image/upload/blog/tq6avhawn80k1103.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yf4qrd2lfeve2218.jpg" "Nightwish: Floor Jansen." >}}
+![Nightwish: Floor Jansen.](https://res.cloudinary.com/yktoo/image/upload/blog/yf4qrd2lfeve2218.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ewrkhr59t8fe2999.jpg" "Nightwish: Floor Jansen." >}}
+![Nightwish: Floor Jansen.](https://res.cloudinary.com/yktoo/image/upload/blog/ewrkhr59t8fe2999.jpg)
 
 It was the first "home performance" with Nightwish for Floor, by the way.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bua8d7wbmzr80667.jpg" "Nightwish: Floor Jansen." >}}
+![Nightwish: Floor Jansen.](https://res.cloudinary.com/yktoo/image/upload/blog/bua8d7wbmzr80667.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/psrowu12hwnc0802.jpg" "Nightwish: I'm blue." >}}
+![Nightwish: I'm blue.](https://res.cloudinary.com/yktoo/image/upload/blog/psrowu12hwnc0802.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w23lsvysv8m40157.jpg" "Nightwish." >}}
+![Nightwish.](https://res.cloudinary.com/yktoo/image/upload/blog/w23lsvysv8m40157.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hwner2x5g2zt2150.jpg" "Nightwish: Floor Jansen." >}}
+![Nightwish: Floor Jansen.](https://res.cloudinary.com/yktoo/image/upload/blog/hwner2x5g2zt2150.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ke9c6ojq8qgu0242.jpg" "Nightwish: Floor Jansen." >}}
+![Nightwish: Floor Jansen.](https://res.cloudinary.com/yktoo/image/upload/blog/ke9c6ojq8qgu0242.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kocrga09gnf82160.jpg" "Nightwish: Floor Jansen." >}}
+![Nightwish: Floor Jansen.](https://res.cloudinary.com/yktoo/image/upload/blog/kocrga09gnf82160.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4t6blhtbjg8c2273.jpg" "Nightwish: Floor Jansen." >}}
+![Nightwish: Floor Jansen.](https://res.cloudinary.com/yktoo/image/upload/blog/4t6blhtbjg8c2273.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yyyyg8tm7bt90129.jpg" "Nightwish: Marco Hietala." >}}
+![Nightwish: Marco Hietala.](https://res.cloudinary.com/yktoo/image/upload/blog/yyyyg8tm7bt90129.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qtui1gykyife2165.jpg" "Nightwish." >}}
+![Nightwish.](https://res.cloudinary.com/yktoo/image/upload/blog/qtui1gykyife2165.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/82dwz23p8vy50127.jpg" "Nightwish: Floor Jansen." >}}
+![Nightwish: Floor Jansen.](https://res.cloudinary.com/yktoo/image/upload/blog/82dwz23p8vy50127.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/caoocgfc83e13461.jpg" "Nightwish: Emppu Vuorinen and his favourite purple guitar." >}}
+![Nightwish: Emppu Vuorinen and his favourite purple guitar.](https://res.cloudinary.com/yktoo/image/upload/blog/caoocgfc83e13461.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nvds63jckhuv2793.jpg" "Nightwish: Tuomas Holopainen without hat." >}}
+![Nightwish: Tuomas Holopainen without hat.](https://res.cloudinary.com/yktoo/image/upload/blog/nvds63jckhuv2793.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6m6xs1ubg2k62631.jpg" "Nightwish: Marco Hietala and Floor Jansen." >}}
+![Nightwish: Marco Hietala and Floor Jansen.](https://res.cloudinary.com/yktoo/image/upload/blog/6m6xs1ubg2k62631.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t8egx2zliogg1020.jpg" "We were here!" >}}
+![We were here!](https://res.cloudinary.com/yktoo/image/upload/blog/t8egx2zliogg1020.jpg)
 
 The show was definitely a success. And perhaps the most impressive of all I've seen up to now!
 

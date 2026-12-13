@@ -15,7 +15,7 @@ More and more these days, one of the things I value most in travelling is the ch
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nvrl03lf9khostjwp9rj.jpg" "Lidköping, Sweden. Photo by hias_schell/Pixabay." >}}
+![Lidköping, Sweden. Photo by hias_schell/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/nvrl03lf9khostjwp9rj.jpg)
 
 One great place for just this kind of trip is Lidköping, Sweden — a town on the southern shores of Lake Vänern that is often overlooked among travellers in favour of Stockholm, Oslo, and Copenhagen. These are much bigger Scandinavian cities that attract a great number of tourists. But Lidköping (which is incidentally almost at the centre between the three larger cities) is a charming and more easygoing place for a relaxing getaway. And there’s still plenty to do.
 
@@ -43,7 +43,7 @@ On the right night, you can join locals by driving into one of these fields to e
 
 ## Läckö Castle
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mhwanigrzvcywd7zvv5k.jpg" "Läckö Castle, Sweden. Photo by godafisken/Pixabay." >}}
+![Läckö Castle, Sweden. Photo by godafisken/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/mhwanigrzvcywd7zvv5k.jpg)
 
 Läckö Castle actually lies a short distance outside Lidköping. But if you’re able to rent a car or secure a ride during your visit, you should be able to get there in half an hour or less. Once you do — provided you go during the summer months — you’ll get the chance to explore one of the most impressive and interesting castles in Europe.
 

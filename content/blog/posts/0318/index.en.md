@@ -65,7 +65,7 @@ Interim contracts are often advertised on special freelancing websites. There's 
 
 [Observ](https://observ.nu/), a project started a few months ago by a colleague, proved very helpful when I was looking for a contract myself. Observ is a free IT contract aggregator that collects, classifies, and merges all the numerous copies of the same vacancy scattered across various websites. It also marks ones advertised by a "honest" broker (a blue link icon, {{< fl "betrouwbare broker" >}}):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v95wud5j9h2w2271.png" "Observ website." >}}
+![Observ website.](https://res.cloudinary.com/yktoo/image/upload/blog/v95wud5j9h2w2271.png)
 
 Even if you don't plan to use this service for actual searching, you may want to have a look at it to figure out which brokers are safe to work with.
 

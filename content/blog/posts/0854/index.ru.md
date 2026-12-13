@@ -32,7 +32,7 @@ glossary: zwem-abc
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1671296755/blog/rb0bp93rsonuxltp3rfs.jpg" "Традиционно неогороженный канал в Амстердаме." >}}
+![Традиционно неогороженный канал в Амстердаме.](https://res.cloudinary.com/yktoo/image/upload/v1671296755/blog/rb0bp93rsonuxltp3rfs.jpg)
 
 Как нетрудно заметить на фото выше, каналы эти вообще ничем не огорожены — традиция тут у них такая, надо внимательно смотреть, куда идёшь (едешь). В связи с чем из них во время регулярных чисток вылавливают тысячи велосипедов, мотоциклов и машин, а [порой даже и тела](https://yktoo.me/dpXCMp).
 
@@ -42,7 +42,7 @@ glossary: zwem-abc
 
 Она устанавливает порядок сдачи экзаменов по трём степеням: {{< fl "A" >}} → {{< fl "B" >}} → {{< fl "C" >}}. Тот, кто прошёл все три и достиг уровня {{< fl "C" >}}, сможет выйти, фигурально выражаясь, сухим практически из любой ситуации на воде, будь то бассейн или открытый водоём. Неотъемлемой частью программы является плавание в полном обмундировании (**одежде и обуви**) после «случайного» падения в воду.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1671294883/blog/dxhikbavnklxiokad43i.jpg" "Бассейн. Фото: [StockSnap/Pixabay](https://pixabay.com/photos/swimming-pool-water-blue-athlete-924895/)." >}}
+![Бассейн. Фото: [StockSnap/Pixabay](https://pixabay.com/photos/swimming-pool-water-blue-athlete-924895/).](https://res.cloudinary.com/yktoo/image/upload/v1671294883/blog/dxhikbavnklxiokad43i.jpg)
 
 Также получившие диплом {{< fl "C" >}} и способные спасти себя могут продолжить обучение по специализированным программам, таким как спасение утопающих.
 
@@ -50,7 +50,7 @@ glossary: zwem-abc
 
 Требования к экзаменам, как было упомянуто выше, стандартизованы {{< fl "NRZ" >}}. При этом обучающие организации вправе несколько отклоняться от канона, подстраивая программу и экзамены под свои нужды, но в таком случае они также обязаны сертифицировать их в {{< fl "NRZ" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1671298966/blog/gyiwom9ktgnfosp7n8zl.png" "Ступени безопасности на воде. Изображение: [NRZ](https://www.nrz-nl.nl/)." >}}
+![Ступени безопасности на воде. Изображение: [NRZ](https://www.nrz-nl.nl/).](https://res.cloudinary.com/yktoo/image/upload/v1671298966/blog/gyiwom9ktgnfosp7n8zl.png)
 
 Канонические же требования к программам следующие.
 
@@ -115,4 +115,4 @@ glossary: zwem-abc
 
 Теперь планирует учиться дальше [на русалку](https://yktoo.me/9dkeIt).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1671303033/blog/jte8pebx6wex0qi2vbgc.jpg" "Нидерландские русалки (zeemeermin). Фото: [Optisport](https://www.optisport.nl/)." >}}
+![Нидерландские русалки (zeemeermin). Фото: [Optisport](https://www.optisport.nl/).](https://res.cloudinary.com/yktoo/image/upload/v1671303033/blog/jte8pebx6wex0qi2vbgc.jpg)

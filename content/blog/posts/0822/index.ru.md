@@ -18,17 +18,23 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/httovd0vgybobhnfiamq.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cj0fg91hgbpvamcmxbjz.jpg" "— Нам бы только пробраться внутрь, а потом мы найдём среди нас специалистов, которые докажут, что этот дом всегда принадлежал нам." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eqmxdbz9snvnlortn5lt.jpg" "«Население встречает наши войска цветами»." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qjtflwfav9ykpp2jwsjt.jpg" "«Германская армия потерь почти не имеет»." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xugcxdtbn09245a8xruz.jpg" "— Ещё несколько налётов — и в городе не останется ни одного неблагодарного жителя." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l8qb1xricjwnwctgc9p5.jpg" "«Вечера на хуторе близ Диканьки»." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/httovd0vgybobhnfiamq.jpg" "— Безобразие! Мне нужно отправить 5000 раненых, а вы даёте мне только один вагон!<br>— Ничего не могу поделать. В официальной сводке сказано, что ранено только 65 человек." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s41om95rmx9darqvy9e7.jpg" "«Гитлер преследует мирные цели»." >}}
+![— Нам бы только пробраться внутрь, а потом мы найдём среди нас специалистов, которые докажут, что этот дом всегда принадлежал нам.](https://res.cloudinary.com/yktoo/image/upload/blog/cj0fg91hgbpvamcmxbjz.jpg)
+
+![«Население встречает наши войска цветами».](https://res.cloudinary.com/yktoo/image/upload/blog/eqmxdbz9snvnlortn5lt.jpg)
+
+![«Германская армия потерь почти не имеет».](https://res.cloudinary.com/yktoo/image/upload/blog/qjtflwfav9ykpp2jwsjt.jpg)
+
+![— Ещё несколько налётов — и в городе не останется ни одного неблагодарного жителя.](https://res.cloudinary.com/yktoo/image/upload/blog/xugcxdtbn09245a8xruz.jpg)
+
+![«Вечера на хуторе близ Диканьки».](https://res.cloudinary.com/yktoo/image/upload/blog/l8qb1xricjwnwctgc9p5.jpg)
+
+![— Безобразие! Мне нужно отправить 5000 раненых, а вы даёте мне только один вагон!<br>— Ничего не могу поделать. В официальной сводке сказано, что ранено только 65 человек.](https://res.cloudinary.com/yktoo/image/upload/blog/httovd0vgybobhnfiamq.jpg)
+
+![«Гитлер преследует мирные цели».](https://res.cloudinary.com/yktoo/image/upload/blog/s41om95rmx9darqvy9e7.jpg)
 
 Всё в точку, не правда ли? Единственная разница лишь в том, что немецким солдатам не нужны были стиральные машинки.
 
 
 {{< fl "P.S." >}} Бонус ([отсюда](https://yktoo.me/Bco71P)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rq7kj0hnffef9fpbxo8w.jpg" "Осло, Краков, Варшава, Париж — германские нацисты устанавливали знак V в оккупированных городах, как знак своей победы." >}}
+![Осло, Краков, Варшава, Париж — германские нацисты устанавливали знак V в оккупированных городах, как знак своей победы.](https://res.cloudinary.com/yktoo/image/upload/blog/rq7kj0hnffef9fpbxo8w.jpg)

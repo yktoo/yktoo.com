@@ -28,7 +28,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1686408018/blog/y5nuby8ul
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1686411760/blog/yf1nuldydwnccbg3ghxw.jpg" "В церкви Westerkerk, Амстердам." >}}
+![В церкви Westerkerk, Амстердам.](https://res.cloudinary.com/yktoo/image/upload/v1686411760/blog/yf1nuldydwnccbg3ghxw.jpg)
 
 ## Благотворительный вечер в церкви
 
@@ -85,7 +85,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1686408018/blog/y5nuby8ul
 
 Я «Яму» к тому моменту уже пару недель как купил и прочитал — в электронном варианте. Роман мне очень понравился, только заканчивается он как-то неожиданно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1686411760/blog/eymcgefn1coq05tahm07.jpg" "Борис Акунин." >}}
+![Борис Акунин.](https://res.cloudinary.com/yktoo/image/upload/v1686411760/blog/eymcgefn1coq05tahm07.jpg)
 
 Примечательна история её появления, о которой Григорий Шалвович тоже поведал, цитирую:
 
@@ -103,7 +103,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1686408018/blog/y5nuby8ul
 >
 > Тут оказалось, что, во-первых, я набрал шесть килограмм веса за эти полтора месяца. Во-вторых, я совершенно вышел из физической формы, я не могу подниматься на **33** этаж, я могу подтянуться только три раза вместо двенадцати, а кроме того, у меня на руках оказался роман. Совершенно легкомысленный, не соответствующий духу времени и тому, что сейчас происходит.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1686411760/blog/hdj45ccnozgxg3tbfbyh.jpg" "Борис Акунин." >}}
+![Борис Акунин.](https://res.cloudinary.com/yktoo/image/upload/v1686411760/blog/hdj45ccnozgxg3tbfbyh.jpg)
 
 ## Лягушка Басё
 
@@ -129,13 +129,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1686408018/blog/y5nuby8ul
 
 В какой-то момент Акунин попросил поднять руки тех, кто планирует подписывать книги, и руки поднял почти весь зал. Стало очевидно, что пора закругляться. Тут же выстроилась гигантская очередь за автографами:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1686411760/blog/esuyd8j8pa72xu6bvvrf.jpg" "Очередь за автографами." >}}
+![Очередь за автографами.](https://res.cloudinary.com/yktoo/image/upload/v1686411760/blog/esuyd8j8pa72xu6bvvrf.jpg)
 
 Подписывали в основном, конечно же, свежекупленную «Яму». На каждой писатель выводил свой фирменный иероглиф «акунин».
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1686411760/blog/u4fmbdkcw7l5ixq62qqf.jpg" "Борис Акунин: автограф-сессия." >}}
+![Борис Акунин: автограф-сессия.](https://res.cloudinary.com/yktoo/image/upload/v1686411760/blog/u4fmbdkcw7l5ixq62qqf.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1686411760/blog/jjq45wki7tpo1itibw8q.jpg" "Борис Акунин: автограф-сессия." >}}
+![Борис Акунин: автограф-сессия.](https://res.cloudinary.com/yktoo/image/upload/v1686411760/blog/jjq45wki7tpo1itibw8q.jpg)
 
 ## «Алмазная колесница» и айкидо
 

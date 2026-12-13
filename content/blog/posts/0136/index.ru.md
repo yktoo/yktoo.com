@@ -22,57 +22,57 @@ places:
 
 В Melkweg несколько залов; {{< fl "Oude Zaal" >}} («Старый зал»), где выступали Пейгнз Майнд, поразил меня своими скромными размерами. Их веб-сайт утверждает, что туда помещается 700 человек, но мне бы не хотелось бы находиться в их числе в этот момент. Я бы сказал, что в партере нормально поместилось бы от силы человек 200. Под стать размерам зала и сцена: на глаз она примерно метров шесть в ширину и три в глубину — просто крохотная.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s8mfokdxg89r3635.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/s8mfokdxg89r3635.jpg)
 
 Одним словом, атмосфера весьма камерная, что мне очень нравится. Приехав заблаговременно, я занял стратегическую позицию прямо рядом со сценой — я всегда предпочитаю это место на концертах, потому что там хорошо видишь музыкантов и при этом не находишься в фокусе колонок. А звучок там, к слову, был ого-го, особенно для такого маленького пространства, временами голова просто трещала.
 
 Разогрева не было, ребята бодро вышли на сценку и погнали свой концентрированный драйв.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ff8t7i3p6wfg0320.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ff8t7i3p6wfg0320.jpg)
 
 Вокалист {{< fl "Nils K. Rue" >}} — отличный фронтмен, артистичный и с широким диапазоном.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nbzsr80h5xj40531.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/nbzsr80h5xj40531.jpg)
 
 Порой развлекал зрителей своими выходками:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jsiub3fvn3nk3248.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/jsiub3fvn3nk3248.jpg)
 
 Гитарист {{< fl "Jørn Viggo Lofstad" >}} похож на Люка Скайуокера и выглядит настолько молодо, что даже удивляешься его мастерству.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6pr7t8gduz0h0186.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/6pr7t8gduz0h0186.jpg)
 
 Играет он изумительно, очень легко и точно, часто использует тэппинг:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hwae5c879x3s2395.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/hwae5c879x3s2395.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sir95peil8xs2387.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/sir95peil8xs2387.jpg)
 
 Ударник {{< fl "Stian Lindaas Kristoffersen" >}} в постоянном тумане, окутывающем сцену, был практически не виден. Я смог поймать его в редкий момент, когда туман рассеялся:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vx1n41tgo4qw1559.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vx1n41tgo4qw1559.jpg)
 
 Басист {{< fl "Steinar Krokmo" >}} выглядит очень спокойным и добродушным. Играет на шестиструнном басе, и очень неплохо:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xasgued3yuh80484.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/xasgued3yuh80484.jpg)
 
 Вот он демонстративно присел со скучающим видом на подиум ударника, как будто на завалинку:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lw0ns8w1n4op2646.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/lw0ns8w1n4op2646.jpg)
 
 Pagan's Mind — команда довольно молодая, образовалась в 2000 году, и характеризуется почти нулевой «текучкой кадров» — за всё время группу покинул лишь один участник, все остальные находятся в ней с момента основания. Это, очевидно, означает, что участники очень хорошо ладят друг с другом — ситуация, не столь частая в мире музыки.
 
 Клавишник {{< fl "Ronny Tegner" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pablpiuz255w0046.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pablpiuz255w0046.jpg)
 
 Временами он делал странные пассы своим «Коргом», как будто сливая с него воду:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ecozro0f8d7i1902.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ecozro0f8d7i1902.jpg)
 
 И, видимо, докрутился до того, что что-то отвалилось: парень из команды поддержки долго колдовал с фонариком прямо во время выступления:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2mosko0sk61v2390.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/2mosko0sk61v2390.jpg)
 
 Вообще, в этот раз группу преследовали какие-то неприятности. Из-за какой-то технической неполадки возникла пауза, которую Йорн заполнил импровизированным соло:
 
@@ -86,11 +86,11 @@ Pagan's Mind — команда довольно молодая, образов�
 
 Стейнар объявил об этом, попросив тишины, с банкой «Хайнеккена» в руке:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/35h3tu7lq07i1567.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/35h3tu7lq07i1567.jpg)
 
 Он предложил присутствующим девушкам исполнить вокальную партию за Флоор, никто, однако, на это не решился. Пришлось отдуваться Нильсу.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ejupg2z0ybey2497.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ejupg2z0ybey2497.jpg)
 
 Концерт длился чуть дольше полутора часов, что для такого рода музыки, по-моему, самое то. Концентрация драйва в саунде была такая, что некоторые впечатлительные личности просто бились в экстазе.
 

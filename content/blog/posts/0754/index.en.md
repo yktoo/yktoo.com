@@ -18,7 +18,7 @@ That license has recently been renewed and extended for another year, yay!
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hn3xpbrq8chvsgjtfgig.png" "Intellij IDEA 2020.1 Ultimate." >}}
+![Intellij IDEA 2020.1 Ultimate.](https://res.cloudinary.com/yktoo/image/upload/blog/hn3xpbrq8chvsgjtfgig.png)
 
 I believe *IntelliJ IDEA* is the most powerful IDE for nearly anything.
 
@@ -26,6 +26,6 @@ I'm actively using it for the development of [Ymuse](/software/ymuse) thanks to 
 
 One of its killer features is the instant project-wide search with <kbd>Ctrl</kbd>+<kbd>F</kbd>. Nowadays I can't imagine developing anything in its absence.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gf7x8esgdznwocicngcu.png" "Project-wide search in IntelliJ." >}}
+![Project-wide search in IntelliJ.](https://res.cloudinary.com/yktoo/image/upload/blog/gf7x8esgdznwocicngcu.png)
 
 Thanks {{< fl "JetBrains" >}}!

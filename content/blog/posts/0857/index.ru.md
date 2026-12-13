@@ -20,7 +20,7 @@ imageCredit: "Фото: Национальный архив Нидерландо
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1673173252/blog/nlawbw4zj8gbk57wofcd.jpg" "Карта затерянных нацистских сокровищ. Фото: Национальный архив Нидерландов." >}}
+![Карта затерянных нацистских сокровищ. Фото: Национальный архив Нидерландов.](https://res.cloudinary.com/yktoo/image/upload/v1673173252/blog/nlawbw4zj8gbk57wofcd.jpg)
 
 ## 18 миллионов евро
 
@@ -40,7 +40,7 @@ imageCredit: "Фото: Национальный архив Нидерландо
 
 Однако — и это, кстати, к вопросу о **законопослушности голландцев** — всё вышеперечисленное [не остановило](https://yktoo.me/j8b1jL) охотников за сокровищами. Хемента сообщает, что вчера от двадцати до тридцати кладоискателей, проигнорировав запреты, продолжили свои поиски.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1673176559/blog/yvi0skyx9etmoavfboeo.jpg" "Полиция не одобряет действия кладоискателей. Фото: ©[Omroep Gelderland](https://www.gld.nl/nieuws/7835055/politie-deelt-waarschuwingen-uit-aan-schatzoekers-in-ommeren)." >}}
+![Полиция не одобряет действия кладоискателей. Фото: ©[Omroep Gelderland](https://www.gld.nl/nieuws/7835055/politie-deelt-waarschuwingen-uit-aan-schatzoekers-in-ommeren).](https://res.cloudinary.com/yktoo/image/upload/v1673176559/blog/yvi0skyx9etmoavfboeo.jpg)
 
 В видео рассказчик упоминает об одном из них, вырывшем яму по грудь и добравшемся до подземных коммуникаций. Доходило даже до того, что копать пытались на частной территории.
 

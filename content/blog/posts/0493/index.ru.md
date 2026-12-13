@@ -23,7 +23,7 @@ imageCredit: "Фото: Rotterdam Ahoy/Wikimedia/CC-BY-SA 4.0."
 
 Возможность перепродажи в случае, если посетить шоу не получается, останется. Для этого можно будет воспользоваться официальным партнёром фестиваля {{< fl "Ticketswap" >}}. Насколько я понимаю, новый покупатель сможет перерегистрировать билет на себя, при этом цена перепродажи будет контролироваться.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v76dn1j80qcwzkwzyhbx.jpg" "Концертный зал Rotterday Ahoy. Фото: Rotterdam Ahoy/Wikimedia/CC-BY-SA 4.0." >}}
+![Концертный зал Rotterday Ahoy. Фото: Rotterdam Ahoy/Wikimedia/CC-BY-SA 4.0.](https://res.cloudinary.com/yktoo/image/upload/blog/v76dn1j80qcwzkwzyhbx.jpg)
 
 ## Программа Евровидения
 
@@ -48,7 +48,7 @@ imageCredit: "Фото: Rotterdam Ahoy/Wikimedia/CC-BY-SA 4.0."
 
 Продажа первой очереди билетов [откроется](https://eurovision.tv/story/tickets-for-eurovision-2020-on-sale-12-december-2019) **12** декабря в **12:00**. В январе и марте {{< yearn 2020 "следующего" >}} года в продаже появятся дополнительные билеты, точные даты пока не называются.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v3axxktdyuwgg5z0husr.jpg" "Фото: NPO/AVROTROS/NOS." >}}
+![Фото: NPO/AVROTROS/NOS.](https://res.cloudinary.com/yktoo/image/upload/blog/v3axxktdyuwgg5z0husr.jpg)
 
 Цены на билеты будут варьироваться от **€ 18,50** (полуфинал, место с ограниченным обзором) до **€ 248,50** (на {{< fl "live" >}}-шоу, первый ряд). Всего в свободной продаже будет около **42 000** билетов — не очень много, поэтому все они, вероятно, уйдут в короткое время.
 

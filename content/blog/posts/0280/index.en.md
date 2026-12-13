@@ -20,7 +20,7 @@ Being quite happy with my [75 inch whopper](0243) {{< fl "Samsung UE75HU7500" >}
 
 And when the wall behind the TV is lit, the boundary between the picture and the darkness is blurred, and that's definitely a relief for the eyes.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ldqo8766zpn30918.jpg" "The final result." >}}
+![The final result.](https://res.cloudinary.com/yktoo/image/upload/blog/ldqo8766zpn30918.jpg)
 
 More details and geek porn are under the cut.
 
@@ -28,25 +28,25 @@ More details and geek porn are under the cut.
 
 I purchased three [IKEA Dioder](http://www.ikea.com/us/en/catalog/products/20119418/) sets, *warm white*, each consisting of a 12 volt driver, four LED strips 25 cm (10") each, and connection cables.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mxg9b9pvym111686.jpg" "IKEA Dioder." >}}
+![IKEA Dioder.](https://res.cloudinary.com/yktoo/image/upload/blog/mxg9b9pvym111686.jpg)
 
 The strips can be affixed on a surface in two ways: with sticky foam pads or with special metal braces. I've decided to go with the latter option, and involve the TV's back-cover mounting screws for that. The screw heads are some 2-4 mm (depending on the side) under the surface of the cover, so I made appropriate washers from an aluminium tube (inside diameter 4 mm):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t4bx6atroje60500.jpg" "Washers for the braces." >}}
+![Washers for the braces.](https://res.cloudinary.com/yktoo/image/upload/blog/t4bx6atroje60500.jpg)
 
 Obviously, you'll also need somewhat longer screws, as they need to go through the brace and the washer and securely reach the socket:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bwmkla9lg3td3047.jpg" "An affixed brace." >}}
+![An affixed brace.](https://res.cloudinary.com/yktoo/image/upload/blog/bwmkla9lg3td3047.jpg)
 
 My initial design included **6 segments** of two strips each: two at the top, two at the bottom, one at each side, which adds up to exactly 12 strips (3 sets × 4 pcs). Therefore I had to make five connection cables. The latter are made from the short ones provided with the set, so what you need to do is to replace the wire with a longer one:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ykx0ply42bvw0138.jpg" "Connection cables." >}}
+![Connection cables.](https://res.cloudinary.com/yktoo/image/upload/blog/ykx0ply42bvw0138.jpg)
 
 The sides of the back-cover are slanting, but the screws are perpendicular to the screen, thus the side strips are mounted at an angle to the cover.
 
 Once the strips are securely fixed, it's a good idea to test it with an external **12 V** DC adapter (it must provide at least **1 A**). It's no rocket surgery, so I got it right the first time:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g41y104nc1yh1716.jpg" "Testing the LEDs with an external DC adapter." >}}
+![Testing the LEDs with an external DC adapter.](https://res.cloudinary.com/yktoo/image/upload/blog/g41y104nc1yh1716.jpg)
 
 ## Powering it up {#powering}
 
@@ -58,25 +58,25 @@ Below is ~~hardcore~~ geek porn!
 
 To remove the back-cover, one needs to unscrew 10 screws along its edges plus another one next to the component input. Quite expectedly, it isn't very crowded inside the device:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xr1qse6rwfdn1492.jpg" "The device's electronics." >}}
+![The device's electronics.](https://res.cloudinary.com/yktoo/image/upload/blog/xr1qse6rwfdn1492.jpg)
 
 **On the left** is the CPU/video processing board and a small solitary fan above it. It's not clear what it's supposed to cool, I guess it simply makes sure the air inside is circulating.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/emq8x7pecl0d2493.jpg" "CPU and video processing card." >}}
+![CPU and video processing card.](https://res.cloudinary.com/yktoo/image/upload/blog/emq8x7pecl0d2493.jpg)
 
 **In the middle** is a controller board for the backlight and the LCD panel.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0g8zh310s15e0865.jpg" "Panel controller board." >}}
+![Panel controller board.](https://res.cloudinary.com/yktoo/image/upload/blog/0g8zh310s15e0865.jpg)
 
 **On the right** is a power supply for the above. This one is awe-striking. The whole board is very thin to make the TV as flat as possible, it's hardly more than an inch thick:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1lc58fvrepi53215.jpg" "Power supply board." >}}
+![Power supply board.](https://res.cloudinary.com/yktoo/image/upload/blog/1lc58fvrepi53215.jpg)
 
 The boards seem to be small, but keep in mind the TV is almost two by one metre. So the last board, for example, is about the size of an A3 sheet.
 
 The bottom view of the power supply:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yfwebg7rk4e30608.jpg" "Power supply, bottom view." >}}
+![Power supply, bottom view.](https://res.cloudinary.com/yktoo/image/upload/blog/yfwebg7rk4e30608.jpg)
 
 After a careful examination of the board I've found a power source output marked as 13 V, in fact it provided some **12.7 volts**. That is perfect for the LED strips I have. It's quite difficult to state the current that you may draw from it, but judging by the six (!) wire leads connecting it to the backlight controller, it's pretty mighty. Also if you consider the power required by the panel backlight, I'd say it should be capable of supplying some 10-12 amperes.
 
@@ -84,19 +84,19 @@ And my home-brew backlighting would be content with only 800 mA (as one set of f
 
 So I've decided to take this risk and connect the LED cable to the output marked *13V*:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ak59lg5yy4dq1253.jpg" "The backlighting cable soldered to the board." >}}
+![The backlighting cable soldered to the board.](https://res.cloudinary.com/yktoo/image/upload/blog/ak59lg5yy4dq1253.jpg)
 
 The cable leaves the TV via a slit intended for the foot (which is not used as the TV is hanging on the wall):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/n030ndgkvewv2649.jpg" "The backlighting cable." >}}
+![The backlighting cable.](https://res.cloudinary.com/yktoo/image/upload/blog/n030ndgkvewv2649.jpg)
 
 In close-up:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/37ajb1l73teu0920.jpg" "The backlighting cable." >}}
+![The backlighting cable.](https://res.cloudinary.com/yktoo/image/upload/blog/37ajb1l73teu0920.jpg)
 
 All I needed to do was plugging it into the strip (I used a cable from the set), and we're on:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gl4s5hkrlfo00888.jpg" "Operational backlighting." >}}
+![Operational backlighting.](https://res.cloudinary.com/yktoo/image/upload/blog/gl4s5hkrlfo00888.jpg)
 
 But then I didn't like the "gaps" at the top and the bottom; moreover, I thought, we can add a bit *more* light. So I ended up buying another "Dioder" of four strips. I inserted one in the middle at the top, replacing the wire; another one, likewise, at the bottom; and also one at each side.
 

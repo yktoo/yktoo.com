@@ -25,7 +25,7 @@ imageCredit: "Фото: cu2030.nl."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1577277755/blog/y0zxeou6bhviqdg5oxhg.jpg" "Утрехтский гигапаркинг — крупнейшая в мире велопарковка. Фото: cu2030.nl." >}}
+![Утрехтский гигапаркинг — крупнейшая в мире велопарковка. Фото: cu2030.nl.](https://res.cloudinary.com/yktoo/image/upload/v1577277755/blog/y0zxeou6bhviqdg5oxhg.jpg)
 
 Пример утрехтского гигапаркинга является для Нидерландов показательным.
 

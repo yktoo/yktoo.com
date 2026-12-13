@@ -11,7 +11,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/4nxilwusu6i03073.jpg"
 
 Чего только не увидишь порой. Например, вот:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4nxilwusu6i03073.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/4nxilwusu6i03073.jpg)
 
 Отлично смотрится в компании «Ламборгини», «Лексуса» и «Лотуса».
 

@@ -21,7 +21,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ojm8oj1ktazv1831.jpg"
 
 Мой контракт с [Tele2](http://www.tele2.nl/), который предоставлял мне [Интернет и телефон](http://www.tele2.nl/internet-bellen.html) через {{< fl "ADSL" >}}, наконец-то подошёл к концу. С подключением к Интернету, собственно, проблем вообще никогда не было: за все три года, что я был с {{< fl "Tele2" >}}, связь не разрывалась ни разу, а доступ пропадал, может быть, минут на пять в сумме.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ojm8oj1ktazv1831.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ojm8oj1ktazv1831.jpg)
 
 <!--more-->
 
@@ -54,73 +54,73 @@ Wi-Fi-роутер, к счастью, не прилагался, и хорош�
 
 Поскольку {{< fl "E4200" >}} — флагманский продукт {{< fl "Linksys" >}}, упаковке ~~придаётся основное значение~~ уделяется очень много внимания:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/89nxzvj52bas2031.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/89nxzvj52bas2031.jpg)
 
 Открываем:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bjottuja0jc80112.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/bjottuja0jc80112.jpg)
 
 Извлекаем:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/c5v5joeofptr0452.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/c5v5joeofptr0452.jpg)
 
 Это всё содержимое коробки: виновник торжествва, сетевой адаптер, диск с документацией и бессмысленной программой под бессмысленную {{< fl "Windows" >}}, {{< fl "Ethernet" >}}-шнурок, {{< fl "Quick installation guide" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6q4p1tu1c4qi0069.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/6q4p1tu1c4qi0069.jpg)
 
 Главный герой со стороны спины (или это лицо?):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7p50wchff35v1561.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7p50wchff35v1561.jpg)
 
 Он же, брюхом кверху:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o3x744uhiz8h2238.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/o3x744uhiz8h2238.jpg)
 
 Форма корпуса, конечно, весьма странная:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dz7cszvj1psb0812.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/dz7cszvj1psb0812.jpg)
 
 Вид сзади:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4skwvlbmjj2x0294.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/4skwvlbmjj2x0294.jpg)
 
 Подключаем источник живительного электричества, логотип Cisco начинает магически мерцать в процессе загрузки:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vl7y9qs63rfj1006.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vl7y9qs63rfj1006.jpg)
 
 Все огоньки, которые зачем-то все находятся сзади, дружно загораются:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/b1ijo1snq9c93553.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/b1ijo1snq9c93553.jpg)
 
 Дальше, собственно, всё прозаично: подключаемся к роутеру браузером, через веб-интерфейс настраиваем по вкусу:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lnfs1jd3j6t71919.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/lnfs1jd3j6t71919.jpg)
 
 Подключение по заявке на сайте активируется в течение пары часов, однако у меня было не всё гладко, так что я его заполучил только через три дня. За эти три дня я позвонил провайдеру раз семь, и всякий раз мне вежливо объясняли, что над моей проблемой работают. Проблема заключалась в каких-то неверных настройках на их стороне, и когда всё, наконец, заработало, мне перезвонили в течение дня два разных человека, оба хотели удостовериться, что у меня всё теперь в порядке. Я их простил, чёрт возьми.
 
 Провайдерам, а уж тем более маркетологам, верить нельзя. Но тем не менее, всё почти по-честному:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o6kj0ok7sz5darqjtmdx.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/o6kj0ok7sz5darqjtmdx.png)
 
 Аплоад «всего лишь» 40. Пинг радует. Отдельно испытываешь гордость от надписи «Быстрее, чем у 97% в Нидерландах».
 
 Одновременно существенно улучшилась скорость {{< fl "Wi-Fi" >}}. {{< fl "iPad" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sra3lagfuct6u9gcevif.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/sra3lagfuct6u9gcevif.png)
 
 Телефон (Samsung Galaxy S II):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gr7iojnnjkfc7cmlogbr.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/gr7iojnnjkfc7cmlogbr.png)
 
 Компьютер подключен к роутеру проводом, {{< fl "Gigabit Ethernet" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0fybtjlsrze00217.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0fybtjlsrze00217.jpg)
 
 ## IP-телевидение {#ip-tv}
 
 Компания безвозмездно дарит малюсенький IPTV-декодер **Amino AmiNET 110**, размерами, и особенно формой напоминающий мыльницу:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gjo3fgjukwqg3459.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/gjo3fgjukwqg3459.jpg)
 
 После первого включения декодер должен был обновить свою прошивку, скачав её с сервера провайдера, но вместо этого он зависал с надписью {{< fl "Loading…" >}}. Через несколько часов созерцания надписи я заподозрил неладное и решил прочитать инструкцию. Подвох, оказывается, заключался в том, что декодер нужно было подключить напрямую в оптоволоконный модем, а не в роутер. Пришлось тянуть от щитка вторую витую пару.
 
@@ -128,30 +128,30 @@ Wi-Fi-роутер, к счастью, не прилагался, и хорош�
 
 Выбор каналов можно осуществлять через меню:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2y5q8qj0lub61372.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/2y5q8qj0lub61372.jpg)
 
 Удобно, что почти по любой передаче можно теперь получить более подробную информацию, включая описание и время начала-окончания:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qkg1gbcy86xl3123.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/qkg1gbcy86xl3123.jpg)
 
 «ТВ-гид» позволяет просмотреть расписание нескольких каналов одновременно в наглядной форме:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vgzc8a4aqtbj3126.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vgzc8a4aqtbj3126.jpg)
 
 Можно также увидеть «мозаику» из 12 каналов, при этом видео идёт на всех двенадцати параллельно:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p517o5cpsm0f3326.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/p517o5cpsm0f3326.jpg)
 
 Но особенно удобны и впечатляют интерактивные возможности (video on demand). Сервис {{< fl "Uitzending gemist" >}} («Пропущенная передача») позволяет просматривать популярные передачи, выходившие до недели назад, не заморачиваясь с их записью:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7fg8bktcphjs1136.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7fg8bktcphjs1136.jpg)
 
 Имеется возможность просматривать местные амерсфортские новости и сообщения:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8y8zpj52xx430015.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8y8zpj52xx430015.jpg)
 
 Ну и не особенно полезный для меня сервис проката фильмов «Видеотека»:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/n6dvqe86doew2021.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/n6dvqe86doew2021.jpg)
 
 Работает «мыльница» быстро и вроде бы без глюков. Единственное, что не очень удобно — для включения декодеру требуется с полминуты.

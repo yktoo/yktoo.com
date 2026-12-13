@@ -18,7 +18,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/rhtzlfix5mvx2539.png"
 
 The built-in video player features an impressive list of codecs and containers. It includes modern formats such as FLV and MKV, and even the recently introduced {{< wiki "High_Efficiency_Video_Coding" "en" "H.265" >}} and {{< wiki "WebM" "en" "VP8 (WebM)" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rhtzlfix5mvx2539.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/rhtzlfix5mvx2539.png)
 
 <!--more-->
 
@@ -40,29 +40,29 @@ As for 3D video, everything is working smoothly. The TV can recognise a 3D video
 
 Back to the video player. Its user interface is as simple as a Kalashnikov.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xt56z2ebh53d3554.jpg" "The built-in video player." >}}
+![The built-in video player.](https://res.cloudinary.com/yktoo/image/upload/blog/xt56z2ebh53d3554.jpg)
 
 It has full support for subtitles, both embedded and external (.srt, .sub, .psb etc.)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/62ene4h7q8ik3607.jpg" "Subtitle settings." >}}
+![Subtitle settings.](https://res.cloudinary.com/yktoo/image/upload/blog/62ene4h7q8ik3607.jpg)
 
 You can also navigate by title:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qtkaez0w507r1703.jpg" "Title list." >}}
+![Title list.](https://res.cloudinary.com/yktoo/image/upload/blog/qtkaez0w507r1703.jpg)
 
 And, most often, seek to an arbitrary position:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1yyombjko2bb1786.jpg" "Player controls." >}}
+![Player controls.](https://res.cloudinary.com/yktoo/image/upload/blog/1yyombjko2bb1786.jpg)
 
 ## Audio {#audio}
 
 The supported audio formats:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vlumlb5i5j2p2111.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vlumlb5i5j2p2111.png)
 
 The audio player is also not very sophisticated. And it's a bit, erm… bulky for such a screen.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2bewux2vorlb0894.jpg" "The built-in audio player." >}}
+![The built-in audio player.](https://res.cloudinary.com/yktoo/image/upload/blog/2bewux2vorlb0894.jpg)
 
 The sound is quite okay for the form factor of a chalkboard. But nothing too fancy, so I plan extending it with a soundbar and a subwoofer.
 

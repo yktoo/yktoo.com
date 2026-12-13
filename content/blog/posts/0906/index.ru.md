@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1786771782/z7yyhxnao0gllrbev8vz.jpg" "Изображение: кибермозг." >}}
+![Изображение: кибермозг.](https://res.cloudinary.com/yktoo/image/upload/v1786771782/z7yyhxnao0gllrbev8vz.jpg)
 
 > <i class="fas fa-info-circle"></i> Вы можете подписаться на новости {{< fl "Comentario" >}} в [соответствующем блоге](/series/comentario) или через {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -47,7 +47,8 @@ Did you know…
 >! Snape kills Dumbledore
 ```
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1786774583/l8lihfcdk0mqmoabc7f1.png" "Комментарий со спойлером." "border shadow" >}}
+![Комментарий со спойлером.](https://res.cloudinary.com/yktoo/image/upload/v1786774583/l8lihfcdk0mqmoabc7f1.png)
+{.border .shadow}
 
 Скрытый текст отображается только после того, как читатель нажмёт на соответствующую кнопку. На панели инструментов появилась новая кнопка для вставки спойлеров, а всю эту функциональность можно отключить при помощи динамического параметра конфигурации [`domain.defaults.markdown.spoilers.enabled`](https://docs.comentario.app/en/configuration/backend/dynamic/domain.defaults.markdown.spoilers.enabled/).
 
@@ -69,7 +70,8 @@ Did you know…
 
 В Дашборде появился раздел *Top performing domains* ([#167](https://gitlab.com/comentario/comentario/-/issues/167)), показывающий владельцу сервера, какие домены самые активные в плане просмотров и комментариев.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1786774946/ikiuzn9twwzkanptftxz.png" "Top performing domains." "border shadow" >}}
+![Top performing domains.](https://res.cloudinary.com/yktoo/image/upload/v1786774946/ikiuzn9twwzkanptftxz.png)
+{.border .shadow}
 
 ### Пользователи домена
 

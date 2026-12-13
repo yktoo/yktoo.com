@@ -31,7 +31,7 @@ imageCredit: "Фото: cor gaasbeek/Pixabay."
 
 Пилоты вылетевшего ранее из Финляндии рейса {{< fl "HV706" >}}, пролетая над Швецией, [обнаружили](https://www.nhnieuws.nl/nieuws/260244/veiligheidspin-vergeten-transavia-boeing-landt-met-vergrendelde-wielen), что наземный обслуживающий персонал забыл извлечь защитную шпильку ({{< fl "pin" >}}) перед полётом.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ysopfutpg7iotynv0u65.jpg" "Фото: cor gaasbeek/Pixabay." >}}
+![Фото: cor gaasbeek/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/ysopfutpg7iotynv0u65.jpg)
 
 Эта шпилька используется для [блокирования](https://baaflightschool.com/2019/03/29/what-are-the-remove-before-flight-tags-on-the-aircraft-for/) поворотного механизма переднего шасси самолёта при его буксировке на земле и она обязана быть удалена перед взлётом. Что финны, по всей видимости, сделать позабыли и насчёт чего сейчас проводится расследование.
 

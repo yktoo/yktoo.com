@@ -23,7 +23,7 @@ imageCredit: "Фото: WikimediaImages/Pixabay."
 
 Мне же в этом показалось интересным то, что объём продаж чёрного чая в развитых странах падает уже несколько лет в связи с «изменением потребительских предпочтений».
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ikowjnmlnsefajngupvv.jpg" "Чай Lipton — одна из марок Unilever. Фото: WikimediaImages/Pixabay." >}}
+![Чай Lipton — одна из марок Unilever. Фото: WikimediaImages/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/ikowjnmlnsefajngupvv.jpg)
 
 Компания, владеющая такими марками как {{< fl "Lipton" >}}, {{< fl "Brooke Bond" >}}, {{< fl "PG Tips" >}}, {{< fl "Pukka" >}} и утвеждающая, что является крупнейшим производителем чая в мире, собирается развивать сегмент премиального чёрного чая, а также продвигать чёрный чай на развивающихся рынках. В остальном более перспективными считаются фруктовые и травяные варианты.
 

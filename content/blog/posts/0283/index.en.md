@@ -27,7 +27,7 @@ But nothing lasts forever. I reckon the band has had a bumpy ride, which is none
 
 The American singer *Paul Adrian Villarreal* has decided to return to his homeland, the USA. Which meant *Sun Caged* had to disband.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hflrx598j9ny2018.jpg" "Paul Villarreal." >}}
+![Paul Villarreal.](https://res.cloudinary.com/yktoo/image/upload/blog/hflrx598j9ny2018.jpg)
 
 Another important point is that he also wrote all the lyrics, and it is impressive. I doubt a non-native English speaker would be up to something like this:
 
@@ -49,7 +49,7 @@ So on May 20, 2016 *Sun Caged* has hit the stage for the last time. The gig was 
 
 The club was pretty small, and so was the audience. I'd say fifty people at most.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7bhri0jt22kh2855.jpg" "Audience." >}}
+![Audience.](https://res.cloudinary.com/yktoo/image/upload/blog/7bhri0jt22kh2855.jpg)
 
 And for that you can arguably blame the very remote location and the ungodly hour: the show started at 20:30, whereas the headliners began to play around 23:00. As to why they decided to have it there, perhaps because most of the band's members live in the vicinity of Weert.
 
@@ -59,21 +59,21 @@ There were also two support acts: *Marcel Coenen & Friends* and *The Barstool Ph
 
 ## Marcel Coenen & Friends {#marcel-coenen-friends}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ygo61jex60yt2639.jpg" "Marcel Coenen & Friends." >}}
+![Marcel Coenen & Friends.](https://res.cloudinary.com/yktoo/image/upload/blog/ygo61jex60yt2639.jpg)
 
 The name of the band speaks for itself: it's formed around the guitarist [Marcel Coenen](http://marcelcoenen.com/), who also played in *Sun Caged*.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4mqyicy97o782234.jpg" "Marcel Coenen." >}}
+![Marcel Coenen.](https://res.cloudinary.com/yktoo/image/upload/blog/4mqyicy97o782234.jpg)
 
 Since I saw him [last time](ru;0022) he has clearly grown, both in proficiency and in size.
 
 The band also features another *Sun Caged* member, the keyboardist *Rene Kroon*.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r4iib5yb8lt70284.jpg" "Rene Kroon." >}}
+![Rene Kroon.](https://res.cloudinary.com/yktoo/image/upload/blog/r4iib5yb8lt70284.jpg)
 
 The drummer [Hans in 't Zandt](http://www.hansintzandt.nl/):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zqelqochtjma1469.jpg" "Hans in 't Zandt." >}}
+![Hans in 't Zandt.](https://res.cloudinary.com/yktoo/image/upload/blog/zqelqochtjma1469.jpg)
 
 The music is [quite interesting](https://www.youtube.com/watch?v=liZWxAxXN0k) at times, but to me it's clear it's all glued by the wizardry of Marcel. The band's style can be described as mainstream rock a-la Yngwie Malmsteen with a touch of fusion. The other guitarist *Freek Gielen* is also quite [capable](https://www.youtube.com/watch?v=04CaVtrPDmo), yet you don't notice much of that when he's with the band.
 
@@ -87,19 +87,19 @@ Another, this time quite complicated, tune called *Patron Saint* with Paul doing
 
 At last I made a photo of their set-list:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/81m1t3hi49yg0043.jpg" "Set-list of Marcel Coenen & Friends." >}}
+![Set-list of Marcel Coenen & Friends.](https://res.cloudinary.com/yktoo/image/upload/blog/81m1t3hi49yg0043.jpg)
 
 ## The Barstool Philosophers {#the-barstool-philosophers}
 
 This lot didn't really move me. I believe there's quite some room to grow (practice?), also the way they behave on-stage isn't very inspiring. Even the presence of Rene Kroon doesn't contribute much.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5bzji3wj6s9x3210.jpg" "The Barstool Philosophers." >}}
+![The Barstool Philosophers.](https://res.cloudinary.com/yktoo/image/upload/blog/5bzji3wj6s9x3210.jpg)
 
 ## Sun Caged {#sun-caged}
 
 And, finally, on to my primary target.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/b0o5yht5ebvp3375.jpg" "Before the show." >}}
+![Before the show.](https://res.cloudinary.com/yktoo/image/upload/blog/b0o5yht5ebvp3375.jpg)
 
 I can't express how heart-broken I am at the fact the band doesn't exist anymore. It's even more upsetting the guys, given all their apparent professionalism, never became known well enough. I sense it could have influenced their decision to disband, too, although that would all be guesswork. Unfortunately I didn't manage to find any recent information or interview with the band.
 
@@ -111,25 +111,25 @@ Well, some dreams never come true.
 
 The entire show was filmed with a number of professional cameras (including one constantly aimed at Marcel).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cw5l5y8pwmay3591.jpg" "Marcel Coenen." >}}
+![Marcel Coenen.](https://res.cloudinary.com/yktoo/image/upload/blog/cw5l5y8pwmay3591.jpg)
 
 As I was told, the video will be released in Ultra HD (then I can finally make use of [4K in my TV](0243)). In the meantime you can enjoy somewhat less professional, yet equally impressing material of my own making.
 
 Another challenge for the band was that the bassist *Daniel Kohn* had some health issues not so long before the show, so he was replaced by *Arnold-Dimitry Rerimassie*.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xbfr73lfm4xy0281.jpg" "Marcel Coenen and Arnold-Dimitry Rerimassie." >}}
+![Marcel Coenen and Arnold-Dimitry Rerimassie.](https://res.cloudinary.com/yktoo/image/upload/blog/xbfr73lfm4xy0281.jpg)
 
 Daniel was also virtually present on Skype:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8nszzl2t10xc1794.jpg" "Daniel Kohn on Skype." >}}
+![Daniel Kohn on Skype.](https://res.cloudinary.com/yktoo/image/upload/blog/8nszzl2t10xc1794.jpg)
 
 Bass tracks by *Sun Caged* are darn sophisticated at times, there's also a number of solo spots. Considering the short lead time, Arnold-Dimitry did a fantastic job; however for me, knowing it all down to a single note, it was sometimes pretty far from the original.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/x3h9r6vytt9k0971.jpg" "Marcel Coenen and Arnold-Dimitry Rerimassie." >}}
+![Marcel Coenen and Arnold-Dimitry Rerimassie.](https://res.cloudinary.com/yktoo/image/upload/blog/x3h9r6vytt9k0971.jpg)
 
 In another [interview](http://ytsejam.com/2011/06/interview-with-paul-adrian-villarreal-marcel-coenen-sun-caged/) recorded shortly after the release of {{< wiki "The_Lotus_Effect" "en" "The Lotus Effect" >}}, Paul explains that the whole album was composed in the rehearsal room and by all members. Also *Engelbert the Inchworm* and *Departing Words* from the previous album {{< wiki "Artemisia_(album)" "en" "Artemisia" >}} were conceived in that way. Having read that, I was surprised as exactly those I deemed their best works.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/64x16xf2k72e0011.jpg" "Paul Adrian Villarreal." >}}
+![Paul Adrian Villarreal.](https://res.cloudinary.com/yktoo/image/upload/blog/64x16xf2k72e0011.jpg)
 
 Back to the gig, the band has played tracks from all three albums, starting with *Sun Caged* from the same-named one:
 
@@ -159,27 +159,27 @@ For encore the band has played the 24 minute long *Ashtamangala*, but unfortunat
 
 That's about it, end of an era. The show was done with, and so was the band. The final appearance:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/727p4u0xyqdv1873.jpg" "Final appearance." >}}
+![Final appearance.](https://res.cloudinary.com/yktoo/image/upload/blog/727p4u0xyqdv1873.jpg)
 
 That's kind of a break-up year: first *Sun Caged*, later I learned *Stream of Passion* are also disbanding (the last show will be played at the end of this year).
 
 Some more photos:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9wkbhnv64l3p0357.jpg" "Marcel Coenen." >}}
+![Marcel Coenen.](https://res.cloudinary.com/yktoo/image/upload/blog/9wkbhnv64l3p0357.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vx28w1xbupmx2149.jpg" "Paul Adrian Villarreal." >}}
+![Paul Adrian Villarreal.](https://res.cloudinary.com/yktoo/image/upload/blog/vx28w1xbupmx2149.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lx5hxvg9sske2914.jpg" "Paul Adrian Villarreal." >}}
+![Paul Adrian Villarreal.](https://res.cloudinary.com/yktoo/image/upload/blog/lx5hxvg9sske2914.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9bdtzw9eis5m0377.jpg" "Marcel Coenen and Arnold-Dimitry Rerimassie." >}}
+![Marcel Coenen and Arnold-Dimitry Rerimassie.](https://res.cloudinary.com/yktoo/image/upload/blog/9bdtzw9eis5m0377.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l9po0lk0vimz2141.jpg" "Marcel Coenen." >}}
+![Marcel Coenen.](https://res.cloudinary.com/yktoo/image/upload/blog/l9po0lk0vimz2141.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/d7zdlsq98gt90923.jpg" "Paul Adrian Villarreal with an acoustic guitar." >}}
+![Paul Adrian Villarreal with an acoustic guitar.](https://res.cloudinary.com/yktoo/image/upload/blog/d7zdlsq98gt90923.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uqvfi8st22862096.jpg" "Gimme five!" >}}
+![Gimme five!](https://res.cloudinary.com/yktoo/image/upload/blog/uqvfi8st22862096.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yvgbw6kopdr82378.jpg" "Sound level meter: 88 dBA." >}}
+![Sound level meter: 88 dBA.](https://res.cloudinary.com/yktoo/image/upload/blog/yvgbw6kopdr82378.jpg)
 
 ---
 

@@ -13,7 +13,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/r54xwb1o2p410736.jpg"
 
 Из чистого любопытства заказал пару USB-тестеров с eBay (которых там [видимо-невидимо](http://www.ebay.com/sch/i.html?_nkw=usb+voltage+tester)).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r54xwb1o2p410736.jpg" "USB-тестеры." >}}
+![USB-тестеры.](https://res.cloudinary.com/yktoo/image/upload/blog/r54xwb1o2p410736.jpg)
 
 Для справки: *USB-тестер* ({{< fl "USB voltage and current tester" >}}) — устройство для измерения напряжения и тока, поступающего с USB-порта в какой-либо гаджет, чаще всего от этого порта заряжаемый.
 
@@ -27,11 +27,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/r54xwb1o2p410736.jpg"
 
 Модель №1 совсем простая, и обошлась она в пару евро с учётом пересылки. Она снабжена 4-разрядным светодиодным индикатором, который попеременно, с интервалом примерно в 4 секунды, показывает напряжение в вольтах:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/19h5as2qdqev0859.jpg" "Модель №1: режим измерения напряжения." >}}
+![Модель №1: режим измерения напряжения.](https://res.cloudinary.com/yktoo/image/upload/blog/19h5as2qdqev0859.jpg)
 
 И ток в амперах:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/epinzvi3rlnp2794.jpg" "Модель №1: режим измерения тока." >}}
+![Модель №1: режим измерения тока.](https://res.cloudinary.com/yktoo/image/upload/blog/epinzvi3rlnp2794.jpg)
 
 ### Характеристики
 
@@ -47,7 +47,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/r54xwb1o2p410736.jpg"
 
 Модель №2 — более продвинутая и стоила уже около пяти евро (тоже с учётом пересылки). В ней ЖК-дисплей с приятной белой подсветкой, отображающий сразу четыре параметра: напряжение, ток, время заряда (часы:минуты) и заряд:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m2dzwc9kpuqa0360.jpg" "Модель №2." >}}
+![Модель №2.](https://res.cloudinary.com/yktoo/image/upload/blog/m2dzwc9kpuqa0360.jpg)
 
 Счётчик времени увеличивается только в процессе заряда.
 
@@ -66,7 +66,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/r54xwb1o2p410736.jpg"
 
 Этот тестер способен сохранять значения времени и заряда даже при отключенном питании. Сбрасываются они в ноль специальной кнопкой:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xh2fzp18u2hh2792.jpg" "Кнопка сброса показаний времени и заряда." >}}
+![Кнопка сброса показаний времени и заряда.](https://res.cloudinary.com/yktoo/image/upload/blog/xh2fzp18u2hh2792.jpg)
 
 ## Сравнение тестеров: напряжение {#comparison-voltage}
 
@@ -74,11 +74,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/r54xwb1o2p410736.jpg"
 
 Начнём со сравнения показаний напряжения — для обоих заявлена погрешность не более 1%, что для 5 вольт составляет 50 мВ.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4jmoboj1702k1928.jpg" "Сравнение показаний напряжения." >}}
+![Сравнение показаний напряжения.](https://res.cloudinary.com/yktoo/image/upload/blog/4jmoboj1702k1928.jpg)
 
 Нетрудно заметить, что показания отличаются больше, чем на 0,05 В (5,29 vs. 5,22). Мультиметр сообщает, что истина, как всегда, где-то посередине:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/x3sm3cxty9792683.jpg" "Контролируем напряжение мультиметром." >}}
+![Контролируем напряжение мультиметром.](https://res.cloudinary.com/yktoo/image/upload/blog/x3sm3cxty9792683.jpg)
 
 Так что оба устройства, строго говоря, вписываются в вилку ±50 мВ.
 
@@ -86,23 +86,23 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/r54xwb1o2p410736.jpg"
 
 Теперь сравним показания тока. На предыдущем фото можно заметить, что модель №1 сама потребляет около 10 мА. Если поменять их местами, то первая модель вообще не обнаруживает ток, потребляемый второй (видимо, он меньше 10 мА):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lupbmq8ittf72714.jpg" "Ток, потребляемый моделью №2." >}}
+![Ток, потребляемый моделью №2.](https://res.cloudinary.com/yktoo/image/upload/blog/lupbmq8ittf72714.jpg)
 
 Будем учитывать это при сравнении их показаний.
 
 Итак, подключаем нагрузку, в качестве которой выступает телефон Samsung Galaxy Note 4, к источнику питания (адаптер от Apple iPad, максимальный выходной ток 2 А):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dkx79jnvvykv1094.jpg" "Измерение тока обоими тестерами, адаптер Apple iPod." >}}
+![Измерение тока обоими тестерами, адаптер Apple iPod.](https://res.cloudinary.com/yktoo/image/upload/blog/dkx79jnvvykv1094.jpg)
 
 Показания слегка различаются. Самое любопытное, что, если поменять тестеры местами, ток заметно падает:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sid1qcvcf1e52557.jpg" "Измерение тока обоими тестерами, адаптер Apple iPod." >}}
+![Измерение тока обоими тестерами, адаптер Apple iPod.](https://res.cloudinary.com/yktoo/image/upload/blog/sid1qcvcf1e52557.jpg)
 
 При этом показания модели №1 стабильно ниже. Впрочем, разница не столь велика.
 
 Ещё один любопытный эксперимент: заменим блок питания на китайский «4-в-1», максимальный выходной ток 2,1 А. Ток возрастает:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tfzc3a3ad7qg2800.jpg" "Измерение тока обоими тестерами, адаптер ноунейм 2,1 А." >}}
+![Измерение тока обоими тестерами, адаптер ноунейм 2,1 А.](https://res.cloudinary.com/yktoo/image/upload/blog/tfzc3a3ad7qg2800.jpg)
 
 В этот раз показания очень близки, а если учесть ток, потребляемый тестером справа, так и вообще идентичные. Тест можно считать пройденным.
 
@@ -116,7 +116,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/r54xwb1o2p410736.jpg"
 
 С одним-единственным тестером эппловский адаптер отдаёт 1,57 ампера, напряжение при этом проседает до 4,97 В:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o7kcbsq48uve2505.jpg" "Адаптер Apple: ток 1,57 А." >}}
+![Адаптер Apple: ток 1,57 А.](https://res.cloudinary.com/yktoo/image/upload/blog/o7kcbsq48uve2505.jpg)
 
 В общем, ток он отдаёт нехотя, и полный свой потенциал может раскрыть лишь с одноимёнными устройствами.
 
@@ -126,41 +126,41 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/r54xwb1o2p410736.jpg"
 
 Родной качественный самсунговский кабель от Galaxy Note 4, длина около метра:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5ndvci2iz3hy2616.jpg" "Кабель от Samsung Galaxy Note 4." >}}
+![Кабель от Samsung Galaxy Note 4.](https://res.cloudinary.com/yktoo/image/upload/blog/5ndvci2iz3hy2616.jpg)
 
 Подключаем телефон — ток заряда 1,74 ампера:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wun77yfe94ta1336.jpg" "Кабель Samsung: ток 1,74 А." >}}
+![Кабель Samsung: ток 1,74 А.](https://res.cloudinary.com/yktoo/image/upload/blog/wun77yfe94ta1336.jpg)
 
 Неродной, но добротный кабель [Hema](http://www.hema.nl/winkel/school-en-kantoor/media-en-computer/accessoires/micro-usb-usb-laadkabel-(60300009)) длиной два метра — ток падает до 1,22 А:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/veemyrtyfxhh0430.jpg" "Кабель Hema: 2 м, ток 1,22 А." >}}
+![Кабель Hema: 2 м, ток 1,22 А.](https://res.cloudinary.com/yktoo/image/upload/blog/veemyrtyfxhh0430.jpg)
 
 Совсем неродной, очень китайский, но чертовски удобный Muvit Retractable Micro USB, длина в растянутом виде около 70 см:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ld4nc9gfyclg3049.jpg" "Кабель Muvit Retractable." >}}
+![Кабель Muvit Retractable.](https://res.cloudinary.com/yktoo/image/upload/blog/ld4nc9gfyclg3049.jpg)
 
 С ним ток падает ещё сильнее, до 1,11 А:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/shgwx2ip3l4f3372.jpg" "Кабель Muvit Retractable: ток 1,11 А." >}}
+![Кабель Muvit Retractable: ток 1,11 А.](https://res.cloudinary.com/yktoo/image/upload/blog/shgwx2ip3l4f3372.jpg)
 
 Столь же китайский, тоже очень удобный, но уже совершенно безымянный суперкомпакт длиною 20 см. Стоят они на том же Ибее пару евро за пучок, а фишка в том, что его концы примагничиваются друг к другу:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5mmteur05o0y2998.jpg" "Кабель 20 см." >}}
+![Кабель 20 см.](https://res.cloudinary.com/yktoo/image/upload/blog/5mmteur05o0y2998.jpg)
 
 А теперь сюрприз — ток заряда с ним точно такой же, как и с оригинальным, 1,74 А:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7y9kmh0e9dbw1089.jpg" "Кабель 20 см: ток 1,74 А." >}}
+![Кабель 20 см: ток 1,74 А.](https://res.cloudinary.com/yktoo/image/upload/blog/7y9kmh0e9dbw1089.jpg)
 
 Но основной сюрприз впереди. Совершенный и окончательный китайский ноунейм, прибывший с каким-то копеечным гаджетом — кабель Micro USB длиной около полуметра, на вид совершенно обычный. Но внешность, как выяснилось, обманчива: ток заряда с ним падает до 220 мА, то есть почти в *восемь раз*!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/j845yljluj4c1525.jpg" "Кабель ноунейм: ток 0,22 А." >}}
+![Кабель ноунейм: ток 0,22 А.](https://res.cloudinary.com/yktoo/image/upload/blog/j845yljluj4c1525.jpg)
 
 Телефон через это чудесное изделие будет заряжаться, соответственно, в восемь раз дольше. Такие дела.
 
 Теперь проверим одновременную зарядку двух устройств. Суммарный ток даже слегка превысил обещанные 2,1 А:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vqh6baliq7ue0560.jpg" "Зарядка двух устройств одновременно: суммарный ток 2,19 А." >}}
+![Зарядка двух устройств одновременно: суммарный ток 2,19 А.](https://res.cloudinary.com/yktoo/image/upload/blog/vqh6baliq7ue0560.jpg)
 
 ### Активный USB-хаб
 
@@ -168,27 +168,27 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/r54xwb1o2p410736.jpg"
 
 Заменим адаптер на активный USB-хаб (оснащённый двухамперным блоком питания):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sf3vb30nq48i0388.jpg" "Зарядка от USB-хаба, ток 0,94 А." >}}
+![Зарядка от USB-хаба, ток 0,94 А.](https://res.cloudinary.com/yktoo/image/upload/blog/sf3vb30nq48i0388.jpg)
 
 С нашим референсным розовым шнурком ток падает почти вдвое. Модель №1 с этим согласна:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fxpatbdphzbe1837.jpg" "Зарядка от USB-хаба, ток 0,92 А." >}}
+![Зарядка от USB-хаба, ток 0,92 А.](https://res.cloudinary.com/yktoo/image/upload/blog/fxpatbdphzbe1837.jpg)
 
 ### Адаптер Samsung Galaxy Note 4
 
 Теперь самое экзотичное. Последний писк моды, адаптер от Samsung Galaxy Note 4 (макс. выходной ток 2,1 А), украшенный надписью {{< fl "Adaptive Fast Charging" >}}, на вид похож на миллион других USB-адаптеров, и на холостом ходу выдаёт ожидаемые 5 вольт.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bjvpip27f7m91796.jpg" "Адаптер Samsung, напряжение 5 В." >}}
+![Адаптер Samsung, напряжение 5 В.](https://res.cloudinary.com/yktoo/image/upload/blog/bjvpip27f7m91796.jpg)
 
 Однако если к нему подключить именно тот девайс, для которого он предназначен, то он ВНЕЗАПНО начинает выдавать напряжение 9 вольт!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u626i74a25vd2986.jpg" "Адаптер Samsung, напряжение 9 В." >}}
+![Адаптер Samsung, напряжение 9 В.](https://res.cloudinary.com/yktoo/image/upload/blog/u626i74a25vd2986.jpg)
 
 Ток при этом почти такой же, соответственно, аккумулятор должен заряжаться почти вдвое быстрее. Остаётся надеяться, что схема адаптивной зарядки не ошибается в выборе напряжения и для других устройств будет выдавать нормальные пять вольт.
 
 Судя по всему, самсунговцы засунули в него ещё и немаленький конденсатор, поскольку, отключенный от сети, он ещё продолжает питать тестер с полминуты:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4pe7mcbd1ngi0001.jpg" "Остаточный заряд в адаптере." >}}
+![Остаточный заряд в адаптере.](https://res.cloudinary.com/yktoo/image/upload/blog/4pe7mcbd1ngi0001.jpg)
 
 ## Выводы {#conclusions}
 

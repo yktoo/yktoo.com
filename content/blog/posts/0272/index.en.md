@@ -21,7 +21,7 @@ The band was presenting their new album {{< wiki "The_Astonishing" "en" "The Ast
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ur908xrfq8780875.jpg" "Dream Theater in Carré. Before the start of the show." >}}
+![Dream Theater in Carré. Before the start of the show.](https://res.cloudinary.com/yktoo/image/upload/blog/ur908xrfq8780875.jpg)
 
 Like previously with [The Aristocrats](0267), all photography and filming were banned. Anyone trying to take photos with a camera or a mobile phone (which was every other person in the audience) would be approached by the security and politely, even benevolently, advised not to do it any more. The second occurrence would lead to banishing of the offender. On the photo above you can see one of them also rushing to me through the aisle.
 
@@ -37,11 +37,11 @@ The band had already released a concept album before, *Metropolis Part 2*, but t
 
 In the XXIII century the *Great Northern Empire of the Americas* is ruled by *Emperor Nafaryus*, which happens to own an army of *NOMACS* (*Noise Machines*). Those represent the only entertainment available for the people in the Empire for there is no other music any more.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0mebwfndj54k3669.png" "The NOMAC. Source: dreamtheater.net." >}}
+![The NOMAC. Source: dreamtheater.net.](https://res.cloudinary.com/yktoo/image/upload/blog/0mebwfndj54k3669.png)
 
 So the life goes its ordinary course, NOMACS make noise, the people suffer, the Emperor rules, until one day the latter hears a rumour about a musician in the distant village of *Ravenskill* called *Gabriel*, who is capable of playing real music! Nafaryus gets curious (which is quite dangerous for emperors as we know from the history), so he books a ticket for a FLYGIZ (Flying Gizmo) at once and travels to Ravenskill. His daughter *Faythe* follows him (out of curiosity as well) and of course falls in love with the musician at the first sight of him.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5esu195lytlf0187.jpg" "The characters of The Astonishing." >}}
+![The characters of The Astonishing.](https://res.cloudinary.com/yktoo/image/upload/blog/5esu195lytlf0187.jpg)
 
 The Emperor is a true villain so he doesn't give a damn about his daughter's feelings and orders the people of Ravenskill to deliver the bastard to him. However the latter is not so eager to get delivered and that makes things *really* complicated. After a few dramatic episodes including chase, treachery and ~~lightsaber~~ sword fight the Good defeats the Evil, villains are dead, love is triumphant, survivors friend each other on Facebook and Instagram and live happily ever after.
 
@@ -57,10 +57,10 @@ I've been bold enough to make a couple of more photos right after the last song�
 
 The guitarist {{< wiki "John_Petrucci" "en" "John Petrucci" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f6v9ywoz37yf3505.jpg" "Dream Theater in Carré. John Petrucci." >}}
+![Dream Theater in Carré. John Petrucci.](https://res.cloudinary.com/yktoo/image/upload/blog/f6v9ywoz37yf3505.jpg)
 
 I was sitting in the second row, literally two metres away from Petrucci. Neither him nor the rest of the band looked too emotional about the gig; only the singer {{< wiki "James_LaBrie" "en" "James LaBrie" >}} humbly asked the crowd a couple of times if we liked it.
 
 And finally the most scandalous: the drummer {{< wiki "Mike_Mangini" "en" "Mike Mangini" >}} is taking photos with his mobile while the security is turning a blind eye to it! Isn't it double standards?
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/woytwuj9xchl3670.jpg" "Dream Theater in Carré. Mike Mangini takes a photo." >}}
+![Dream Theater in Carré. Mike Mangini takes a photo.](https://res.cloudinary.com/yktoo/image/upload/blog/woytwuj9xchl3670.jpg)

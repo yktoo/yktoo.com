@@ -26,7 +26,7 @@ series: longevium
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1735133535/blog/du7hgu8vaiijik6poern.jpg" "Автор в феврале и декабре 2024 г." >}}
+![Автор в феврале и декабре 2024 г.](https://res.cloudinary.com/yktoo/image/upload/v1735133535/blog/du7hgu8vaiijik6poern.jpg)
 
 ## Немного теории
 
@@ -42,7 +42,7 @@ series: longevium
 2. в брюшной полости вокруг внутренних органов — это называется *висцеральный жир* ({{< fl "visceral fat" >}});
 3. под кожей — его так и называют: *подкожный жир* ({{< fl "subcutaneous fat" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1735137621/blog/xoxsdg8zxnwtm2bbo5ry.jpg" "Висцеральный и подкожный жир в организме человека." >}}
+![Висцеральный и подкожный жир в организме человека.](https://res.cloudinary.com/yktoo/image/upload/v1735137621/blog/xoxsdg8zxnwtm2bbo5ry.jpg)
 
 Первая форма жира наиболее вредна: **ожирение печени** (*гепатостеатоз* или {{< wiki "Стеатоз_печени" "ru" "жировой гепатоз" >}}) несёт очень высокие риски для здоровья. Его нужно избегать всеми методами.
 
@@ -69,7 +69,7 @@ series: longevium
 
 Гуд ньюз, однако, в том, что этот процесс возрастной потери мышц можно сильно скорректировать силовыми тренировками в течение жизни:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1735138632/blog/ddszmkpeiqjkqm7wgumw.jpg" "Изменение мышечной массы с возрастом: «здоровый» (зелёный) и «нездоровый» (оранжевый) образ жизни. Красным пунктиром показан порог инвалидности — [источник](https://www.sciencedirect.com/science/article/abs/pii/B9780128104224000026)." >}}
+![Изменение мышечной массы с возрастом: «здоровый» (зелёный) и «нездоровый» (оранжевый) образ жизни. Красным пунктиром показан порог инвалидности — [источник](https://www.sciencedirect.com/science/article/abs/pii/B9780128104224000026).](https://res.cloudinary.com/yktoo/image/upload/v1735138632/blog/ddszmkpeiqjkqm7wgumw.jpg)
 
 Эффект наличия мышечной массы настолько велик, что она отлично коррелирует с общей продолжительностью жизни (и обратно — с общей смертностью от всех факторов, {{< fl "all-cause mortality" >}}).
 
@@ -96,11 +96,11 @@ series: longevium
 
 Вот как менялся мой вес в течение {{< year 2024 "этого" >}} года:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1735142958/blog/gjlvxsagdjpyxjtn17dl.svg" "График моего веса в 2024 году." >}}
+![График моего веса в 2024 году.](https://res.cloudinary.com/yktoo/image/upload/v1735142958/blog/gjlvxsagdjpyxjtn17dl.svg)
 
 Поначалу я, приняв решение худеть, решил просто не объедаться — что раньше было не редкость — и есть в меру, параллельно делая больше упор на здоровую пищу. Здоровой пищей, в принципе, является та, что богата клетчаткой и минимально переработана. Вес начал падать довольно бодро, к маю снизился с **87** до **80 кг** и застопорился, колеблясь на этой отметке.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1735151415/blog/cydk5lnfylecb3k05pbf.jpg" "Мой прогресс с февраля по декабрь 2024 г." >}}
+![Мой прогресс с февраля по декабрь 2024 г.](https://res.cloudinary.com/yktoo/image/upload/v1735151415/blog/cydk5lnfylecb3k05pbf.jpg)
 
 ### Подсчёт калорий
 

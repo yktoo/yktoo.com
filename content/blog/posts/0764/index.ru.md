@@ -23,7 +23,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/papa.jpg"
 
 Там нам сразу сказали, что состояние у тебя крайне тяжёлое и дали тебе максимум десять дней. Ты протянул восемь.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/papa.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/papa.jpg)
 
 Ты не дожил четырёх месяцев до своего **85**-летия и ушёл в самое тёмное время самого мрачного года. Ушёл мирно, без боли, постепенно угаснув сознанием, и это, наверное, лучший способ уйти.
 

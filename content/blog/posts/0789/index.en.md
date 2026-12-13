@@ -38,7 +38,7 @@ We managed to get ourselves out of trouble quite promptly, though:
 * We also blacklisted other URL shorteners and dynamic DNS services.
 * We integrated [Google reCAPTCHA](https://www.google.com/recaptcha/) and activated it for anonymous users. This proved a significant burden for those willing to shorten numerous abusive links.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q4xxhjz1qmlhsybx4vnx.png" "Google reCAPTCHA in action." >}}
+![Google reCAPTCHA in action.](https://res.cloudinary.com/yktoo/image/upload/blog/q4xxhjz1qmlhsybx4vnx.png)
 
 There was a happy ending: `1e.to` was eventually removed from the deceptive site list and we never had that problem reoccurred since.
 
@@ -59,7 +59,8 @@ This brings a number of benefits:
 * Thirdly, scammers often try to disguise the final address under a pile of redirects via different services. The point of that is pretty unclear to me as it's trivial for an automated service to untangle the entire redirect chain. Anyway, that's none of the problem anymore.
 * And last but not least: it's not possible to shorten a non-existent or an unavailable URL, which is a win-win both for [once.to](https://once.to/once) and for the end user:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nmvfbirfoonhn2y8sbqo.png" "An attempt to shorten a non-existent URL." "border shadow" >}}
+![An attempt to shorten a non-existent URL.](https://res.cloudinary.com/yktoo/image/upload/blog/nmvfbirfoonhn2y8sbqo.png)
+{.border .shadow}
 
 This redirect unwrapping technique is currently only applied to anonymous links, but will be extended to all shortened URLs in the future.
 
@@ -67,7 +68,8 @@ This redirect unwrapping technique is currently only applied to anonymous links,
 
 In a rare case when a malicious link has infiltrated our service despite the measures mentioned above, any visitor can easily report it using a dedicated [abuse report form](https://once.to/abuse):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ktfwuvsudllmmltxqxnq.png" "once.to Abuse Report form." "border shadow" >}}
+![once.to Abuse Report form.](https://res.cloudinary.com/yktoo/image/upload/blog/ktfwuvsudllmmltxqxnq.png)
+{.border .shadow}
 
 The form will automatically verify that the submitted link is indeed served by **once.to** and isn't banned yet.
 
@@ -79,23 +81,27 @@ One of the long-planned enhancements was improving link statistical charts.
 
 It is now possible to view statistics by links, or, to be precise, by *slugs*:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uopblhtcvqgsr3a8dfru.png" "Statistics by a link's slug." "border shadow" >}}
+![Statistics by a link's slug.](https://res.cloudinary.com/yktoo/image/upload/blog/uopblhtcvqgsr3a8dfru.png)
+{.border .shadow}
 
 The slugs in the legend below the pie chart are clickable, and you can navigate directly to the corresponding link's property page.
 
 Not only the slugs are now clickable in the legend, but referrers, too:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/togrjzwlveu2qy6uyexx.png" "Clickable referrer items in the legend." "border shadow" >}}
+![Clickable referrer items in the legend.](https://res.cloudinary.com/yktoo/image/upload/blog/togrjzwlveu2qy6uyexx.png)
+{.border .shadow}
 
 Legend items for the *Countries* and *Languages* dimensions now display a tooltip deciphering the corresponding ISO code, when you hover it with the mouse:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hwhebunbeeodfstbigi4.png" "Language code tooltip." "border shadow" >}}
+![Language code tooltip.](https://res.cloudinary.com/yktoo/image/upload/blog/hwhebunbeeodfstbigi4.png)
+{.border .shadow}
 
 ## Stats on a mobile 
 
 The new legend also improves the overall experience with pie charts on a small screen, like on a mobile phone, which wasn't quite up-to-par previously. The chart and its legend are scaled to fit the screen nicely:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lhbd6uecijbxyq0gzutd.png" "Link statistics pie chart on a mobile screen." "border shadow" >}}
+![Link statistics pie chart on a mobile screen.](https://res.cloudinary.com/yktoo/image/upload/blog/lhbd6uecijbxyq0gzutd.png)
+{.border .shadow}
 
 ## Newsletter email
 

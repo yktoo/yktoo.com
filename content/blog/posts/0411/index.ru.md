@@ -38,7 +38,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/0dia9k0gfhbs1940.jpg"
 
 Традиционно аскетичная коробка из белого картона, слегка пострадавшая в процессе доставки:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8glbicne1nyh2849.jpg" "Компрессор в упаковке." >}}
+![Компрессор в упаковке.](https://res.cloudinary.com/yktoo/image/upload/blog/8glbicne1nyh2849.jpg)
 
 К счастью, сам компрессор был в полном порядке.
 
@@ -51,13 +51,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/0dia9k0gfhbs1940.jpg"
 * Тканевый чехол для хранения, с отдельным кармашком для аксессуаров
 * Инструкция на китайском (нет на фото)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/243bztuyv3h52136.jpg" "Комплект поставки компрессора." >}}
+![Комплект поставки компрессора.](https://res.cloudinary.com/yktoo/image/upload/blog/243bztuyv3h52136.jpg)
 
 ## Органы управления
 
 Любой, у кого когда-либо был {{< wiki "iPod Classic" >}}, глядя на этот девайс, испытывает дежавю:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ylguy3luey6i3652.jpg" "Компрессор Xiaomi Mijia." >}}
+![Компрессор Xiaomi Mijia.](https://res.cloudinary.com/yktoo/image/upload/blog/ylguy3luey6i3652.jpg)
 
 Впрочем, по ошибочно приписываемому его создателю выражению, *«хорошие художники копируют, великие воруют»*.
 
@@ -70,11 +70,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/0dia9k0gfhbs1940.jpg"
 
 На верхней грани корпуса находится патрубок, в свободное от работы время вставляющийся другим концом в отверстие, отмеченное красным кольцом, а также светодиод фонарика белого цвета.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xl8g3i4fvrwv2881.jpg" "Компрессор — вид сверху." >}}
+![Компрессор — вид сверху.](https://res.cloudinary.com/yktoo/image/upload/blog/xl8g3i4fvrwv2881.jpg)
 
 Снизу расположен разъём {{< fl "Micro USB" >}} для зарядки, прикрытый резиновой заглушкой. Рядом с ним на фаске ещё один светодиод, сигнализирующий о включении питания и о ходе зарядки.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1p4lxlpxhtvv0919.jpg" "Вид снизу — зарядный порт и светодиод." >}}
+![Вид снизу — зарядный порт и светодиод.](https://res.cloudinary.com/yktoo/image/upload/blog/1p4lxlpxhtvv0919.jpg)
 
 Это всё, что есть.
 
@@ -84,7 +84,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/0dia9k0gfhbs1940.jpg"
 
 Так, например, здесь отсутствует кнопка включения. Компрессор включается автоматически, когда вынимаешь патрубок из отверстия держателя, отмеченного красным кольцом. Выключается, разумеется, тоже автоматически, если вставить её обратно:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7s9pzp2ceoq60821.jpg" "Автовключение компрессора при вынимании трубки." >}}
+![Автовключение компрессора при вынимании трубки.](https://res.cloudinary.com/yktoo/image/upload/blog/7s9pzp2ceoq60821.jpg)
 
 В остальном органы управления тоже совершенно интуитивны.
 
@@ -100,25 +100,25 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/0dia9k0gfhbs1940.jpg"
 
 Диапазон: от **30** до **65** {{< fl "psi" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0dia9k0gfhbs1940.jpg" "Режим «велосипед»." >}}
+![Режим «велосипед».](https://res.cloudinary.com/yktoo/image/upload/blog/0dia9k0gfhbs1940.jpg)
 
 ### Режим «скутер»
 
 Диапазон: от **1,8** до **3** бар.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9s1tvc5vlduh2607.jpg" "Режим «скутер»." >}}
+![Режим «скутер».](https://res.cloudinary.com/yktoo/image/upload/blog/9s1tvc5vlduh2607.jpg)
 
 ### Режим «автомобиль»
 
 Диапазон: от **1,8** до **3,5** бар.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m9w7yaeek14q0543.jpg" "Режим «автомобиль»." >}}
+![Режим «автомобиль».](https://res.cloudinary.com/yktoo/image/upload/blog/m9w7yaeek14q0543.jpg)
 
 ### Режим «мяч»
 
 Диапазон: от **4** до **16** {{< fl "psi" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5iqjtl1ruq8f0662.jpg" "Режим «мяч»." >}}
+![Режим «мяч».](https://res.cloudinary.com/yktoo/image/upload/blog/5iqjtl1ruq8f0662.jpg)
 
 ### Запуск и остановка компрессора
 
@@ -128,7 +128,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/0dia9k0gfhbs1940.jpg"
 
 Штатно установленная на патрубке муфта подходит для автомобильного ниппеля; для велосипеда можно прикрутить к нему прилагаемый переходник. С этим же переходником его можно и хранить, если он постоянно используется — он нормально вставляется в отверстие.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jvh3dpiao5tp3288.jpg" "Переходник для велосипедного ниппеля." >}}
+![Переходник для велосипедного ниппеля.](https://res.cloudinary.com/yktoo/image/upload/blog/jvh3dpiao5tp3288.jpg)
 
 ## Видеодемонстрация
 

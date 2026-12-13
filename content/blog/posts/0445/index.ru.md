@@ -23,7 +23,7 @@ imageCredit: "Фото: Johan Klos/NOS Ooggetuige."
 
 Заморозки пришли нынче несколько раньше обычного: обычно они впервые случаются **3** ноября. Но год назад уже **30** сентября в Де Билте замерили **-0,1 °C**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2019-10-31_mist-boven-issel.jpg" "Туман над рекой Эйссел. Фото: Johan Klos/NOS Ooggetuige." >}}
+![Туман над рекой Эйссел. Фото: Johan Klos/NOS Ooggetuige.](https://res.cloudinary.com/yktoo/image/upload/blog/2019-10-31_mist-boven-issel.jpg)
 
 А ранее всего отрицательная температура осенью наблюдалась в **1971** году: **16** сентября. Самое холодное **31** октября было в **1918** году: **-8,5 °C**.
 

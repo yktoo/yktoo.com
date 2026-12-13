@@ -135,7 +135,13 @@ Markdown tables go through `layouts/_default/_markup/render-table.html`, which w
 adds the `table` class. Put extra classes on the line right after the table (no blank line in between):
 `{.table-striped .table-narrow}`. A `#` immediately following the leftmost `|` turns the row into a subheading.
 
-Custom shortcodes in `layouts/shortcodes/` are used heavily in content (`imgfig`, `opener-image`, `carousel`, `toc`,
+Markdown images go through `layouts/_default/_markup/render-image.html`. An image in a paragraph of its own,
+`![Caption with *markup*](url)`, becomes a zoomable `<figure>` with a caption; extra image classes go on the next line:
+`{.border .shadow}`. Keep a blank line around it, otherwise it's rendered as a plain inline `<img>`; in a list item,
+indent it. The URL is either absolute or the name of a page resource (a missing one fails the build). Bare URLs in a
+caption aren't autolinked, so write them as `[text](url)`.
+
+Custom shortcodes in `layouts/shortcodes/` are used heavily in content (`opener-image`, `carousel`, `toc`,
 `spoiler`, `wiki`, `abbr`, `fl` for foreign-language spans, `video`, `stats`, `snapcraft-card`,
 `rss-permalink`, `audio-page-player`, …). Read the shortcode's comment header for its argument order before using it.
 
@@ -161,5 +167,5 @@ injected from i18n by the template), scroll-to-top, image lightbox (`.image-popu
 validation.
 
 Post images are hosted on Cloudinary (`res.cloudinary.com/yktoo/…`), referenced by absolute URL in front matter and
-`imgfig`. `_dev_/cloudinary-backup` (`yarn backup`) and `_dev_/reimage` are Python maintenance scripts for that asset
+Markdown images. `_dev_/cloudinary-backup` (`yarn backup`) and `_dev_/reimage` are Python maintenance scripts for that asset
 store.

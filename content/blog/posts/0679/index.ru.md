@@ -38,7 +38,7 @@ series: business
 
 Вчера [состоялась](https://nos.nl/artikel/2327448-miljardenpakket-voor-corona-gedupeerden-wat-zit-erin-voor-mijn-bedrijf.html) пресс-конференция с участием министров финансов ({{< fl "Hoekstra" >}}), экономики ({{< fl "Wiebes" >}}) и социальной политики ({{< fl "Koolmees" >}}), на которой была — в противоположность изначальному сообщению — обещана крупномасштабная поддержка предпринимателям и {{< fl "zzp'er" >}}-ам в частности.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gjyuhpiaxnax8oeqgufy.jpg" "Пресс-конференция. Кадр из видео NOS." >}}
+![Пресс-конференция. Кадр из видео NOS.](https://res.cloudinary.com/yktoo/image/upload/blog/gjyuhpiaxnax8oeqgufy.jpg)
 
 ## Господдержка предпринимателей
 

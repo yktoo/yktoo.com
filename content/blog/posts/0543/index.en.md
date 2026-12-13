@@ -28,7 +28,7 @@ What's new in this version:
 
 For me personally the addition of another Wi-Fi network is the most useful. This turns an *Orbi* into a four-network access point: three "regular" ones + the guest portal.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qi9gtccxvwh93xw3l9p0.png" "Wireless 3 settings." >}}
+![Wireless 3 settings.](https://res.cloudinary.com/yktoo/image/upload/blog/qi9gtccxvwh93xw3l9p0.png)
 
 This new network, which is called *Wireless 3* in the admin interface, is supposed to be used for all kinds of {{< wiki "Internet_of_things" "en" "IoT" >}} devices, which revel in prying into your personal affairs. In the settings you can (and should) deprive them of access to each other or the local network, so that they can only access Internet.
 

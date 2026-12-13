@@ -16,7 +16,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/new4gypsrl3s0309.png"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/new4gypsrl3s0309.png" "Настоящий логотип «Почты России». Источник: novayagazeta.ru." >}}
+![Настоящий логотип «Почты России». Источник: novayagazeta.ru.](https://res.cloudinary.com/yktoo/image/upload/blog/new4gypsrl3s0309.png)
 
 Этим летом я, как обычно, приехал навестить родину, а точнее, родных и друзей в Тюмени. Разница, однако, в этот раз состояла в том, что я впервые приехал как [гражданин Нидерландов](0219), по российской визе (получение которой тоже [та ещё песня](0258), но речь не об этом).
 

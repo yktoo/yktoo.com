@@ -15,8 +15,8 @@ So it happened: my humble [business](0311) has received a personalised pen!
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/b6he37mu0szkzr67fhep.jpg" "Personalised Yktoo Solutions pen." >}}
+![Personalised Yktoo Solutions pen.](https://res.cloudinary.com/yktoo/image/upload/blog/b6he37mu0szkzr67fhep.jpg)
 
 Contrary to my expectations, it proved to be quite affordable. Especially if you post it up as business expenses.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jn9ev8bidihxqldfxzpf.jpg" "Plenty of Yktoo Solutions pens." >}}
+![Plenty of Yktoo Solutions pens.](https://res.cloudinary.com/yktoo/image/upload/blog/jn9ev8bidihxqldfxzpf.jpg)

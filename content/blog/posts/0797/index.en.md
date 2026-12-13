@@ -38,7 +38,7 @@ You might not be even aware of that, but it’s very often the case your browser
 
 Thanks to URL Explorer, it's all plainly visible now:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/prtnr42tgnggyvoy5k7n.png" "URL inspection results in URL Explorer." >}}
+![URL inspection results in URL Explorer.](https://res.cloudinary.com/yktoo/image/upload/blog/prtnr42tgnggyvoy5k7n.png)
 
 Beautiful, isn't it?
 
@@ -54,11 +54,13 @@ A **bookmarklet** is a specially prepared bookmark for your browser that, when c
 
 First, you need to "install" the chosen bookmarklet by dragging it onto your browser's Bookmarks bar:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k8vifalgnslhvbjjlghj.gif" "How to “install” a bookmarklet in your browser." "border shadow" >}}
+![How to “install” a bookmarklet in your browser.](https://res.cloudinary.com/yktoo/image/upload/blog/k8vifalgnslhvbjjlghj.gif)
+{.border .shadow}
 
 After that you'll be able to shorten the URL of the page you're on with a single click:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ndfchsyb7pgpjvhodhrj.gif" "Shortening a URL using a bookmarklet." "border shadow" >}}
+![Shortening a URL using a bookmarklet.](https://res.cloudinary.com/yktoo/image/upload/blog/ndfchsyb7pgpjvhodhrj.gif)
+{.border .shadow}
 
 Just like URL Explorer, bookmarklets are free and available for all registered users in the Control center.
 
@@ -75,7 +77,8 @@ Once you've shortened a link, you can now directly email it or share it on socia
 
 The sharing buttons are available immediately after shortening (as well as in link details):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ossgzgq58lfetnz6jq4a.png" "URL shortening results." "rounded shadow" >}}
+![URL shortening results.](https://res.cloudinary.com/yktoo/image/upload/blog/ossgzgq58lfetnz6jq4a.png)
+{.rounded .shadow}
 
 The link's [QR code](https://docs.once.to/en/kb/qr-codes/) and HTML/Markdown snippets get revealed, as before, after clicking `More`.
 

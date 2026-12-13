@@ -25,7 +25,7 @@ Previously it's become known that Ymuse [entered](https://tracker.debian.org/pkg
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png" "Ymuse using a light and a dark theme." >}}
+![Ymuse using a light and a dark theme.](https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png)
 
 We expect [Ymuse](/software/ymuse) to appear in the upcoming **Ubuntu 23.04 Lunar Lobster** due in April {{< yearn 2023 "next year" >}}.
 

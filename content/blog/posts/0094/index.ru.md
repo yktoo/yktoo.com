@@ -12,7 +12,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/u88f03gw759u1331.png"
 
 Google поражает осведомлённостью — уже поздравляет с Днём Королевы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u88f03gw759u1331.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/u88f03gw759u1331.png)
 
 <!--more-->
 

@@ -29,59 +29,59 @@ Secondly, the way how Russians cast a glance at you is often somewhat comic. The
 
 Thirdly, it's the greyness and the dullness of all the things around. It is caused by the dust in the first place. It covers everyting: buildings, trees, grass, cars, whatever colourful they originally were. And after a rain the dust naturally turns to mud:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/osmc45j8mcf02948.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/osmc45j8mcf02948.jpg)
 
 Fourthly, and it catches your nose rather than the eye, is the massively polluted air near every road, and stinking water from the tap. Getting clean drinking water is a very common problem in Russia; most of the people either engage special filters or buy it from stores.
 
 At the same time it's clearly visible that Tyumen is a wealthy region. Number of flowers in the downtown is astounding, so is the amount of money it required.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u8c5sshj11sz1286.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/u8c5sshj11sz1286.jpg)
 
 The youth, hand in hand, is walking around the flowerbeds, with their eyes shut:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5ba3ypw6yl3m0113.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5ba3ypw6yl3m0113.jpg)
 
 As the eyes are shut, the youth occasionally tread down the flowers:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t20l4tdwshfn0733.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/t20l4tdwshfn0733.jpg)
 
 There's also a pompous boulevard in the city center, which desperately lacks trees.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o4duqxpgyrli2882.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/o4duqxpgyrli2882.jpg)
 
 Well, it does have some trees, but they're of no use in a scorching heat (which was the case when I came: 35 degrees in the shade, 40 in public transport):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/69xxnu8uhw7u0787.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/69xxnu8uhw7u0787.jpg)
 
 In such conditions any pond immediately attracts lots of lazy bodies.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/26je220vkuxt3293.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/26je220vkuxt3293.jpg)
 
 There's a tremendous embankment being constructed along Tura river:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hzp0iij3oien0369.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/hzp0iij3oien0369.jpg)
 
 When I was a kid, this riverbank was steep and wild. It was only useful in the winter to ski down from.
 
 The embankment is consistently decorated with pompous statues:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5ownu8vo1lt72692.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5ownu8vo1lt72692.jpg)
 
 Its slopes are great to pose as the Tower of Pisa:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1z9g75vsga131064.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/1z9g75vsga131064.jpg)
 
 There's a floating restaurant at the opposite bank, labeled in English. You can venture to have a dinner there, and check if anyone will indeed speak English to you:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3k31ji20gtg82462.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3k31ji20gtg82462.jpg)
 
 The police reveals a big diversity there:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zr0xpk2ssq7c2296.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/zr0xpk2ssq7c2296.jpg)
 
 Similar statues are also placed in other parts of the city. Here's an example of a monument to a street cleaner, wearing an inscription about the importance of hygiene:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5677tauaw61e1645.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5677tauaw61e1645.jpg)
 
 Russians' desire for turning everything popmopus and bombastic is (in)famous and inherent. During my stay I've visited quite a few cafes and restaurants, and what's notheworthy is that all of them have lengthy menus full of foreign names (transliterated to Russian because otherwise hardly anyone would be able to read them), such as {{< fl "carpaccio" >}}, {{< fl "tagliatelle" >}} and {{< fl "prosciutto" >}}. In the Netherlands menus are pretty concise and most of the dishes have normal Dutch names, unless you find yourself in a genuine Italian, Chinese etc. restaurant.
 
@@ -89,11 +89,11 @@ That's because Russians usually go to a restaurant to have a memorable event, "t
 
 And another well known difference is the gentle sex. No Tyumen girl would step out of her house without proper make-up, hair style and a nice dress. I'm not a sexist, but find a pity that most European women are so little concerned about how they look like. And Dutch ladies make really crazy combinations of their clothes. Moreover, they always put on their favourite brown boots, whatever they already have on and whatever season it is.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k03gptxi135k0387.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/k03gptxi135k0387.jpg)
 
 But, for the rest… Mother Russia is still the same:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lsekjuowyijk1735.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/lsekjuowyijk1735.jpg)
 
 My flight back to Amsterdam was carried out by the Dutch KLM, and many passengers were also Dutch. They expressed their complaints to the stewardesses about how they had been missing Dutch, and how difficult it was to communicate with Russians.
 

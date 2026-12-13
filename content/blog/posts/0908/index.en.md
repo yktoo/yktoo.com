@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1795525849/rtppqnhigpb6ulurqi9j.jpg" "AI-generated image." >}}
+![AI-generated image.](https://res.cloudinary.com/yktoo/image/upload/v1795525849/rtppqnhigpb6ulurqi9j.jpg)
 
 > <i class="fas fa-info-circle"></i> You can follow relevant news in the [Comentario blog](/series/comentario) or via {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -45,7 +45,8 @@ The headline feature of this release is CAPTCHA support ([!42](https://gitlab.co
 
 CAPTCHAs are implemented as [domain extensions](https://docs.comentario.app/en/configuration/frontend/domain/extensions/), alongside the existing spam and toxicity checkers. Only one of them can be active on a domain at a time, and once it's enabled, it guards commenting without registration and commenter sign-up out of the box.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1795535283/ut58wkkrdo1jfwzdpf1k.png" "Google reCAPTCHA v2 in the embedded Comentario (just for fun in Spanish)." "border shadow" >}}
+![Google reCAPTCHA v2 in the embedded Comentario (just for fun in Spanish).](https://res.cloudinary.com/yktoo/image/upload/v1795535283/ut58wkkrdo1jfwzdpf1k.png)
+{.border .shadow}
 
 #### Proof of work
 
@@ -59,7 +60,8 @@ The Administration UI got a [CAPTCHA of its own](https://docs.comentario.app/en/
 
 Logins are protected, too, but adaptively: a CAPTCHA is only required once an account has had [a number of failed login attempts](https://docs.comentario.app/en/configuration/backend/dynamic/auth.captcha.login.afterfailures/) in a row (three by default), both in the Administration UI and in the comments widget. Where no CAPTCHA is configured, it falls back to proof of work, so this works with no setup at all. This makes guessing passwords costly long before the account gets locked, which in turn lets you relax the lockout limit, so that nobody can lock a user out just by entering wrong passwords.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1795535283/poq1vfi22hpr5tp9bcaz.png" "Cloudflare Turnstile invoked after a number of failed logins." "border shadow" >}}
+![Cloudflare Turnstile invoked after a number of failed logins.](https://res.cloudinary.com/yktoo/image/upload/v1795535283/poq1vfi22hpr5tp9bcaz.png)
+{.border .shadow}
 
 ### Instance labels
 
@@ -69,7 +71,8 @@ If you run several Comentario instances, for example, production, staging, and a
 comentario --instance.label=demo --instance.colour=green
 ```
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1795535676/y4gelakpx9cbaf4pda8k.png" "This is how the Comentario [Demo Admin UI](https://edge.comentario.app/) is now coloured." "border shadow" >}}
+![This is how the Comentario [Demo Admin UI](https://edge.comentario.app/) is now coloured.](https://res.cloudinary.com/yktoo/image/upload/v1795535676/y4gelakpx9cbaf4pda8k.png)
+{.border .shadow}
 
 On a related note, every Administration UI page now has its own title, so browser tabs and history are much easier to navigate.
 

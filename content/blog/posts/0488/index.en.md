@@ -29,7 +29,7 @@ Our Xenia is self-sufficient and thorough, and she reliably finds the charging s
 
 But what's really impressive is the floor map she makes while rolling around the house, a quite precise one:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bybn17rv9s3jwz8nl3eh.png" "The floor map made by the robot." >}}
+![The floor map made by the robot.](https://res.cloudinary.com/yktoo/image/upload/blog/bybn17rv9s3jwz8nl3eh.png)
 
 You can even recognise a five-legged office chair in the bottom room.
 

@@ -31,4 +31,4 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/d4vo7lbyib4g3157.jpg"
 
 В общем, я решил проблему тем, что воткнул в соседнее гнездо икеевский ночник {{< fl "Patrull" >}} — он практически не потребляет энергии и не занимает места:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/d4vo7lbyib4g3157.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/d4vo7lbyib4g3157.jpg)

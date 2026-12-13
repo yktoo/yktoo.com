@@ -20,7 +20,7 @@ New **Comentario** version [**3.13.0 Garvagh**](https://gitlab.com/comentario/co
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739777430/blog/zbfzyzr8ysfsbefeehhw.jpg" "AI-generated image." >}}
+![AI-generated image.](https://res.cloudinary.com/yktoo/image/upload/v1739777430/blog/zbfzyzr8ysfsbefeehhw.jpg)
 
 > <i class="fas fa-info-circle"></i> You can follow relevant news in the [Comentario blog](/series/comentario) or via {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -34,13 +34,14 @@ As of this version users can subscribe to [RSS feeds](https://docs.comentario.ap
 
 There's an `RSS` link added to the embedded Comentario, right under the `Add a comment` text input, which opens the `Comment RSS feed` popup:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739778394/blog/wqfuxz2zuaebapwuzjdi.png" "Comment RSS feed popup in Comentario." >}}
+![Comment RSS feed popup in Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1739778394/blog/wqfuxz2zuaebapwuzjdi.png)
 
 Toggling the checkboxes will update the displayed RSS feed URL accordingly. In order to be able to filter comments by replies, you have to sign in first.
 
 In the Admin UI, you can look up the RSS feed URL in domain or domain page properties, with slightly different options:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739787973/blog/ri7xfk3rqonvjdll8xpb.png" "Comment RSS feed in Domain Page properties." "border shadow" >}}
+![Comment RSS feed in Domain Page properties.](https://res.cloudinary.com/yktoo/image/upload/v1739787973/blog/ri7xfk3rqonvjdll8xpb.png)
+{.border .shadow}
 
 All of the above is enabled by default, but can be turned off and hidden using the [Enable comment RSS feeds](https://docs.comentario.app/en/configuration/backend/dynamic/domain.defaults.comments.rss.enabled/) dynamic configuration parameter, independently for each domain.
 
@@ -52,13 +53,15 @@ Now, next to the [embedded comments component](https://docs.comentario.app/en/co
 
 Website owners can use it to display the number of comments on a specific page, for example, in a blog post. You can see it in action in the language switcher on [Comentario Demo](https://demo.comentario.app/) website:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739779153/blog/m9ksszngwgqrmhpatbh9.png" "Comment count widget in the language menu." "border shadow" >}}
+![Comment count widget in the language menu.](https://res.cloudinary.com/yktoo/image/upload/v1739779153/blog/m9ksszngwgqrmhpatbh9.png)
+{.border .shadow}
 
 ### Welcome message to the Dashboard
 
 Users who've just registered an account will now see a bit of explanation in the otherwise empty Dashboard:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739779533/blog/fws9oeknqibz8ieda9je.png" "Dashboard welcome message." "border shadow" >}}
+![Dashboard welcome message.](https://res.cloudinary.com/yktoo/image/upload/v1739779533/blog/fws9oeknqibz8ieda9je.png)
+{.border .shadow}
 
 I hope it helps to smooth the learning curve just a little bit.
 
@@ -66,7 +69,8 @@ I hope it helps to smooth the learning curve just a little bit.
 
 If you own a lot of domains, it can be somewhat puzzling to figure out which one you're dealing with right now. In this version the selected domain, if any, will always appear at the top of the domain list, regardless of the current sorting:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739779864/blog/pwhnexvnssky2anq35fk.png" "Selected domain always comes first on the list." "border shadow" >}}
+![Selected domain always comes first on the list.](https://res.cloudinary.com/yktoo/image/upload/v1739779864/blog/pwhnexvnssky2anq35fk.png)
+{.border .shadow}
 
 The same applies when filtering the domain list, but only if the selected domain passes the filter.
 
@@ -76,7 +80,8 @@ The same applies when filtering the domain list, but only if the selected domain
 
 Apart from making the experience more consistent, it also allows you to modify the page's path (*use with caution!*):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739780297/blog/gi6tqavz2y8mhydrq3ov.png" "Edit domain page function." "border shadow" >}}
+![Edit domain page function.](https://res.cloudinary.com/yktoo/image/upload/v1739780297/blog/gi6tqavz2y8mhydrq3ov.png)
+{.border .shadow}
 
 ### Role in SSO payload
 
@@ -88,7 +93,8 @@ If you're not interested in gathering visitor statistics and wish to spare some 
 
 That will remove those colourful visitor charts from the Dashboard, too:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1739781460/blog/ia9abmstsmdcp8zxsrgz.png" "Page view statistics in Comentario." "border shadow" >}}
+![Page view statistics in Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1739781460/blog/ia9abmstsmdcp8zxsrgz.png)
+{.border .shadow}
 
 ### Other changes
 

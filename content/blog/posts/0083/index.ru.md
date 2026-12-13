@@ -22,12 +22,12 @@ places:
 
 ## Схипхол {#schiphol}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9b0hwz0dbzsv1289.jpg" "Wheel of Energy 365" >}}
+![Wheel of Energy 365](https://res.cloudinary.com/yktoo/image/upload/blog/9b0hwz0dbzsv1289.jpg)
 
 В амстердамском аэропорту Схипхол хитроумные голландцы соорудили колесо под названием [Wheel of Energy365](http://www.wheelofenergy.org/). Колесо с его бегущим содержимым рекламирует акцию по сбору средств на борьбу с раком и само по себе является очень интересным проектом. Оно безостановочно крутится круглые сутки; право побегать в нём может купить любой за €36,5 в час. Симпатичная синяя птица при этом ведёт сбор средств с сочувствующих прохожих.
 
 В колесе три дорожки, так что можно бегать целой компанией. В общем, очень благородный проект и я без шуток преклоняюсь перед людьми, организующими и участвующими в нём.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/64q0x1v90ob73080.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/64q0x1v90ob73080.jpg)
 
 Продолжение: [Часть 2. Вена](0084)

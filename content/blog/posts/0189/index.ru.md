@@ -22,7 +22,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/yv8vhr4v0bm90850.jpg"
 
 В конце концов я неожиданно набрёл на студийные мониторы  [M-Audio Studiophile AV 40](http://www.m-audio.com/products/view/studiophile-av-40). Отзывы им давали прямо-таки восторженные, да и марка M-Audio мне знакома по моему студийному прошлому — очень известная и с хорошей репутацией.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yv8vhr4v0bm90850.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/yv8vhr4v0bm90850.jpg)
 
 Цена же при этом более чем доступная, в Интернет-магазине я нашёл их за € 109, включая доставку. Дизайн у них, правда, аскетичный, никакого красного дерева или кожи молодого дракона, но мне ведь «ехать, а не шашечки».
 
@@ -30,57 +30,57 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/yv8vhr4v0bm90850.jpg"
 
 Заказ привезли, как и обещали, на следующий день. Коробка выглядит несколько крупноватой для настольных колонок, вот она в сравнении с кредиткой:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3voqhij451qo2722.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3voqhij451qo2722.jpg)
 
 После вскрытия выяснилось, что в магазин напихал в неё уйму защитной пузырчатой плёнки, на всякий случай.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xeipdh3xranh2250.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/xeipdh3xranh2250.jpg)
 
 Вторая коробка, столь же невзрачная. Магазин вложил свою наклейку (для истинных фанатов, ага):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zhwryyet5vc92926.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/zhwryyet5vc92926.jpg)
 
 Третья коробка — уже настоящая, с картинками:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3806w8mr4ckc2127.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3806w8mr4ckc2127.jpg)
 
 Всё очень тщательно и аккуратно упаковано, каждая колонка отдельно:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e1f9gvoe0bhh2617.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/e1f9gvoe0bhh2617.jpg)
 
 Всё содержимое упаковки в распакованном виде: две колонки, две полиуретановые наклейки на дно колонок, три провода (джек-джек, джек-тюльпаны и двойной провод с залуженными концами для подключения правой колонки к усилителю в левой), паспорт и брошюрка по подбору и настройке мониторов:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/inukxzljg4j50458.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/inukxzljg4j50458.jpg)
 
 Левая колонка главная: в ней находится усилитель. Спереди, кроме ВЧ- и НЧ-динамика (на сленге твитера и вуфера, соответственно), регулятор громкости с кольцом, светящимся голубым светом, когда питание включено, дополнительный вход ({{< fl "Aux In" >}}) и выход на наушники, оба 3,5-мм гнёзда.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/x2lr4jzg5ap63032.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/x2lr4jzg5ap63032.jpg)
 
 Левая колонка, вид сзади: видно отверстие фазоинвертора, балансный стереовход (два 6,3-мм гнезда) — атрибут, явно указывающий на студийное назначение колонок, обычный стереовход RCA («тюльпаны»), пружинные зажимы выхода на правую колонку, выключатель питания (да, здесь он расположен сзади) и сетевой шнур:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9szlden4fd301379.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/9szlden4fd301379.jpg)
 
 К расположению выключателя питания у меня претензий нет, колонки всё равно включаются автоматически при включении компьютера при помощи «умного» удлинителя. А вот за то, что блок питания встроен, большое человеческое спасибо разработчикам, а то от всех этих отдельных адаптеров уже деваться некуда.
 
 Правая колонка, вид спереди — кроме динамиков нет ничего:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u6haes9fzocw2199.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/u6haes9fzocw2199.jpg)
 
 Вид сзади. Фазоинвертор и вход, подключаемый к выходу на левой колонке:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/447qor1q9h371885.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/447qor1q9h371885.jpg)
 
 Подключение колонок — дело совершенно нехитрое. Для удобства я подключил колонки через внешнюю звуковую карту Creative Xmod X-Fi, завалявшуюся у меня с давних пор. На ней есть большой регулятор громкости, при нажатии на который ещё и отключается звук (mute). Вот финальный результат (Creative X-Fi — слева):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0g2s9qhv194c2927.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0g2s9qhv194c2927.jpg)
 
 Неожиданно очень интересной и полезной оказалась приложенная брошюрка, посвящённая выбору, установки и настройке колонок в студии.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yb1p2xfx1cuc0238.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/yb1p2xfx1cuc0238.jpg)
 
 В ней, как ни странно, практически нет рекламы M-Audio, а всё сплошь практические советы по правильному расположению мониторов в студии, устранению паразитных вибраций и лишних отражений звука и т. п.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f4tj84kvuea92976.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/f4tj84kvuea92976.jpg)
 
 С интересом прочитав её целиком, я понял, что идеальной конфигурации мне не достичь. Колонки должны располагаться на стойках, не менее 30 см от задней стены и с разным расстоянием до задней и до боковой стены, на высоте уха слушателя, образуя с его головой равносторонний треугольник и т. п.
 

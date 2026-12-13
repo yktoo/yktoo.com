@@ -18,7 +18,7 @@ And that for a good reason: I'm going to introduce you to the oriental djent fun
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1595602847/blog/qxlgoacewxf47jj0zwmw.jpg" "Poh Hock. Photo by Poh Hock/Bandcamp." >}}
+![Poh Hock. Photo by Poh Hock/Bandcamp.](https://res.cloudinary.com/yktoo/image/upload/v1595602847/blog/qxlgoacewxf47jj0zwmw.jpg)
 
 Hock was born in Kuala Lumpur, Malaysia. In **2011** he moved to Boston, USA, where he studied guitar at the famous star factory, the Berklee College of Music, known to have produced such musicians as Steve Vai, John Petrucci, and Al Di Meola.
 

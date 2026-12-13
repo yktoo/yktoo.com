@@ -12,6 +12,6 @@ This publication is the first in a series of posts about my life in the **Nether
 
 <!--more-->
 
-{{< imgfig "bye-russia.png" >}}
+![](bye-russia.png)
 
 I'll keep posting as my spare time permits.

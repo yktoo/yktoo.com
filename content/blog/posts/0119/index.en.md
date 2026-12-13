@@ -13,6 +13,6 @@ What this man has done in his not-so-long lifetime has undoubtedly changed the w
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g6oy03i2jcma0980.jpg" "Image: Dan Frommer, Business Insider" >}}
+![Image: Dan Frommer, Business Insider](https://res.cloudinary.com/yktoo/image/upload/blog/g6oy03i2jcma0980.jpg)
 
 R.I.P.

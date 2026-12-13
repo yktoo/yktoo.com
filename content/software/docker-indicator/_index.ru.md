@@ -24,6 +24,6 @@ seeAlso:
 
 Вот как это выглядит:
 
-{{< imgfig "screenshot.png" "Меню индикатора." >}}
+![Меню индикатора.](screenshot.png)
 
 Нравится? В [Этом документе (англ.)](https://github.com/yktoo/indicator-docker/blob/master/INSTALL) объясняется, как его установить.

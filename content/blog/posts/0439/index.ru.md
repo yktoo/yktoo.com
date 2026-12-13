@@ -24,7 +24,7 @@ imageCredit: "Фото: RvIG."
 
 Вышеперечисленное классифицируется как [identiteitsfraude](https://www.rijksoverheid.nl/onderwerpen/identiteitsfraude), мошенничество с удостоверением личности.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4dmkgf7qxjau2138.jpg" "Нидерландский паспорт." >}}
+![Нидерландский паспорт.](https://res.cloudinary.com/yktoo/image/upload/blog/4dmkgf7qxjau2138.jpg)
 
 Это, собственно, и так понятно любому вменяемому человеку — документы не для того выдают, чтобы их изменяли и давали взаймы.
 

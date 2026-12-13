@@ -26,11 +26,11 @@ imageCredit: "Фото: Reimund Bertrams/Pixabay."
 
 По данным {{< fl "Netherlands Foreign Investment Agency" >}} ({{< fl "NFIA" >}}), предоставляющей организациям услуги по переносу бизнеса в Нидерланды, всего в настоящий момент в стране **140** «Брекзит-компаний»:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rifk87rbzvgunrmja7v0.svg" "Количество «Брекзит-компаний» в Нидерландах. Источник: NFIA." >}}
+![Количество «Брекзит-компаний» в Нидерландах. Источник: NFIA.](https://res.cloudinary.com/yktoo/image/upload/blog/rifk87rbzvgunrmja7v0.svg)
 
 В этих компаниях заняты свыше **4 тыс.** человек:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t1afw5cstadrqlcczfe6.svg" "Количество работающих в мигрировавших в Нидерланды компаниях. Источник: NFIA." >}}
+![Количество работающих в мигрировавших в Нидерланды компаниях. Источник: NFIA.](https://res.cloudinary.com/yktoo/image/upload/blog/t1afw5cstadrqlcczfe6.svg)
 
 {{< fl "Jeroen Nijland" >}}, представитель {{< fl "NFIA" >}}, утверждает, что для принятия решения о переезде компаниям требуется от полугода до двух лет, и вышеприведённые цифры являются результатом работы, начатой в **2017-2018** годах.
 

@@ -10,4 +10,4 @@ It recognises the following three degrees: **A**, **B**, and **С**. Hence the n
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1671294578/blog/bl8yisuuhrognjvp5ka4.jpg" "Example of a National Swimming Diploma, category A. Source: [ZIB Zwemcentrum Best](https://www.zibzwemcentrumbest.nl/)." >}}
+![Example of a National Swimming Diploma, category A. Source: [ZIB Zwemcentrum Best](https://www.zibzwemcentrumbest.nl/).](https://res.cloudinary.com/yktoo/image/upload/v1671294578/blog/bl8yisuuhrognjvp5ka4.jpg)

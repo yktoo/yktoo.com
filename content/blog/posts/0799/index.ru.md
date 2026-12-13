@@ -21,7 +21,7 @@ software: ymuse
 
 {{< fl "Ymuse" >}} — это программа-клиент для [Music Player Daemon](https://www.musicpd.org/).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png" "Ymuse в светлой и тёмной темах." >}}
+![Ymuse в светлой и тёмной темах.](https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png)
 
 ## Что нового
 
@@ -32,7 +32,7 @@ software: ymuse
 * Перейти во вкладку «Очередь» (включено по умолчанию);
 * Запустить воспроизведение.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1637762165/blog/m4q41rd2klmfrcdft7nx.png" "Вкладка «Автоматизация»." >}}
+![Вкладка «Автоматизация».](https://res.cloudinary.com/yktoo/image/upload/v1637762165/blog/m4q41rd2klmfrcdft7nx.png)
 
 Есть также и довольно важные внутренние изменения:
 

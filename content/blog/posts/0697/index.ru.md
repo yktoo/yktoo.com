@@ -29,7 +29,7 @@ series: coronavirus
 
 По его мнению, фактор репродукции коронавируса, традиционно обозначаемый {{< fl "R₀" >}}, в Нидерландах сейчас равен единице или даже меньше. В переводе с эпидемиологического на дилетантский это означает, что каждый инфицированный заражает максимум одного другого человека.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ocmr7uxpogrqwm9qiytn.jpg" "Результат моделирования эффекта превентивных мер в зависимости от R₀. Слайд из презентации CIB." >}}
+![Результат моделирования эффекта превентивных мер в зависимости от R₀. Слайд из презентации CIB.](https://res.cloudinary.com/yktoo/image/upload/blog/ocmr7uxpogrqwm9qiytn.jpg)
 
 В долгосрочной перспективе это благоприятно повлияет на ситуацию, но краткосрочные проблемы с избытком пациентом в тяжелом состоянии вряд ли решит. Представитель Нидерландского объединения интенсивной терапии ({{< fl "Nederlandse Vereniging voor Intensive Care" >}}) уже предупредил об этом Палату представителей.
 
@@ -49,22 +49,22 @@ series: coronavirus
 
 Большое количество самолётов остаются на земле.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702142066/blog/dnczxbpjzzswviyhyhwd.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702142066/blog/dnczxbpjzzswviyhyhwd.png)
 
 ## Спасибо конопле
 
 Прокуратура передала врачам большое количество медсредств, изъятых в процессе охоты на незаконные конопляные плантации. Всего подарено **75 тыс.** одноразовых перчаток и **1 800** халатов, но лишь **50** масок. Видимо, они не особенно популярны.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702142067/blog/qeh4wo3h6o7c61boht9e.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702142067/blog/qeh4wo3h6o7c61boht9e.png)
 
 ## Магазины
 
 Поскольку организации обязали обеспечивать безопасное расстояние между людьми, многие магазины стали впускать покупателей дозированно. Кассиров отгородили от клиентов экранами из плексигласа.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cwvw5bfd3gmeq13rr8zf.jpg" "«Соблюдайте достаточную дистанцию»." >}}
+![«Соблюдайте достаточную дистанцию».](https://res.cloudinary.com/yktoo/image/upload/blog/cwvw5bfd3gmeq13rr8zf.jpg)
 
 У {{< fl "drogist" >}}-ов полностью пропал парацетамол, несмотря на введённые ограничения по **3** пачки в руки.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bha1f6huentpldktzbdl.jpg" "Парацетамола нет совсем." >}}
+![Парацетамола нет совсем.](https://res.cloudinary.com/yktoo/image/upload/blog/bha1f6huentpldktzbdl.jpg)
 
 В супермаркетах почему-то совершенно невозможно купить муку, даже в {{< fl "Makro" >}}. Всего остального — сколько угодно, включая туалетную бумагу и даже [чипсы](0675).

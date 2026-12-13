@@ -24,7 +24,7 @@ imageCredit: "Кадр из видео NOS."
 
 Сегодня около полудня ещё один взрыв [прогремел](https://nos.nl/artikel/2322832-bombrief-gaat-af-bij-hoofdkantoor-ing-in-amsterdam.html) в головном офисе банка {{< fl "ING" >}} на юго-востоке Амстердама. Речь идёт о здании под названием {{< fl "Acanthus" >}} в районе {{< fl "Amsterdam Bijlmer" >}} (в котором я, кстати, проработал не один год).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pfltau2l844ggmqc87kt.jpg" "Здание штаб-квартиры ING в Amsterdam Zuidoost. Кадр из видео NOS." >}}
+![Здание штаб-квартиры ING в Amsterdam Zuidoost. Кадр из видео NOS.](https://res.cloudinary.com/yktoo/image/upload/blog/pfltau2l844ggmqc87kt.jpg)
 
 Насколько известно, пострадавших от взрыва нет. Один человек при взрыве «вдохнул дым», но опасности это не представляет.
 

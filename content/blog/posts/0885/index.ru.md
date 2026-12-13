@@ -30,7 +30,7 @@ imageCredit: "Изображение: кибермозг."
 
 Время неумолимо катится вперёд, и вот опять наступил момент нарезать оливье и подводить итоги.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1703969714/blog/ebgqjyr8hul6prulfbho.jpg" "Изображение: кибермозг." >}}
+![Изображение: кибермозг.](https://res.cloudinary.com/yktoo/image/upload/v1703969714/blog/ebgqjyr8hul6prulfbho.jpg)
 
 ## Война
 
@@ -77,7 +77,7 @@ https://res.cloudinary.com/yktoo/image/upload/v1704016771/blog/bbtql1owpnwumbplj
 
 В апреле сгоняли на выходные в немецкий Эссен. Покатались с друзьями на роликах по набережной Рура и посетили {{< fl "Red Dot Design Museum" >}}, очень интересное место.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704018195/blog/up8dcdmkibvvxterqevl.jpg" "Red Dot Design Museum в Эссене, Германия." >}}
+![Red Dot Design Museum в Эссене, Германия.](https://res.cloudinary.com/yktoo/image/upload/v1704018195/blog/up8dcdmkibvvxterqevl.jpg)
 
 ### Хорватия, Босния, Черногория
 
@@ -96,13 +96,13 @@ https://res.cloudinary.com/yktoo/image/upload/v1704018799/blog/fubkovfisu0oyii5y
 
 В июне — в стопиццотый раз немецкий Франкфурт. В июне везде прекрасно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704019148/blog/qsbeyjhcqdj25f5nduyr.jpg" "Франкфурт-на-Майне." >}}
+![Франкфурт-на-Майне.](https://res.cloudinary.com/yktoo/image/upload/v1704019148/blog/qsbeyjhcqdj25f5nduyr.jpg)
 
 ### Стокгольм
 
 В июле, в самую жару, сознательно приняли решение уехать в Стокгольм, столицу Швеции. Что тут сказать? Стокгольм *тоже* прекрасен. Отыскали домик Карлсона на крыше:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704019683/blog/yiuwqqelltrvwj8l32u0.jpg" "Домик Карлсона в Стокгольме." >}}
+![Домик Карлсона в Стокгольме.](https://res.cloudinary.com/yktoo/image/upload/v1704019683/blog/yiuwqqelltrvwj8l32u0.jpg)
 
 Вдоволь насмотрелись на знаменитые, впечатляющие станции стокгольмского метро. Офигенно:
 
@@ -117,7 +117,7 @@ https://res.cloudinary.com/yktoo/image/upload/v1704019683/blog/mw0hxatdkv22cvwlr
 
 Посетили не менее знаменитую городскую библиотеку:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704019950/blog/lypfgy4hmhk1mmypudfi.jpg" "Городская библиотека Стокгольма." >}}
+![Городская библиотека Стокгольма.](https://res.cloudinary.com/yktoo/image/upload/v1704019950/blog/lypfgy4hmhk1mmypudfi.jpg)
 
 … и ещё кучу мест.
 
@@ -125,19 +125,19 @@ https://res.cloudinary.com/yktoo/image/upload/v1704019683/blog/mw0hxatdkv22cvwlr
 
 Скатались в нидерландский Эйндховен, родину {{< fl "Philips" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704020177/blog/uaumolsqcixzpwr8zk5z.jpg" "Eindhoven." >}}
+![Eindhoven.](https://res.cloudinary.com/yktoo/image/upload/v1704020177/blog/uaumolsqcixzpwr8zk5z.jpg)
 
 ### Валкенбург
 
 Рождество встретили в «рождественском городе» ({{< fl "kerststad" >}}) Валкенбурге, известном своим самым большим подземным рынком — расположенном в пещерах. Один раз это стоит увидеть (но не больше).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704020609/blog/sw0vqmlb5nel5xrgzjjb.jpg" "Подземный рождественский рынок в Валкенбурге." >}}
+![Подземный рождественский рынок в Валкенбурге.](https://res.cloudinary.com/yktoo/image/upload/v1704020609/blog/sw0vqmlb5nel5xrgzjjb.jpg)
 
 ### Тенерифе
 
 Ну а **2024** год мы, наоборот, встречаем на солнечном Тенерифе (Канарские острова), с жарой в **25 °C**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704020955/blog/jstgjpnblbafjbjjmjaz.jpg" "Los Gigantes, Тенерифе." >}}
+![Los Gigantes, Тенерифе.](https://res.cloudinary.com/yktoo/image/upload/v1704020955/blog/jstgjpnblbafjbjjmjaz.jpg)
 
 ## Спорт
 
@@ -145,7 +145,7 @@ https://res.cloudinary.com/yktoo/image/upload/v1704019683/blog/mw0hxatdkv22cvwlr
 
 **1** апреля я без шуток сдал на *сандан* — третий дан айкидо айкикай. Так как я слоупок, весь путь занял у меня **18** лет. Ну, и ковид тоже, конечно, сыграл роль.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704017554/blog/kxg4hjxud7cjbeuqcyuv.jpg" "После экзамена на сандан." >}}
+![После экзамена на сандан.](https://res.cloudinary.com/yktoo/image/upload/v1704017554/blog/kxg4hjxud7cjbeuqcyuv.jpg)
 
 Потом случилось нечто неожиданное: между моим сенсеем и президентом федерации случился конфликт, из-за чего наш додзё вышел из {{< fl "DAF" >}} ({{< fl "Dutch Aikikai Foundation" >}}). Вот прямо в точности, как это [произошло](0273) в прошлый раз с Джогиндером (прослеживается некий паттерн). Из-за этого мой официальный сандан-диплом завис в неопределённом состоянии, так как вручать его должен был, но вроде как не мог Марк Йонгстен из {{< fl "DAF" >}}. В конце концов проблема решилась и диплом мне был вручен *полуофициально*, в конце июля в Лейдене.
 
@@ -163,19 +163,20 @@ https://res.cloudinary.com/yktoo/image/upload/v1704019683/blog/mw0hxatdkv22cvwlr
 
 В начале {{< year 2023 "этого" >}} года меня окончательно достал {{< fl "Commento" >}} своими глюками, и я занялся его доделкой и переписыванием под новым именем [Comentario](/software/comentario). В апреле состоялся [первый релиз](0862) нового сервера комментов, потом последовали ещё несколько доработок, а в ноябре [вышла](0880) полностью переписанная и обновлённая версия **3.0.0**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1700385664/blog/seyqgwcnbnqk44r30lb6.png" "Дашборд Comentario 3.0." "border shadow" >}}
+![Дашборд Comentario 3.0.](https://res.cloudinary.com/yktoo/image/upload/v1700385664/blog/seyqgwcnbnqk44r30lb6.png)
+{.border .shadow}
 
 ### Ymuse
 
 [Ymuse](/software/ymuse), {{< fl "GTK" >}}-медиаплеер — точнее, приложение-клиент для [Music Player Daemon](https://www.musicpd.org/) — [стал](0851) доступен в стандартных репозиториях {{< fl "Ubuntu" >}} **23.04** и {{< fl "Debian Testing" >}}. Вышла версия [0.22 Xylophone](0878) с поддержкой драг-н-дропа и новой иконкой.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1696435031/blog/kk4yvcrmub7dmqq25tc7.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1696435031/blog/kk4yvcrmub7dmqq25tc7.png)
 
 ### Omgevingswet
 
 Это уже совсем-совсем профессиональное, и это ещё не произошло, но вот-вот произойдёт. **1** января {{< yearn 2024 "следующего" >}} года в Нидерландах — наконец-то, после десятка переносов — вступит в силу новый закон [Omgevingswet](https://www.rijksoverheid.nl/onderwerpen/omgevingswet), заменяющий собой **26** других законов и регулирующий всевозможные аспекты «жилой среды» ({{< fl "leefomgeving" >}}): строительство, разрешения, всевозможные правила и т.п.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1703974451/blog/an3kunk2gnafwp2vrjlm.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1703974451/blog/an3kunk2gnafwp2vrjlm.png)
 
 По адресу [omgevingswet.overheid.nl](https://omgevingswet.overheid.nl/home) расположена точка входа пользователей для всей страны. Это портал, к разработке которого автор этих строк плотно приложил руку (и порой даже голову). В **00:00** первого января там должен появиться весь новый функционал в строгом соответствии с новым законом 🤞
 
@@ -185,25 +186,25 @@ https://res.cloudinary.com/yktoo/image/upload/v1704019683/blog/mw0hxatdkv22cvwlr
 
 В феврале вновь поучаствовали в карнавале в Ден-Бош (он же {{< fl "Oeteldonk" >}}). Очень прикольная атмосфера, только холодно. Мой наряд вызывал бурные эмоции у подвыпившей публики, что меня в конце концов слегка достало.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704021268/blog/gesogtu7nl3blqwrdyci.jpg" "Карнавал в Oeteldonk." >}}
+![Карнавал в Oeteldonk.](https://res.cloudinary.com/yktoo/image/upload/v1704021268/blog/gesogtu7nl3blqwrdyci.jpg)
 
 ### День Короля
 
 **27** апреля — традиционный [День короля](0870). Всё и все оранжевые.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/omynlis1shdvpleh9uz6.jpg" "День Короля — 2023." >}}
+![День Короля — 2023.](https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/omynlis1shdvpleh9uz6.jpg)
 
 ### Акунин в Амстердаме
 
 В июне к нам приезжал иноагент, экстремист, террорист и просто великолепный писатель [Борис Акунин](0875). Тогда он ещё, правда, в [террористах](0883) не числился, но мы, конечно, всё уже знали.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1686411760/blog/u4fmbdkcw7l5ixq62qqf.jpg" "Борис Акунин в Westerkerk, Амстердам." >}}
+![Борис Акунин в Westerkerk, Амстердам.](https://res.cloudinary.com/yktoo/image/upload/v1686411760/blog/u4fmbdkcw7l5ixq62qqf.jpg)
 
 ### Споффин
 
 Август — традиционная пора фестивалей, концертов и гей-парадов в Голландии. В Амерсфорте в очередной раз проходил фестиваль уличных искусств {{< fl "Spoffin" >}}. Народу было прилично, несмотря на дождливую погоду и отпускной период.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704022053/blog/si2jmrl8pl1qgwwaxbkf.jpg" "Spoffin — 2023, Амерсфорт." >}}
+![Spoffin — 2023, Амерсфорт.](https://res.cloudinary.com/yktoo/image/upload/v1704022053/blog/si2jmrl8pl1qgwwaxbkf.jpg)
 
 ---
 

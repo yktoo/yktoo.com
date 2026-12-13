@@ -25,7 +25,7 @@ software: sound-switcher-indicator
 * Добавлена поддержка виртуальных устройств ([#48](https://github.com/yktoo/indicator-sound-switcher/issues/48)): сетевых входов ({{< fl "sources" >}}) и выходов ({{< fl "sinks" >}}). Теперь в меню индикатора также отображаются входы-выходы с сетевых серверов {{< fl "PulseAudio" >}}.
 * Наконец-то добавлен визуальный интерфейс для управления настройками индикатора. Он позволяет наглядно изменять всё то, что хранится в файле настроек программы (`$HOME/.config/indicator-sound-switcher.json`). Добавлен соответствующий пункт в меню:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9revw9yiv80r1938.png" "Меню Sound Switcher Indicator." >}}
+![Меню Sound Switcher Indicator.](https://res.cloudinary.com/yktoo/image/upload/blog/9revw9yiv80r1938.png)
 
 ## Диалог настроек
 
@@ -33,10 +33,12 @@ software: sound-switcher-indicator
 
 * **Общие настройки** позволяют полностью скрыть секцию входов и/или выходов:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/x1v4c133z4wx0600.png" "Общие настройки Sound Switcher Indicator." >}}
+![Общие настройки Sound Switcher Indicator.](https://res.cloudinary.com/yktoo/image/upload/blog/x1v4c133z4wx0600.png)
+
 * **Настройки устройств** — здесь можно поменять параметры отображения каждого устройства, а также любого из его портов:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/aq5ubcb4zk473469.png" "Настройки устройств." >}}
+![Настройки устройств.](https://res.cloudinary.com/yktoo/image/upload/blog/aq5ubcb4zk473469.png)
+
 * Кнопка **Обновить** ({{< fl "Refresh" >}}) в правом верхнем углу обновляет списки устройств и портов без необходимости открывать диалог заново.
 
 Все настройки применяются сразу же, после небольшой задержки. Русская локализация присутствует «из коробки».

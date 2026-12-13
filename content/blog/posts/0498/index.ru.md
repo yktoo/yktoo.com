@@ -26,7 +26,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/xurrs5luziwrwnp5efjq.
 
 По программе, согласованной с вузом его родителями, он должен был окончить этот курс за девять (!) месяцев, став таким образом самым юным выпускником университета в мире.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xurrs5luziwrwnp5efjq.jpg" "Лоран Симон в восьмилетнем возрасте." >}}
+![Лоран Симон в восьмилетнем возрасте.](https://res.cloudinary.com/yktoo/image/upload/blog/xurrs5luziwrwnp5efjq.jpg)
 
 Что именно случилось впоследствии, не вполне понятно.
 

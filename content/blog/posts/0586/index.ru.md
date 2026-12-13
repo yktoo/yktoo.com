@@ -20,7 +20,7 @@ imageCredit: "Фото: G.Lanting/Wikimedia/CC-BY-SA 4.0."
 
 Гимн Евросоюза занял первые места в рейтинге синглов [UK iTunes Charts](http://www.itunescharts.net/uk/) и в списке [бестселлеров британского Amazon](https://www.amazon.co.uk/gp/bestsellers/digital-music-track/).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/epiehhcdu6u0ljuyr20h.png" "Топ-10 синглов UK iTunes Charts." >}}
+![Топ-10 синглов UK iTunes Charts.](https://res.cloudinary.com/yktoo/image/upload/blog/epiehhcdu6u0ljuyr20h.png)
 
 {{< wiki "Симфония_№_9_(Бетховен)" "ru" "Девятая симфония Бетховена" >}}, последняя симфония композитора, также известная как «Ода к радости», с **1972** является официальным гимном Совета Европы, а с **1985**-го — Евросоюза.
 

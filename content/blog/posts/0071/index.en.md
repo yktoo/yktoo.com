@@ -20,4 +20,4 @@ My own solo guitar experience started just with "Still Got the Blues".
 
 R. I. P.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gr1ovmv6x4gn1ivqrnzl.jpg" "Gary Moore. Photo by Wikimedia." >}}
+![Gary Moore. Photo by Wikimedia.](https://res.cloudinary.com/yktoo/image/upload/blog/gr1ovmv6x4gn1ivqrnzl.jpg)

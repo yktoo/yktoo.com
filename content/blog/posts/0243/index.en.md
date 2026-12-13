@@ -22,7 +22,7 @@ But screw the ratio! We're going to be looking at a 75" monster **Samsung UE75HU
 
 This is one of Samsung's biggest TVs available on the mass market at the moment. Its big brothers are curved 78" models [78JU7500](http://www.samsung.com/us/video/tvs/UN78JU7500FXZA) and [78HU9000](http://www.samsung.com/us/video/tvs/UN78HU9000FXZA), and the hyper-monster [85HU7500](http://www.samsung.com/nl/consumer/tv-audio-video/televisions/uhd-tv/UE85HU7500LXXN) with 85" diagonal, but these are far from being affordable (85 inch model is ten thousand euros).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p2m7bcrlfvpq0811.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/p2m7bcrlfvpq0811.jpg)
 
 This is a (nearly) complete review of the television from a user's perspective. The review is split to several chapters as it'd be too bulky otherwise.
 
@@ -119,66 +119,66 @@ As one might notice, it's packed with features. It's very unlikely you'll ever b
 
 The cardboard box is enormous, some two metres long and one metre high.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r9u57ajhwayy3035.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/r9u57ajhwayy3035.jpg)
 
 Below it's shown beside a chair. It weighs more than fifty kilograms, so don't try to handle it alone. It's also only 25 cm thick, which makes it pretty unstable.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/61x844dzg1ut0306.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/61x844dzg1ut0306.jpg)
 
 Notice the small letters—the company spared five euros by not shipping an HDMI cable with a TV of five thousand. Shame on you, Samsung.
 
 The upper part of the box can be easily pulled up after removing plastic latches below.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3686nrcdiasw2038.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3686nrcdiasw2038.jpg)
 
 The LED panel is held in place solely by the foam inserts at the opposite corners, so it wouldn't be a good idea to unpack the device during an earthquake.
 
 After removing the unnecessary inserts, we pull out an accessory box and both parts of the stand.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l98uz7cwi2711357.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/l98uz7cwi2711357.jpg)
 
 This is the complete box contents: two remotes (with batteries, luckily), plastic inserts for a VESA mount, a power cable, an IR blaster, a CI+ adapter, two pairs of 3D glasses and a user's manual. No HDMI cable indeed, hmmm…
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5sf4j3pmusx73457.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5sf4j3pmusx73457.jpg)
 
 Let's start by temporarily fixing the TV on the stand. Upon connecting the device to the power, the first thing you notice is noise produced by a cooling fan. Yes, there is a fan in the TV, and you can hear it.
 
 The welcome wizard first asks for an Internet connection. You can choose between Ethernet and wireless, which are both built in.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/phg7xsnsy54a2908.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/phg7xsnsy54a2908.jpg)
 
 After a few other screens with stuff like license agreement and privacy policy, you're asked to connect the IR Extender, a tiny puck-shaped box with a wire having a 3.5 mm jack at the other end.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8l9prjm1oncx3069.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8l9prjm1oncx3069.jpg)
 
 The jack is to be plugged into a special output at TV's back, whereas the extender has to be placed in front of your set-top box:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vg59w2tjyfzu2355.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vg59w2tjyfzu2355.jpg)
 
 With this extender the TV can control the set-top box and other devices, by switching them on and off, changing channels and bringing up the TV guide. Which is quite handy.
 
 The tenth, final screen promises that the device will get smarter with every passing day.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v8a9vfk4boq63252.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/v8a9vfk4boq63252.jpg)
 
 ## The look {#look}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k8lg101j3h1f1486.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/k8lg101j3h1f1486.jpg)
 
 The monster looks pretty stylish. A very thin metal framing and no controls on the face side whatsoever. The foot made of pure aluminium weighs seven (!) kilos.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0sooctchdbfn2884.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0sooctchdbfn2884.jpg)
 
 At the same time, the panel is incredibly thin, only 38 mm (1.5") without the stand.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s8409dnvst210506.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/s8409dnvst210506.jpg)
 
 Right below the screen there's a blue operation indicator. It can be configured via the TV's menu to be always on, always off or on when the TV is on:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2s3vkssma2c93374.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/2s3vkssma2c93374.jpg)
 
 The back side of the device: a connector area on the left, four VESA mount holes in the middle and a power cable socket on the right. There is also a tiny joystick in the bottom left corner, which can be used to control the TV without a remote.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dsxau4dxvrpn1907.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/dsxau4dxvrpn1907.jpg)
 
 *Next:* [Part two. Connect and control](0244)

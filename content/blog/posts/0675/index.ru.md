@@ -23,6 +23,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/fug856xtdifdljidtusg.
 
 В нашем хаутенском {{< fl "Albert Heijn" >}} туалетной бумаги, кстати, сколько угодно. А вот с чипсами полный швах:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fug856xtdifdljidtusg.jpg" "Отдел с чипсами в Albert Heijn." >}}
+![Отдел с чипсами в Albert Heijn.](https://res.cloudinary.com/yktoo/image/upload/blog/fug856xtdifdljidtusg.jpg)
 
 Вот как теперь жить?

@@ -19,7 +19,7 @@ places:
 
 Потом наступила очередь главного события вечера: в Амстердамском театре [Carré](http://www.theatrecarre.nl/) выступала труппа Большого театра с балетом «Спартак».
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/93a3xjg5tcx42983.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/93a3xjg5tcx42983.jpg)
 
 <!--more-->
 

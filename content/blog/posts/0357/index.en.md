@@ -35,7 +35,7 @@ So if you're curious how this all comes to existence—grab your chance!
 
 Believe it or not, but building the website is utterly simple. You only need to [install Hugo](https://gohugo.io/getting-started/installing/). Then just run `hugo` at the project root:
 
-{{< imgfig "hugo-screencast.gif" "It's that simple!" >}}
+![It's that simple!](hugo-screencast.gif)
 
 Or, you can use `hugo server` to bring up a local web server with a fully functional local copy of the site.
 

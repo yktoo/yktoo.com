@@ -41,7 +41,7 @@ series: music
 
 ## Состав
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yws4kajxmiuojwbd6fek.jpg" "Фото: 4Front/Facebook." >}}
+![Фото: 4Front/Facebook.](https://res.cloudinary.com/yktoo/image/upload/blog/yws4kajxmiuojwbd6fek.jpg)
 
 * {{< fl "Zak Rizvi" >}} — гитара, клавишные
 * {{< fl "Joe Bergamini" >}} — ударные

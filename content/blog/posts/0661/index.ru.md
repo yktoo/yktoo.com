@@ -48,7 +48,7 @@ series: coronavirus
 
 Снек-бар в деревне {{< fl "Borne" >}} защищается от коронавируса пластиковой плёнкой, отделяющей работников от покупателей:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bjb8z1itr9oepnkvbgos.jpg" "Кафетерий в Borne. Фото: RTV Oost." >}}
+![Кафетерий в Borne. Фото: RTV Oost.](https://res.cloudinary.com/yktoo/image/upload/blog/bjb8z1itr9oepnkvbgos.jpg)
 
 На вопросы корреспондента {{< fl "RTV Oost" >}} сотрудники отвечать не пожелали.
 

@@ -33,7 +33,7 @@ imageCredit: "Фото: Martin Koitmäe/Wikimedia/CC-BY-SA 4.0."
 
 А **15** февраля был самым тёплым «днём свитера» — в так называемый {{< fl "warmetruiendag" >}} нужно выключать отопление и теплее одеваться, чтобы помочь в борьбе с глобальным потеплением — однако же в тот день было **+17 °C**, для чего, пожалуй, была более уместна летняя одежда.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dkc5vfzrjuugakptocg4.jpg" "Парк Griftpark в Утрехте, февраль 2019 г. Фото: RTV Utrecht." >}}
+![Парк Griftpark в Утрехте, февраль 2019 г. Фото: RTV Utrecht.](https://res.cloudinary.com/yktoo/image/upload/blog/dkc5vfzrjuugakptocg4.jpg)
 
 ## Время фотографий
 

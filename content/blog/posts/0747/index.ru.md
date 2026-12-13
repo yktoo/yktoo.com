@@ -25,7 +25,7 @@ imageCredit: "Фото: [NOS/Nieuwsuur](https://nos.nl/nieuwsuur/artikel/2333908
 
 Беренд-Ян Босх ({{< fl "Berend-Jan Bosch" >}}), вирусолог из Утрехтского университета, утверждает, что «две или три» крупных фармацевтических компании готовы инвестировать миллионы в обнаруженное ими потенциальное лекарство от {{< fl "SARS-CoV-2" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/finotdjbpdhvujhekt21.jpg" "Беренд-Ян Босх. Фото: [NOS/Nieuwsuur](https://nos.nl/nieuwsuur/artikel/2333908-interesse-van-grote-farmaceuten-in-nederlandse-vondst-tegen-corona-infectie.html)." >}}
+![Беренд-Ян Босх. Фото: [NOS/Nieuwsuur](https://nos.nl/nieuwsuur/artikel/2333908-interesse-van-grote-farmaceuten-in-nederlandse-vondst-tegen-corona-infectie.html).](https://res.cloudinary.com/yktoo/image/upload/blog/finotdjbpdhvujhekt21.jpg)
 
 Лекарство создано на основе найденных исследователями антител, о чём они уже [объявляли](https://nos.nl/artikel/2327076-wetenschappers-rotterdam-en-utrecht-claimen-vondst-antilichaam-tegen-corona.html) в марте, а недавно их статья [вышла](https://www.nature.com/articles/s41467-020-16256-y) в авторитетном научном журнале {{< fl "Nature" >}}.
 

@@ -17,14 +17,14 @@ Yet there is a blunder now and then.
 
 Here's a board in a waterpark which discourages sharing Googles:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kz7wlv4i0liccypeha9f.jpg" "Do not share Googles!" >}}
+![Do not share Googles!](https://res.cloudinary.com/yktoo/image/upload/blog/kz7wlv4i0liccypeha9f.jpg)
 
 Which is obviously meant to be "goggles" but nonetheless funny. There's also an extra *should* further on.
 
 Another funny typo: *braek time*:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pe3sfkxfaoohvdgwhxmu.jpg" "Braek time!" >}}
+![Braek time!](https://res.cloudinary.com/yktoo/image/upload/blog/pe3sfkxfaoohvdgwhxmu.jpg)
 
 This is no typo, but I personally doubt "creptastic" is a good name for a restaurant:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cfzlclzmnhnko6cowumd.jpg" "Creptastic." >}}
+![Creptastic.](https://res.cloudinary.com/yktoo/image/upload/blog/cfzlclzmnhnko6cowumd.jpg)

@@ -38,7 +38,8 @@ So I found out, for instance, that the indicator is also popular with old Ubuntu
       * **13.10** ({{< fl "Saucy Salamander" >}})
       * **14.04** LTS ({{< fl "Trusty Tahr" >}}) — tested in Trusty Alpha 2.
 * A default program icon has been added. It will be picked up in the case a non-standard desktop theme is used. I've turned up the contrast a little bit to make it work with both light and dark themes:
-  {{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/64k0x3l8omtq0538.png" >}}
+
+  ![](https://res.cloudinary.com/yktoo/image/upload/blog/64k0x3l8omtq0538.png)
 
 ## Installation
 

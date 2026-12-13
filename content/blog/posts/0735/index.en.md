@@ -17,12 +17,12 @@ What would you first think if you see a package titled {{< fl "Worst trio" >}} i
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qj9hy5qycawsvgo0wkbv.jpg" "Worst trio." >}}
+![Worst trio.](https://res.cloudinary.com/yktoo/image/upload/blog/qj9hy5qycawsvgo0wkbv.jpg)
 
 You will perhaps link the title to the picture of three complacent chefs right above it, apparently worst of their sort.
 
 Well, to your disappointment it's actually translated from Dutch as "Sausage trio". Because that's what it is, three sorts of sausages in a single packaging.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ism1aymarx0bauxbigyz.jpg" "Worst trio." >}}
+![Worst trio.](https://res.cloudinary.com/yktoo/image/upload/blog/ism1aymarx0bauxbigyz.jpg)
 
 And I wonder if the title has been chosen deliberately…

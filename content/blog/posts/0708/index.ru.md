@@ -19,7 +19,7 @@ imageCredit: "Фото: Groninger Museum."
 
 Картина принадлежит Музею Гронингена и была единственной работой Ван Гога в его коллекции. {{< fl "Singer" >}} позаимствовал её для временной экспозиции.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1585583247/blog/kjblu8b3unwyw9gujwht.jpg" "Lentetuin, de pastorietuin te Nuenen in het voorjaar. Фото: Groninger Museum." >}}
+![Lentetuin, de pastorietuin te Nuenen in het voorjaar. Фото: Groninger Museum.](https://res.cloudinary.com/yktoo/image/upload/v1585583247/blog/kjblu8b3unwyw9gujwht.jpg)
 
 ## Взлом
 

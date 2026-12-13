@@ -47,7 +47,7 @@ software: ymuse
 
 [Jeppe Zapp](https://github.com/mrzapp) нарисовал новую иконку приложения (ему не нравился [бокал с мартини](https://res.cloudinary.com/yktoo/image/upload/t_s640/blog/wlfb8v23knjqaefztiwg.png)), на которой явственно присутствует муза (женского, кстати, пола, никаких тут «Муза №1» и «Муза №2»):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1696435031/blog/kk4yvcrmub7dmqq25tc7.png" "Муза Ymuse." >}}
+![Муза Ymuse.](https://res.cloudinary.com/yktoo/image/upload/v1696435031/blog/kk4yvcrmub7dmqq25tc7.png)
 
 Также тут недвусмысленно присутствует отсылка к автору в виде буквы «`Y`».
 
@@ -57,7 +57,8 @@ software: ymuse
 
 [Willem 14mRh4X0r](https://github.com/14mRh4X0r) проявил инициативу и [сделал](https://github.com/yktoo/ymuse/pull/80) упрощённый вариант драг-н-дропа, поддерживающий перетаскивание отдельных треков, — что, конечно же, намного лучше, чем ничего:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1696433931/blog/holgvagxkhixsyd0wiwr.gif" "Драг-н-дроп в Ymuse в действии." "border shadow" >}}
+![Драг-н-дроп в Ymuse в действии.](https://res.cloudinary.com/yktoo/image/upload/v1696433931/blog/holgvagxkhixsyd0wiwr.gif)
+{.border .shadow}
 
 Реализация перетаскивания нескольких треков пока ждёт своего героя.
 
@@ -65,7 +66,8 @@ software: ymuse
 
 Тоже совершенно логичная фича для аудиоплеера. {{< fl "MPD" >}} поддерживает два отдельных переключателя: «повтор» и «одиночный», но, чтобы не размножать кнопки, я решил совместить их в одной — кнопка «Повтор» получила дополнительное состояние *одиночный*:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1696433931/blog/jqglm5zj1xt3s3kqe2dc.gif" "Режим повтора всех или одного трека." "border shadow" >}}
+![Режим повтора всех или одного трека.](https://res.cloudinary.com/yktoo/image/upload/v1696433931/blog/jqglm5zj1xt3s3kqe2dc.gif)
+{.border .shadow}
 
 ## Установка
 

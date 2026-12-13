@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1792221340/blog/s2jaaqe9e1cgjjjmauqy.jpg" "AI-generated image." >}}
+![AI-generated image.](https://res.cloudinary.com/yktoo/image/upload/v1792221340/blog/s2jaaqe9e1cgjjjmauqy.jpg)
 
 > <i class="fas fa-info-circle"></i> You can follow relevant news in the [Comentario blog](/series/comentario) or via {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -40,7 +40,8 @@ The most visible change in the Administration UI is that toasts, the messages th
 
 A notice shows up where it's relevant: on the page it applies to, globally in the Control Center, or, for things that require your attention right away, in a modal dialog. Errors and warnings are scrolled into view, so they can't go *unnoticed*, and a dismissed notice stays dismissed for that user.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1792225177/blog/bb53n21rod8cczjuuqt5.png" "Example of an error notice." "border shadow" >}}
+![Example of an error notice.](https://res.cloudinary.com/yktoo/image/upload/v1792225177/blog/bb53n21rod8cczjuuqt5.png)
+{.border .shadow}
 
 Routine confirmations no longer need a message at all: a successfully completed action now briefly displays a tick on the button you've just clicked.
 
@@ -48,7 +49,8 @@ Routine confirmations no longer need a message at all: a successfully completed 
 
 Notices also tell you when a new Comentario version is available, and the number of pending Control Center notices is shown on the User button in the navbar.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1792225049/blog/lwtfamejb6o97ovztbkd.png" "Upgrade Available notice." "border shadow" >}}
+![Upgrade Available notice.](https://res.cloudinary.com/yktoo/image/upload/v1792225049/blog/lwtfamejb6o97ovztbkd.png)
+{.border .shadow}
 
 ### Webhooks
 
@@ -56,23 +58,27 @@ Comentario can now notify your own services of what's happening on a domain via 
 
 This turns Comentario into an event source for the rest of your stack: a new comment can land in a chat channel, kick off a static site rebuild, or feed a moderation queue of your own, all without polling the API.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1792222560/blog/zgia4q7wk271vszerfyt.png" "Comentario webhook properties." "border shadow" >}}
+![Comentario webhook properties.](https://res.cloudinary.com/yktoo/image/upload/v1792222560/blog/zgia4q7wk271vszerfyt.png)
+{.border .shadow}
 
 Webhooks are registered per domain by its owner, via the new **Webhooks** button in the domain properties. Each webhook gets its own signing secret for verifying deliveries, and a test (`ping`) delivery tells you right away whether your endpoint is reachable and accepts what Comentario sends. Commenters' personal data (email, IP address, and country) is never included in the payload.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1792222713/blog/gzpy7fs6mi02opbfssg5.png" "Webhook delivery details." "border shadow" >}}
+![Webhook delivery details.](https://res.cloudinary.com/yktoo/image/upload/v1792222713/blog/gzpy7fs6mi02opbfssg5.png)
+{.border .shadow}
 
 ### Audit log
 
 The new [audit log](https://docs.comentario.app/en/kb/audit-log/) records administrative and security-relevant actions on the instance: who signed in (or failed to), who changed domain settings, who moderated a comment, who banned a user, and so on.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1792223030/blog/ieh1nje4v8uwwe4l9oxq.png" "Comentario audit log." "border shadow" >}}
+![Comentario audit log.](https://res.cloudinary.com/yktoo/image/upload/v1792223030/blog/ieh1nje4v8uwwe4l9oxq.png)
+{.border .shadow}
 
 The log is append-only, cleaned up automatically after the [retention period](https://docs.comentario.app/en/legal/privacy/#addendum-i-data-cleanup-policy), and a user's personal data is scrubbed from it when their [account is deleted](https://docs.comentario.app/en/legal/account-removal/), making it GDPR-compliant.
 
 Its entries can also be filtered by multiple criteria, such as object type, action, outcome, used authentication method, correlation ID (an identifier used for grouping related entries, so it's easy to connect a reported error with what happened on the server), and others.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1792223279/blog/j4lxhvxjc7rtgfeefwfy.png" "Audit log with filter applied." "border shadow" >}}
+![Audit log with filter applied.](https://res.cloudinary.com/yktoo/image/upload/v1792223279/blog/j4lxhvxjc7rtgfeefwfy.png)
+{.border .shadow}
 
 ### Accessibility
 

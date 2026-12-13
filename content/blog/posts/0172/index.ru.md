@@ -15,7 +15,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/mpqjmsqdjwkt1692.jpg"
 
 После множества рассказов о хамоне (испанском свином окороке), прочитанных [у Алекса Экслера](https://www.google.ru/search?q=хамон+site%3Aexler.ru), мне тоже захотелось попробовать этот ~~странный~~ особенный деликатес. Тут и товар подходящий в магазине подвернулся: {{< fl "Villar Jamon Serrano Reserva" >}}, вес около 7 кг, цена € 49,95. Знакомство с хамоном как раз рекомендуется начинать с дешёвых сортов.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mpqjmsqdjwkt1692.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mpqjmsqdjwkt1692.jpg)
 
 <!--more-->
 
@@ -27,92 +27,92 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/mpqjmsqdjwkt1692.jpg"
 
 1. Разделочная доска [Boholmen](http://www.ikea.com/nl/nl/catalog/products/90115544/) (€ 8,99 в ИКЕА):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yaiepqxin3mo0401.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/yaiepqxin3mo0401.jpg)
 
 2. Полотенцесушитель из нержавеющей стали [Grundtal](http://www.ikea.com/nl/nl/catalog/products/80047895/) (€ 9,99 в ИКЕА):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f28sy0lf72d23104.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/f28sy0lf72d23104.jpg)
 
 3. Хомут для выхлопной трубы ∅ 52 мм «Безымянный», найденный в местном хозмаге (€ 2,49):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/swpwgfvvdxoj1228.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/swpwgfvvdxoj1228.jpg)
 
 Сначала берём разделочную доску:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8o1oi4r8mw431216.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8o1oi4r8mw431216.jpg)
 
 И сверлим два отверстия ∅ 6 мм на расстоянии 70 мм друг от друга вдоль короткой стороны доски, симметрично относительно её центральной оси:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ggnilkk6jd9f1511.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ggnilkk6jd9f1511.jpg)
 
 Потом устанавливаем в дрель пёрку ∅ 16 мм:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/48iwlfdi1m6d0818.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/48iwlfdi1m6d0818.jpg)
 
 И делаем углубления с тыльной (нижней) стороны доски (края углубления можно после этого обработать наждачной бумагой, чтобы удалить заусенцы):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e7d6f8od6wxv1791.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/e7d6f8od6wxv1791.jpg)
 
 Теперь берём боковой кронштейн от полотенцесушителя (я взял правый, но это непринципиально):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/db6ya5nnoz872526.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/db6ya5nnoz872526.jpg)
 
 Ножовкой по металлу отрезаем часть с двумя отверстиями от длинного его лепестка. Углы тоже срезаем (под 45°) и скругляем напильником:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/921u9vxohkwv0017.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/921u9vxohkwv0017.jpg)
 
 После финальной обработки и шлифовки деталь выглядит так:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gs96hpy1fsxg2236.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/gs96hpy1fsxg2236.jpg)
 
 Закрепляем штанги полотенцесушителя винтами М6, проложив соответствующие шайбы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s553f76a1bh43371.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/s553f76a1bh43371.jpg)
 
 С верхней стороны доски подкладываем свежесделанную планку под штанги:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/96ltje9b9zip2078.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/96ltje9b9zip2078.jpg)
 
 Настала очередь оставшейся части бокового кроншейна полотенцесушителя. По счастливому совпадению, расстояние между отверстиями для крепления на стену точно такое же, как и между штангами: 70 мм. От детали нужно отрезать ножовкой основную часть лепестка — так, чтобы остался уголок длиной 6-7 мм.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/87z8r88n2yqf2351.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/87z8r88n2yqf2351.jpg)
 
 Точно в центре кронштейна маркером для CD размечаем два «зуба»:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ffb471sflzcx2441.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ffb471sflzcx2441.jpg)
 
 Несколько взмахов ножовкой и доводка напильником или надфилем:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oe8gvg5xndfd2348.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/oe8gvg5xndfd2348.jpg)
 
 Теперь нужно сделать отверстия для хомута. В моей версии расстояние между ними оказалось 60 мм, из-за чего пришлось «подвинуть» отверстия для штанг, просверлив рядом по дополнительному отверстию и соединив их с основными. Края отверстий хомута обрабатываются зенкером:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4jlfjz5s7ztz0766.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/4jlfjz5s7ztz0766.jpg)
 
 После этого шкурим и шлифуем получившуюся деталь.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/197ea59sge6e0416.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/197ea59sge6e0416.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5iso2ngn0zyj2804.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5iso2ngn0zyj2804.jpg)
 
 Собираем верхний узел держателя:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3nc8ty3keris2658.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3nc8ty3keris2658.jpg)
 
 С противоположной стороны доски на её центральной оси сверлим отверстие ∅ 2 мм и вкручиваем шуруп-саморез 4×35 мм, который будет держать основание окорока:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wyx2w0sg5m6c0394.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/wyx2w0sg5m6c0394.jpg)
 
 Вот, собственно, и всё. Хамонера в сборе:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/glfjmtxevybj3013.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/glfjmtxevybj3013.jpg)
 
 Время для полевых испытаний. Торжественно закрепляем хамон и хорошенько затягиваем хомут. Конструкция зажима не самая удобная (необходимо использовать гаечный ключ), но тем не менее довольно надёжная. К тому же хамон закрепляется в держателе обычно не на один день, так что не страшно потратить пару лишних минут на его фиксацию.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5fy2l8kfmxcu3240.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5fy2l8kfmxcu3240.jpg)
 
 И вот — финальный результат:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jgrg267ezsly0950.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/jgrg267ezsly0950.jpg)
 
 Основание покоится на шурупе. В целом конструкция получилась довольно жёсткая и устойчивая, во многом благодаря трёхкилограммовой доске в основании. Возможно, из-за длинных штанг копыто фиксируется несколько высоковато, но это нисколько не мешает. Кроме того, благодаря этому держатель занимает меньше места на столе.

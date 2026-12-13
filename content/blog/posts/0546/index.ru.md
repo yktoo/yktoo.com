@@ -18,7 +18,7 @@ imageCredit: "Фото: Леонид Каганов."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ylmknsiupsc44auamrpw.jpg" "Постер анонса. Фото: Леонид Каганов." >}}
+![Постер анонса. Фото: Леонид Каганов.](https://res.cloudinary.com/yktoo/image/upload/blog/ylmknsiupsc44auamrpw.jpg)
 
 Желающим поучаствовать нужно связаться с Андреем Шитовым по {{< fl "WhatsApp" >}}-номеру `+31-652-534-593`.
 

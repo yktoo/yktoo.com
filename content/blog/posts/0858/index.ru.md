@@ -20,7 +20,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1673351204/blog/jfsmohzda
 
 ## Решение CVDM
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1673351204/blog/jfsmohzdalzd80hsbbxp.png" "Логотип ТВ «Дождь»." >}}
+![Логотип ТВ «Дождь».](https://res.cloudinary.com/yktoo/image/upload/v1673351204/blog/jfsmohzdalzd80hsbbxp.png)
 
 > Телеканал Дождь получил европейскую лицензию на вещание. Она выдана медиарегулятором Нидерландов на пять лет. Это означает, что Дождь может вернуться в кабельные сети, из которых телеканал был отключен в связи с отзывом лицензии по решению латвийского Национального совета по электронным СМИ ({{< fl "NEPLP" >}}) от 6 декабря.
 >
@@ -30,12 +30,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1673351204/blog/jfsmohzda
 
 Как оказывается, *дождевики* и сами времени зря не теряли и запросили лицензию в нидерландском {{< fl "CVDM" >}} (Комиссариат по вопросам медиа) в тот же самый день, **6** декабря. А **22** декабря компания {{< fl "TVR Studios B.V." >}} уже [получила](https://yktoo.me/fovtTY) официальное разрешение на вещание под брендом {{< fl "TV Rain" >}}. В нём же, кстати, упоминается и отзыв лицензии латвийским регулятором.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1673353255/blog/fybyuivv5essmmcom54t.png" "Решение голландского Комиссариата по вопросам медиа (CVDM) по «Дождю» (первая страница)." "border rounded" >}}
+![Решение голландского Комиссариата по вопросам медиа (CVDM) по «Дождю» (первая страница).](https://res.cloudinary.com/yktoo/image/upload/v1673353255/blog/fybyuivv5essmmcom54t.png)
+{.border .rounded}
 
 ## F@ck This Job
 
 Мы лишь недавно посмотрели фильм-антологию «Дождя» [F@ck This Job](https://yktoo.me/fuckthisjob) и изрядно впечатлились тем, через что пришлось пройти его героям. При этом сюжет фильма останавливается за пару лет до войны и перипетий с изгнанием редакции сначала из России, а потом и из Латвии.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1673355488/blog/yvwvtowpfvakrex5a6es.jpg" "Фильм F@ck This Job. Изображение: www.fckthisjob.net." >}}
+![Фильм F@ck This Job. Изображение: [www.fckthisjob.net](https://www.fckthisjob.net).](https://res.cloudinary.com/yktoo/image/upload/v1673355488/blog/yvwvtowpfvakrex5a6es.jpg)
 
 Так что я искренне рад и очередной возможности «Дождю» возродиться, и тому обстоятельству, что мы теперь будем земляками. Мои поздравления редакции телеканала!

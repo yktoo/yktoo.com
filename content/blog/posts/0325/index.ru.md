@@ -16,7 +16,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/s6gln87u7yhm3357.jpg"
 
 Итого: шестьдесят часов *индивидуальных* уроков (30 двухчасовых занятий), и бессчётное количество часов домашней работы. Результат оказался для меня несколько неожиданным — уровень **C1**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s6gln87u7yhm3357.jpg" "Сертификат C1 по нидерландскому языку." >}}
+![Сертификат C1 по нидерландскому языку.](https://res.cloudinary.com/yktoo/image/upload/blog/s6gln87u7yhm3357.jpg)
 
 **C1** («профессиональное владение») находится выше всех стандартных уровней, на которые здесь учат иностранцев (**A1**, **A2**, **B1** и **B2**). Согласно {{< wiki "Общеевропейские_компетенции_владения_иностранным_языком" "ru" "CEFR" >}}, он означает способность работать со сложными, специализированными текстами по незнакомой тематике, и ему соответствует около 10% населения. Выше него в {{< fl "CEFR" >}} только **C2**, «уровень владения в совершенстве».
 
@@ -24,12 +24,12 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/s6gln87u7yhm3357.jpg"
 
 В рамках этого курса я перевёл (и вычитал с преподавателем) [несколько постов](nl;/blog/archive) и почти закончил учебник [Nederlands naar perfectie](https://shop.coutinho.nl/store_nl/nederlands-naar-perfectie.html) («Нидерландский язык [на пути] к совершенству»):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g7iprcv2jm4m1000.jpg" "Книга «Nederlands naar perfectie»." >}}
+![Книга «Nederlands naar perfectie».](https://res.cloudinary.com/yktoo/image/upload/blog/g7iprcv2jm4m1000.jpg)
 
 Удовольствие это, кстати, не из дешёвых. ING курс обошёлся примерно в **€80/час** — что, в принципе, нормальная местная такса за индивидуальные занятия.
 
 Ну и самое главное: огромная благодарность моему замечательному преподавателю [Nanouk Sabel](https://www.linkedin.com/in/nanouksabel/), продемонстрировавшей замечательные терпение и дотошность и не давшей мне потерять мотивацию и интерес к изучению голландского языка в течение всего этого времени!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0rkf6jvmaisf0934.jpg" "Nanouk Sabel." >}}
+![Nanouk Sabel.](https://res.cloudinary.com/yktoo/image/upload/blog/0rkf6jvmaisf0934.jpg)
 
 В данный момент она преподаёт нидерландский и шведский (она наполовину голландка, наполовину шведка) в [Elycio Talen](http://elyciotalen.nl/), и я смело рекомендую её всем нуждающимся. По её словам, в данный момент она загружена почти полностью, но вдруг вам повезёт.

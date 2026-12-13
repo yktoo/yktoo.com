@@ -48,7 +48,7 @@ series: music
 
 ## Состав
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dgxonfgsv59giyqucoyq.jpg" "Фото: Ostura." >}}
+![Фото: Ostura.](https://res.cloudinary.com/yktoo/image/upload/blog/dgxonfgsv59giyqucoyq.jpg)
 
 * {{< fl "Elia Monsef" >}} — вокал
 * {{< fl "Danny Bou-Maroun" >}} — клавишные, окрестровка

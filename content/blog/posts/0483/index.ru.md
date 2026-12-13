@@ -21,7 +21,7 @@ imageCredit: "Фото: eneco.nl."
 
 Ранее появлялись сведения, что в покупке {{< fl "Eneco" >}} были также заинтересованы {{< fl "Shell" >}} и {{< fl "Rabobank" >}}, предлагавшие за неё **€ 3 млрд**, но это предложение было побито японцами.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xutkcc9ajb8odbpjlbsx.jpg" "Фото: eneco.nl." >}}
+![Фото: eneco.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/xutkcc9ajb8odbpjlbsx.jpg)
 
 Текущими владельцами энергокомпании являются **44** нидерландских муниципалитета, крупнейшими долями из них владеют хементы Роттердама (**31,7%** акций), Гааги (**16,6%**) и Дордрехта (**9,1%**). После сделки {{< fl "Mitsubishi" >}} получит **80%**, а {{< fl "Chubu" >}} — **20%** всех акций {{< fl "Eneco" >}}.
 

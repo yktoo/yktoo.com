@@ -30,4 +30,4 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/5e9abeijm80y2461.png"
 
 > Нам следует очень надеяться, на то лучшее, что осталось после Джобса, и что его последователи будут намного менее компетентны. Тим Кук — это, конечно, не охрипший фигляр Стив Баллмер, но в то же время у него не было замечено чутья провидца или опасной харизмы, которыми Джобс мастерски владел. Без магии Джобса культ Apple, вероятнее всего, ослабнет. Будем надеяться, что с ним уменьшится и опасность нашей свободе.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5e9abeijm80y2461.png" "Image ©Jonathan Mak" >}}
+![Image ©Jonathan Mak](https://res.cloudinary.com/yktoo/image/upload/blog/5e9abeijm80y2461.png)

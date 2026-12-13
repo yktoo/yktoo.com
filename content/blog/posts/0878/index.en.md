@@ -47,7 +47,7 @@ Now a bit more details on the above.
 
 [Jeppe Zapp](https://github.com/mrzapp) has generously offered his help with designing a new application icon (seemingly, he wasn't so much into the [martini glass](https://res.cloudinary.com/yktoo/image/upload/t_s640/blog/wlfb8v23knjqaefztiwg.png) metaphor), one actually featuring a muse:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1696435031/blog/kk4yvcrmub7dmqq25tc7.png" "Ymuse's muse." >}}
+![Ymuse's muse.](https://res.cloudinary.com/yktoo/image/upload/v1696435031/blog/kk4yvcrmub7dmqq25tc7.png)
 
 The icon also unambiguously hints at the author by the means of the letter `Y`.
 
@@ -57,7 +57,8 @@ It used to be a common request that Ymuse should support drag-n-drop. Its implem
 
 Fortunately, [Willem 14mRh4X0r](https://github.com/14mRh4X0r) took the initiative and [implemented](https://github.com/yktoo/ymuse/pull/80) a simplified drag-n-drop version that supports single tracks only. Which is decidedly better than nothing:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1696433931/blog/holgvagxkhixsyd0wiwr.gif" "Drag-n-drop in Ymuse in action." "border shadow" >}}
+![Drag-n-drop in Ymuse in action.](https://res.cloudinary.com/yktoo/image/upload/v1696433931/blog/holgvagxkhixsyd0wiwr.gif)
+{.border .shadow}
 
 As for dragging multiple tracks, Ymuse is still waiting for a hero (or my free time).
 
@@ -65,7 +66,8 @@ As for dragging multiple tracks, Ymuse is still waiting for a hero (or my free t
 
 Also being a commonplace feature for an audio player, single-track repeat leverages the two separate MPD options: `repeat` and `single`. To keep the UI plain and simple, I decided to combine them into one by adding a third state to the Repeat button:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1696433931/blog/jqglm5zj1xt3s3kqe2dc.gif" "Repeat **all** or **single**." "border shadow" >}}
+![Repeat **all** or **single**.](https://res.cloudinary.com/yktoo/image/upload/v1696433931/blog/jqglm5zj1xt3s3kqe2dc.gif)
+{.border .shadow}
 
 ## Installation
 

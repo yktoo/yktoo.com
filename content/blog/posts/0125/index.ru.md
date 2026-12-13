@@ -15,7 +15,7 @@ places:
 
 9 ноября 2011 в нашем «городском кафе „Блюститель‟» ([Stadscafé de Observant](http://www.observant.nl/)) состоялся концерт джазового гитариста Мартайна ван Итерсона ([Martijn van Iterson](http://www.martijnvaniterson.com/)) и группы «Бейтс Бразерс» ([The Beets Brothers](http://www.beetsbrothers.nl/)).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ui2i68d3opl73136.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ui2i68d3opl73136.jpg)
 
 <!--more-->
 
@@ -25,7 +25,7 @@ places:
 
 Уж и не знаю, то ли это клиническое высокомерие, то ли просто человек неконтактен и замкнут. А во время выступления, пока в его партии была пауза, он вдруг, похоже, хохмы ради, начал снимать публику на камеру своего мобильника:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1ej2ic1l0p1e0163.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/1ej2ic1l0p1e0163.jpg)
 
 Так или иначе, музыканты были на высоте, особенно неистов был пианист. На видео ниже можно наблюдать его неподдельную экспрессию; после его соло стоявший рядом со мной голландец не выдержал и ткнул меня в бок: «Это просто праздник какой-то, скажи?!» (на видео это тоже слышно).
 

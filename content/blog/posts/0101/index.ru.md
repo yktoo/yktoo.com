@@ -36,19 +36,19 @@ places:
 
 Все кинкобристы — молодые парни. Вокалист всячески заводил публику:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5ll317trbc081828.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5ll317trbc081828.jpg)
 
 Ещё у них флегматичный басист:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/81xhhpokepam1936.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/81xhhpokepam1936.jpg)
 
 Гитарист, усиленно делавший серьёзный вид:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/drcuw86cmfam1579.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/drcuw86cmfam1579.jpg)
 
 Неистовый ударник:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0hfllum9clzz2571.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0hfllum9clzz2571.jpg)
 
 Музыка у Кинкобры весьма незамысловатая, и стиль при этом варьируется в диапазоне от U2-подобного до рок-н-ролла с рэповым вокалом. Больше, собственно, добавить нечего, да и публика собралась явно не за этим.
 
@@ -62,75 +62,75 @@ places:
 
 После долгой паузы семейная артель вышла на сцену. Фронтмен {{< fl "Vincent Cavanagh" >}} заиграл вступление к {{< fl "Thin Air" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ytyyav4rdgz43336.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ytyyav4rdgz43336.jpg)
 
 Голос у Винсента очень характерный и довольно высокий, типичный фальцет. Даже не верится, что раньше они играли {{< fl "Doom Metal" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zet0la7aanue2943.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/zet0la7aanue2943.jpg)
 
 Его брат Daniel Cavanagh отлично играет на гитаре и поёт.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/56dh6sc3wiik3342.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/56dh6sc3wiik3342.jpg)
 
 Я всё смотрел и не верил своим глазам — та самая {{< fl "Anathema" >}}, которую я слушал часами, живая, передо мной на расстоянии вытянутой руки:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/76q32xsz1oqf3057.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/76q32xsz1oqf3057.jpg)
 
 Как и подобает настоящим профессионалам, которые просто играют, а не понтуются, музыканты были одеты без всяких претензий, однако бэк-вокалистка {{< fl "Lee Douglas" >}} меня удивила — она выглядела уж совсем обычно и просто:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/df2jvr55jgpn1857.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/df2jvr55jgpn1857.jpg)
 
 С другой стороны, пела она от этого ведь не хуже?
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o0k32q6qaboz2358.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/o0k32q6qaboz2358.jpg)
 
 Её брат {{< fl "John Douglas" >}} за ударной установкой:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qr9ndvmgqqpr0311.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/qr9ndvmgqqpr0311.jpg)
 
 Басист {{< fl "Jamie Cavanagh" >}} просил его не фоткать и вообще всё время держался в тени, но мы народ упрямый:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e3fl4xlix1d93427.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/e3fl4xlix1d93427.jpg)
 
 Клавишник {{< fl "Les Smith" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/otce0qa1b6ol1004.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/otce0qa1b6ol1004.jpg)
 
 Дэнни заводил публику, и пытался что-то говорить по-голландски, что выглядело забавно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7ah29f9tqrdt2316.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7ah29f9tqrdt2316.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vxph225g4rt60848.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vxph225g4rt60848.jpg)
 
 Публика заводилась и настолько хорошо подпевала группе, что я даже удивлялся. Дэнни заигрывал с детьми, дети показывали Дэнни «козу»:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vzez1jfbxp3h1312.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vzez1jfbxp3h1312.jpg)
 
 В перерывах между игрой он успевал подстраивать гитару:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3gdee3tnpd8c1570.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3gdee3tnpd8c1570.jpg)
 
 Подстраивал, видимо, по тюнеру у него в пульте, отключив гитару от комбика {{< fl "Hughes & Kettner" >}}, красиво светящегося в темноте:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tm9u030p0hny1975.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/tm9u030p0hny1975.jpg)
 
 Дым-машина стояла где-то прямо рядом с Джоном, что было очень забавно, так как казалось, что дымится сама ударная установка:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o2z6al9eq1w30133.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/o2z6al9eq1w30133.jpg)
 
 Винсент постоянно менял гитары, играя порой на акустике:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vni5qp7qd2hz2184.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vni5qp7qd2hz2184.jpg)
 
 Пир звука продолжался больше двух часов, но я этого не заметил.
 
 После того, как группа отыграла программу, их вызвали на бис. Дэнни сыграл номер в одиночку:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i50zowj0n5wb0772.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/i50zowj0n5wb0772.jpg)
 
 Ли, половину концерта просидевшая за кулисами, тоже не смогла остаться в стороне:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t0u3ad0jo3qr1333.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/t0u3ad0jo3qr1333.jpg)
 
 В сумме концерт длился более четырёх часов. Если учесть, что мы подъехали на час пораньше, чтобы занять места в партере, тренировка для ног получилась отличная.
 

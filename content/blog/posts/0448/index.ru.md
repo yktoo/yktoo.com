@@ -21,14 +21,14 @@ imageCredit: "Фото: sipa/Pixabay."
 
 ## Виды электровелосипедов
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eejfvkkhhkui8j0u60fq.jpg" "«Простой» e-bike. Фото: sipa/Pixabay." >}}
+![«Простой» e-bike. Фото: sipa/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/eejfvkkhhkui8j0u60fq.jpg)
 
 Электровелосипеды в Нидерландии подразделяются на две категории:
 
 * «Простые», не требующие прав и номерного знака — максимальная скорость, при которой работает электрический привод, [ограничена](https://www.rijksoverheid.nl/onderwerpen/fiets/vraag-en-antwoord/welke-regels-gelden-voor-mijn-elektrische-fiets-e-bike) **25 км/ч**, а мощность электромотора не должна превышать **250 Вт**.
 * {{< fl "Speed pedelec" >}}, приравниваемый правилами к мопеду, [может](https://www.rijksoverheid.nl/onderwerpen/bijzondere-voertuigen/vraag-en-antwoord/welke-regels-gelden-voor-speed-pedelec) развивать скорость до **45 км/ч**. Для него обязательны номерной знак, боковое зеркало на руле и шлем.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/koph07cfpakzjoclhw6r.jpg" "Speed pedelec. Фото: Bart van Vliet." >}}
+![Speed pedelec. Фото: Bart van Vliet.](https://res.cloudinary.com/yktoo/image/upload/blog/koph07cfpakzjoclhw6r.jpg)
 
 ## Лизинг
 

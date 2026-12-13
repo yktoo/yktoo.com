@@ -17,7 +17,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/do5e6yvsyl0shba3emy2.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/do5e6yvsyl0shba3emy2.jpg" "Моё рабочее место." >}}
+![Моё рабочее место.](https://res.cloudinary.com/yktoo/image/upload/blog/do5e6yvsyl0shba3emy2.jpg)
 
 Удобно это также тем, что, когда нужно, ноутбук отключается от пары кабелей и забирается с собой.
 
@@ -49,12 +49,12 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/do5e6yvsyl0shba3emy2.
 
 В настройках {{< fl "BIOS" >}} ноутбука есть опция «Включать при подаче питания» ({{< fl "Wake on AC" >}}). Если её активировать, то он станет включаться при включении адаптера питания в розетку или при подключении штеккера адаптера к ноутбуку:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qcdogrn0h2eamp6rcsve.jpg" "Настройки BIOS Dell XPS 13 9343." >}}
+![Настройки BIOS Dell XPS 13 9343.](https://res.cloudinary.com/yktoo/image/upload/blog/qcdogrn0h2eamp6rcsve.jpg)
 
 Бинго! Но выдёргивать вилку питания или, тем более, штеккер адаптера каждый раз муторно и чревато разболтанными разъёмами.
 
 В стационарном режиме ноутбук у меня работает от резервного блока питания, купленного на АлиЭкспрессе, который не особенно жалко. Я взял в руки паяльник и кусачки и врезал в *низковольтный* кабель выключатель от какой-то икеевской лампы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rnthrctwxyyaklq4k4nu.jpg" "Выключатель на шнуре питания ноутбука." >}}
+![Выключатель на шнуре питания ноутбука.](https://res.cloudinary.com/yktoo/image/upload/blog/rnthrctwxyyaklq4k4nu.jpg)
 
 Собственно, это всё! Теперь для включения ноутбука достаточно щёлкнуть выключателем туда-обратно — работает это просто железно.

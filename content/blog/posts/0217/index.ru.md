@@ -18,7 +18,7 @@ software: sound-switcher-indicator
 
 Наконец-то дошли руки выпустить обновление моего [Sound Switcher Indicator](/software/sound-switcher-indicator) — версия 1.2.0 позволяет выбирать не только входное/выходное устройство, а ещё и конкретный порт в нём:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bfeb1axtu3ki2057.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/bfeb1axtu3ki2057.png)
 
 <!--more-->
 

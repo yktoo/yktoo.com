@@ -22,13 +22,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/71f5vydx1e672802.jpg"
 
 Я склонен думать, что лучше жалеть о сделанных вещах, нежели о несделанных, поэтому, взвесив все [«за» и «против»](0309), решил действовать. 1 октября 2016 года на свет появился мой {{< fl "eenmanszaak" >}}. Роды, проходившие в [Торговой палате](https://www.kvk.nl/), оказались быстрыми и приятными, новорождённого нарекли туземным именем {{< fl "Yktoo Solutions" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/29qxi5jq3ilc0481.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/29qxi5jq3ilc0481.png)
 
 Вообще в качестве названия компании можно зарегистрировать что угодно, главное, чтобы оно не вводило в заблуждение и не повторяло какое-либо из существующих. Вводящими в заблуждение считаются, например, названия, использующие чужое имя (типа {{< fl "Johnson & Sons" >}}, когда вы по паспорту вовсе не Джонсон) или создающие неверное впечатление о размере или деятельности компании ({{< fl "Paradise Cleaning Industries" >}} для индивидуального бизнеса по уборке территории).
 
 С моим названием всё было в порядке; слово {{< fl "solutions" >}} («решения») часто используется в названиях ИТ-консалтинговых фирм. Недолго думая, я также зарегистрировал домен `yktoo.solutions` (многие до сих пор удивляются, что есть такой {{< wiki "Домен_верхнего_уровня" "ru" "TLD" >}} — `.solutions`), и соорудил на нём [сайт-визитку](https://www.yktoo.solutions/). В общем, приятные такие хлопоты по обустройству собственного новорождённого бизнеса.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/71f5vydx1e672802.jpg" "Визитки Yktoo Solutions." >}}
+![Визитки Yktoo Solutions.](https://res.cloudinary.com/yktoo/image/upload/blog/71f5vydx1e672802.jpg)
 
 ## Ученье — свет {#learning}
 
@@ -44,21 +44,21 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/71f5vydx1e672802.jpg"
 
 Раз в несколько месяцев {{< fl "KvK" >}} проводит бесплатный же «День стартера» ({{< fl "Startersdag" >}}), в котором помимо двух этих организаций участвует множество коммерческих фирм, предоставляющих услуги и сервисы для предпринимателей: банки, страховые компании, студии веб-дизайна, разработчики мобильных приложений, {{< fl "payment" >}}-провайдеры и т.п. Один такой день я посетил в ноябре в Утрехте.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ckggz1nifg4j3612.jpg" "KvK Startersdag." >}}
+![KvK Startersdag.](https://res.cloudinary.com/yktoo/image/upload/blog/ckggz1nifg4j3612.jpg)
 
 ## «Цифровое рабочее место» {#digitale-werkplaats}
 
 А в декабре {{< fl "Google" >}} пригласил меня на организованный ими семинар под названием «Цифровое рабочее место» ([De Digitale Werkplaats](https://digitalewerkplaats.withgoogle.com/)).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bto45v4vedut3418.jpg" "«Цифровое рабочее место» Google: бэдж участника." >}}
+![«Цифровое рабочее место» Google: бэдж участника.](https://res.cloudinary.com/yktoo/image/upload/blog/bto45v4vedut3418.jpg)
 
 Компания прикладывает много усилий для продвижения в массы «поисковой грамотности» и, конечно, своих рекламных сервисов.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rykg8jz4udcr1415.jpg" "Куда пойти учиться." >}}
+![Куда пойти учиться.](https://res.cloudinary.com/yktoo/image/upload/blog/rykg8jz4udcr1415.jpg)
 
 Там нас учили, как правильно строить навигацию на сайте, как пользоваться инструментами вебмастера и аналитикой, как размещать рекламу и т.п. — в целом довольно информативно. Все лекции были на голландском, и вести этот семинар прилетели голландцы из центра разработки {{< fl "Google" >}} в ирландском Дублине.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ppckgu1d3spl3646.jpg" "«Успешный веб-сайт»." >}}
+![«Успешный веб-сайт».](https://res.cloudinary.com/yktoo/image/upload/blog/ppckgu1d3spl3646.jpg)
 
 ## Информации много не бывает {#keep-learning}
 

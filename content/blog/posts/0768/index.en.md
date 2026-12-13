@@ -31,6 +31,6 @@ The Dutch don't seem to care about cleaning inner roads from the snow. Or roads 
 
 A few days later came the real fun: the canals got covered with ice for the first time since **2012**. {{< fl "Nederlanders" >}}, tired of staying inside, have turned that into a sort of fair, with music, {{< fl "glüwein" >}} and hot chocolate.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/b8so0h4jmthyd7faeqbm.jpg" "One of the frozen canals in Houten." >}}
+![One of the frozen canals in Houten.](https://res.cloudinary.com/yktoo/image/upload/blog/b8so0h4jmthyd7faeqbm.jpg)
 
 According to the weather forecast, we'll see positive temperatures as of tomorrow. The winter is apparently over.

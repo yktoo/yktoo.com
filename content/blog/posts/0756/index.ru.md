@@ -15,8 +15,8 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/b6he37mu0szkzr67fhep.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/b6he37mu0szkzr67fhep.jpg" "Именная ручка Yktoo Solutions." >}}
+![Именная ручка Yktoo Solutions.](https://res.cloudinary.com/yktoo/image/upload/blog/b6he37mu0szkzr67fhep.jpg)
 
 Надо отметить, впрочем, что мероприятие это стоит совсем не дорого. Особенно, если это оформляется как предпринимательские расходы.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jn9ev8bidihxqldfxzpf.jpg" "Много ручек Yktoo Solutions." >}}
+![Много ручек Yktoo Solutions.](https://res.cloudinary.com/yktoo/image/upload/blog/jn9ev8bidihxqldfxzpf.jpg)

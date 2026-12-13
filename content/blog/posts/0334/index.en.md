@@ -26,4 +26,4 @@ Since that day I've properly learned English and Dutch ~~and forgot Russian~~, f
 
 That's why I also wish you to never give up, prioritise important things in life, be persistent and press ahead. And, most importantly, enjoy the process, because:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yfaj5f95f50d3310.jpg" "Happiness is a journey, not a destination." >}}
+![Happiness is a journey, not a destination.](https://res.cloudinary.com/yktoo/image/upload/blog/yfaj5f95f50d3310.jpg)

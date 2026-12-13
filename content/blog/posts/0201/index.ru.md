@@ -26,4 +26,4 @@ software: sound-switcher-indicator
 
 Ну, и по традиции — картинка для привлечения внимания:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r9hxc85zqw5g0103.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/r9hxc85zqw5g0103.jpg)

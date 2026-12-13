@@ -28,7 +28,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/aupdyp7wdrk5futv5sef.
 
 Так что наше Домашнее Королевское Высочество поздравляет все остальные домашние королевства с Днём Домашнего Короля!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/aupdyp7wdrk5futv5sef.jpg" "Наша королевская семья." >}}
+![Наша королевская семья.](https://res.cloudinary.com/yktoo/image/upload/blog/aupdyp7wdrk5futv5sef.jpg)
 
 ## Виллем-Александр
 
@@ -58,5 +58,5 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/aupdyp7wdrk5futv5sef.
 
 А [Buienradar](/glossary/buienradar) сегодня традиционно раскрасил карту страны в оранжевый:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/clvihdzahehzp0rwykqn.png" "Изображение: buienradar.nl." >}}
+![Изображение: buienradar.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/clvihdzahehzp0rwykqn.png)
 

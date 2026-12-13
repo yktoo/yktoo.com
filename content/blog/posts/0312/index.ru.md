@@ -22,13 +22,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/2ajnwa9mqugz2517.jpg"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2ajnwa9mqugz2517.jpg" "Hi Tesla. We Are Top Dutch." >}}
+![Hi Tesla. We Are Top Dutch.](https://res.cloudinary.com/yktoo/image/upload/blog/2ajnwa9mqugz2517.jpg)
 
 Этот веб-сайт, по сути, одно большое интерактивное обращение к {{< fl "Tesla Motors" >}} и лично к Илону Маску. Фраза {{< fl "«We Are Top Dutch»" >}} построена на игре слов: {{< fl "top" >}} переводится и как «верхний» (провинции северные, то есть находятся на карте в самом верху), и как «лучший» (ну а чего скромничать, в самом деле).
 
 Обращение преследует целью заманить {{< fl "Tesla" >}} на север Голландии — убедить их построить там гигафабрику, если таковая потребуется в Европе.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pxfv1bd3ozsb1708.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pxfv1bd3ozsb1708.png)
 
 В 2013 году {{< fl "Tesla Motors" >}} открыла [сборочный цех](https://www.tesla.com/blog/tesla-motors-opens-assembly-plant-tilburg-netherlands) в голландском {{< wiki "Тилбург" "ru" "Тилбурге" >}}, что на юге страны — в том числе потому, что там рукой подать до Роттердама, одного из крупнейших морских портов в Европе. Логично, что север взревновал и теперь хочет доказать, что он тоже, мол, не провинция!
 

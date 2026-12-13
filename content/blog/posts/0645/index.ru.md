@@ -44,6 +44,6 @@ imageCredit: "Картинка: iXimus/Pixabay."
 
 Амстердамская биржа {{< fl "Euronext Amsterdam" >}} тем времем ушла в глубокий минус: за последнюю неделю падение индекса {{< fl "AEX" >}} [составило](https://nos.nl/artikel/2325001-beurzen-verder-onderuit-door-coronavirus-aex-verliest-13-procent-in-een-week.html) почти **13%** — худший показатель с октября **2008** года.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1582910280/blog/uwjczdrcag9dg4torev8.png" "Индекс AEX за последние полгода." >}}
+![Индекс AEX за последние полгода.](https://res.cloudinary.com/yktoo/image/upload/v1582910280/blog/uwjczdrcag9dg4torev8.png)
 
 В связи с распространением коронавируса падает и цена на нефть: за два последних месяца на **25%**.

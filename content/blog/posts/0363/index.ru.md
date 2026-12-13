@@ -23,11 +23,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/4lmxutacrkgv3303.jpg"
 
 Возьмём для примера мою [лизинговую Тойоту](0028), фото двенадцатилетней давности:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jypcrqe2jvtr2307.jpg" "Toyota Prius 2009 и я перед ней." >}}
+![Toyota Prius 2009 и я перед ней.](https://res.cloudinary.com/yktoo/image/upload/blog/jypcrqe2jvtr2307.jpg)
 
 Вбиваем номер `16HDK2` в поле {{< fl "Kenteken" >}} на [странице OVI](https://ovi.rdw.nl/) и немедленно получаем следующую информацию:
 
-{{< imgfig "ovi-kentekencheck-16hdk2.png" "Данные «Тойоты» по номерному знаку." >}}
+![Данные «Тойоты» по номерному знаку.](ovi-kentekencheck-16hdk2.png)
 
 Легко можно проверить, что это действительно {{< fl "Toyota Prius" >}}, цвет серый ({{< fl "Kleur: grijs" >}}), была она зарегистрирована на меня 16 ноября 2017 года в 15:20 ({{< fl "Datum tenaamstelling" >}} в разделе {{< fl "Vervaldata en historie" >}}), и за свою долгую историю была во владении одного владельца-юрлица (которым был я) и после меня ещё двух частников (строчка {{< fl "Aantal eigenaren privé / zakelijk" >}}).
 
@@ -40,11 +40,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/4lmxutacrkgv3303.jpg"
 
 Или вот доисторическое ископаемое, замеченное где-то в окрестных лесах:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4lmxutacrkgv3303.jpg" "Раритет: Austin 3000 MK II." >}}
+![Раритет: Austin 3000 MK II.](https://res.cloudinary.com/yktoo/image/upload/blog/4lmxutacrkgv3303.jpg)
 
 Вбиваем и получаем:
 
-{{< imgfig "ovi-kentekencheck-de6304.png" "Данные «Остина» по номеру." >}}
+![Данные «Остина» по номеру.](ovi-kentekencheck-de6304.png)
 
 Красный «Остин», единственный владелец, **1963** года производства, но в Нидерланды попал лишь в 1990-м. Цена по каталогу, к сожалению, неизвестна.
 

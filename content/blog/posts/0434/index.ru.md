@@ -23,7 +23,7 @@ imageCredit: "Фото: TU Delft."
 
 Эта десятая инкарнация их детища [получилась](https://nos.nl/artikel/2293703-nieuwe-zonneauto-tu-delft-rijdt-ook-op-windenergie.html) самой лёгкой в истории — солнцемобиль весил лишь **135** кг, и на него закономерно возлагались большие надежды.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hferodgai2oq1399.jpg" "Солнцемобиль NunaX перед стартом. Фото: Hans-Peter van Velthoven." >}}
+![Солнцемобиль NunaX перед стартом. Фото: Hans-Peter van Velthoven.](https://res.cloudinary.com/yktoo/image/upload/blog/hferodgai2oq1399.jpg)
 
 Но — не вышло. Уже на последнем отрезке трассы в направлении Аделаиды, когда до финиша оставалось лишь **250** км, что-то пошло не так.
 
@@ -33,7 +33,7 @@ imageCredit: "Фото: TU Delft."
 
 Через пару минут от {{< fl "NunaX" >}} осталась лишь горстка пепла.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4k7knkowgvb31540.jpg" "Всё, что осталось от NunaX. Фото: Vattenfall Solar Team." >}}
+![Всё, что осталось от NunaX. Фото: Vattenfall Solar Team.](https://res.cloudinary.com/yktoo/image/upload/blog/4k7knkowgvb31540.jpg)
 
 Момент начала пожара хорошо видно на этом видео:
 
@@ -41,7 +41,7 @@ imageCredit: "Фото: TU Delft."
 
 Можно представить себе смятение команды, наблюдающей как их детище на их глазах превращается в пепел.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mp6fp9ypea791026.jpg" "Vattenfall Solar Team и останки NunaX. Фото: TU Delft." >}}
+![Vattenfall Solar Team и останки NunaX. Фото: TU Delft.](https://res.cloudinary.com/yktoo/image/upload/blog/mp6fp9ypea791026.jpg)
 
 А так всё хорошо [начиналось](https://www.youtube.com/watch?v=-HVHKwByDYM).
 

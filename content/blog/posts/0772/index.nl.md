@@ -23,7 +23,7 @@ Lees verder voor een intrigerend verhaal over wat dat allemaal is en waarom het 
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hsrz3lvxzubnlp4yjzbf.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/hsrz3lvxzubnlp4yjzbf.png)
 
 ## Link shortener
 
@@ -55,13 +55,13 @@ We zijn ervan overtuigd dat we in staat zijn om een service te bouwen die **simp
 
 [once.to](https://once.to/once)'s slogan — **De snelste link shortener ter wereld** — is onderbouwd door onze [prestatievergelijking](https://once.to/fast) met andere (tijdelijk) populairdere analogen.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/adbyy2vbx5wexge1dtfx.svg" "De throughput van once.to vergeleken met soortgelijke services." >}}
+![De throughput van once.to vergeleken met soortgelijke services.](https://res.cloudinary.com/yktoo/image/upload/blog/adbyy2vbx5wexge1dtfx.svg)
 
 Waarom is de prestatie van belang?
 
 Zoals je misschien al gehoord hebt, hebben zoekmachines de neiging om trage websites [af te straffen](https://developers.google.com/web/updates/2018/07/search-ads-speed) door ze lager in hun zoekresultaten te plaatsen. En terecht: volgens de [statistieken van Google](https://www.thinkwithgoogle.com/consumer-insights/consumer-trends/mobile-site-load-time-statistics/), hakt ruim de helft (!) van de bezoekers af als het meer dan drie seconden duurt om een website te openen:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1617274911/blog/derdrpazmsbyojyupfeu.png" "Het percentage afgebroken bezoeken voor sites die langer dan 3 seconden geladen moeten worden. Bron: Google." >}}
+![Het percentage afgebroken bezoeken voor sites die langer dan 3 seconden geladen moeten worden. Bron: Google.](https://res.cloudinary.com/yktoo/image/upload/v1617274911/blog/derdrpazmsbyojyupfeu.png)
 
 Overweeg je nog steeds `t.ly` te gebruiken, waarbij het [gemiddeld 2.81 s duurt](https://once.to/fast) om *alleen je bezoeker door te verwijzen* naar je website?
 
@@ -106,7 +106,7 @@ Wat we momenteel aanbieden:
 * Webapplicatie die ook voor een mobiel scherm ontwikkeld is.
 * [Productdocumentatie](https://docs.once.to/en/) (nu nog een beetje beperkt maar groeiend).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xdfx7qliv8emldv3qqib.png" "Het dashboard van once.to." >}}
+![Het dashboard van once.to.](https://res.cloudinary.com/yktoo/image/upload/blog/xdfx7qliv8emldv3qqib.png)
 
 ## Onze ambities
 

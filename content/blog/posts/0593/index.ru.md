@@ -27,7 +27,7 @@ imageCredit: "Фото: Roel Wijnants/Flickr/CC-BY-NC 2.0."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eckcu1bpqbqopkr5jprj.png" "Тот самый твит Тьерри Боде." >}}
+![Тот самый твит Тьерри Боде.](https://res.cloudinary.com/yktoo/image/upload/blog/eckcu1bpqbqopkr5jprj.png)
 
 В дословном переводе:
 
@@ -45,7 +45,7 @@ imageCredit: "Фото: Roel Wijnants/Flickr/CC-BY-NC 2.0."
 
 Компания разъясняет, что такая практика в последнее время довольно распространена: они носят штатское, чтобы не спугнуть возможного «зайца». Но при этом о факте проверки объявляется заранее.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702140184/blog/qxynas1hnwzwheveuwlh.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702140184/blog/qxynas1hnwzwheveuwlh.png)
 
 Но вернёмся к нашим марокканцам. Когда контролёры добрались до двух вышеупомянутых женщин, те почему-то отказались признавать в них сотрудников {{< fl "NS" >}} и показывать им свои билеты. Несмотря на то, что контролёры, разумеется, предоставили все необходимые удостоверения.
 
@@ -53,7 +53,7 @@ imageCredit: "Фото: Roel Wijnants/Flickr/CC-BY-NC 2.0."
 
 Вскоре отреагировали и непосредственные свидетели происшествия — пассажиры, находившиеся в тот момент рядом с «дорогими подругами». [Вот одно](https://twitter.com/EefjeShares/status/1223656514554159104) из ярких свидетельств:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ndainikul0gclq7rlvsn.png" "Твит @EefjeShares." >}}
+![Твит @EefjeShares.](https://res.cloudinary.com/yktoo/image/upload/blog/ndainikul0gclq7rlvsn.png)
 
 Вкратце, там также утверждается, что, когда к женщинам подошёл контролёр, молодой парень, они отказались показывать билеты. После подошёл второй контролёр («обычный голландский парень»), показавший им **три** разных удостоверения, на что одна из «дорогих подруг» заметила, что она «такие сама дома может изготовить». И уже после этого к вечеринке присоединился «человек иностранной внешности» — это был полицейский.
 
@@ -63,7 +63,7 @@ imageCredit: "Фото: Roel Wijnants/Flickr/CC-BY-NC 2.0."
 
 Также отозвался один из «марокканцев». В своём твите он сообщает, что две женщины сидели в «тихом» купе и болтали, а он попросил их пересесть в другое:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702140236/blog/kzzzmo9ndfphg0lja8ka.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702140236/blog/kzzzmo9ndfphg0lja8ka.png)
 
 ## Мораль
 

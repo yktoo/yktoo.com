@@ -10,7 +10,7 @@ tags:
 image: "https://res.cloudinary.com/yktoo/image/upload/blog/x8i2ji1nzo1w1012.jpg"
 ---
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/x8i2ji1nzo1w1012.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/x8i2ji1nzo1w1012.jpg)
 
 Будапешт ({{< fl "Budapest" >}}) — столица Венгрии (честно). Венгрия входит в состав ЕС (чем венгры неимоверно гордятся, судя по количеству флагов Евросоюза, понаразвешенных на каждом углу), но ни разу не входит в зону евро, что для меня было довольно неожиданным (меня просветили только в поезде где-то между Веной и Будапештом). Там своя неповторимая валюта под названием **форинт** ({{< fl "HUF" >}}), который меняется сейчас по курсу около ~~мешка~~ 260 за один евро, в связи с чем счёт денег, как правило, идёт на тысячи (привет, 1990-е!).
 
@@ -22,7 +22,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/x8i2ji1nzo1w1012.jpg"
 
 Зажав в кулаке заветные бумажки со множеством нулей, мы спустились в метро, а там…
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nh7nxske2qiv3207.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/nh7nxske2qiv3207.jpg)
 
 У родившихся в СССР/России тут же возникает дежавю, уже более не покидающее вплоть до пересечения границы на пути обратно.
 
@@ -30,13 +30,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/x8i2ji1nzo1w1012.jpg"
 
 На каждой станции, так же, как и в московском, и в отличие от, например, амстердамского метро, останавливаются поезда только одной ветки. Ветки (как и в Москве) разноцветные, и станции по периметру отделаны полосой того же цвета, и это — превосходная идея. Точно так же оформлены переходы на другую линию. Вот, например, красная ветка:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7dw40i6qu2eb2384.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7dw40i6qu2eb2384.jpg)
 
 Металлический шар под потолком — это камера видеонаблюдения. На редкость вандалоустойчивое исполнение.
 
 24-часовой билет на все виды общественного транспорта города (метро, трамваи, автобусы, троллейбусы (да-да), и даже на междугородних автобусах до первой остановки за чертой города), стоит 1 550 форинтов. Разовый стоит 320. Не сильно дёшево, но и не фатально.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0nohgmk0ue7q1193.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0nohgmk0ue7q1193.jpg)
 
 Этот билетик надо засунуть в специальный компостер на станции, и тот отпечатает на нём QR-код. На каждой станции непосредственно перед эскалаторами всегда стоят три-четыре ~~мордатых~~ крепких мужика (порой встречаются и женщины) ~~и считывают QR-коды~~ и проверяют билеты.
 
@@ -44,7 +44,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/x8i2ji1nzo1w1012.jpg"
 
 Эскалаторы в метро, пожалуй, поновее. И оснащены вентиляторами:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/91mwcwa2vs0r0546.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/91mwcwa2vs0r0546.jpg)
 
 Будапешт — та ещё Европа. Очень многое напоминает одновременно и о советском периоде, и о современной российской реальности.
 
@@ -54,28 +54,28 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/x8i2ji1nzo1w1012.jpg"
 
 Единственные слова, хоть что-то напомнившие мне, были {{< fl "szerda" >}} (среда) и {{< fl "szendvics" >}} (сендвичи). Улица по-венгерски {{< fl "utca" >}} («утца»), но мы, дикари, читали это всю дорогу как «утка».
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r7u7gr2ziibw2701.jpg" "Одна из «уток»" >}}
+![Одна из «уток»](https://res.cloudinary.com/yktoo/image/upload/blog/r7u7gr2ziibw2701.jpg)
 
 А ещё, а ещё, Венгрия — родина автобусов «Икарус»! Была, потому что в 2004 году массовое производство было прекращено, но это неважно. Это такая же часть моей истории, как автоматы с газводой по три копейки, [МММ](0077) и жевачка «Love Is».
 
 Здесь попадаются вот такие вот необычные экземпляры, как этот прогулочный туристический автобус:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e1p8y78zad8o3058.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/e1p8y78zad8o3058.jpg)
 
 Городской трамвай:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h4vlecq63l081810.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/h4vlecq63l081810.jpg)
 
 Здания, дороги, транспорт явно могли бы содержаться в лучшем состоянии.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/13tu501ajg3i1533.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/13tu501ajg3i1533.jpg)
 
 В то же время выглядит всё в целом опрятно, хоть и не блистает. В общем, заметно что деньги тут ~~пилят меньше~~ считают лучше, чем в России. Всё это компенсируется огромным количеством очень красивых зданий.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s2ysa1ozp2bo2481.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/s2ysa1ozp2bo2481.jpg)
 
 Поближе:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/amlxcuo2oouo2568.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/amlxcuo2oouo2568.jpg)
 
 Продолжение: [Часть 7. Ночной Будапешт](0089)

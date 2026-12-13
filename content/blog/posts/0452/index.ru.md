@@ -30,7 +30,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/lofwba8bki64dfhapgfk.
 
 У них есть бесплатный план, изначально дающий **25** *кредитов*. Один кредит эквивалентен **1 ГБ** хранимых файлов, **1 ГБ** исходящего трафика или **1000** трансформаций. Трансформацией является, например, создание уменьшенного варианта изображения — функция, которую я использую очень интенсивно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lofwba8bki64dfhapgfk.png" "Консоль Cloudinary." >}}
+![Консоль Cloudinary.](https://res.cloudinary.com/yktoo/image/upload/blog/lofwba8bki64dfhapgfk.png)
 
 У меня, правда, не было ни малейшего понятия, каков объём изображений на {{< fl "yktoo.com" >}}. Позже я установил, что чуть больше гигабайта.
 
@@ -53,7 +53,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/lofwba8bki64dfhapgfk.
 
 Также есть возможность копировать их с других Интернет-ресурсов, {{< fl "Dropbox" >}}, {{< fl "Facebook" >}} и других:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oewitk5ezqalf8bno3a9.png" "Добавление новых изображений в Cloudinary." >}}
+![Добавление новых изображений в Cloudinary.](https://res.cloudinary.com/yktoo/image/upload/blog/oewitk5ezqalf8bno3a9.png)
 
 Ещё одна мощная фича — преобразования ({{< fl "transformations" >}}). Хостинг позволяет «на ходу» применять к изображениям различные трансформации — фильтры, изменения размера или формата, добавлять текст, рамки и т.п.
 

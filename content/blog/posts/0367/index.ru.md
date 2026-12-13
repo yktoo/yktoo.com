@@ -21,7 +21,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/yaes137w42ie0921.jpg"
 
 Ситуация с ценами на парковку в нидерландской столице за один час в данный момент [следующая](https://www.amsterdam.nl/parkeren-verkeer/parkeertarieven/):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9ynxeuff8e1j3653.jpg" "Парковочные тарифы по зонам. Источник: amsterdam.nl." >}}
+![Парковочные тарифы по зонам. Источник: amsterdam.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/9ynxeuff8e1j3653.jpg)
 
 Но если вы едете больше чем на час и не в одиночку, разумнее будет воспользоваться вариантом под названием **[P+R](https://www.amsterdam.nl/en/parking/park-and-ride/)** ({{< fl "park and ride" >}}, «припарковался и повезли»). Смысл его в том, что вы паркуетесь на специальном паркинге, подключенном к системе {{< fl "P+R" >}} и расположенном на границе центральной зоны, после чего покупаете необходимое количество билетов и добираетесь до желаемой точки на общественном транспорте.
 
@@ -29,11 +29,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/yaes137w42ie0921.jpg"
 
 В любом крупном и не очень городе есть свой список парковок, работающих по системе {{< fl "P+R" >}}, в Амстердаме таких [девять штук](https://www.amsterdam.nl/en/parking/park-and-ride/) (впрочем, {{< fl "Zeeburg I" >}} и {{< fl "Zeeburg II" >}} расположены совсем рядом, можно считать их за одну).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ism2wzzuzeb60208.jpg" "P+R Zeeburg." >}}
+![P+R Zeeburg.](https://res.cloudinary.com/yktoo/image/upload/blog/ism2wzzuzeb60208.jpg)
 
 При въезде автомат на шлагбауме выдаёт талончик со штрих-кодом, который впоследствии нужно дать считать парковочному автомату. Тут же можно купить желаемое количество билетов на общественный транспорт (они действуют и в автобусах, и в трамваях).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jintung708hs3086.jpg" "Парковочные автоматы P+R." >}}
+![Парковочные автоматы P+R.](https://res.cloudinary.com/yktoo/image/upload/blog/jintung708hs3086.jpg)
 
 Стоимость одного билета сильно зависит от их количества:
 
@@ -52,7 +52,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/yaes137w42ie0921.jpg"
 
 Важный момент: чтобы получить право на тариф {{< fl "P+R" >}}, ваша последняя поездка обязана начинаться *из центральной зоны*, которая выглядит следующим образом:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t4jffbamkzb82179.png" "Центральная зона Амстердама, расположение парковок P+R и линии общественного транспорта. Источник: amsterdam.nl." >}}
+![Центральная зона Амстердама, расположение парковок P+R и линии общественного транспорта. Источник: amsterdam.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/t4jffbamkzb82179.png)
 
 Все подробности изложены на [городском сайте](https://www.amsterdam.nl/parkeren-verkeer/parkeren-reizen/) Амстердама, там же есть таблица с количеством свободных мест на каждой из {{< fl "P+R" >}}-локаций, обновляемая в реальном времени.
 

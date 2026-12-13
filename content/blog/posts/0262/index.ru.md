@@ -37,19 +37,19 @@ places:
 
 С расстояния он похож на обычный мост, облицованный плиткой, с узором в виде стаи конькобежцев.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/smtna04jggvo2104.jpg" "Elfstedenmonument издали, северная сторона." >}}
+![Elfstedenmonument издали, северная сторона.](https://res.cloudinary.com/yktoo/image/upload/blog/smtna04jggvo2104.jpg)
 
 Но если подойти поближе, становится видно, что каждая плитка изготовлена индивидуально. Каждый спортсмен, достигший финиша ~~живьём~~, получает такой минипортрет, с именем и датами забегов.
 
 На фото внизу, среди сотен прочих, вы можете заметить и принца нашего Оранского — Виллема-Александра, участвовавшего в забеге в 1986 году: вот он, в середине четвёртого сверху ряда (вместо имени значится {{< fl "Z.K.H. de prins van Oranje" >}}):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/89n8piy17g3w2341.jpg" "Elfstedenmonument вблизи." >}}
+![Elfstedenmonument вблизи.](https://res.cloudinary.com/yktoo/image/upload/blog/89n8piy17g3w2341.jpg)
 
 А вот [небольшой фильм](https://www.youtube.com/watch?v=6bqPgFaD1jc) про посещение принцем монумента в 2001 году.
 
 Количество изображений и объём работы не могут не впечатлять: всего здесь свыше *семи тысяч* именных плиток.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2ll72zqyva5e1773.jpg" "Elfstedenmonument — Более 7000 плиток." >}}
+![Elfstedenmonument — Более 7000 плиток.](https://res.cloudinary.com/yktoo/image/upload/blog/2ll72zqyva5e1773.jpg)
 
 Всего за историю мероприятия финиша достигли более 16 тысяч конькобежцев, но фотографий начала XX века, скорее всего, сохранилось не столь много.
 
@@ -57,39 +57,39 @@ places:
 
 Начинаясь с северной стороны моста, плитки плавно переходят и на внутренние его стороны — тут уже, похоже, без какого-то особенного узора. Специально для любопытствующих под мостом проложены мостки.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6ntcscuvz7pi3084.jpg" "Elfstedenmonument, внутрення сторона моста." >}}
+![Elfstedenmonument, внутрення сторона моста.](https://res.cloudinary.com/yktoo/image/upload/blog/6ntcscuvz7pi3084.jpg)
 
 В солнечном свете плитки приобретают неимоверно красивый, пронзительно-синий оттенок.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5649ke01smja3222.jpg" "Elfstedenmonument." >}}
+![Elfstedenmonument.](https://res.cloudinary.com/yktoo/image/upload/blog/5649ke01smja3222.jpg)
 
 С южной стороны место пока ещё вакантно, но, если погода позволит, наверняка искусство распространится и сюда.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s8qc91blntkp1848.jpg" "Elfstedenmonument, южная сторона." >}}
+![Elfstedenmonument, южная сторона.](https://res.cloudinary.com/yktoo/image/upload/blog/s8qc91blntkp1848.jpg)
 
 Истинные фанаты этого вида спорта участвовали в нескольких забегах подряд.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ahpqv4x4w7de2086.jpg" "Elfstedenmonument." >}}
+![Elfstedenmonument.](https://res.cloudinary.com/yktoo/image/upload/blog/ahpqv4x4w7de2086.jpg)
 
 Вы обратили внимание на годы на этом фото?
 
 Факт, который поразил лично меня: в то время, как молодой Советский Союз, изнемогая, боролся с превосходящей мощью фашистской Германии («Всё для Родины, всё для Победы!»), голландцы преспокойно катались себе по фризским рекам в своё удовольствие.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/z868tjn7yy190421.jpg" "Война-войной, а Элфстейдентохт по расписанию." >}}
+![Война-войной, а Элфстейдентохт по расписанию.](https://res.cloudinary.com/yktoo/image/upload/blog/z868tjn7yy190421.jpg)
 
 Ещё и погода, как пишут, была в 1941-42 гг. особенно замечательная. Войны здесь фактически не было, и пострадали от фашистов только несчастные евреи.
 
 *Errare humanum est*, не обошлось и без опечаток — {{< fl "Elfstedentocht" >}} впервые провели лишь в 1909 году, так что товарищ Ван Роомен никак не мог участвовать в 1885-м.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mcjrvqw0jld10675.jpg" "Ошибочка вышла!" >}}
+![Ошибочка вышла!](https://res.cloudinary.com/yktoo/image/upload/blog/mcjrvqw0jld10675.jpg)
 
 Самым нижним рядам не очень повезло, в зависимости от уровня воды в Мюрке их может быть не видно совсем.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ly12db202tno3167.jpg" "«Утопленники»." >}}
+![«Утопленники».](https://res.cloudinary.com/yktoo/image/upload/blog/ly12db202tno3167.jpg)
 
 Река, кстати, судоходная.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o0vto7bm5vuu2638.jpg" "Навигация по Мюрку." >}}
+![Навигация по Мюрку.](https://res.cloudinary.com/yktoo/image/upload/blog/o0vto7bm5vuu2638.jpg)
 
 Напоследок видео о том, как монумент выглядит *настоящей* зимой:
 

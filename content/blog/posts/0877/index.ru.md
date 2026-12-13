@@ -25,7 +25,8 @@ software: comentario
 
 Нового здесь *примерно всё*, несмотря на то, что внешний вид приложения остался похожим на версию **2.x**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1695567045/blog/rdyckksgb6lyymmvqjnl.gif" "Административный интерфейс Comentario 3.x." "border shadow" >}}
+![Административный интерфейс Comentario 3.x.](https://res.cloudinary.com/yktoo/image/upload/v1695567045/blog/rdyckksgb6lyymmvqjnl.gif)
+{.border .shadow}
 
 ### Структура базы данных
 
@@ -50,7 +51,8 @@ software: comentario
 * {{< fl "Commenter" >}} — комментатор.
 * {{< fl "Read-only" >}} — комментатор без права оставлять новые комментарии.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1695562983/blog/qiwf5tdw3u7blx7jdinh.png" "Страница менеджера пользователей." "border shadow" >}}
+![Страница менеджера пользователей.](https://res.cloudinary.com/yktoo/image/upload/v1695562983/blog/qiwf5tdw3u7blx7jdinh.png)
+{.border .shadow}
 
 Помимо этого, добавлено понятие *суперпользователя* ({{< fl "superuser" >}}), по сути являющегося администратором системы. Он может удалять, редактировать и банить (тоже новая возможность!) пользователей.
 
@@ -62,7 +64,8 @@ software: comentario
 
 Ко второй — настройки регистрации и комментирования, и, как можно догадаться из названия, их можно менять на ходу.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1695565324/blog/c0zhs0mforweeoz1tqxd.png" "Динамическая конфигурация системы." "border shadow" >}}
+![Динамическая конфигурация системы.](https://res.cloudinary.com/yktoo/image/upload/v1695565324/blog/c0zhs0mforweeoz1tqxd.png)
+{.border .shadow}
 
 ### Статистика
 
@@ -75,7 +78,8 @@ software: comentario
 * Название и версия операционной системы;
 * Тип устройства (компьютер, планшет, мобильный телефон, телевизор).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1695568197/blog/f2ynsaagus8veslakeuc.png" "Дашборд Comentario." "border shadow" >}}
+![Дашборд Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1695568197/blog/f2ynsaagus8veslakeuc.png)
+{.border .shadow}
 
 Отображение и фильтрацию статистики по новым данным планируется добавить в будущих версиях.
 

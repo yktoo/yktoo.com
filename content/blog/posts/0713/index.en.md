@@ -35,7 +35,7 @@ This second incarnation of *InfoPi* is almost a complete rewrite. To mention a f
 
 Nowadays the display looks as follows:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wnaauxybvl1limkdx8mi.jpg" "InfoPi 2.0.0 screenshot." >}}
+![InfoPi 2.0.0 screenshot.](https://res.cloudinary.com/yktoo/image/upload/blog/wnaauxybvl1limkdx8mi.jpg)
 
 If one is to compare it to the previous version:
 
@@ -48,7 +48,7 @@ If one is to compare it to the previous version:
 
 I'm particularly proud of the all-new temperature graphs in the weather forecast tile (implemented with [Chart.js](https://www.chartjs.org/)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1585833788/blog/hag7jpcjyxtfv7fdfjjf.jpg" "InfoPi's temperature chart." >}}
+![InfoPi's temperature chart.](https://res.cloudinary.com/yktoo/image/upload/v1585833788/blog/hag7jpcjyxtfv7fdfjjf.jpg)
 
 It shows the low and the high temperature boundaries as predicted by {{< fl "Buienradar" >}}. You can also see that the more you are into the future, the broader the confidence interval gets.
 

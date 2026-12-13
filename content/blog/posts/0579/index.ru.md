@@ -19,7 +19,7 @@ imageCredit: "Фото: Philips."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/owznq6zlwrhyj3ka9xrs.jpg" "Штаб-квартира Philips в Амстердаме. Фото: Philips." >}}
+![Штаб-квартира Philips в Амстердаме. Фото: Philips.](https://res.cloudinary.com/yktoo/image/upload/blog/owznq6zlwrhyj3ka9xrs.jpg)
 
 В своём пресс-релизе компания сообщает, что начнёт процесс выделения {{< fl "Domestic Appliances" >}} в отдельную организационно-правовую структуру в составе {{< fl "Philips Group" >}}. Он должен продлиться от одного до полутора лет, после чего весь бизнес целиком будет, вероятно, выставлен на продажу.
 

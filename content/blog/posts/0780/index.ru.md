@@ -17,14 +17,14 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/pe3sfkxfaoohvdgwhxmu.
 
 Вот, в аквапарке запрещают делиться Гуглами:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kz7wlv4i0liccypeha9f.jpg" "Do not share Googles!" >}}
+![Do not share Googles!](https://res.cloudinary.com/yktoo/image/upload/blog/kz7wlv4i0liccypeha9f.jpg)
 
 На самом деле там должно быть, конечно, {{< fl "goggles" >}}, «очки». Но всё равно смешно. Дальше там ещё лишний {{< fl "should" >}} стоит.
 
 Или вот, загадочный {{< fl "braek" >}} (= {{< fl "break" >}}, перерыв):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pe3sfkxfaoohvdgwhxmu.jpg" "Braek time!" >}}
+![Braek time!](https://res.cloudinary.com/yktoo/image/upload/blog/pe3sfkxfaoohvdgwhxmu.jpg)
 
 Это не опечатка, а сознательное выбранное — довольно смелое, учитывая созвучность слова {{< fl "crêpe" >}} (*фр.* блинчик) со словом {{< fl "crap" >}} — название для ресторана:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cfzlclzmnhnko6cowumd.jpg" "Creptastic." >}}
+![Creptastic.](https://res.cloudinary.com/yktoo/image/upload/blog/cfzlclzmnhnko6cowumd.jpg)

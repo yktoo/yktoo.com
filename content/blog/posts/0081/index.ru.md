@@ -10,4 +10,4 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/xruub4jyw3sp3121.jpg"
 
 Вот так всегда…
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xruub4jyw3sp3121.jpg" "Бедные, бедные пришельцы!" >}}
+![Бедные, бедные пришельцы!](https://res.cloudinary.com/yktoo/image/upload/blog/xruub4jyw3sp3121.jpg)

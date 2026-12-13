@@ -27,7 +27,7 @@ imageCredit: "Фото: Michael Gaida/Pixabay."
 
 Впрочем, по [графикам](https://www.unitedconsumers.com/tanken/informatie/brandstofprijs-historie.asp) {{< fl "United Consumers" >}}, отслеживающей цены на топливо с **2001** года, падение *пока что* заметно несильно:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/blgfvj0w7rairpkiskbf.png" "Изменение рекомендованной цены на топливо в Нидерландах. Источник: United Consumers." >}}
+![Изменение рекомендованной цены на топливо в Нидерландах. Источник: United Consumers.](https://res.cloudinary.com/yktoo/image/upload/blog/blgfvj0w7rairpkiskbf.png)
 
 Текущие, максимальные и минимальные цены на топливо в Нидерландах по данным того же сайта:
 

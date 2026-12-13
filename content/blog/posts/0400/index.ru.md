@@ -25,7 +25,7 @@ places:
 
 И вот результат:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/23ge8zgfgayl3300.jpg" "Римская маска Хаутена." >}}
+![Римская маска Хаутена.](https://res.cloudinary.com/yktoo/image/upload/blog/23ge8zgfgayl3300.jpg)
 
 Помимо маски, о римлянах напоминают надписи на деревянных столах для пикника — там детям рассказываются всякие интересные факты из трудовой жизни римских солдат.
 

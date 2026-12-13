@@ -21,7 +21,7 @@ imageCredit: "Фото: tesla.com."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h98r9n3j8zcp1695.jpg" "Tesla Model 3. Фото: tesla.com." >}}
+![Tesla Model 3. Фото: tesla.com.](https://res.cloudinary.com/yktoo/image/upload/blog/h98r9n3j8zcp1695.jpg)
 
 ## Цифры продаж
 

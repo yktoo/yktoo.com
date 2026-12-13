@@ -27,7 +27,7 @@ software: ymuse
 
 Оказалось, что построить `.flatpak` в принципе проще — многие стандартные манипуляции `flatpak-builder` делает за тебя автоматически, — но в то же время документации по формату в сравнении со снэпами заметно меньше. Поэтому часто разбираться приходится, что называется, методом научного тыка.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/spobjqjbkliyovl7wrav.png" "Ymuse попадает на Flathub." >}}
+![Ymuse попадает на Flathub.](https://res.cloudinary.com/yktoo/image/upload/blog/spobjqjbkliyovl7wrav.png)
 
 Так или иначе, {{< fl "Ymuse" >}} официально [принят на Flathub](https://github.com/flathub/com.yktoo.ymuse) и может отныне быть установлен командой:
 

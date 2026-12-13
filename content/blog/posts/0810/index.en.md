@@ -21,7 +21,7 @@ A minor [Ymuse](/software/ymuse) update codenamed **0.19 Ukraine 🇺🇦** is r
 
 Ymuse is a client application for the [Music Player Daemon](https://www.musicpd.org/).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png" "Ymuse using a light and a dark theme." >}}
+![Ymuse using a light and a dark theme.](https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png)
 
 ## What's new
 

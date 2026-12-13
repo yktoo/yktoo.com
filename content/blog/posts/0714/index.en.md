@@ -47,7 +47,7 @@ To my great regret the band ceased to exist after a tragic car accident, which h
 
 ## Line-up
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qectxlcinbpomdeucaam.jpg" "Photo by D.F.A." >}}
+![Photo by D.F.A.](https://res.cloudinary.com/yktoo/image/upload/blog/qectxlcinbpomdeucaam.jpg)
 
 * {{< fl "Alberto DeGrandis" >}} — drums, vocals
 * {{< fl "Luca Baldassari" >}} — bass

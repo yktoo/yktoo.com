@@ -16,7 +16,7 @@ places:
 
 Ведь ещё в июне мы впервые побывали в Барселоне в частности и в Испании вообще (если, конечно, не считать [Гран-Канарии](0148)).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/z9e7fl8pr2k50636.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/z9e7fl8pr2k50636.jpg)
 
 <!--more-->
 
@@ -32,41 +32,41 @@ places:
 
 Видимо, благодаря тому соперничеству, Барселона усиленно производит впечатление богатого и вместе с тем опрятного города. Почти везде в городе установлены светодиодные светофоры без козырьков, которых я больше нигде не видел:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v4ii6fd99tim1325.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/v4ii6fd99tim1325.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/usn2kz11h2kd3333.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/usn2kz11h2kd3333.jpg)
 
 На некоторых из них кроме пешехода изображён также велосипед:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/j773xci3npw82620.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/j773xci3npw82620.jpg)
 
 Примерно в том же цвете выдержаны и почтовые ящики в виде огромных тумб:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s3nnpy2hmia01369.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/s3nnpy2hmia01369.jpg)
 
 И многочисленные такси:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/stb2cb4gxhey0503.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/stb2cb4gxhey0503.jpg)
 
 Среди такси очень много Тойот-Приусов, что мне показалось необычным.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m3jvjgqazqcs2010.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/m3jvjgqazqcs2010.jpg)
 
 Как и везде в Европе, шныряют двухэтажные туристические автобусы Hop On — Hop Off.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1m43huzws90d2704.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/1m43huzws90d2704.jpg)
 
 А вот это, видимо, последний писк городской техномоды — электронные дорожные знаки:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/60ai2cod7dmx2305.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/60ai2cod7dmx2305.jpg)
 
 Парковочные автоматы — обычные, такие же и в других европейских городах:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kop66xud57tx2785.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/kop66xud57tx2785.jpg)
 
 А вот урны, похоже, индивидуальной разработки, с отдельной секцией для окурков (хотя не столь живописные, как [в Вене](0086)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/32iugtzqx9om3654.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/32iugtzqx9om3654.jpg)
 
 ## Транспорт {#transport}
 
@@ -78,65 +78,65 @@ places:
 
 А на гору Тибидабо здесь ходит специальный олдскульный трамвай:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k4vxf47ev10e1323.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/k4vxf47ev10e1323.jpg)
 
 И самое загадочное — здесь два вида метро. Есть «обычный» метрополитен [TMB](http://www.tmb.cat/) ({{< fl "Transports Metropolitans de Barcelona" >}}) и так называемый [FGC](http://www.fgc.net/) ({{< fl "Ferrocarrils de la Generalitat de Catalunya" >}}), который по сути то же метро, но с TMB почему-то несовместим и при пересадке с одного на другое нужно оплачивать проезд отдельно.
 
 Обычное метро выглядит немного почище и посовременнее.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/b9ev1foxgit93408.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/b9ev1foxgit93408.jpg)
 
 Здесь применяется такая же система цветового кодирования станций согласно линиям, как в [Будапештском метрополитене](0088) — под потолком проведена цветная полоса вдоль всей платформы.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jto0fc61b16l0244.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/jto0fc61b16l0244.jpg)
 
 С непривычки во всём этом нагромождении указателей, стрелок, табличек, надписей, обозначений и значков непросто разобраться, но, вникнув в систему, понимаешь, что всё сделано довольно грамотно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7fu4noetvf7o1083.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7fu4noetvf7o1083.jpg)
 
 Вот пример каталанского. Слово «выход» является гибридом французского ({{< fl "sortie" >}}) и испанского ({{< fl "salida" >}}):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wruwdr3encgu2477.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/wruwdr3encgu2477.jpg)
 
 Под потолком подвешены табло, показывающие время до прибытия следующего поезда с точностью до секунды.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/myufkptscsaa1293.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/myufkptscsaa1293.jpg)
 
 Поезд метро:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/03yqi6oygbs41092.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/03yqi6oygbs41092.jpg)
 
 Двери, как и везде в цивилизованных странах, не открываются машинистом и все разом. Чтобы открыть дверь, нужно потянуть за рычажок:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/on8frmebrhvm1326.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/on8frmebrhvm1326.jpg)
 
 И это очень правильно. Зачем выпускать из вагона зимой тепло, а летом холод через все двери? Да-да, в июне тут в вагонах метро прохладно (чего отнюдь не скажешь о перронах), потому что в вагонах есть кондиционеры.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6bbyx6g3o66q3278.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/6bbyx6g3o66q3278.jpg)
 
 «Альтернативное» метро выглядит совсем без затей. Впечатление усугубляется ещё непонятного назначения спусками-подъёмами — неочевидно, почему нельзя было просто сделать прямой проход.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t8s94bnjzkw80101.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/t8s94bnjzkw80101.jpg)
 
 Поезда тоже выглядят чуть попроще:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u7nangftu1i93384.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/u7nangftu1i93384.jpg)
 
 В связи с этим пользуются этим видом транспорта в основном оптимисты.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s1fag8dkfvq22878.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/s1fag8dkfvq22878.jpg)
 
 Эскалаторы в FGC почему-то отсутствуют. Зато, например, по дороге в [парк Гуэля](0165) они расположены прямо на улице под открытым небом:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3dnlju0pc2i22741.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3dnlju0pc2i22741.jpg)
 
 Ну и один из самых распространённых видов транспорта — мотороллеры, для которых даже специально расчерчены парковочные места:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/smo4hs052dj92984.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/smo4hs052dj92984.jpg)
 
 Значительных количеств велосипедистов замечено не было, несмотря на наличие велодорожек, подчёркивающих экологичность этого вида транспорта:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ilgj86rpaq5l3064.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ilgj86rpaq5l3064.jpg)
 
 Хотя что такое «значительное количество» для нас, голландцев?
 

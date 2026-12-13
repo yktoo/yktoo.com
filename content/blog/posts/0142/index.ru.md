@@ -14,6 +14,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/cx74nvw95fa72322.jpg"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cx74nvw95fa72322.jpg" "Надпись на лбу: «Новое лицо России»." >}}
+![Надпись на лбу: «Новое лицо России».](https://res.cloudinary.com/yktoo/image/upload/blog/cx74nvw95fa72322.jpg)
 
 О чём там внутри, я не читал, но догадываюсь. Толерантность и свободу личности голландцы ценят превыше всего, и [дело Магнитского](http://russian-untouchables.com/rus/docs/D396.pdf) «не забудут, не простят».

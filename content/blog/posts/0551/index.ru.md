@@ -19,7 +19,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/a3wwvwekgeblvk0kcozb.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/a3wwvwekgeblvk0kcozb.jpg" "Рендер фрегата типа MKS 180." >}}
+![Рендер фрегата типа MKS 180.](https://res.cloudinary.com/yktoo/image/upload/blog/a3wwvwekgeblvk0kcozb.jpg)
 
 Корабли будут построены на верфи {{< fl "Blohm + Voss" >}}, немецкого партнёра {{< fl "Damen" >}}. Каждый из них будет **155 м** в длину и принимать на борт до **110** человек, участвуя в миссиях продолжительностью до двух лет.
 

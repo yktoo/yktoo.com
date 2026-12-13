@@ -19,7 +19,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ksmlhvgziznmn2ig0jli.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ksmlhvgziznmn2ig0jli.jpg" "Полицейский выписывает штраф мужчине за неподобающий наряд на пляже." >}}
+![Полицейский выписывает штраф мужчине за неподобающий наряд на пляже.](https://res.cloudinary.com/yktoo/image/upload/blog/ksmlhvgziznmn2ig0jli.jpg)
 
 Фото сделано в **1931** году в Хемскерке ({{< fl "Heemskerk" >}}), Нидерланды.
 

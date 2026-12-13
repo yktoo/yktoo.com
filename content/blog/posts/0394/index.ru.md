@@ -13,13 +13,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/1rwe7bvjcp4r0932.jpg"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1rwe7bvjcp4r0932.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/1rwe7bvjcp4r0932.jpg)
 
 {{< spoiler "Вот что вижу я" >}}
 
 Лично мне тут представляется сидящий слон, показывающий язык.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w129402jeli01023.jpg" "Слон же!" >}}
+![Слон же!](https://res.cloudinary.com/yktoo/image/upload/blog/w129402jeli01023.jpg)
 
 Ну ладно, про язык я, конечно, пошутил — у меня не так всё запущено.
 

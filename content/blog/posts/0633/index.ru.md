@@ -54,7 +54,7 @@ glossary: woz-waarde
 
 Например, можно увидеть, что квартирка площадью **38 м²** в центре Амстердама стоила два года назад **€ 297 000** и что за два предшествующих года она прибавила в цене свыше ста тысяч:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hkwlt01zre77omkdxxxe.png" "Просмотр оценки стоимости жилья через WOZ-waardeloket." >}}
+![Просмотр оценки стоимости жилья через WOZ-waardeloket.](https://res.cloudinary.com/yktoo/image/upload/blog/hkwlt01zre77omkdxxxe.png)
 
 ## Больше или меньше?
 

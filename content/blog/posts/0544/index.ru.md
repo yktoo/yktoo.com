@@ -20,24 +20,25 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/d6kktyxqtisghb4wt4uk.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ut6i3ssej3mggmvkcosk.jpg" "Туман в Тироле." >}}
+![Туман в Тироле.](https://res.cloudinary.com/yktoo/image/upload/blog/ut6i3ssej3mggmvkcosk.jpg)
 
 Белый туман сгустился почти у самой земли, такой плотный, что хочется его потрогать. Причём, только вблизи дороги.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/d6kktyxqtisghb4wt4uk.jpg" "Туман в Тироле." >}}
+![Туман в Тироле.](https://res.cloudinary.com/yktoo/image/upload/blog/d6kktyxqtisghb4wt4uk.jpg)
 
 Однако, когда подъезжаешь ближе, он буквально исчезает. Видны лишь редкие дымные клочья.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/trt6z3ctllbnhqkvq2to.jpg" "Туман в Тироле." >}}
+![Туман в Тироле.](https://res.cloudinary.com/yktoo/image/upload/blog/trt6z3ctllbnhqkvq2to.jpg)
 
 А земля вокруг покрыта высохшей заиндевелой травой чудно́го серо-бурого цвета.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dbnv5ngpeylcdvmdohkj.jpg" "Иней на земле." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i0fgunds63flgfugcfst.jpg" "Иней на земле." >}}
+![Иней на земле.](https://res.cloudinary.com/yktoo/image/upload/blog/dbnv5ngpeylcdvmdohkj.jpg)
+
+![Иней на земле.](https://res.cloudinary.com/yktoo/image/upload/blog/i0fgunds63flgfugcfst.jpg)
 
 В ноябре нас [пугали](https://www.dw.com/en/heavy-snow-in-alps-causes-avalanches-and-travel-disruptions/a-51290619) сумасшедшими снегопадами, лавинами и транспортным коллапсом на австрийских дорогах. Сейчас в долине снега уже практически нет, но на высотах **1 500** м и выше — сколько угодно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u7fyxv3exb966pnidmwh.jpg" "Тирольская долина." >}}
+![Тирольская долина.](https://res.cloudinary.com/yktoo/image/upload/blog/u7fyxv3exb966pnidmwh.jpg)
 
 А как только покидаешь Австрию и въезжаешь в Германию, кругом зелёная трава и ни намёка на зиму.
 

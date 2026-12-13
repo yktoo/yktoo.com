@@ -18,7 +18,7 @@ imageCredit: "Фото: Warner Bros. Television Group."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1581259826/blog/cb6megnq0zvol0ya9gyj.jpg" "Фото: Warner Bros. Television Group." >}}
+![Фото: Warner Bros. Television Group.](https://res.cloudinary.com/yktoo/image/upload/v1581259826/blog/cb6megnq0zvol0ya9gyj.jpg)
 
 Вообще говоря, я не такой уж фанат сериалов «ни о чём», обычно предпочитая научную фантастику. Но в данном случае это было время, проведённое с пользой, мы получили изрядную долю удовольствия от просмотра.
 

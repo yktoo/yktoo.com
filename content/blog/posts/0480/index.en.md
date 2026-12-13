@@ -26,7 +26,7 @@ I was lucky to have [seen](/videoevents/vevt0048) them playing live in 2018, whe
 
 Arch Echo is a pretty young lot. It was formed in **2016** in Nashville, Tennessee.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/auz52abozigjxccr4hva.jpg" "Arch Echo. Photo from the band's Facebook page." >}}
+![Arch Echo. Photo from the band's Facebook page.](https://res.cloudinary.com/yktoo/image/upload/blog/auz52abozigjxccr4hva.jpg)
 
 * {{< fl "Richie Martinez" >}} — drums
 * {{< fl "Joe Calderone" >}} — bass

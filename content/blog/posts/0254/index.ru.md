@@ -14,6 +14,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/f8oncwcs5r8w1309.jpg"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f8oncwcs5r8w1309.jpg" "Трактор-кустостриг." >}}
+![Трактор-кустостриг.](https://res.cloudinary.com/yktoo/image/upload/blog/f8oncwcs5r8w1309.jpg)
 
 Всё оказалось просто: на обычном тракторе смонтирована «рука» производства британской компании [McConnel](http://www.mcconnel.com/). Забавно, кстати, что, поскольку трактор едет по дороге, в районе «лежачего полицейского» контур подстриженной изгороди имеет соответствующий изгиб сверху.

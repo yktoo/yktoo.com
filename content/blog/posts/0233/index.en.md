@@ -18,7 +18,7 @@ In my [last post](0231) I told you about upgrading an iMac with a solid-state dr
 
 They have downsides, too—a high price (which can hardly be addressed) and a limited lifetime, or, more precisely, number of write operations (number of read operations is virtually unlimited). Even though a modern SSD allows for millions of write-ops, it's sensible to extend its lifetime and increase overall system performance by some tuning.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/z6jodg5ukriv0433.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/z6jodg5ukriv0433.png)
 
 [Debian website](https://wiki.debian.org/SSDOptimization) gives a number of good advices; I'll tell you about optimisations I've made to my system (Ubuntu 14.10 Utopic Unicorn).
 

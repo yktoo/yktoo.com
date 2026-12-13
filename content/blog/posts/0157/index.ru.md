@@ -26,7 +26,7 @@ places:
 
 Солдаты совершенно не разделяли художественных пристрастий генерала, но приказ есть приказ: за двадцать семь дней они возвели 36-метровую пирамиду, на вершину которой водрузили 13-метровый деревянный обелиск; произведение получило название «Гора Мармона» ({{< fl "Mont Marmont" >}}). Надо отметить также, что в то время пирамида была чёрно-белой.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/suiptk1g7z3j1378.png" "Пирамида в 1805 г. Изображение Wikimedia" >}}
+![Пирамида в 1805 г. Изображение Wikimedia](https://res.cloudinary.com/yktoo/image/upload/blog/suiptk1g7z3j1378.png)
 
 Летом 1805 года армия под предводительством Мармона отбыла в Южную Германию, где участвовала в {{< wiki "Война_третьей_коалиции" "ru" "сражениях" >}} против третьей антифранцузской коалиции, завершившихся полным поражением России и Австрии в {{< wiki "Битва_под_Аустерлицем" "ru" "битве под чешским Аустерлицем" >}}.
 
@@ -42,20 +42,20 @@ places:
 
 Впрочем, в свои двести пирамида всё ещё выглядит замечательно. Она стала цветной:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/erfonm4cy3r72467.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/erfonm4cy3r72467.jpg)
 
 Северный склон, похоже, сохранился лучше всего.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tc1yhp36kwmt1298.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/tc1yhp36kwmt1298.jpg)
 
 На южном склоне от подножия к вершине ведёт основательная лестница со множеством ступенек.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sjke8daipl9d2167.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/sjke8daipl9d2167.jpg)
 
 Лестница упирается монумент, установленный на обзорной площадке, с которой открывается вид на окружающий лес.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/urj41vni3v9b2073.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/urj41vni3v9b2073.jpg)
 
 Посетителей здесь не особенно много даже в выходные. Добраться до пирамиды можно на машине, общественном транспорте или велосипеде (как мы и сделали), расстояние от Амерсфорта всего лишь около 13 км. Помимо монумента, здесь имеется одноимённый ресторан и парк развлечений.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/iacdchaca7na0478.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/iacdchaca7na0478.jpg)

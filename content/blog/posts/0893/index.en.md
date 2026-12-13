@@ -21,7 +21,7 @@ New version [Comentario **3.9.0 Crossgar**](https://gitlab.com/comentario/coment
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1722343200/blog/lmvroqjhgrgvsrcprvwy.jpg" "AI-generated image." >}}
+![AI-generated image.](https://res.cloudinary.com/yktoo/image/upload/v1722343200/blog/lmvroqjhgrgvsrcprvwy.jpg)
 
 ## What's new
 
@@ -35,7 +35,8 @@ We have added support for a generic [OIDC identity provider](https://docs.coment
 
 One example of that is LinkedIn, which you can now easily [configure](https://docs.comentario.app/en/configuration/idps/linkedin/) as an identity provider.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1722345304/blog/ecwylpv1aoj8bnxx8h0i.png" "Configuring login via LinkedIn for Comentario." "border shadow" >}}
+![Configuring login via LinkedIn for Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1722345304/blog/ecwylpv1aoj8bnxx8h0i.png)
+{.border .shadow}
 
 [Comentario documentation](https://docs.comentario.app/) contains detailed instructions on configuring [login via LinkedIn](https://docs.comentario.app/en/configuration/idps/linkedin/), as well as a [generic OIDC provider](https://docs.comentario.app/en/configuration/idps/oidc/).
 
@@ -45,7 +46,8 @@ It's now possible to properly embed Comentario on a website using a dark theme.
 
 The desired theme can be specified with the [`theme` attribute](https://docs.comentario.app/en/configuration/embedding/comments-tag/theme/) on the `<comentario-comments>` tag. It can even be switched on-the-fly, an example of which you can see on the [demo page](https://demo.comentario.app/):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1722346861/blog/ep6lf7msn4hrx6vzvegg.gif" "Switching Comentario between light and dark themes." "border shadow" >}}
+![Switching Comentario between light and dark themes.](https://res.cloudinary.com/yktoo/image/upload/v1722346861/blog/ep6lf7msn4hrx6vzvegg.gif)
+{.border .shadow}
 
 ### Migration from Commento++
 
@@ -57,7 +59,8 @@ As of this release, Comentario will [automatically upgrade/migrate](https://docs
 
 This release also includes necessary icons of all sizes, as well as related manifests, so that Comentario icon will be properly rendered across all popular browsers and OSes — verified by the [RealFaviconGenerator](https://realfavicongenerator.net/favicon_checker?protocol=http&site=comentario.app):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1722347831/blog/a66ivwylletqedoslqri.png" "Favicon analysis." "border shadow" >}}
+![Favicon analysis.](https://res.cloudinary.com/yktoo/image/upload/v1722347831/blog/a66ivwylletqedoslqri.png)
+{.border .shadow}
 
 ### Docker images
 

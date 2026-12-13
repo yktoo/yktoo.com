@@ -18,11 +18,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/1v5x6xt6xjdc0145.jpg"
 
 На полном серьёзе, так и написано — {{< fl "Inflatable treasure" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1v5x6xt6xjdc0145.jpg" "«Inflatable treasure» — надувное сокровище" >}}
+![«Inflatable treasure» — надувное сокровище](https://res.cloudinary.com/yktoo/image/upload/blog/1v5x6xt6xjdc0145.jpg)
 
 Отгадка: это аккумуляторный компрессор [Xiaomi (Mijia) Electric Pump](http://ali.pub/3unhyy).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8glbicne1nyh2849.jpg" "Компрессор Xiaomi Mijia Electric Pump." >}}
+![Компрессор Xiaomi Mijia Electric Pump.](https://res.cloudinary.com/yktoo/image/upload/blog/8glbicne1nyh2849.jpg)
 
 Очень классно, *не по-компрессорному*, выглядит. Попользуюсь и напишу обзор.
 

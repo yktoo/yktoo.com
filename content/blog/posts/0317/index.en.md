@@ -22,7 +22,7 @@ This time he was himself the headliner, and his support acts were [David Maxim M
 
 The tiny venue at {{< fl "Patronaat" >}} (Haarlem) was packed with probably some hundred people. A friend of mine, who was also willing to come, had at a certain moment discovered the show was sold out.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tvg2i9tudwak2068.jpg" "Before the show." >}}
+![Before the show.](https://res.cloudinary.com/yktoo/image/upload/blog/tvg2i9tudwak2068.jpg)
 
 With the ticket price of **€14** it was no wonder! But eventually he got lucky and found a ticket via TicketSwap.
 
@@ -44,7 +44,7 @@ Jakub was handy with the guitar, but preferred to keep a low profile for a while
 
 After David Maxim Micic made way for Disperse, the project of the just mentioned Pole **Jakub Żytecki** (24). The drums were still being taken care of by **Mike Malyan**, there was no bass, and the keyboardist **Rafał Biernacki** stepped up. He was also singing.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vezcnu4ahu1k1526.jpg" "Disperse: Jakub Żytecki, Mike Malyan, Rafał Biernacki." >}}
+![Disperse: Jakub Żytecki, Mike Malyan, Rafał Biernacki.](https://res.cloudinary.com/yktoo/image/upload/blog/vezcnu4ahu1k1526.jpg)
 
 Disperse's genre can probably be described as "David Maxim Micic + vocals". It's a similar mixture of electronics, progressive, and djent. They also remotely resembled the disbanded [Sun Caged](0283) (sigh), but in my humble opinion Disperse lacks their drive and expressiveness. As for Jakub's guitar proficiency, it's an even match with David's as far as I can tell. I had the opportunity to listen to both of them during Plini's "superjam" (more on which below).
 
@@ -58,9 +58,9 @@ On a side note, music of this kind is a bit too complex to absorb on a live show
 
 The last—but not least—act were {{< wiki "Plini" "en" "Plini" >}} (24) from the sunny Australia joined by his compatriots **Simon Grove** (played earlier with David), drummer [Troy Wright](https://www.wrightdrums.com/) and guitarist **Jake Howsam Lowe**—whom Plini dubbed "Christ".
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7qvi95mnc52o2819.jpg" "Plini." >}}
+![Plini.](https://res.cloudinary.com/yktoo/image/upload/blog/7qvi95mnc52o2819.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m3fo2choqpr71395.jpg" "Jake Howsam Lowe." >}}
+![Jake Howsam Lowe.](https://res.cloudinary.com/yktoo/image/upload/blog/m3fo2choqpr71395.jpg)
 
 The band's genre can be described as "melodic progressive fusion", with distinctive, memorable tunes (which sometimes tend to turn into an earworm). Plini's technique is conspicuous, but he's so popular not only because of that I think. His humbleness and visible friendliness are definitely appealing, too, as is his way of making jokes at his fellow musicians.
 
@@ -68,7 +68,7 @@ The band's genre can be described as "melodic progressive fusion", with distinct
 
 This time around he reiterated that the Netherlands was "hands downs the best place to be." His affection was returned by the audience in the form of traditional Dutch {{< fl "drops" >}} and cheese:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pp6ppvnh8i6b3139.jpg" "Plini holding drops and cheese." >}}
+![Plini holding drops and cheese.](https://res.cloudinary.com/yktoo/image/upload/blog/pp6ppvnh8i6b3139.jpg)
 
 Once there was a hiccup when one of the snare drums got broken. Plini and Jake started a "chord game" during the forced break: Jake would play a chord and Plini would try to arpeggiate it. Which went fine—mostly, but not always:
 

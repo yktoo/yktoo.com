@@ -13,7 +13,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/7t3x9nou1ac13100.png"
 
 Gallup World Poll [опубликовал](http://www.forbes.com/2010/07/14/world-happiest-countries-lifestyle-realestate-gallup-table.html) мировую статистику счастья — в зависимости от страны проживания:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7t3x9nou1ac13100.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7t3x9nou1ac13100.png)
 
 <!--more-->
 

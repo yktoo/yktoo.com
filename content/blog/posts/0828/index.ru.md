@@ -17,14 +17,14 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/dmvnazn675zykgcm2zdx.
 
 Чи́те только что исполнилось три года, и для бенгала она довольно спокойная. Очень любит спать на подоконнике, греясь на солнце.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/y0xsurqix0wwtcfwy6se.jpg" "Чита." >}}
+![Чита.](https://res.cloudinary.com/yktoo/image/upload/blog/y0xsurqix0wwtcfwy6se.jpg)
 
 И наоборот — в темноте гаража.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rsay14fmpldboccxg62p.jpg" "Чита." >}}
+![Чита.](https://res.cloudinary.com/yktoo/image/upload/blog/rsay14fmpldboccxg62p.jpg)
 
 Характер выдержанный, тем не менее, Чита — как и положено любой уважающей себя кошке — весьма своевольна.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dmvnazn675zykgcm2zdx.jpg" "Чита." >}}
+![Чита.](https://res.cloudinary.com/yktoo/image/upload/blog/dmvnazn675zykgcm2zdx.jpg)
 
 Чита у нас всего две недели, так что пока ещё привыкает к новым хозяевам.

@@ -20,7 +20,7 @@ Ik vind de huidige tendens om alles wat Wi-Fi, Bluetooth of internetverbinding h
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kmiiltyoz7zp2777.jpg" "Het kruispunt met het slimme verkeerslich. Foto van Google Street View." >}}
+![Het kruispunt met het slimme verkeerslich. Foto van Google Street View.](https://res.cloudinary.com/yktoo/image/upload/blog/kmiiltyoz7zp2777.jpg)
 
 Je vraagt je af wat er slim aan dat verkeerslicht is?
 
@@ -30,7 +30,7 @@ Om terug te komen op ons intellectuele verkeerslicht, de chauffeur zal in een *s
 
 Aldus de [ontwikkelaars](http://www.infoplaza.nl/archives/2420/) ziet het er ongeveer zo uit:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k9ut6arelfi51013.jpg" "How it's supposed to look like. Image from www.infoplaza.nl." >}}
+![How it's supposed to look like. Image from [www.infoplaza.nl](https://www.infoplaza.nl).](https://res.cloudinary.com/yktoo/image/upload/blog/k9ut6arelfi51013.jpg)
 
 Het nieuwsartikel geeft verder geen details over de gebruikte technologieën, maar verklaart dat *"Verkeerplaza app de eerste app in Nederland is die communiceert met een slim verkeerslicht."* Het is onduidelijk of die een directe verbinding met de verkeersregelinstallatie maakt (via {{< fl "Wi-Fi" >}} of {{< fl "Bluetooth" >}}), of gewoon updates via internet krijgt (wat aannemelijker klinkt).
 

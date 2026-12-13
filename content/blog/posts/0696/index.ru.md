@@ -23,12 +23,12 @@ places:
 
 В свете же последних новостей о [полном запрете](0692) на любые собрания до **1** июня открыться он теперь в этом году не сможет совсем.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2n7h9yvbxqiz0232.jpg" "Keukenhof." >}}
+![Keukenhof.](https://res.cloudinary.com/yktoo/image/upload/blog/2n7h9yvbxqiz0232.jpg)
 
 В пресс-релизе парк отмечает, что Кёукенхоф полностью готов к открытию, все цветы распустились и стенды оформлены:
 
 > Факт того, что {{< fl "Keukenhof" >}} не сможет открыться, — огромное разочарование, несущее большие финансовые последствия для всех сторон. Смятение среди сотрудников и партнёров, готовивших парк в течение года, огромно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nblgmamtwd500999.jpg" "Keukenhof." >}}
+![Keukenhof.](https://res.cloudinary.com/yktoo/image/upload/blog/nblgmamtwd500999.jpg)
 
 Несмотря на текущие неудачи, в долгосрочной перспективе парк будет в полном порядке, утверждается на его официальном сайте.

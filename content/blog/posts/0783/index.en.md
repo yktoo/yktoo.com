@@ -29,7 +29,7 @@ There are the following two notable improvements in this version.
 * You can now assign the same keyboard shortcuts to different device ports ([#106](https://github.com/yktoo/indicator-sound-switcher/issues/106)). If there's more than one port assigned to the same key combination, pressing this combination will cycle through each of them, in order.
 * The device list in the Preferences dialog shows the vendor and the product name now ([#105](https://github.com/yktoo/indicator-sound-switcher/issues/105)), which should make distinguishing similar devices easier:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lu73q8ojuvfso6oenuvq.png" "The Preferences dialog." >}}
+![The Preferences dialog.](https://res.cloudinary.com/yktoo/image/upload/blog/lu73q8ojuvfso6oenuvq.png)
 
 ## Ubuntu support in the PPA
 

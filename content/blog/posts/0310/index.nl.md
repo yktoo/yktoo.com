@@ -20,7 +20,7 @@ Om deze vraag goed te kunnen beantwoorden moet je je lang en breed verdiepen in 
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5l0s6yuhsutm3492.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5l0s6yuhsutm3492.png)
 
 ## Midden- en kleinbedrijven {#mkb}
 

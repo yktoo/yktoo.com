@@ -27,7 +27,9 @@ Ymuse is a client application for the [Music Player Daemon](https://www.musicpd.
 
 * Added long-awaited support for album artwork images embedded in audio files ([#52](https://github.com/yktoo/ymuse/issues/52), thanks [@imsamuka](https://github.com/imsamuka)!). Previous versions of Ymuse could only load album art from a `cover.*` image file residing in the same directory as the audio file.
 * Added album art image size setting:
-  {{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1660928665/blog/jeq6qyqsmbvor3uc63d1.png" "Album art image size setting." >}}
+
+  ![Album art image size setting.](https://res.cloudinary.com/yktoo/image/upload/v1660928665/blog/jeq6qyqsmbvor3uc63d1.png)
+
 * The album art image maintains its aspect ratio now ([#59](https://github.com/yktoo/ymuse/issues/59)).
 * Added current track seek feature by the specified duration in seconds (**5** by default) using the <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>←</kbd> and <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>→</kbd> keyboard shortcuts ([#56](https://github.com/yktoo/ymuse/issues/56)).
 

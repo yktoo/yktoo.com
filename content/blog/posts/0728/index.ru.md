@@ -23,6 +23,6 @@ imageCredit: "Фото: pol_dirkmaat/Instagram."
 
 Недавно она вновь обнаружила её во время уборки и хотела передать своим внукам — и тут-то выяснилось, что в коробке в качестве бесплатного приложения к пазлам находится **530** таблеток экстази.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yxkkrxrtcqqphzezr9sy.jpg" "Экстази-пазл. Фото: [pol_dirkmaat/Instagram](https://www.instagram.com/p/B-7b4Z-j3Hc/)." >}}
+![Экстази-пазл. Фото: [pol_dirkmaat/Instagram](https://www.instagram.com/p/B-7b4Z-j3Hc/).](https://res.cloudinary.com/yktoo/image/upload/blog/yxkkrxrtcqqphzezr9sy.jpg)
 
 Находку женщина передала в полицию, которая начала расследование инцидента.

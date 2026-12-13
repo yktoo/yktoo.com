@@ -20,11 +20,11 @@ places:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/y90vzajzlzbkmbsxuje0.jpg" "Беседка для анонимуса." >}}
+![Беседка для анонимуса.](https://res.cloudinary.com/yktoo/image/upload/blog/y90vzajzlzbkmbsxuje0.jpg)
 
 Точка доступа работает, судя по всему, от солнечной энергии. Из контактных данных есть только емэйл для сообщений о неполадках.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yhmhbgche0kyh1mze9bs.jpg" "Анонимный Wi-Fi." >}}
+![Анонимный Wi-Fi.](https://res.cloudinary.com/yktoo/image/upload/blog/yhmhbgche0kyh1mze9bs.jpg)
 
 ## De villa van Houten
 
@@ -40,13 +40,13 @@ places:
 
 Что переводится с голландского как: «Здесь работают над историей; между тем время проносится, безвозвратно».
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wbj0amdiidbgv0e6dsxi.jpg" "Анонимный Wi-Fi." >}}
+![Анонимный Wi-Fi.](https://res.cloudinary.com/yktoo/image/upload/blog/wbj0amdiidbgv0e6dsxi.jpg)
 
 {{< fl "Villa" >}} построена из **6500** чёрно-белых кубиков, развёрнутых под разными углами.
 
 Если взглянуть на неё под другим углом, слева, то можно увидеть ~~анонимуса~~ ту самую римскую виллу — некогда она стояла в {{< fl "Oude Dorp" >}}.
 
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r18mgeynssivcpz1dz8s.jpg" "Анонимный Wi-Fi." >}}
+![Анонимный Wi-Fi.](https://res.cloudinary.com/yktoo/image/upload/blog/r18mgeynssivcpz1dz8s.jpg)
 
 Любопытно, что открыли её практически в то же время, я переехал в Голландию — а именно **5** июня **2008** года.

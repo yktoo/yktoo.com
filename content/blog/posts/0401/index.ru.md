@@ -78,26 +78,26 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ihz4hlumirsc2592.jpg"
 
 Поставляется роутер в объёмистой кубической картонной коробке.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3swthrtu8tji1195.jpg" "Netgear Orbi Pro SRK60 в упаковке." >}}
+![Netgear Orbi Pro SRK60 в упаковке.](https://res.cloudinary.com/yktoo/image/upload/blog/3swthrtu8tji1195.jpg)
 
 Всё содержимое коробки: роутер, сателлит, два адаптера, два комплекта для крепления на стене или потолке и почему-то лишь один плоский {{< fl "Ethernet" >}}-кабель:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l8fkcb7nef300552.jpg" "Комплект поставки Netgear Orbi Pro SRK60." >}}
+![Комплект поставки Netgear Orbi Pro SRK60.](https://res.cloudinary.com/yktoo/image/upload/blog/l8fkcb7nef300552.jpg)
 
 Братья-близнецы: сателлит серый (слева), роутер синий (справа):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5nh56ybegozz2892.jpg" "Сателлит SRS60 и роутер SRR60." >}}
+![Сателлит SRS60 и роутер SRR60.](https://res.cloudinary.com/yktoo/image/upload/blog/5nh56ybegozz2892.jpg)
 
 Внешне оба девайса совершенно одинаковые, за исключением цвета верхних вставок и портов на задней стенке.
 
 * У **сателлита** (слева) кнопка {{< fl "Sync" >}}, четыре гигабитных {{< fl "Ethernet" >}}-порта, кнопка питания, разъём блока питания и кнопка сброса.
 * У **роутера** (справа) всё то же самое, кроме портов: у него один «внешний» порт ({{< fl "WAN" >}}) и три обычных, для локальной сети.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gxa51een26172338.jpg" "Органы управления на задней стенке." >}}
+![Органы управления на задней стенке.](https://res.cloudinary.com/yktoo/image/upload/blog/gxa51een26172338.jpg)
 
 Изначально на оба устройства надето по пластиковой ленте и {{< fl "QR" >}}-кодом для активации и дефолтовыми {{< fl "SSID" >}} и паролем от {{< fl "Wi-Fi" >}}-сети.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ut9lbcs9f70h3655.jpg" "QR-коды и данные Wi-Fi." >}}
+![QR-коды и данные Wi-Fi.](https://res.cloudinary.com/yktoo/image/upload/blog/ut9lbcs9f70h3655.jpg)
 
 ## Три Wi-Fi-сети + локальная сеть
 
@@ -119,23 +119,23 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ihz4hlumirsc2592.jpg"
 
 Этот раздел предназначен для «непродвинутых пользователей»: тут можно настроить базовые параметры системы: {{< fl "IP" >}}-адреса, пароли на {{< fl "Wi-Fi" >}} и т.п.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xxugzu7ypb1f2684.png" "Basic ⇒ Home." >}}
+![Basic ⇒ Home.](https://res.cloudinary.com/yktoo/image/upload/blog/xxugzu7ypb1f2684.png)
 
 {{< spoiler "Посмотреть скриншоты интерфейса Basic" >}}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xlqh6skvc51e3160.png" "Basic ⇒ Internet setup." >}}
+![Basic ⇒ Internet setup.](https://res.cloudinary.com/yktoo/image/upload/blog/xlqh6skvc51e3160.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i3ho683l3qoc2527.png" "Basic ⇒ Wireless 1." >}}
+![Basic ⇒ Wireless 1.](https://res.cloudinary.com/yktoo/image/upload/blog/i3ho683l3qoc2527.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8zycw9d2naqq1209.png" "Basic ⇒ Wireless 2." >}}
+![Basic ⇒ Wireless 2.](https://res.cloudinary.com/yktoo/image/upload/blog/8zycw9d2naqq1209.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/scg8df2zs0co1426.png" "Basic ⇒ Attached devices." >}}
+![Basic ⇒ Attached devices.](https://res.cloudinary.com/yktoo/image/upload/blog/scg8df2zs0co1426.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9fxecxa8xwzl1265.png" "Basic ⇒ Guest portal settings." >}}
+![Basic ⇒ Guest portal settings.](https://res.cloudinary.com/yktoo/image/upload/blog/9fxecxa8xwzl1265.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2qd4yyo4xfta1841.png" "Basic ⇒ Speed test." >}}
+![Basic ⇒ Speed test.](https://res.cloudinary.com/yktoo/image/upload/blog/2qd4yyo4xfta1841.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s02ojk6yq40y1742.png" "Basic ⇒ Add satellite." >}}
+![Basic ⇒ Add satellite.](https://res.cloudinary.com/yktoo/image/upload/blog/s02ojk6yq40y1742.png)
 {{< /spoiler >}}
 
 ### Advanced
@@ -144,37 +144,37 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ihz4hlumirsc2592.jpg"
 
 Начальная страница ­— обзор основных параметров роутера:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cncs7lmsqeus1923.png" "Advanced ⇒ Home." >}}
+![Advanced ⇒ Home.](https://res.cloudinary.com/yktoo/image/upload/blog/cncs7lmsqeus1923.png)
 
 С помощью интерактивного {{< fl "Setup wizard" >}} можно настроить роутер, отвечая на вопросы.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nl08b5xhibs42834.png" "Advanced ⇒ Setup wizard." >}}
+![Advanced ⇒ Setup wizard.](https://res.cloudinary.com/yktoo/image/upload/blog/nl08b5xhibs42834.png)
 
 #### Раздел Setup
 
 Настройка Интернета, {{< fl "WAN" >}}, {{< fl "Wi-Fi" >}} и локальной сети.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tpe1stncz6h70496.png" "Advanced ⇒ Setup ⇒ Internet setup." >}}
+![Advanced ⇒ Setup ⇒ Internet setup.](https://res.cloudinary.com/yktoo/image/upload/blog/tpe1stncz6h70496.png)
 
 Набор настроек {{< fl "Wi-Fi" >}} аналогичен соответствующему из {{< fl "Basic" >}}. Здесь можно включить/выключить обе {{< fl "Wi-Fi" >}}-сети (гостевая сеть настраивается на отдельной странице), задать параметры авторизации и используемые каналы.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/72rgrixxeqsf0611.png" "Advanced ⇒ Setup ⇒ Wireless 1." >}}
+![Advanced ⇒ Setup ⇒ Wireless 1.](https://res.cloudinary.com/yktoo/image/upload/blog/72rgrixxeqsf0611.png)
 
 Настройки гостевого портала. Его также можно выключить, настроить пароль для {{< fl "captive portal" >}} и длительность одного сеанса, также можно выбрать картинку и текст, показываемые при аутентификации на {{< fl "captive portal" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nz0s0n4eww1b2347.png" "Advanced ⇒ Setup ⇒ Guest portal settings." >}}
+![Advanced ⇒ Setup ⇒ Guest portal settings.](https://res.cloudinary.com/yktoo/image/upload/blog/nz0s0n4eww1b2347.png)
 
 Настройки {{< fl "WAN" >}}. Помимо прочего, здесь можно активировать {{< fl "NAT" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/znwevk4ym9ao3632.png" "Advanced ⇒ Setup ⇒ WAN setup." >}}
+![Advanced ⇒ Setup ⇒ WAN setup.](https://res.cloudinary.com/yktoo/image/upload/blog/znwevk4ym9ao3632.png)
 
 Настройки локальной {{< fl "Ethernet" >}}-сети. Здесь настраивается {{< fl "DHCP" >}}-сервер, можно зарезервировать {{< fl "IP" >}}-адрес за конкретным устройством.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qmzukj7ppni11875.png" "Advanced ⇒ Setup ⇒ LAN setup." >}}
+![Advanced ⇒ Setup ⇒ LAN setup.](https://res.cloudinary.com/yktoo/image/upload/blog/qmzukj7ppni11875.png)
 
 Задание сетевого имени роутера:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fwggnyxnl9wr2374.png" "Advanced ⇒ Setup ⇒ Device name." >}}
+![Advanced ⇒ Setup ⇒ Device name.](https://res.cloudinary.com/yktoo/image/upload/blog/fwggnyxnl9wr2374.png)
 
 #### Раздел Security
 
@@ -182,7 +182,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ihz4hlumirsc2592.jpg"
 
 Страница контроля доступа. Здесь можно для каждого устройства (на основе его {{< fl "MAC" >}}-адреса) задать, получит ли оно доступ в Интернет. Также можно выбрать режим по умолчанию для новых устройств — разрешить или блокировать, и связать понятное имя с конкретным девайсом.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vmtsutdqrkdj2260.png" "Advanced ⇒ Security ⇒ Access control." >}}
+![Advanced ⇒ Security ⇒ Access control.](https://res.cloudinary.com/yktoo/image/upload/blog/vmtsutdqrkdj2260.png)
 
 Тут хочу отметить, что у меня с блокированием по умолчанию как-то не сложилось. В моей конфигурации давно уже одобренные устройства почему-то регулярно перепрыгивали в {{< fl "Blocked" >}}, причём без какой-либо системы. Я уверен на 99%, что это глюк в софте роутера — явно где-то в управлении списками там что-то идёт наперекосяк. Я открыл тикет у техподдержки {{< fl "Netgear" >}}, но они пожаловались, что не могут воспроизвести проблему (при этом у меня она самопроизвольно «воспроизводилась» по пять раз в день) и попросили прислать им полностью конфигурацию устройства — со всеми паролями, ключами {{< fl "VPN" >}} и прочим.
 
@@ -190,49 +190,49 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ihz4hlumirsc2592.jpg"
 
 Настройки блокировщика сайтов:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nwh84nkdbkvv2509.png" "Advanced ⇒ Security ⇒ Block sites." >}}
+![Advanced ⇒ Security ⇒ Block sites.](https://res.cloudinary.com/yktoo/image/upload/blog/nwh84nkdbkvv2509.png)
 
 Помимо доменов, можно также блокировать {{< fl "TCP/UDP" >}}-трафик к конкретным адресам и портам:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w47dcooyrgh51825.png" "Advanced ⇒ Security ⇒ Block services." >}}
+![Advanced ⇒ Security ⇒ Block services.](https://res.cloudinary.com/yktoo/image/upload/blog/w47dcooyrgh51825.png)
 
 Планировщик блокировки:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w30628dkpeg30122.png" "Advanced ⇒ Security ⇒ Schedule." >}}
+![Advanced ⇒ Security ⇒ Schedule.](https://res.cloudinary.com/yktoo/image/upload/blog/w30628dkpeg30122.png)
 
 Настройки уведомлений по {{< fl "email" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3di02xyozmsg3065.png" "Advanced ⇒ Security ⇒ E-mail." >}}
+![Advanced ⇒ Security ⇒ E-mail.](https://res.cloudinary.com/yktoo/image/upload/blog/3di02xyozmsg3065.png)
 
 #### Раздел Administration
 
 Настройки администрирования. Обзор:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w92bnhe5sht42782.png" "Advanced ⇒ Administration ⇒ Router status." >}}
+![Advanced ⇒ Administration ⇒ Router status.](https://res.cloudinary.com/yktoo/image/upload/blog/w92bnhe5sht42782.png)
 
 Протокол доступа к админке и различным службам роутера:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bb3t7voragcg0024.png" "Advanced ⇒ Administration ⇒ Logs." >}}
+![Advanced ⇒ Administration ⇒ Logs.](https://res.cloudinary.com/yktoo/image/upload/blog/bb3t7voragcg0024.png)
 
 Очень полезная страница со всеми подключенными к роутеру устройствами. Среди прочего, здесь можно увидеть статус сателлита, а также к какой именно сети какое устройство подключилось:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ghe1g3jvjw502876.png" "Advanced ⇒ Administration ⇒ Attached devices." >}}
+![Advanced ⇒ Administration ⇒ Attached devices.](https://res.cloudinary.com/yktoo/image/upload/blog/ghe1g3jvjw502876.png)
 
 Резервное копирование и восстановление многочисленных настроек системы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/84j3vae10yk30483.png" "Advanced ⇒ Administration ⇒ Backup settings." >}}
+![Advanced ⇒ Administration ⇒ Backup settings.](https://res.cloudinary.com/yktoo/image/upload/blog/84j3vae10yk30483.png)
 
 Пароль на вход в админку:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ddsr5oq6hf020270.png" "Advanced ⇒ Administration ⇒ Set password." >}}
+![Advanced ⇒ Administration ⇒ Set password.](https://res.cloudinary.com/yktoo/image/upload/blog/ddsr5oq6hf020270.png)
 
 Настройки синхронизации времени по {{< fl "NTP" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0cfn223tevmc2084.png" "Advanced ⇒ Administration ⇒ NTP settings." >}}
+![Advanced ⇒ Administration ⇒ NTP settings.](https://res.cloudinary.com/yktoo/image/upload/blog/0cfn223tevmc2084.png)
 
 Обновление прошивки роутера и сателлита. Прошивка скачивается автоматически, как только заходишь на страницу. Запускается обновление либо автоматически, либо вручную:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zwte7sbfngk70557.png" "Advanced ⇒ Administration ⇒ Online update." >}}
+![Advanced ⇒ Administration ⇒ Online update.](https://res.cloudinary.com/yktoo/image/upload/blog/zwte7sbfngk70557.png)
 
 #### Раздел Advanced setup
 
@@ -240,36 +240,36 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ihz4hlumirsc2592.jpg"
 
 {{< spoiler "Посмотреть скриншоты интерфейса Advanced setup" >}}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rd2efjxgi53p0350.png" "Advanced ⇒ Advanced setup ⇒ Advanced wireless settings." >}}
+![Advanced ⇒ Advanced setup ⇒ Advanced wireless settings.](https://res.cloudinary.com/yktoo/image/upload/blog/rd2efjxgi53p0350.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1j0dh2mvwefc0514.png" "Advanced ⇒ Advanced setup ⇒ Router/AP mode." >}}
+![Advanced ⇒ Advanced setup ⇒ Router/AP mode.](https://res.cloudinary.com/yktoo/image/upload/blog/1j0dh2mvwefc0514.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/363j8h041h920123.png" "Advanced ⇒ Advanced setup ⇒ Port forwarding/triggering." >}}
+![Advanced ⇒ Advanced setup ⇒ Port forwarding/triggering.](https://res.cloudinary.com/yktoo/image/upload/blog/363j8h041h920123.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sexerr60fief1305.png" "Advanced ⇒ Advanced setup ⇒ Dynamic DNS." >}}
+![Advanced ⇒ Advanced setup ⇒ Dynamic DNS.](https://res.cloudinary.com/yktoo/image/upload/blog/sexerr60fief1305.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3j86wzqynd3k2963.png" "Advanced ⇒ Advanced setup ⇒ VPN service." >}}
+![Advanced ⇒ Advanced setup ⇒ VPN service.](https://res.cloudinary.com/yktoo/image/upload/blog/3j86wzqynd3k2963.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o8yokn5yjpza3036.png" "Advanced ⇒ Advanced setup ⇒ Static routes." >}}
+![Advanced ⇒ Advanced setup ⇒ Static routes.](https://res.cloudinary.com/yktoo/image/upload/blog/o8yokn5yjpza3036.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/88d89p5zbju53329.png" "Advanced ⇒ Advanced setup ⇒ Remote management." >}}
+![Advanced ⇒ Advanced setup ⇒ Remote management.](https://res.cloudinary.com/yktoo/image/upload/blog/88d89p5zbju53329.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6elwyg8p9q3s3518.png" "Advanced ⇒ Advanced setup ⇒ UPnp." >}}
+![Advanced ⇒ Advanced setup ⇒ UPnp.](https://res.cloudinary.com/yktoo/image/upload/blog/6elwyg8p9q3s3518.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hwnwgpqvlu9l1963.png" "Advanced ⇒ Advanced setup ⇒ IPv6." >}}
+![Advanced ⇒ Advanced setup ⇒ IPv6.](https://res.cloudinary.com/yktoo/image/upload/blog/hwnwgpqvlu9l1963.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gipj1liyygud3464.png" "Advanced ⇒ Advanced setup ⇒ Traffic meter." >}}
+![Advanced ⇒ Advanced setup ⇒ Traffic meter.](https://res.cloudinary.com/yktoo/image/upload/blog/gipj1liyygud3464.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xti0gwailpzg1451.png" "Advanced ⇒ Advanced setup ⇒ VLAN/Bridge settings." >}}
+![Advanced ⇒ Advanced setup ⇒ VLAN/Bridge settings.](https://res.cloudinary.com/yktoo/image/upload/blog/xti0gwailpzg1451.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rc988cmjyahx1460.png" "Advanced ⇒ Advanced setup ⇒ Sync button." >}}
+![Advanced ⇒ Advanced setup ⇒ Sync button.](https://res.cloudinary.com/yktoo/image/upload/blog/rc988cmjyahx1460.png)
 {{< /spoiler >}}
 
 ### Режим отладки
 
 В роутере есть скрытая страница отладочных настроек — её можно увидеть, перейдя по адресу `http://<адрес роутера>/debug.htm`.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/46gka0p48s4m0976.png" "Интерфейс для отладки." >}}
+![Интерфейс для отладки.](https://res.cloudinary.com/yktoo/image/upload/blog/46gka0p48s4m0976.png)
 
 ## Скорость Wi-Fi
 
@@ -291,21 +291,21 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ihz4hlumirsc2592.jpg"
 
 {{< spoiler "Скриншоты измерения скорости" >}}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jkeq1q548iq41196.png" "Скорость Wi-Fi у роутера — fast.com." >}}
+![Скорость Wi-Fi у роутера — fast.com.](https://res.cloudinary.com/yktoo/image/upload/blog/jkeq1q548iq41196.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hrukihmjef6y3087.png" "Скорость Wi-Fi у сателлита — fast.com." >}}
+![Скорость Wi-Fi у сателлита — fast.com.](https://res.cloudinary.com/yktoo/image/upload/blog/hrukihmjef6y3087.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/907coz8rsvv90863.png" "Скорость Wi-Fi вдали от роутера и сателлита — fast.com." >}}
+![Скорость Wi-Fi вдали от роутера и сателлита — fast.com.](https://res.cloudinary.com/yktoo/image/upload/blog/907coz8rsvv90863.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tuxw7dhmdsmx2442.png" "Скорость LTE — fast.com." >}}
+![Скорость LTE — fast.com.](https://res.cloudinary.com/yktoo/image/upload/blog/tuxw7dhmdsmx2442.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/njxz7em0h31f0317.png" "Скорость Wi-Fi у роутера — speedtest.net." >}}
+![Скорость Wi-Fi у роутера — speedtest.net.](https://res.cloudinary.com/yktoo/image/upload/blog/njxz7em0h31f0317.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/49tn7l79fncj1135.png" "Скорость Wi-Fi у сателлита — speedtest.net." >}}
+![Скорость Wi-Fi у сателлита — speedtest.net.](https://res.cloudinary.com/yktoo/image/upload/blog/49tn7l79fncj1135.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i2nl4vvpcz8p2723.png" "Скорость Wi-Fi вдали от роутера и сателлита — speedtest.net." >}}
+![Скорость Wi-Fi вдали от роутера и сателлита — speedtest.net.](https://res.cloudinary.com/yktoo/image/upload/blog/i2nl4vvpcz8p2723.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jes6kfky29mx2331.png" "Скорость LTE — speedtest.net." >}}
+![Скорость LTE — speedtest.net.](https://res.cloudinary.com/yktoo/image/upload/blog/jes6kfky29mx2331.png)
 {{< /spoiler >}}
 
 Нельзя не отметить существенную разницу в показаниях двух сервисов. Лично у меня ощущение, что {{< fl "fast.com" >}} ближе к истине, поскольку он выдаёт более стабильные результаты.

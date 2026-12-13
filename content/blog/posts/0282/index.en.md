@@ -15,4 +15,4 @@ An online store sent me a Bosch jigsaw blade kit in this box:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vigef45co14d2613.jpg" "Packaging done wrong." >}}
+![Packaging done wrong.](https://res.cloudinary.com/yktoo/image/upload/blog/vigef45co14d2613.jpg)

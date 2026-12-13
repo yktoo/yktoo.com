@@ -19,7 +19,7 @@ image: "https://img.youtube.com/vi/e7TmbUtIiUU/maxresdefault.jpg"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ymvghmzu32zbjqzuintb.jpg" "Веб-камера Foscam C1." >}}
+![Веб-камера Foscam C1.](https://res.cloudinary.com/yktoo/image/upload/blog/ymvghmzu32zbjqzuintb.jpg)
 
 Взял её в своё время не только из-за демократичной цены, а также благодаря тому, что видеопоток с неё можно проигрывать любым плеером с поддержкой {{< fl "RTSP" >}}, например, [VLC](https://www.videolan.org/vlc/) — просто открыть в нём следующий адрес:
 

@@ -21,7 +21,7 @@ imageCredit: "Фото: PxHere."
 
 Около этого времени ожидается примерно **13** падающих звёзд в час — ярко сгорающих в атмосфере метеоров. Выглядеть это должно примерно так:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vhnef3fqd9yhrc8lmez6.jpg" "Метеор. Фото: PxHere." >}}
+![Метеор. Фото: PxHere.](https://res.cloudinary.com/yktoo/image/upload/blog/vhnef3fqd9yhrc8lmez6.jpg)
 
 Самое замечательное, что погода в этот период ожидается исключительно ясная, хотя и прохладная (**4-8 °C**).
 

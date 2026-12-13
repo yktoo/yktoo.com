@@ -16,13 +16,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/elqndv0yg6bk2335.jpg"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/elqndv0yg6bk2335.jpg" "Медаль Ijsselsteinloop." >}}
+![Медаль Ijsselsteinloop.](https://res.cloudinary.com/yktoo/image/upload/blog/elqndv0yg6bk2335.jpg)
 
 Забег предсказуемо назывался [Ijsselsteinloop](http://www.ijsselsteinloop.nl/) («забег по Айсселстайну»).
 
 Результат не рекордный: **1:49:01**, но это лишь на минуту дольше, чем в [прошлый раз в De Haar](0320). Что вовсе не плохо, учитывая жару и влажность, как в финской сауне. Мы ещё и под ливень попали!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/we8r7srmubcu1120.jpg" "Автор на финише." >}}
+![Автор на финише.](https://res.cloudinary.com/yktoo/image/upload/blog/we8r7srmubcu1120.jpg)
 
 Итог: **123** место (из **307**) среди мальчиков.
 

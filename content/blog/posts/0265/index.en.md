@@ -28,7 +28,7 @@ To be honest, I never liked it, firstly, for being annoying and secondly, for it
 
 That is, with a nice exception I came across. After some deliberation I've bought a [Nest Protect 2](https://nest.com/blog/2015/06/17/meet-the-new-nest-protect/), a "smart" smoke and carbon monoxide detector.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pksj4yaj2vcz1613.jpg" "Nest Protect 2." >}}
+![Nest Protect 2.](https://res.cloudinary.com/yktoo/image/upload/blog/pksj4yaj2vcz1613.jpg)
 
 ## Nest Labs
 
@@ -113,43 +113,43 @@ So let's unpack the smarty monster.
 
 The packaging box is very solid and resembles ones of Apple products.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yxv6nmglyy0z0036.jpg" "Nest Protect 2 packaging." >}}
+![Nest Protect 2 packaging.](https://res.cloudinary.com/yktoo/image/upload/blog/yxv6nmglyy0z0036.jpg)
 
 The wire pictogram in its bottom left corner, which looks like my website's logo, denotes the *Wired* version of the device.
 
 The box is sealed so one can't open it without a trace.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k4uwqyeyav4y2564.jpg" "The box is sealed." >}}
+![The box is sealed.](https://res.cloudinary.com/yktoo/image/upload/blog/k4uwqyeyav4y2564.jpg)
 
 Under the cover the first thing to see is an envelope with user guides.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1aw8zzd02azh0835.jpg" "Envelope with user guides." >}}
+![Envelope with user guides.](https://res.cloudinary.com/yktoo/image/upload/blog/1aw8zzd02azh0835.jpg)
 
 The device is hiding under the envelope, covered with a plastic cap.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wbf4rscjqjph3142.jpg" "Nest Protect 2 in the box." >}}
+![Nest Protect 2 in the box.](https://res.cloudinary.com/yktoo/image/upload/blog/wbf4rscjqjph3142.jpg)
 
 The cap is quite solid and supposed to protect the detector during painting, otherwise it must be removed.
 
 Under the device you find a backplate for wall/ceiling mount. The label on it says you should first activate the detector using the mobile app before plugging it in.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/61t6u62u45vi3528.jpg" "Nest Protect 2." >}}
+![Nest Protect 2.](https://res.cloudinary.com/yktoo/image/upload/blog/61t6u62u45vi3528.jpg)
 
 All the way to the bottom there are: a power wire with a plug, three wire nuts and four screws. Judging by how neatly and precisely it's all laid out, it seems it's a work done by a techno-fetishist (and no, it's not a coincidence, because another box had them exactly the same way). And I like it!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/seg7f751hr101201.jpg" "Techo-fetishism." >}}
+![Techo-fetishism.](https://res.cloudinary.com/yktoo/image/upload/blog/seg7f751hr101201.jpg)
 
 The entire contents of the box:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jvb38rxxfiaw0486.jpg" "All box's contents." >}}
+![All box's contents.](https://res.cloudinary.com/yktoo/image/upload/blog/jvb38rxxfiaw0486.jpg)
 
 On the device bottom, top-down: a diagnostic Mini USB socket, lots of warnings and instructions on both sides of it in French and Dutch, a power socket in the middle and a battery compartment lid at the bottom, with an individual QR code on it.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t7hcjp40ln482989.jpg" "Nest Protect 2, bottom view." >}}
+![Nest Protect 2, bottom view.](https://res.cloudinary.com/yktoo/image/upload/blog/t7hcjp40ln482989.jpg)
 
 The batteries are initially disconnected by an insulating film to keep them from discharging. As mentioned above, it's long-life lithium batteries, type *Energizer Ultimate Lithium L91*, size AA.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ignmjm2j77sd1661.jpg" "Nest Protect 2, the battery compartment." >}}
+![Nest Protect 2, the battery compartment.](https://res.cloudinary.com/yktoo/image/upload/blog/ignmjm2j77sd1661.jpg)
 
 Nest doesn't provide any concrete figures on the battery life, only declaring that "all Nest Protect models are designed for multiple years of battery life." But based on the fact that the Protect issues a first warning six months before the battery is dead, it should indeed be years.
 
@@ -157,15 +157,15 @@ They also discourage you from using any other types of batteries, more details a
 
 The power plug has a latch and sticks out for about a half inch, so you'll need an appropriate hole on your wall or ceiling.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2weapghsuif52969.jpg" "Nest Protect 2, the power wire." >}}
+![Nest Protect 2, the power wire.](https://res.cloudinary.com/yktoo/image/upload/blog/2weapghsuif52969.jpg)
 
 The backplate has a rubber ring on its face side:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t6nbvag77x7h1464.jpg" "Nest Protect 2, the backplate." >}}
+![Nest Protect 2, the backplate.](https://res.cloudinary.com/yktoo/image/upload/blog/t6nbvag77x7h1464.jpg)
 
 And also on the back side, which is indicated by a crossed screw:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9ts4t3b3xsiz0045.jpg" "Nest Protect 2, the backplate, reverse side." >}}
+![Nest Protect 2, the backplate, reverse side.](https://res.cloudinary.com/yktoo/image/upload/blog/9ts4t3b3xsiz0045.jpg)
 
 ## Initial setup
 
@@ -173,7 +173,7 @@ As per the instructions, the first thing to do is installing the *Nest App* on y
 
 Upon opening the app you select the product, *Nest Protect*, and the application offers you to scan the QR code on the bottom of the device. The home screen of the application is shown below on the right; if you have other Nest products (*Dropcam*, *Thermostat*), they will also be listed here.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nryeh8sz6h920754.png" "Nest App. Adding a new device; the home screen." >}}
+![Nest App. Adding a new device; the home screen.](https://res.cloudinary.com/yktoo/image/upload/blog/nryeh8sz6h920754.png)
 
 Once the device is registered with the app, the latter tells you to pull out the protective film from the battery compartment. Then the device lights up its LED ring and starts speaking to you, asking to choose the language. Since I've bought it in the Netherlands, the initial options only included French and Dutch.
 
@@ -183,11 +183,11 @@ This is pretty much it for the setup.
 
 By tapping on *Protect* on the home screen you get to the status page, on which you can run a self-check or view the event history:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/flgl05qvqa0b2173.png" "Nest App. Check-up and history." >}}
+![Nest App. Check-up and history.](https://res.cloudinary.com/yktoo/image/upload/blog/flgl05qvqa0b2173.png)
 
 Every single device can be set up individually, including settings for *Pathlight*, *Nightly Promise*, *Steam Check*, a preliminary warning about a possible alarm (*Heads-Up*), time for self-testing and language (in addition to the two available initially):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oqijw04m1r343071.png" "Nest App. Device settings." >}}
+![Nest App. Device settings.](https://res.cloudinary.com/yktoo/image/upload/blog/oqijw04m1r343071.png)
 
 It's all quite straightforward and simple.
 
@@ -199,13 +199,13 @@ Another way of initiating a self-test is a double tap on the big button in the c
 
 Despite all the perfectionism this device is made with, I failed to find a pair of holes that would match the standard Dutch socket box, so I had to improvise:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ajr6srslsd8v1377.jpg" "Nest Protect 2. An improvised ceiling mount." >}}
+![Nest Protect 2. An improvised ceiling mount.](https://res.cloudinary.com/yktoo/image/upload/blog/ajr6srslsd8v1377.jpg)
 
 One should also take into account that the detector has to be rotated 90-120° to have it locked on the backplate, so the hole behind the backplate should be big enough to allow that.
 
 The power wire is attached to the power/neutral line with the provided wire nuts, then the plug is inserted into the socket on the device's bottom, *Nest Protect* is pushed onto the backplate and rotated clockwise. It expresses its gratitude by lighting the ring blue:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0u5umd2c09tq3504.jpg" "Nest Protect 2 on the ceiling." >}}
+![Nest Protect 2 on the ceiling.](https://res.cloudinary.com/yktoo/image/upload/blog/0u5umd2c09tq3504.jpg)
 
 After a while it enters stand-by mode, the ring goes out and a small green LED indicates that the device is on mains power.
 
@@ -219,7 +219,7 @@ And if you own a number of them, they all talk to each other via wireless radio,
 
 Fortunately, I haven't been able to evaluate its performance in a real fire. But for testing purposes I've lit and blown out a match right under the device. It responded immediately with "Heads-up, there's smoke in the bedroom". Once you've checked that everything is fine, you can silence the alarm via the mobile app.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bqwjtut3vs7k2841.png" "Nest Protect 2: smoke alarm and message history." >}}
+![Nest Protect 2: smoke alarm and message history.](https://res.cloudinary.com/yktoo/image/upload/blog/bqwjtut3vs7k2841.png)
 
 You can also see message history on the screenshot above. It logs various events, like power interruptions.
 

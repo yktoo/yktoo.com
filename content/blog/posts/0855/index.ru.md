@@ -24,7 +24,7 @@ imageCredit: "Фото: ©AP."
 
 ## Ирмгард Фурхнер
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1671636849/blog/dvblkd1urpgnuxj94hry.jpg" "Ирмгард Фурхнер. Фото: ©AP." >}}
+![Ирмгард Фурхнер. Фото: ©AP.](https://res.cloudinary.com/yktoo/image/upload/v1671636849/blog/dvblkd1urpgnuxj94hry.jpg)
 
 Наша героиня проработала в Штуттгофе, расположенном на территории Польши, с **1943** по **1945** год, и было ей тогда **18** лет. Ей *посчастливилось* стать первой гражданской служащей, обвинённой в соучастии с нацистскими преступлениями:
 
@@ -46,6 +46,6 @@ imageCredit: "Фото: ©AP."
 > 
 > Источник: статья {{< wiki "Свободное радио и телевидение тысячи холмов" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1671636027/blog/gt07hwcxs7klvlxqhnfj.jpg" "Песоккио." >}}
+![Песоккио.](https://res.cloudinary.com/yktoo/image/upload/v1671636027/blog/gt07hwcxs7klvlxqhnfj.jpg)
 
 Права, права была Симоньян, говорившая, что «доберутся до последнего дворника». Обязательно доберутся. Если не чужие, так свои.

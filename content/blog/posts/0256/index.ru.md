@@ -18,7 +18,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/rfid00ttgbxi2545.jpg"
 
 Все газеты Нидерландов в этот день ожидаемо посвятили материалы катастрофе и последовавшему за ней разбирательству, далёкому от завершения и по сей день.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rfid00ttgbxi2545.jpg" "Обложка газеты Metro, 17 июля 2015 г." >}}
+![Обложка газеты Metro, 17 июля 2015 г.](https://res.cloudinary.com/yktoo/image/upload/blog/rfid00ttgbxi2545.jpg)
 
 <!--more-->
 

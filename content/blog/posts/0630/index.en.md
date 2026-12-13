@@ -31,7 +31,7 @@ I love literally everything about *Renascence*: the composition, the arrangement
 
 ## Line-up
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bqag8q5l5do3wyorrjkt.jpg" "Photo by Lost in Thought." >}}
+![Photo by Lost in Thought.](https://res.cloudinary.com/yktoo/image/upload/blog/bqag8q5l5do3wyorrjkt.jpg)
 
 * *Deane Lazenby* – vocals
 * *David Grey* – guitar, back vocals

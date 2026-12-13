@@ -29,7 +29,7 @@ glossary: buienradar
 
 Радар или {{< wiki "радиолокационная станция" >}} — это радиолокатор, постоянно зондирующий радиоволнами пространство вокруг себя на предмет осадков, а точнее, водяных капель. В Нидерландах таких радаров два: в Хервейнене и Ден Хелдере. Радиус действия каждого [составляет](https://wetenschap.infonu.nl/weer/38912-hoe-werkt-de-buienradar.html) **300 км**, так что они с лихвой покрывают всю территорию страны, а заодно и приграничные области Бельгии и Германии.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/svin1tequwvbopspsglo.jpg" "Бывший радар KNMI в Де Билте. Фото: Frans Sellies/Wikimedia." >}}
+![Бывший радар KNMI в Де Билте. Фото: Frans Sellies/Wikimedia.](https://res.cloudinary.com/yktoo/image/upload/blog/svin1tequwvbopspsglo.jpg)
 
 Разрешающая способность радаров — иными словами, размер одного пикселя на карте осадков — [составляет](https://w33r.nl/blog/hoe-werkt-de-neerslagradar/) около **1×1 км**.
 
@@ -45,7 +45,7 @@ glossary: buienradar
 
 На нём можно просмотреть карты осадков, прогноз-анимацию их движения и актуальные погодные данные.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/at1n24hsgn9yx9xhf5ga.jpg" "Карта осадков и трёхчасовой прогноз на buienradar.nl." >}}
+![Карта осадков и трёхчасовой прогноз на buienradar.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/at1n24hsgn9yx9xhf5ga.jpg)
 
 Сайт [buienradar.nl](https://www.buienradar.nl/) был запущен в **2006** году тремя братьями по фамилии Рейкарт ({{< fl "Rijkaart" >}}), и довольно быстро стал одним из самых посещаемых сайтов в стране. Необходимые для его работы метеоданные [обходились](https://mens-en-samenleving.infonu.nl/diversen/86288-buienradar-ontstaansgeschiedenis-achtergrondinformatie.html) братьям примерно в **€ 200 000** в год, и эти расходы были профинансированы за счёт их предыдущих проектов.
 
@@ -59,6 +59,6 @@ glossary: buienradar
 
 Например, вот такой:
 
-{{< imgfig "https://api.buienradar.nl/image/1.0/RadarMapNL?w=500&h=512" "Погодный виджет Buienradar." >}}
+![Погодный виджет Buienradar.](https://api.buienradar.nl/image/1.0/RadarMapNL?w=500&h=512)
 
 Я, в частности, использую эти данные в своём инфокиоске [InfoPi](/software/infopi).

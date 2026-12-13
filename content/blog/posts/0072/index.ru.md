@@ -20,7 +20,7 @@ places:
 
 Интересное было обнаружено мной при возвращении с работы, на центральном железнодорожном вокзале, и выглядело как духовой оркестр. Который было слышно, разумеется, издалека.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bp5879noa0bb2161.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/bp5879noa0bb2161.jpg)
 
 <!--more-->
 
@@ -28,7 +28,7 @@ places:
 
 Качество фотографии плохое: снималось, естественно, на телефон.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3km0xxbghmea2673.jpg" "NS Harmonieorkest. Фото с их сайта." >}}
+![NS Harmonieorkest. Фото с их сайта.](https://res.cloudinary.com/yktoo/image/upload/blog/3km0xxbghmea2673.jpg)
 
 Вообще говоря, ж/д-вокзалы не так уж редко становятся концертными площадками. Как минимум несколько раз в год где-нибудь в здании вокзала возводится импровизированная сцена, расставляется внушительное количество аппаратуры и начинается *искусство*.
 

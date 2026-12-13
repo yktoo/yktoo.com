@@ -20,7 +20,7 @@ places:
 
 В Нидерландах День Короля — выходной, так что в прошлую среду мы, традиционно одевшись в оранжевое, беззаботно направились в столицу нашей нидерландской родины, город-герой Амстердам. Вместе с сотнями тысяч наших соплеменников.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t0c1ta9136tn0480.jpg" "Амстердам. Площадь перед центральным вокзалом." >}}
+![Амстердам. Площадь перед центральным вокзалом.](https://res.cloudinary.com/yktoo/image/upload/blog/t0c1ta9136tn0480.jpg)
 
 Весь центр Амстердама, начиная от центрального вокзала, был забит людьми, приехавшими отметить день рождения Его Высочества.
 
@@ -30,26 +30,26 @@ places:
 
 На центральной площади Дам поставили, точнее, *втиснули* небольшой парк аттракционов, возвышающийся над окрестными зданиями на добрые метров двадцать-тридцать:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fe1zcotakpnx0672.jpg" "Амстердам, аттракционы на площади Дам." >}}
+![Амстердам, аттракционы на площади Дам.](https://res.cloudinary.com/yktoo/image/upload/blog/fe1zcotakpnx0672.jpg)
 
 В случайных местах на узких улицах организованы импровизированные сцены. Где-то играли джаз:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cfuteib7crur3662.jpg" "Джаз в районе Йордаан." >}}
+![Джаз в районе Йордаан.](https://res.cloudinary.com/yktoo/image/upload/blog/cfuteib7crur3662.jpg)
 
 А где-то — диджеили танцевалку:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ujow1gs2mxhq0210.jpg" "Танцы-шманцы на Мюнтплейн." >}}
+![Танцы-шманцы на Мюнтплейн.](https://res.cloudinary.com/yktoo/image/upload/blog/ujow1gs2mxhq0210.jpg)
 
 Изрядное количество музыки также изливалось с праздничных лодок, набитых оранжевыми людьми в различных стадиях опьянения:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cx3mly6ftpsk1945.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/cx3mly6ftpsk1945.jpg)
 
 Особенный шик, если сама лодка оранжевая:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fnmsvlgrzptk1440.jpg" "Оранжевые лодки на каналах Амстердама." >}}
+![Оранжевые лодки на каналах Амстердама.](https://res.cloudinary.com/yktoo/image/upload/blog/fnmsvlgrzptk1440.jpg)
 
 Впрочем, смельчаков, отважившихся в такую погоду арендовать лодку (в ней-то от непогоды не спрячешься), было не очень много.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/syzr556suksi0825.jpg" "Каналы Амстердама." >}}
+![Каналы Амстердама.](https://res.cloudinary.com/yktoo/image/upload/blog/syzr556suksi0825.jpg)
 
 Ну да, ничего особенно нового по сравнению с [2013-м](0184), [2012-м](0153) и [2010-м](0052) — всё согласно традиции, *стабильность*, в общем. Но традиция совершенно замечательная.

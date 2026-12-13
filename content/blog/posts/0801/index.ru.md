@@ -35,7 +35,7 @@ imageCredit: "Изображение: Gordon Johnson/Pixabay."
 
 В апреле [вышел в публичную бету](0772) лучший в мире сокращатель ссылок [once.to](https://yktoo.me/TSdloX), а в июле он [стал](0785) полноценным, полнофункциональным сервисом. Мы разработали миллион новых фич, в том числе, уникальных — как, например, [редактор правил](https://docs.once.to/en/blog/0020/) и [URL Explorer](0797).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/prtnr42tgnggyvoy5k7n.png" "URL Explorer в once.to." >}}
+![URL Explorer в once.to.](https://res.cloudinary.com/yktoo/image/upload/blog/prtnr42tgnggyvoy5k7n.png)
 
 Впрочем, планов на будущее ещё больше.
 
@@ -47,7 +47,7 @@ imageCredit: "Изображение: Gordon Johnson/Pixabay."
 
 А заканчиваем мы его также на сноубордах в австрийском Зёльдене (где я бывал уж, [и не раз](/tags/зёльден)).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uikfngabr8hi8wkfe7zh.jpg" "Зёльден, Австрия." >}}
+![Зёльден, Австрия.](https://res.cloudinary.com/yktoo/image/upload/blog/uikfngabr8hi8wkfe7zh.jpg)
 
 История, как мы сюда прорвались, заслуживает отдельного поста. Дело в том, что с **25** декабря в Австрии ввели обязательный карантин для приехавших из Голландии. Чтобы под него не попасть, мы, только узнав об этих планах, одномоментно собрались и выехали на два дня раньше запланированного. Всё получилось.
 
@@ -67,7 +67,7 @@ imageCredit: "Изображение: Gordon Johnson/Pixabay."
 
 И ещё множеством непонятных и непривычных вещей, наподобие запрета есть и пить на улице.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wmmkfusbi5uh7z4iul76.jpg" "Дубайские запреты." >}}
+![Дубайские запреты.](https://res.cloudinary.com/yktoo/image/upload/blog/wmmkfusbi5uh7z4iul76.jpg)
 
 ### Россия
 
@@ -83,11 +83,11 @@ imageCredit: "Изображение: Gordon Johnson/Pixabay."
 
 За девять лет Гран-Канария изменилась мало — разве что ношение масок стало обязательным. Всё такой же приветливый народ, вкусная еда и доступные цены.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/quzfaadrnq1q3kwyfrll.jpg" "Маспаломас, Гран-Канария." >}}
+![Маспаломас, Гран-Канария.](https://res.cloudinary.com/yktoo/image/upload/blog/quzfaadrnq1q3kwyfrll.jpg)
 
 Да, и в этот раз мне удалось-таки попасть на проклятую «вершину снегов» {{< fl "Pico de Las Nieves" >}}!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ivzixhh70uzhdurzp9ju.jpg" "Pico de Las Nieves, Гран-Канария." >}}
+![Pico de Las Nieves, Гран-Канария.](https://res.cloudinary.com/yktoo/image/upload/blog/ivzixhh70uzhdurzp9ju.jpg)
 
 Мне тут подумалось, что не зря Канарские острова так популярны у европейских пенсионеров: я бы, пожалуй, и сам в таком месте не прочь был бы встретить старость. Лето круглый год, Атлантический океан, рестораны {{< fl "all you can eat" >}} за **8-10** евро — чего ещё надо для счастья?
 
@@ -97,7 +97,7 @@ imageCredit: "Изображение: Gordon Johnson/Pixabay."
 
 Так как прочий спорт то закрывался, то открывался, я начал бегать по три раза в неделю, и в {{< year 2021 "этом" >}} году побил свой прежний рекорд, набегав **1 233 км**. Чтобы не выбиваться из ритма даже в поездках, бегал я порой по весьма экзотическим маршрутам: например, из бельгийского {{< fl "Bilzen" >}} в бельгийский же {{< fl "Visé" >}} (моя любимая дистанция в **20 км**).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kf2jz3blc68xcx4g78ea.jpg" "Бельгия, где-то между Билзеном и Визе." >}}
+![Бельгия, где-то между Билзеном и Визе.](https://res.cloudinary.com/yktoo/image/upload/blog/kf2jz3blc68xcx4g78ea.jpg)
 
 Жена при этом почти всегда была со мной на роликах, а с недавнего времени мы стали брать с собой и дочь не велосипеде. Обычно они сворачивали к дому километров через **5-10**, но пару раз дочь осилила всю двадцатку, что, по-моему, довольно неплохо для пятилетнего ребёнка.
 
@@ -107,7 +107,7 @@ imageCredit: "Изображение: Gordon Johnson/Pixabay."
 
 Ну и, напоследок, ещё о немаловажном: в августе пришло время поменять мой самый крупный гаджет [Toyota Prius PHV 2014](0329) на современную модель (версия «2020»).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vft8l9fjhq3kjeyrej5p.jpg" "Toyota Prius PHV (модель 2020 года). Фото: Vauxford/Wikimedia/CC-BY-SA 4.0." >}}
+![Toyota Prius PHV (модель 2020 года). Фото: Vauxford/Wikimedia/CC-BY-SA 4.0.](https://res.cloudinary.com/yktoo/image/upload/blog/vft8l9fjhq3kjeyrej5p.jpg)
 
 Во-первых, это красиво.
 
@@ -115,6 +115,6 @@ imageCredit: "Изображение: Gordon Johnson/Pixabay."
 
 ## С наступающим!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g8ralmbvdesw7r6enbiz.jpg" "Изображение: Gordon Johnson/Pixabay." >}}
+![Изображение: Gordon Johnson/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/g8ralmbvdesw7r6enbiz.jpg)
 
 На этом, пожалуй, всё. Желаю всем читателям моего блога в наступающем **2022**-м оптимизма, здоровья, терпения и капельку удачи! У вас всё получится!

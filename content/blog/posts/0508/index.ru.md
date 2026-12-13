@@ -22,7 +22,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ifgitskagdle2afct9yq.
 
 Под русским названием зачем-то английский текст, но ладно, оставим это на совести дизайнера.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ifgitskagdle2afct9yq.jpg" "Восхищение переводом." >}}
+![Восхищение переводом.](https://res.cloudinary.com/yktoo/image/upload/blog/ifgitskagdle2afct9yq.jpg)
 
 Хуже то, что в тексте ошибка: вместо {{< fl "Russian famous chocolate" >}} нужно было написать {{< fl "Famous Russian chocolate" >}}, потому что в английском оценочные прилагательные ставятся *перед* прилагательным происхождения. Даже по-русски будет неграмотным сказать «Русский знаменитый шоколад».
 
@@ -38,7 +38,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ifgitskagdle2afct9yq.
 
 Ну, и в самом низу: {{< fl "Cacao beans from Côte d'Ivoire" >}}. О'кей, {{< fl "Côte d'Ivoire" >}} выглядит круче, чем {{< fl "Ivory Coast" >}}, но «какао» по-английски традиционно всё-таки {{< wiki "Cocoa_bean" "en" "cocoa" >}}, к тому же на обороте шоколадки повсеместно используется именно {{< fl "cocoa" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zz2mdf2fij1ovsiehjf1.jpg" "Оборотная стороная восхищения." >}}
+![Оборотная стороная восхищения.](https://res.cloudinary.com/yktoo/image/upload/blog/zz2mdf2fij1ovsiehjf1.jpg)
 
 Зато тут же бросается в глаза Гугль-транслейт: «Шоколад тёмный» перевели как {{< fl "Chocolate dark" >}}.
 

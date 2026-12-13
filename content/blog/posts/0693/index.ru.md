@@ -22,7 +22,7 @@ imageCredit: "Фото: Philips."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hkl1aphl7fjkvqxwhmsm.jpg" "Аппарат для искусственной вентиляции лёгких. Фото: Philips." >}}
+![Аппарат для искусственной вентиляции лёгких. Фото: Philips.](https://res.cloudinary.com/yktoo/image/upload/blog/hkl1aphl7fjkvqxwhmsm.jpg)
 
 Дело в том, что президент Трамп недавно подписал закон об оборонном производстве ({{< fl "Defense Production Act" >}}), принятый ещё в **1950** году. Согласно ему произведённое в США медицинское оборудование может быть изъято «для оборонных нужд».
 

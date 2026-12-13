@@ -77,26 +77,26 @@ At this moment, it's on sale on [bol.com](https://bit.ly/2nMIMM6) at **€ 369
 
 The packaging is a bulky cubic cardboard box.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3swthrtu8tji1195.jpg" "Netgear Orbi Pro SRK60 is the box." >}}
+![Netgear Orbi Pro SRK60 is the box.](https://res.cloudinary.com/yktoo/image/upload/blog/3swthrtu8tji1195.jpg)
 
 What's inside: one router, one satellite device, two AC adapters and two mount kits for attaching the devices to a wall or ceiling. And, inexplicably, only a single flat Ethernet cable:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l8fkcb7nef300552.jpg" "What Netgear Orbi Pro SRK60 kit consists of." >}}
+![What Netgear Orbi Pro SRK60 kit consists of.](https://res.cloudinary.com/yktoo/image/upload/blog/l8fkcb7nef300552.jpg)
 
 The twin brothers: the satellite is grey (on the left) and the router is blue (on the right):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5nh56ybegozz2892.jpg" "SRS60 satellite and SRR60 router." >}}
+![SRS60 satellite and SRR60 router.](https://res.cloudinary.com/yktoo/image/upload/blog/5nh56ybegozz2892.jpg)
 
 The two look exactly the same, except for the colour of the top inserts and Ethernet ports on their rear side.
 
 * The **satellite** (left) features a sync button, four gigabit Ethernet ports, a power button, a power socket and a tiny reset button.
 * The **router** (right) has all the same except for the ports. There's a single WAN (Internet) port and three regular LAN ones.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gxa51een26172338.jpg" "Rear side controls." >}}
+![Rear side controls.](https://res.cloudinary.com/yktoo/image/upload/blog/gxa51een26172338.jpg)
 
 Initially both devices are labeled with a plastic strap providing a QR activation code and default Wi-Fi credentials.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ut9lbcs9f70h3655.jpg" "QR codes and wireless authentication data." >}}
+![QR codes and wireless authentication data.](https://res.cloudinary.com/yktoo/image/upload/blog/ut9lbcs9f70h3655.jpg)
 
 ## Three Wi-Fi networks + LAN
 
@@ -118,23 +118,23 @@ The web interface has two major sections, **Basic** and **Advanced**.
 
 This section is for non-tech-savvy folks. Here one can change basic system settings, such as IP addresses, Wi-Fi passwords etc.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xxugzu7ypb1f2684.png" "Basic ⇒ Home." >}}
+![Basic ⇒ Home.](https://res.cloudinary.com/yktoo/image/upload/blog/xxugzu7ypb1f2684.png)
 
 {{< spoiler "Show Basic interface screenshots" >}}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xlqh6skvc51e3160.png" "Basic ⇒ Internet setup." >}}
+![Basic ⇒ Internet setup.](https://res.cloudinary.com/yktoo/image/upload/blog/xlqh6skvc51e3160.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i3ho683l3qoc2527.png" "Basic ⇒ Wireless 1." >}}
+![Basic ⇒ Wireless 1.](https://res.cloudinary.com/yktoo/image/upload/blog/i3ho683l3qoc2527.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8zycw9d2naqq1209.png" "Basic ⇒ Wireless 2." >}}
+![Basic ⇒ Wireless 2.](https://res.cloudinary.com/yktoo/image/upload/blog/8zycw9d2naqq1209.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/scg8df2zs0co1426.png" "Basic ⇒ Attached devices." >}}
+![Basic ⇒ Attached devices.](https://res.cloudinary.com/yktoo/image/upload/blog/scg8df2zs0co1426.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9fxecxa8xwzl1265.png" "Basic ⇒ Guest portal settings." >}}
+![Basic ⇒ Guest portal settings.](https://res.cloudinary.com/yktoo/image/upload/blog/9fxecxa8xwzl1265.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2qd4yyo4xfta1841.png" "Basic ⇒ Speed test." >}}
+![Basic ⇒ Speed test.](https://res.cloudinary.com/yktoo/image/upload/blog/2qd4yyo4xfta1841.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s02ojk6yq40y1742.png" "Basic ⇒ Add satellite." >}}
+![Basic ⇒ Add satellite.](https://res.cloudinary.com/yktoo/image/upload/blog/s02ojk6yq40y1742.png)
 {{< /spoiler >}}
 
 ### Advanced
@@ -143,37 +143,37 @@ Quite predictable, the Advanced section has many more settings, so I'm going to 
 
 The Home page provides a brief overview of the router's parameters:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cncs7lmsqeus1923.png" "Advanced ⇒ Home." >}}
+![Advanced ⇒ Home.](https://res.cloudinary.com/yktoo/image/upload/blog/cncs7lmsqeus1923.png)
 
 There's also an interactive Setup wizard, which can help you to get the basics right.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nl08b5xhibs42834.png" "Advanced ⇒ Setup wizard." >}}
+![Advanced ⇒ Setup wizard.](https://res.cloudinary.com/yktoo/image/upload/blog/nl08b5xhibs42834.png)
 
 #### Setup section
 
 Setting for the Internet, WAN, Wi-Fi and the local network.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tpe1stncz6h70496.png" "Advanced ⇒ Setup ⇒ Internet setup." >}}
+![Advanced ⇒ Setup ⇒ Internet setup.](https://res.cloudinary.com/yktoo/image/upload/blog/tpe1stncz6h70496.png)
 
 The Wi-Fi settings screen looks very much like its counterpart from the Basic mode. It allows you to switch either Wi-Fi on or off, set up the authentication and used radio channels.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/72rgrixxeqsf0611.png" "Advanced ⇒ Setup ⇒ Wireless 1." >}}
+![Advanced ⇒ Setup ⇒ Wireless 1.](https://res.cloudinary.com/yktoo/image/upload/blog/72rgrixxeqsf0611.png)
 
 Guest portal settings. This one can also be switched on/off, you can specify a password to be entered in the captive portal, guest session duration, and terms and conditions document also shown when authenticating the user on the captive portal:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nz0s0n4eww1b2347.png" "Advanced ⇒ Setup ⇒ Guest portal settings." >}}
+![Advanced ⇒ Setup ⇒ Guest portal settings.](https://res.cloudinary.com/yktoo/image/upload/blog/nz0s0n4eww1b2347.png)
 
 WAN settings allows you, among other things, to activate NAT (network address translation).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/znwevk4ym9ao3632.png" "Advanced ⇒ Setup ⇒ WAN setup." >}}
+![Advanced ⇒ Setup ⇒ WAN setup.](https://res.cloudinary.com/yktoo/image/upload/blog/znwevk4ym9ao3632.png)
 
 Local area network settings. You can set up the DHCP server and configure IP address reservation for a specific MAC address.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qmzukj7ppni11875.png" "Advanced ⇒ Setup ⇒ LAN setup." >}}
+![Advanced ⇒ Setup ⇒ LAN setup.](https://res.cloudinary.com/yktoo/image/upload/blog/qmzukj7ppni11875.png)
 
 Device name setting:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fwggnyxnl9wr2374.png" "Advanced ⇒ Setup ⇒ Device name." >}}
+![Advanced ⇒ Setup ⇒ Device name.](https://res.cloudinary.com/yktoo/image/upload/blog/fwggnyxnl9wr2374.png)
 
 #### Security section
 
@@ -181,7 +181,7 @@ The *Security* section is quite an interesting one. It allows you to block indiv
 
 Access control page. It shows every device ever connected to any of the networks, and you can allow or deny its Internet access. Also you can choose the global default for newly connected devices.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vmtsutdqrkdj2260.png" "Advanced ⇒ Security ⇒ Access control." >}}
+![Advanced ⇒ Security ⇒ Access control.](https://res.cloudinary.com/yktoo/image/upload/blog/vmtsutdqrkdj2260.png)
 
 On this matter I do have some remarks.
 
@@ -193,49 +193,49 @@ I was totally unwilling to do that so I declined and switched to "Allow all new"
 
 Site blocking settings:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nwh84nkdbkvv2509.png" "Advanced ⇒ Security ⇒ Block sites." >}}
+![Advanced ⇒ Security ⇒ Block sites.](https://res.cloudinary.com/yktoo/image/upload/blog/nwh84nkdbkvv2509.png)
 
 Next to domain blocking, you can also filter TCP/UDP traffic to specific hosts and ports:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w47dcooyrgh51825.png" "Advanced ⇒ Security ⇒ Block services." >}}
+![Advanced ⇒ Security ⇒ Block services.](https://res.cloudinary.com/yktoo/image/upload/blog/w47dcooyrgh51825.png)
 
 Blocking scheduler:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w30628dkpeg30122.png" "Advanced ⇒ Security ⇒ Schedule." >}}
+![Advanced ⇒ Security ⇒ Schedule.](https://res.cloudinary.com/yktoo/image/upload/blog/w30628dkpeg30122.png)
 
 E-mail notification page:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3di02xyozmsg3065.png" "Advanced ⇒ Security ⇒ E-mail." >}}
+![Advanced ⇒ Security ⇒ E-mail.](https://res.cloudinary.com/yktoo/image/upload/blog/3di02xyozmsg3065.png)
 
 #### Administration section
 
 The overview page:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w92bnhe5sht42782.png" "Advanced ⇒ Administration ⇒ Router status." >}}
+![Advanced ⇒ Administration ⇒ Router status.](https://res.cloudinary.com/yktoo/image/upload/blog/w92bnhe5sht42782.png)
 
 Access and service logs:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bb3t7voragcg0024.png" "Advanced ⇒ Administration ⇒ Logs." >}}
+![Advanced ⇒ Administration ⇒ Logs.](https://res.cloudinary.com/yktoo/image/upload/blog/bb3t7voragcg0024.png)
 
 A very useful device overview page shows the satellite's status and, for each device, which network it's connected to:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ghe1g3jvjw502876.png" "Advanced ⇒ Administration ⇒ Attached devices." >}}
+![Advanced ⇒ Administration ⇒ Attached devices.](https://res.cloudinary.com/yktoo/image/upload/blog/ghe1g3jvjw502876.png)
 
 Settings backup/restore:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/84j3vae10yk30483.png" "Advanced ⇒ Administration ⇒ Backup settings." >}}
+![Advanced ⇒ Administration ⇒ Backup settings.](https://res.cloudinary.com/yktoo/image/upload/blog/84j3vae10yk30483.png)
 
 Adminstrator password:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ddsr5oq6hf020270.png" "Advanced ⇒ Administration ⇒ Set password." >}}
+![Advanced ⇒ Administration ⇒ Set password.](https://res.cloudinary.com/yktoo/image/upload/blog/ddsr5oq6hf020270.png)
 
 NTP time synchronisation settings:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0cfn223tevmc2084.png" "Advanced ⇒ Administration ⇒ NTP settings." >}}
+![Advanced ⇒ Administration ⇒ NTP settings.](https://res.cloudinary.com/yktoo/image/upload/blog/0cfn223tevmc2084.png)
 
 Device firmware update. A new firmware get downloaded automatically as soon as you open this page. Then you can choose whether to also install it automatically or manually:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zwte7sbfngk70557.png" "Advanced ⇒ Administration ⇒ Online update." >}}
+![Advanced ⇒ Administration ⇒ Online update.](https://res.cloudinary.com/yktoo/image/upload/blog/zwte7sbfngk70557.png)
 
 #### Advanced setup section
 
@@ -243,36 +243,36 @@ The {{< fl "Advanced setup" >}} section contains the more hardcore parameters, l
 
 {{< spoiler "Show Advanced setup screenshots" >}}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rd2efjxgi53p0350.png" "Advanced ⇒ Advanced setup ⇒ Advanced wireless settings." >}}
+![Advanced ⇒ Advanced setup ⇒ Advanced wireless settings.](https://res.cloudinary.com/yktoo/image/upload/blog/rd2efjxgi53p0350.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1j0dh2mvwefc0514.png" "Advanced ⇒ Advanced setup ⇒ Router/AP mode." >}}
+![Advanced ⇒ Advanced setup ⇒ Router/AP mode.](https://res.cloudinary.com/yktoo/image/upload/blog/1j0dh2mvwefc0514.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/363j8h041h920123.png" "Advanced ⇒ Advanced setup ⇒ Port forwarding/triggering." >}}
+![Advanced ⇒ Advanced setup ⇒ Port forwarding/triggering.](https://res.cloudinary.com/yktoo/image/upload/blog/363j8h041h920123.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sexerr60fief1305.png" "Advanced ⇒ Advanced setup ⇒ Dynamic DNS." >}}
+![Advanced ⇒ Advanced setup ⇒ Dynamic DNS.](https://res.cloudinary.com/yktoo/image/upload/blog/sexerr60fief1305.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3j86wzqynd3k2963.png" "Advanced ⇒ Advanced setup ⇒ VPN service." >}}
+![Advanced ⇒ Advanced setup ⇒ VPN service.](https://res.cloudinary.com/yktoo/image/upload/blog/3j86wzqynd3k2963.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o8yokn5yjpza3036.png" "Advanced ⇒ Advanced setup ⇒ Static routes." >}}
+![Advanced ⇒ Advanced setup ⇒ Static routes.](https://res.cloudinary.com/yktoo/image/upload/blog/o8yokn5yjpza3036.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/88d89p5zbju53329.png" "Advanced ⇒ Advanced setup ⇒ Remote management." >}}
+![Advanced ⇒ Advanced setup ⇒ Remote management.](https://res.cloudinary.com/yktoo/image/upload/blog/88d89p5zbju53329.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6elwyg8p9q3s3518.png" "Advanced ⇒ Advanced setup ⇒ UPnp." >}}
+![Advanced ⇒ Advanced setup ⇒ UPnp.](https://res.cloudinary.com/yktoo/image/upload/blog/6elwyg8p9q3s3518.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hwnwgpqvlu9l1963.png" "Advanced ⇒ Advanced setup ⇒ IPv6." >}}
+![Advanced ⇒ Advanced setup ⇒ IPv6.](https://res.cloudinary.com/yktoo/image/upload/blog/hwnwgpqvlu9l1963.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gipj1liyygud3464.png" "Advanced ⇒ Advanced setup ⇒ Traffic meter." >}}
+![Advanced ⇒ Advanced setup ⇒ Traffic meter.](https://res.cloudinary.com/yktoo/image/upload/blog/gipj1liyygud3464.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xti0gwailpzg1451.png" "Advanced ⇒ Advanced setup ⇒ VLAN/Bridge settings." >}}
+![Advanced ⇒ Advanced setup ⇒ VLAN/Bridge settings.](https://res.cloudinary.com/yktoo/image/upload/blog/xti0gwailpzg1451.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rc988cmjyahx1460.png" "Advanced ⇒ Advanced setup ⇒ Sync button." >}}
+![Advanced ⇒ Advanced setup ⇒ Sync button.](https://res.cloudinary.com/yktoo/image/upload/blog/rc988cmjyahx1460.png)
 {{< /spoiler >}}
 
 ### Debug settings
 
 This router also features a hidden Debug page, which you can see by navigating to `http://<router_address>/debug.htm`.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/46gka0p48s4m0976.png" "Debug settings." >}}
+![Debug settings.](https://res.cloudinary.com/yktoo/image/upload/blog/46gka0p48s4m0976.png)
 
 ## Wi-Fi speed
 
@@ -294,21 +294,21 @@ Below is the summary of my readings (the speed is in **Mbps**):
 
 {{< spoiler "Speed measurement screenshots" >}}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jkeq1q548iq41196.png" "Wi-Fi speed, next to the router — fast.com." >}}
+![Wi-Fi speed, next to the router — fast.com.](https://res.cloudinary.com/yktoo/image/upload/blog/jkeq1q548iq41196.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hrukihmjef6y3087.png" "Wi-Fi speed, next to the satellite — fast.com." >}}
+![Wi-Fi speed, next to the satellite — fast.com.](https://res.cloudinary.com/yktoo/image/upload/blog/hrukihmjef6y3087.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/907coz8rsvv90863.png" "Wi-Fi speed, away from both router and satellite — fast.com." >}}
+![Wi-Fi speed, away from both router and satellite — fast.com.](https://res.cloudinary.com/yktoo/image/upload/blog/907coz8rsvv90863.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tuxw7dhmdsmx2442.png" "LTE speed — fast.com." >}}
+![LTE speed — fast.com.](https://res.cloudinary.com/yktoo/image/upload/blog/tuxw7dhmdsmx2442.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/njxz7em0h31f0317.png" "Wi-Fi speed, next to the router — speedtest.net." >}}
+![Wi-Fi speed, next to the router — speedtest.net.](https://res.cloudinary.com/yktoo/image/upload/blog/njxz7em0h31f0317.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/49tn7l79fncj1135.png" "Wi-Fi speed, next to the satellite — speedtest.net." >}}
+![Wi-Fi speed, next to the satellite — speedtest.net.](https://res.cloudinary.com/yktoo/image/upload/blog/49tn7l79fncj1135.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i2nl4vvpcz8p2723.png" "Wi-Fi speed, away from both router and satellite — speedtest.net." >}}
+![Wi-Fi speed, away from both router and satellite — speedtest.net.](https://res.cloudinary.com/yktoo/image/upload/blog/i2nl4vvpcz8p2723.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jes6kfky29mx2331.png" "LTE speed — speedtest.net." >}}
+![LTE speed — speedtest.net.](https://res.cloudinary.com/yktoo/image/upload/blog/jes6kfky29mx2331.png)
 {{< /spoiler >}}
 
 On a side note, the difference between the measurements by the two services is sometimes striking. I have the impression fast.com is somewhat more accurate since its readings vary less.

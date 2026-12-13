@@ -20,7 +20,7 @@ imageCredit: "Фото: Stad Hoogstraten/Facebook."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1584953085/blog/noiosvei1duodrxwx6vf.jpg" "Фото: Stad Hoogstraten/Facebook." >}}
+![Фото: Stad Hoogstraten/Facebook.](https://res.cloudinary.com/yktoo/image/upload/v1584953085/blog/noiosvei1duodrxwx6vf.jpg)
 
 На тех же переездах через границу, что остаются открытыми, осуществляются проверки документов. Проезд разрешается лишь представителям «важных» профессий — например, медицинским работникам, — при этом они должны предоставить заявление от работодателя, подтверждающее необходимость пересечения границы.
 

@@ -15,7 +15,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/krzq6eenkid03272.jpg"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/krzq6eenkid03272.jpg" "Рельсокрыльцо." >}}
+![Рельсокрыльцо.](https://res.cloudinary.com/yktoo/image/upload/blog/krzq6eenkid03272.jpg)
 
 Крыльцо в виде рельс! Со шпалами! И номер дома из печатных плат! (Число **13** мы тоже любим, я этого числа купил [дом](0234) и [женился](0345).)
 
@@ -23,6 +23,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/krzq6eenkid03272.jpg"
 
 Крыльцо крупным планом. Всё сделано на совесть и совершенно по-настоящему:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bho38sg4f9ws2385.jpg" "Рельсокрыльцо покрупнее." >}}
+![Рельсокрыльцо покрупнее.](https://res.cloudinary.com/yktoo/image/upload/blog/bho38sg4f9ws2385.jpg)
 
 Молодец хозяин(ка), я этакое одобряю! Даже любопытно стало, что там, за этой дверью.

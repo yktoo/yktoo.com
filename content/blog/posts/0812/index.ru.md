@@ -20,7 +20,7 @@ imageCredit: "Фото: [NARA](https://nara.getarchive.net/media/sgt-ike-kenty-s
 
 Решение было озвучено в нидерландской Палате представителей ({{< fl "Tweede Kamer" >}}) министрами иностранных дел Хукстрой ({{< fl "Hoekstra" >}}) и обороны Оллонгрен ({{< fl "Ollongren" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qz47ks78fkmkfptj2ogh.jpg" "ПЗРК FIM-92 Stinger. Фото: [NARA](https://nara.getarchive.net/media/sgt-ike-kenty-sights-an-fim-92-stinger-portable-anti-aircraft-missile-launcher-18f296)/Public Domain." >}}
+![ПЗРК FIM-92 Stinger. Фото: [NARA](https://nara.getarchive.net/media/sgt-ike-kenty-sights-an-fim-92-stinger-portable-anti-aircraft-missile-launcher-18f296)/Public Domain.](https://res.cloudinary.com/yktoo/image/upload/blog/qz47ks78fkmkfptj2ogh.jpg)
 
 Как поясняет издание, {{< wiki "FIM-92_Stinger" "ru" "Stinger" >}} представляет собой ракету класса «земля-воздух» с инфракрасным наведением, предназначенную для поражения самолётов и вертолётов на расстоянии от **500 м** до **5 км**.
 

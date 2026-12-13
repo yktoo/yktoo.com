@@ -35,17 +35,17 @@ places:
 
 Дорога в Австрию традиционно не обнаруживает никаких намёков на зиму. Температура градусов в десять тепла и зелёная трава, только голые деревья напоминают о том, что сейчас январь.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/qx180jng4qoumu6p8cdc.jpg" "Немецкая зима." >}}
+![Немецкая зима.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/qx180jng4qoumu6p8cdc.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/f0ipwonxgfc2rlv33eti.jpg" "Немецкая зима." >}}
+![Немецкая зима.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/f0ipwonxgfc2rlv33eti.jpg)
 
 Лишь, подъезжая к австрийской границе, замечаешь торчащие над горизонтом заснеженные вершины Альп.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/xsetxgqyiu5ylscfvpk1.jpg" "Австрия всё ближе." >}}
+![Австрия всё ближе.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/xsetxgqyiu5ylscfvpk1.jpg)
 
 Немцы учат дорожной вежливости — как полагается уступать дорогу, если пропадает одна полоса.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/yy1to48uloozbmkl2d0e.jpg" "Как правильно перестраиваться." >}}
+![Как правильно перестраиваться.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/yy1to48uloozbmkl2d0e.jpg)
 
 ## Зёльден
 
@@ -53,13 +53,13 @@ places:
 
 Вот вид с балкона отеля — до ближайшего подъёмника метров полста:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/ncqa9avfx73lsvozywww.jpg" "Вид с балкона гостиницы." >}}
+![Вид с балкона гостиницы.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/ncqa9avfx73lsvozywww.jpg)
 
 Первое наше утро было довольно мрачным:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/izumzfeepcefwm54jx2d.jpg" "Утро туманное, утро седое." >}}
+![Утро туманное, утро седое.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/izumzfeepcefwm54jx2d.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/ohoncefyw9p1mdrn542v.jpg" "Низкая облачность." >}}
+![Низкая облачность.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/ohoncefyw9p1mdrn542v.jpg)
 
 ### Восходы
 
@@ -77,17 +77,17 @@ places:
 
 Несколько дней рядом с отелем круглосуточно работали снежные пушки — видимо, толщина снега была недостаточной.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/dqulwo6txzi6qjnbrafc.jpg" "Снежные пушки." >}}
+![Снежные пушки.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/dqulwo6txzi6qjnbrafc.jpg)
 
 ### 007 Elements
 
 Повсюду на курорте была развешена реклама [007 Elements](https://007elements.soelden.com/) — «интерактивной инсталляции» по мотивам фильмов про Джеймса Бонда, располагавшейся на вершине горы Гайслахкогль ({{< fl "Gaislachkogl" >}}), **3058 м**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/wu88kobmfpv1v1e5amwb.jpg" "Выставка 007 Elements." >}}
+![Выставка 007 Elements.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/wu88kobmfpv1v1e5amwb.jpg)
 
 А ещё это место, где все фотографируются — вид с трёх километров захватывающий:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/jpt7jbalp9rgitmykmz0.jpg" "Простор!" >}}
+![Простор!](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/jpt7jbalp9rgitmykmz0.jpg)
 
 {{< carousel >}}
     https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/o3xdm4ldecegt98in7pd.jpg Гайслахкогль.
@@ -103,31 +103,31 @@ places:
 
 Побывали в его высочайшей точке, на Тиффенбахском леднике ({{< fl "Tiefenbach Gletscher" >}}), **3340 м**. По дороге попадаются шикарные рестораны:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/rjxrdrmxjwjvnpwlgjlp.jpg" "Ресторан Gletscher Tisch." >}}
+![Ресторан Gletscher Tisch.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/rjxrdrmxjwjvnpwlgjlp.jpg)
 
 На самом леднике, как обычно, сильный ветер, местами обнажающий многометровую толщу льда:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/tjetvka1jos2uvcvugij.jpg" "Лёд на Тиффенбахском леднике." >}}
+![Лёд на Тиффенбахском леднике.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/tjetvka1jos2uvcvugij.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/sgnmscgazu9bl2tyu433.jpg" "Тиффенбахский ледник." >}}
+![Тиффенбахский ледник.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/sgnmscgazu9bl2tyu433.jpg)
 
 Склоны на леднике просто идеальны для новичков. Они очень широкие и пологие, вот только частые туманы и ветер порой осложняют катание.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/easq9emq9ozge7uw1abf.jpg" "Предупреждение на спуске с ледника: «Внимание! Высокогорная область Альп. Покидайте размеченные маршруты на свой страх и риск»." >}}
+![Предупреждение на спуске с ледника: «Внимание! Высокогорная область Альп. Покидайте размеченные маршруты на свой страх и риск».](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/easq9emq9ozge7uw1abf.jpg)
 
 По другую сторону от ледника — девственная целина. Бо́льшая часть вершин никак не задействована, хотя курорт понемногу расширяется, добавляются новые лифты и новые маршруты.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/pbinor1xdiuzlphoninm.jpg" "Тиффенбахский ледник." >}}
+![Тиффенбахский ледник.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/pbinor1xdiuzlphoninm.jpg)
 
 Как насчёт искупаться в озере из снега?
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/oakisq8lk6zg5hpgdcul.jpg" "Снежное озеро." >}}
+![Снежное озеро.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/oakisq8lk6zg5hpgdcul.jpg)
 
 ### Привет, тринадцатый!
 
 Побывали мы и на [приснопамятном](0270) склоне №13, где я учился ~~падать~~ кататься:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/onr5lkcgszebdmn2p3j7.jpg" "Склон №13." >}}
+![Склон №13.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/onr5lkcgszebdmn2p3j7.jpg)
 
 Это тоже отличное место для начинающих, но отдельные его участки могут быть крутоваты. На леднике лучше, но добираться до него от нас нужно было на пяти (!) лифтах, что отнимает уйму времени.
 
@@ -135,7 +135,7 @@ places:
 
 А вот в этом месте было забавно. Я увидел развилку с голубым и красным склонами, и свернул на голубой — как мне показалось. На самом же деле это был чёрный склон (называется {{< fl "1B" >}}) с уклоном в **78,5%** — ничего круче этого я в своей сноубордной практике пока не встречал.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/de4q8jcjbmsojcils1b4.jpg" "Склон 1B — уклон 78,5%." >}}
+![Склон 1B — уклон 78,5%.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/de4q8jcjbmsojcils1b4.jpg)
 
 То-то я удивлялся: «Надо же, какие крутые спуски голубыми помечают!» Лишь внизу я заметил, что указатель был чёрного цвета.
 
@@ -143,11 +143,11 @@ places:
 
 ### Лёгкости перевода
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/dfabbo807kwq773e4f5p.jpg" "В кабинке подъёмника." >}}
+![В кабинке подъёмника.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/dfabbo807kwq773e4f5p.jpg)
 
 Снаружи и внутри кабинок подъёмника надписи на разных языках, например, «Здесь **25** наций на **10 м²**» или «Наш снег состоит только из воды и воздуха». Среди языков были и голландский, и русский, и украинский.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/aunrrdsgpvo51rqgef03.jpg" "«Ночью формируются трассы»." >}}
+![«Ночью формируются трассы».](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/aunrrdsgpvo51rqgef03.jpg)
 
 Надо отдать должное, всё в качественном переводе.
 
@@ -159,13 +159,13 @@ places:
 
 > Держитесь за поручни, пожалуйста!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/tj3ir1cfolejxpqiohm4.jpg" "Краткость — сестра переводчика." >}}
+![Краткость — сестра переводчика.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/tj3ir1cfolejxpqiohm4.jpg)
 
 ### Еда
 
 Вот с чем полный порядок в Австрии, так это с едой. За десяток евро можно наесться до отвала: сосиски, картошка, суп-гуляш, прецель-брецель.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/oxgupfvqsy6jfbgbcirv.jpg" "Картофельно-алюминиевая птица-лебедь." >}}
+![Картофельно-алюминиевая птица-лебедь.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/oxgupfvqsy6jfbgbcirv.jpg)
 
 Везде есть, само собой, пиво, глинтвейн и фирменный морс разной степени разведённости под названием «лыжная вода» ({{< wiki "skiwasser" "en" >}}).
 
@@ -177,7 +177,7 @@ places:
 
 Вот ещё пример: гигантская батарея в ресторане висит прямо рядом с открытой нараспашку дверью, обогревая уличное пространство. Голландцы бы удавились, чесслово:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/zwvxpotmnbncnjjrq3yj.jpg" "Уличная батарея." >}}
+![Уличная батарея.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/zwvxpotmnbncnjjrq3yj.jpg)
 
 ### Hainbachjoch
 
@@ -187,11 +187,11 @@ places:
 
 А ещё там было совершенно потрясное небо:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/vsataolellbgxb3rqmvp.jpg" "На вершине Hainbachjoch." >}}
+![На вершине Hainbachjoch.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/vsataolellbgxb3rqmvp.jpg)
 
 Такое ощущение, что сверху тоже снег, вид совершенно сюрреалистический.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/z1ytbgjq8ms6vi0osrfk.jpg" "На вершине Hainbachjoch." >}}
+![На вершине Hainbachjoch.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/z1ytbgjq8ms6vi0osrfk.jpg)
 
 ### Ночью
 
@@ -199,19 +199,19 @@ places:
 
 Внизу, в долине:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/s7nwu83i1aawplnrdg3g.jpg" "Ночной Зёльден." >}}
+![Ночной Зёльден.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/s7nwu83i1aawplnrdg3g.jpg)
 
 А это опять вид из отеля, снежные пушки похожи на прожекторы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/z6iqoaq1qfmkipvag4sb.jpg" "Ночной Зёльден." >}}
+![Ночной Зёльден.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/z6iqoaq1qfmkipvag4sb.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/n8ranxks4sfl6k9a1nh5.jpg" "Ночной Зёльден." >}}
+![Ночной Зёльден.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/n8ranxks4sfl6k9a1nh5.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/cywfocuhcidsbt1w9gx7.jpg" "Ночной Зёльден." >}}
+![Ночной Зёльден.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/cywfocuhcidsbt1w9gx7.jpg)
 
 На **30**-секундной выдержке можно снять звёзды:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/vhztqijytziz876thcak.jpg" "Звёздное небо." >}}
+![Звёздное небо.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/vhztqijytziz876thcak.jpg)
 
 На этом, пожалуй, всё!
 

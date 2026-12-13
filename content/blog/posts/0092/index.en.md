@@ -15,4 +15,4 @@ Yesterday's Easter has [set up](http://www.nu.nl/binnenland/2499941/pasen-2011-v
 
 I got sunburnt in a couple of hours.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tt6cu4mjxgzg0765.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/tt6cu4mjxgzg0765.jpg)

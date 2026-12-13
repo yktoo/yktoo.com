@@ -20,7 +20,7 @@ software: dklang-localization-package
 
 Однако в последние пару лет компания [Embarcadero](http://www.embarcadero.com/) (текущий владелец Delphi) добавила возможность разработки на платформах, отличных от Windows, предоставив в наше распоряжение фреймворк {{< wiki "FireMonkey" "en" "FireMonkey" >}}. Наступила пора выпустить крупное обновление пакета: библиотека была полностью переписана и теперь поддерживает как 32- и 64-битные VCL-проекты, так и все платформы FireMonkey (Win32, Win64, OSX, iOS и Android).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/26gk9mjql1p41061.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/26gk9mjql1p41061.png)
 
 Начиная с версии **DKLang 5.0**, она полностью кросс-платформенная и поддерживает как десктопные, так и на мобильные ОС.
 
@@ -30,17 +30,17 @@ software: dklang-localization-package
 
 ## Скриншоты демо-приложений {#sample-app-screenshots}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6iwjs8n0b7ou1713.png" "Пример DKLang Constants на Mac OS X." >}}
+![Пример DKLang Constants на Mac OS X.](https://res.cloudinary.com/yktoo/image/upload/blog/6iwjs8n0b7ou1713.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s5w21cbawo3r3162.png" "Пример DKLang Constants на iOS." >}}
+![Пример DKLang Constants на iOS.](https://res.cloudinary.com/yktoo/image/upload/blog/s5w21cbawo3r3162.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dy9m2n9glxvt0588.png" "Пример DKLang Constants на Android." >}}
+![Пример DKLang Constants на Android.](https://res.cloudinary.com/yktoo/image/upload/blog/dy9m2n9glxvt0588.png)
 
 ## DKLang в Delphi IDE {#delphi-ide}
 
 Это скриншот дизайнера форм Delphi и редактора DKLang Translation Storage.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jm9m25mako6b0276.png" "Delphi IDE с открытым редактором Translation Storage." >}}
+![Delphi IDE с открытым редактором Translation Storage.](https://res.cloudinary.com/yktoo/image/upload/blog/jm9m25mako6b0276.png)
 
 ## Код и документация {#code-and-docs}
 

@@ -25,7 +25,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ke8epyhztejl0064.jpg"
 
 Именно этой религии я обязан незабываемым временем в храме под названием [«Почта России»](0257).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ke8epyhztejl0064.jpg" "Чиновник, сын божий." >}}
+![Чиновник, сын божий.](https://res.cloudinary.com/yktoo/image/upload/blog/ke8epyhztejl0064.jpg)
 
 <!--more-->
 

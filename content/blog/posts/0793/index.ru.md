@@ -21,7 +21,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/j3skmyxbulrv38abufvs.
 
 В здании внезапно отключилось электричество, и подъёмник перестал функционировать. Мойщики связались с аварийной службой и получили не обременённый подробностями ответ в духе «разбираются, ждите».
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ool1vqve7eyyhyleyzvf.jpg" "Стекломойщики Бенуа и Фред. Фото: NH Nieuws." >}}
+![Стекломойщики Бенуа и Фред. Фото: NH Nieuws.](https://res.cloudinary.com/yktoo/image/upload/blog/ool1vqve7eyyhyleyzvf.jpg)
 
 Ждать пришлось долго — около трёх часов. За это время у коллег закончились темы для общения, и вот тогда, со слов Бенуа, стало действительно скучно. С другой стороны, им сильно повезло с погодой.
 

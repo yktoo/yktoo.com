@@ -66,7 +66,7 @@ $ youtube-dl --version
 
 Например:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ne9utarozbfbfrlhcdno.gif" "Пример использования youtube-dl." >}}
+![Пример использования youtube-dl.](https://res.cloudinary.com/yktoo/image/upload/blog/ne9utarozbfbfrlhcdno.gif)
 
 Для скачивания *только аудиодорожки* нужно передать опцию `-x`:
 

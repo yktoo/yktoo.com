@@ -19,7 +19,7 @@ series: music
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wdporddok3d2s6crubxx.jpg" "Фото: Stephen Taranto/Facebook." >}}
+![Фото: Stephen Taranto/Facebook.](https://res.cloudinary.com/yktoo/image/upload/blog/wdporddok3d2s6crubxx.jpg)
 
 ## Музыка
 

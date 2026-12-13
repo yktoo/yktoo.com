@@ -20,7 +20,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/wce9tqnsbz9k4yvzceqo.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wce9tqnsbz9k4yvzceqo.jpg" "Флаг Украины на фасаде одного из домов." >}}
+![Флаг Украины на фасаде одного из домов.](https://res.cloudinary.com/yktoo/image/upload/blog/wce9tqnsbz9k4yvzceqo.jpg)
 
 ## Как я могу помочь в приёме беженцев?
 

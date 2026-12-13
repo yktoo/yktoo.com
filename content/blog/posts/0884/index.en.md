@@ -27,7 +27,10 @@ As the Christmas draws nearer, another minor release [Comentario 3.2.0](https://
 * New [configuration entry](https://docs.comentario.app/en/configuration/backend/dynamic/markdown.tables.enabled/) that enables tables in comments ([#37](https://gitlab.com/comentario/comentario/-/issues/37)).
 * Another [configuration entry](https://docs.comentario.app/en/configuration/backend/dynamic/domain.defaults.comments.enablevoting/) allowing to disable voting on comments and hide the corresponding controls on the comment card ([#26](https://gitlab.com/comentario/comentario/-/issues/26)).
 * Moderator notification emails now report the reason for the pending status:
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1703009034/blog/ktmboeipgvvwpr1fimen.png" "Moderator notification email." "border shadow" >}}
+
+  ![Moderator notification email.](https://res.cloudinary.com/yktoo/image/upload/v1703009034/blog/ktmboeipgvvwpr1fimen.png)
+  {.border .shadow}
+
 * The Administration UI is now properly protected against CSRF attacks.
 * Frontend has been upgraded to Angular **17**, backend to Go **1.21.5**.
 
@@ -35,5 +38,5 @@ See [CHANGELOG](https://gitlab.com/comentario/comentario/-/blob/master/CHANGELOG
 
 {{< include-file "/blog/_snippets/_comentario-footer.en.md" >}}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702132791/blog/vhfwsdpiknlyvzehr2ed.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702132791/blog/vhfwsdpiknlyvzehr2ed.jpg)
 

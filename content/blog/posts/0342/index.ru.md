@@ -11,7 +11,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ou4wbjlre2kg1795.png"
 
 {{< fl "Tjongejonge" >}}, этот год закончился столь же внезапно, как и [начался](0332), даже на блог времени не было. Этот пост — последний и десятый по счёту в 2018-м (виноват, обещаю исправиться).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ou4wbjlre2kg1795.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ou4wbjlre2kg1795.png)
 
 Зато случилось всего столько, что придётся поднапрячься, чтобы ничего не забыть.
 
@@ -33,31 +33,31 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ou4wbjlre2kg1795.png"
 
 В январе мы провели неделю на Фуэртевентуре, одном из Канарских островов. Фуэртевентура запомнилась мне солнцем и сильным ветром.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5ltu7k64hs612565.jpg" "Фуэртевентура, вид на остров Лобос." >}}
+![Фуэртевентура, вид на остров Лобос.](https://res.cloudinary.com/yktoo/image/upload/blog/5ltu7k64hs612565.jpg)
 
 В марте сгоняли на пару дней в бельгийский Гент, который я очень люблю: там очень уютно и красиво.
 
 В апреле побывали на Майорке, испанском острове в Средиземном море (ну, нравятся нам острова). Там было очень жарко и нереально красиво.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zrzxubdjvv8q2669.jpg" "Майорка." >}}
+![Майорка.](https://res.cloudinary.com/yktoo/image/upload/blog/zrzxubdjvv8q2669.jpg)
 
 В июне — ещё один остров, в этот раз голландский Тексел ({{< fl "Texel" >}}), что находится на самом севере страны. Мы провели там несколько ночей в стационарной палатке, а также съездили на главную достопримечательность острова, маяк.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6dn53dgv7qah0740.jpg" "Маяк на острове Тексел." >}}
+![Маяк на острове Тексел.](https://res.cloudinary.com/yktoo/image/upload/blog/6dn53dgv7qah0740.jpg)
 
 В июле в очередной раз бельгийский Брюгге. Там всё как в Генте, только ещё уютнее и красивее.
 
 В августе — Россия: Питер, Петрозаводск и Кижи, где местный кузнец выковал нам гвоздь:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xxpn4n9fscqj1227.jpg" "Гвоздь из Кижей." >}}
+![Гвоздь из Кижей.](https://res.cloudinary.com/yktoo/image/upload/blog/xxpn4n9fscqj1227.jpg)
 
 В ноябре я встретил свой День рождения в Марокко, в курортном городе Агадире. Очень своеобразное место эта африканская страна.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/urqyfxc6geah0200.jpg" "Набережная в Агадире, Марокко." >}}
+![Набережная в Агадире, Марокко.](https://res.cloudinary.com/yktoo/image/upload/blog/urqyfxc6geah0200.jpg)
 
 Начало декабря — рождественский рынок в Дуйсбурге, Германия. Ну и только вчера вернулись мы из бельгийского Антверпена, отношение к которому у меня постоянно меняется.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3a7owtaxqmub1310.jpg" "Кафедральный собор в Антверпене, Бельгия." >}}
+![Кафедральный собор в Антверпене, Бельгия.](https://res.cloudinary.com/yktoo/image/upload/blog/3a7owtaxqmub1310.jpg)
 
 ## О, спорт {#sport}
 
@@ -65,7 +65,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ou4wbjlre2kg1795.png"
 
 Второе достижение: в июле я получил *нидан* (второй дан) по айкидо. А пару недель назад и соответствующий сертификат из рук Марка Йонгстена:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ufkz60p8p0bi1527.jpg" "Марк вручает автору диплом." >}}
+![Марк вручает автору диплом.](https://res.cloudinary.com/yktoo/image/upload/blog/ufkz60p8p0bi1527.jpg)
 
 ## Музыка! {#music}
 
@@ -73,11 +73,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ou4wbjlre2kg1795.png"
 
 {{< fl "Arch Echo" >}}, {{< fl "Mestís" >}} и {{< fl "Plini" >}} в Харлеме ([видео](/videoevents/vevt0048)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q8wj6dmnmxhj2726.jpg" "Javier Reyes (Mestís)." >}}
+![Javier Reyes (Mestís).](https://res.cloudinary.com/yktoo/image/upload/blog/q8wj6dmnmxhj2726.jpg)
 
 И ещё {{< fl "Riverside" >}} в Утрехте:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1aesl5ifq2jq1161.jpg" "Riverside." >}}
+![Riverside.](https://res.cloudinary.com/yktoo/image/upload/blog/1aesl5ifq2jq1161.jpg)
 
 К слову, я записал на видео весь концерт целиком, но Ютьюб его удалил по требованию правообладателя. Ирония же заключается в том, что страница концерта на сайте {{< fl "Tivoli" >}} [была иллюстрирована](0341) именно моим видео с предыдущего выступления.
 
@@ -87,14 +87,14 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ou4wbjlre2kg1795.png"
 
 Весной я стал обладателем моноколеса, и это оказалась совершенно потрясающая, просто гениальная штука! С тех пор я пользуюсь им практически ежедневно — и не понимаю, почему люди ими не пользуются. Тут есть несколько нюансов, впрочем, так что я планирую рассказать об этом отдельно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p0j61b4llbrk2294.gif" "Автор на моноколесе." >}}
+![Автор на моноколесе.](https://res.cloudinary.com/yktoo/image/upload/blog/p0j61b4llbrk2294.gif)
 
 В феврале был всеголландский карнавал, который мы посещали в Ден Бош, соседнем городе. Было смешно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/way3r6lli5af0869.jpg" "Карнавал в Ден Бош, Нидерланды." >}}
+![Карнавал в Ден Бош, Нидерланды.](https://res.cloudinary.com/yktoo/image/upload/blog/way3r6lli5af0869.jpg)
 
 А в августе я впервые за всё время побывал на знаменитом гей-параде в Амстердаме, раньше я в это время обычно был в России. Оказалось, что всё это выглядит очень весело и намного приличнее, чем мне представлялось.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/b5msn5ss721n0241.jpg" "Амстердамский гей-прайд." >}}
+![Амстердамский гей-прайд.](https://res.cloudinary.com/yktoo/image/upload/blog/b5msn5ss721n0241.jpg)
 
 Уфф. На этом раскланиваюсь и до встречи в Новом году!

@@ -17,7 +17,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/eq6gefcmhfk82577.png"
 
 Слева — то, что было, справа — стало:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ndvn2gyplqyw3412.png" "Было — стало." >}}
+![Было — стало.](https://res.cloudinary.com/yktoo/image/upload/blog/ndvn2gyplqyw3412.png)
 
 Германия и Нидерланды (самые преуспевающие, кстати, страны Евросоюза) переехали в самый низ.
 

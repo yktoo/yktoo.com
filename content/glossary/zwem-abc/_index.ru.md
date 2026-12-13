@@ -10,4 +10,4 @@ altTitles:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1671294578/blog/bl8yisuuhrognjvp5ka4.jpg" "Пример национального диплома по плаванию категории A. Источник: [ZIB Zwemcentrum Best](https://www.zibzwemcentrumbest.nl/)." >}}
+![Пример национального диплома по плаванию категории A. Источник: [ZIB Zwemcentrum Best](https://www.zibzwemcentrumbest.nl/).](https://res.cloudinary.com/yktoo/image/upload/v1671294578/blog/bl8yisuuhrognjvp5ka4.jpg)

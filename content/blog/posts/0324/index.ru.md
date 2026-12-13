@@ -20,11 +20,11 @@ places:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3p7rxlfug48p1616.jpg" "Здание со смайлами." >}}
+![Здание со смайлами.](https://res.cloudinary.com/yktoo/image/upload/blog/3p7rxlfug48p1616.jpg)
 
 Проект жилого здания с магазинами в цокольном этаже был создан архитекторским бюро [Attika Architekten](http://www.attika.nl/projecten/plein-rond-de-eik). Иконки-смайлы расположены только на одной из его сторон.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hwar2dw68pb73373.jpg" "Смайлики." >}}
+![Смайлики.](https://res.cloudinary.com/yktoo/image/upload/blog/hwar2dw68pb73373.jpg)
 
 Здание построено на площади в Ватхорсте, где растёт 150-летний дуб и которая так и называется: {{< fl "Plein Rond de Eik" >}}, «площадь вокруг дуба».
 
@@ -32,19 +32,19 @@ places:
 
 > В классической архитектуре на фасадах размещали головы королей и подобное, вот мы и подумали, чем бы таким украсить здание, чтобы через десять-двадцать лет люди посмотрели и сказали: «Ага, это здание *тех* лет!»
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g9gc020s7h7v2259.jpg" "Смайлики." >}}
+![Смайлики.](https://res.cloudinary.com/yktoo/image/upload/blog/g9gc020s7h7v2259.jpg)
 
 Он говорит, что идея посетила его в момент, когда он посмотрел на экран своего мобильника (как оригинально). Изначально он хотел сделать смайлики аутентичного жёлтого цвета, или даже позолоченные, но архитекторы этому решительно воспротивились — элементы оформления не должны слишком выделяться, посчитали они.
 
 Его команда отобрала 22 наиболее ходовых смайла, после чего отлила их в ~~граните~~ бетоне. В целях узнаваемости были выбраны лишь иконки с лицами.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w660vvvhpnef3092.jpg" "Смайлики." >}}
+![Смайлики.](https://res.cloudinary.com/yktoo/image/upload/blog/w660vvvhpnef3092.jpg)
 
 «Любопытно, что скажут археологи, когда через много веков откопают это здание», — был один из отзывов на это творение.
 
 Я бы тоже многое отдал за возможность это узнать.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/z3257ssxdw9q0178.jpg" "Changiz Tehrani. Фото Attika Architekten." >}}
+![Changiz Tehrani. Фото Attika Architekten.](https://res.cloudinary.com/yktoo/image/upload/blog/z3257ssxdw9q0178.jpg)
 
 Терани:
 
@@ -52,6 +52,6 @@ places:
 >
 > Возьмите, например, Фейсбук: раньше пользоваться им было круто, а сейчас он интересен только старшему поколению. И если лет через десять смайлы уже будут не в ходу — ничего страшного, они всё равно принадлежат нашей эпохе.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rzwu4s1ehnkq3118.jpg" "Фото Attika Architekten." >}}
+![Фото Attika Architekten.](https://res.cloudinary.com/yktoo/image/upload/blog/rzwu4s1ehnkq3118.jpg)
 
 Мне не кажется, что можно вот так прямо провести параллель между веб-сайтом и архитектурным объектом, но идея осовременить городскую среду подобным образом мне импонирует.

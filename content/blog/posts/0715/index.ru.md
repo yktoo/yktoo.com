@@ -25,13 +25,13 @@ software: infopi
 
 На основании этих цифр проект также генерирует множество [графиков](https://github.com/J535D165/CoronaWatchNL/tree/master/plots). Например, вот развитие эпидемии в Нидерландах, привязанное к хронологии введения различных мер противодействия:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wnb8jfzca1oijglb8uzn.png" "Таймлайн — количество заражённых, госпитализированных, умерших. Источник: CoronaWatchNL." >}}
+![Таймлайн — количество заражённых, госпитализированных, умерших. Источник: CoronaWatchNL.](https://res.cloudinary.com/yktoo/image/upload/blog/wnb8jfzca1oijglb8uzn.png)
 
 ## InfoPi
 
 При известной сноровке график нетрудно встроить и в [InfoPi](0713):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/anniuoeauebtwt66iwlo.png" "График COVID-19 в InfoPi." >}}
+![График COVID-19 в InfoPi.](https://res.cloudinary.com/yktoo/image/upload/blog/anniuoeauebtwt66iwlo.png)
 
 {{< spoiler "Подробности реализации" >}}
 

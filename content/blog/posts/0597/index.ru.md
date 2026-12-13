@@ -29,7 +29,7 @@ software: sound-switcher-indicator
 
 Выглядит это так:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tb1ostp0z4dmsgqybrhv.gif" "Выбор глобальной комбинации клавиш в диалоге настроек Sound Switcher Indicator." >}}
+![Выбор глобальной комбинации клавиш в диалоге настроек Sound Switcher Indicator.](https://res.cloudinary.com/yktoo/image/upload/blog/tb1ostp0z4dmsgqybrhv.gif)
 
 Если выбранная комбинация клавиш уже используется в другом порту, она будет оттуда удалена и переназначена на данный.
 

@@ -27,7 +27,7 @@ places:
 
 Солист группы Пол Вилларреал ({{< fl "Paul Adrian Villarreal" >}}), американец по происхождению, принял решение вернуться на родину, что означало невозможность для {{< fl "Sun Caged" >}} продолжать своё существование.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hflrx598j9ny2018.jpg" "Paul Villarreal." >}}
+![Paul Villarreal.](https://res.cloudinary.com/yktoo/image/upload/blog/hflrx598j9ny2018.jpg)
 
 Тут также важно заметить, что все тексты песен были написаны именно им, и они, поверьте, впечатляют. Навряд ли кто-то, для кого английский язык не является родным, способен такое написать:
 
@@ -49,7 +49,7 @@ places:
 
 Клуб довольно маленький, и публики было совсем немного — едва ли полсотни.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7bhri0jt22kh2855.jpg" "Публика." >}}
+![Публика.](https://res.cloudinary.com/yktoo/image/upload/blog/7bhri0jt22kh2855.jpg)
 
 Ну а что, сами виноваты, не надо было устраивать концерт чёрт знает где, да и ещё и так поздно: начало было в 20:30, а сами хедлайнеры появились на сцене только около 23:00. Основной причиной, как я понимаю, было то, что почти все музыканты живут именно в Верте или поблизости.
 
@@ -59,21 +59,21 @@ places:
 
 ## Marcel Coenen & Friends {#marcel-coenen-friends}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ygo61jex60yt2639.jpg" "Marcel Coenen & Friends." >}}
+![Marcel Coenen & Friends.](https://res.cloudinary.com/yktoo/image/upload/blog/ygo61jex60yt2639.jpg)
 
 Название группы «Марсел Кунен и друзья» говорит само за себя: команда сформирована вокруг гитариста {{< fl "Sun Caged" >}} Марсела Кунена ([Marcel Coenen](http://marcelcoenen.com/)).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4mqyicy97o782234.jpg" "Гитарист Marcel Coenen." >}}
+![Гитарист Marcel Coenen.](https://res.cloudinary.com/yktoo/image/upload/blog/4mqyicy97o782234.jpg)
 
 С тех пор как я [видел](0022) его в последний раз, он заметно вырос — как в мастерстве, так и *в объёме*.
 
 Также в группе играет клавишник {{< fl "Sun Caged" >}} Рене Кроон ({{< fl "Rene Kroon" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r4iib5yb8lt70284.jpg" "Клавишник Rene Kroon." >}}
+![Клавишник Rene Kroon.](https://res.cloudinary.com/yktoo/image/upload/blog/r4iib5yb8lt70284.jpg)
 
 Ударник [Hans in 't Zandt](http://www.hansintzandt.nl/):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zqelqochtjma1469.jpg" "Hans in 't Zandt." >}}
+![Hans in 't Zandt.](https://res.cloudinary.com/yktoo/image/upload/blog/zqelqochtjma1469.jpg)
 
 Музыка местами [довольно интересная](https://www.youtube.com/watch?v=liZWxAxXN0k), но совершенно очевидно, что всё держится на мастерстве Марсела; это добротный такой мейнстрим-рок а-ля Ингви Мальмстин. Второй гитарист Фреек Гилен ({{< fl "Freek Gielen" >}}) [играет](https://www.youtube.com/watch?v=04CaVtrPDmo) неплохо, но в целом его участие в группе не очень заметно.
 
@@ -87,13 +87,13 @@ places:
 
 Напоследок я снял сет-лист их выступления:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/81m1t3hi49yg0043.jpg" "Сет-лист Marcel Coenen & Friends." >}}
+![Сет-лист Marcel Coenen & Friends.](https://res.cloudinary.com/yktoo/image/upload/blog/81m1t3hi49yg0043.jpg)
 
 ## The Barstool Philosophers {#the-barstool-philosophers}
 
 «Философы барных стульев» звёзд с неба, честно говоря, не хватают. Как музыканты они откровенно слабы, несмотря на жутко серьёзный вид, с которым они исполняют свои философские песни, и даже присутствие клавишника Рене Кроона едва ли помогает.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5bzji3wj6s9x3210.jpg" "The Barstool Philosophers." >}}
+![The Barstool Philosophers.](https://res.cloudinary.com/yktoo/image/upload/blog/5bzji3wj6s9x3210.jpg)
 
 Я даже хотел записать их на видео, но вскоре передумал.
 
@@ -101,7 +101,7 @@ places:
 
 И, наконец, о самом главном.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/b0o5yht5ebvp3375.jpg" "Перед началом выступления Sun Caged." >}}
+![Перед началом выступления Sun Caged.](https://res.cloudinary.com/yktoo/image/upload/blog/b0o5yht5ebvp3375.jpg)
 
 Очень обидно, что этой группы больше не будет. И ещё чертовски досадно, что группа так и не раскрутилась, чтобы стать известной, несмотря на очевидный профессионализм музыкантов. Наверняка это повлияло и на решение Пола уехать, хотя тут можно только гадать: к сожалению, информации о группе практически не найти, также нет никаких более-менее современных интервью с музыкантами.
 
@@ -113,25 +113,25 @@ places:
 
 Весь концерт снимался на несколько профессиональных камер (включая одну, которая была постоянно направлена на… нет, не на Пола — на Марсела).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cw5l5y8pwmay3591.jpg" "Marcel Coenen." >}}
+![Marcel Coenen.](https://res.cloudinary.com/yktoo/image/upload/blog/cw5l5y8pwmay3591.jpg)
 
 Позже видео должно выйти аж в UltraHD-качестве (и тогда мне наконец-то пригодится [4K в телевизоре](0243)). Ну а пока что вы можете насладиться несколько менее качественным, но оттого не менее волнующим видеоматериалом моего собственного изготовления.
 
 Ещё одно подтверждение нелёгкой судьбы команды: незадолго перед выступлением у штатного басиста Даниела Кона ({{< fl "Daniel Kohn" >}}) возникли проблемы со здоровьем, так что на шоу его заменял музыкант мексиканской внешности с забавным именем Арнольд-Димитри Реримасси ({{< fl "Arnold-Dimitry Rerimassie" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xbfr73lfm4xy0281.jpg" "Marcel Coenen и Arnold-Dimitry Rerimassie." >}}
+![Marcel Coenen и Arnold-Dimitry Rerimassie.](https://res.cloudinary.com/yktoo/image/upload/blog/xbfr73lfm4xy0281.jpg)
 
 Даниел тоже присутствовал, но виртуально, посредством Скайпа на телефоне:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8nszzl2t10xc1794.jpg" "Daniel Kohn в Скайпе." >}}
+![Daniel Kohn в Скайпе.](https://res.cloudinary.com/yktoo/image/upload/blog/8nszzl2t10xc1794.jpg)
 
 А басовые партии в песнях {{< fl "Sun Caged" >}}, надо отметить, местами очень сложные; также в них есть несколько сольных моментов. Арнольд-Димитри был очень неплох, учитывая, сколько ему пришлось изучить за короткое время, — но для меня, знающего наизусть каждую их ноту, это было порой довольно далеко от оригинала.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/x3h9r6vytt9k0971.jpg" "Marcel Coenen и Arnold-Dimitry Rerimassie." >}}
+![Marcel Coenen и Arnold-Dimitry Rerimassie.](https://res.cloudinary.com/yktoo/image/upload/blog/x3h9r6vytt9k0971.jpg)
 
 В ещё одном [интервью](http://ytsejam.com/2011/06/interview-with-paul-adrian-villarreal-marcel-coenen-sun-caged/), взятом у музыкантов вскоре после выхода последнего альбома {{< wiki "The_Lotus_Effect" "en" "The Lotus Effect" >}}, Пол говорит, что весь этот альбом был записан в довольно необычной манере, когда вся группа сочиняла музыку прямо в репетиционной. Таким же способом были сочинены и треки {{< fl "Engelbert the Inchworm" >}} и {{< fl "Departing Words" >}} из их предыдущего альбома {{< wiki "Artemisia_(album)" "en" "Artemisia" >}}. Прочитав это, я был удивлён: именно эти композиции я считал лучшими!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/64x16xf2k72e0011.jpg" "Paul Adrian Villarreal." >}}
+![Paul Adrian Villarreal.](https://res.cloudinary.com/yktoo/image/upload/blog/64x16xf2k72e0011.jpg)
 
 Но вернёмся к концерту. Группа исполняла номера из всех трёх альбомов, что у них есть, открыв своё выступление песней под названием {{< fl "Sun Caged" >}} из самого первого, одноимённого, альбома:
 
@@ -161,27 +161,27 @@ places:
 
 Вот, собственно и всё, вот и закончилась эпоха, и нет больше {{< fl "Sun Caged" >}}. Концерт завершился далеко за полночь, финальный поклон:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/727p4u0xyqdv1873.jpg" "Прощальный поклон." >}}
+![Прощальный поклон.](https://res.cloudinary.com/yktoo/image/upload/blog/727p4u0xyqdv1873.jpg)
 
 Это вообще какой-то год расставаний, сначала вот {{< fl "Sun Caged" >}}, позже я узнал, что мои любимцы {{< fl "Stream of Passion" >}} прекращают существование (последний концерт будет в конце этого года).
 
 Ещё немного фото:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9wkbhnv64l3p0357.jpg" "Marcel Coenen." >}}
+![Marcel Coenen.](https://res.cloudinary.com/yktoo/image/upload/blog/9wkbhnv64l3p0357.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vx28w1xbupmx2149.jpg" "Paul Adrian Villarreal." >}}
+![Paul Adrian Villarreal.](https://res.cloudinary.com/yktoo/image/upload/blog/vx28w1xbupmx2149.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lx5hxvg9sske2914.jpg" "Paul Adrian Villarreal." >}}
+![Paul Adrian Villarreal.](https://res.cloudinary.com/yktoo/image/upload/blog/lx5hxvg9sske2914.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9bdtzw9eis5m0377.jpg" "Marcel Coenen и Arnold-Dimitry Rerimassie." >}}
+![Marcel Coenen и Arnold-Dimitry Rerimassie.](https://res.cloudinary.com/yktoo/image/upload/blog/9bdtzw9eis5m0377.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l9po0lk0vimz2141.jpg" "Marcel Coenen." >}}
+![Marcel Coenen.](https://res.cloudinary.com/yktoo/image/upload/blog/l9po0lk0vimz2141.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/d7zdlsq98gt90923.jpg" "Paul Adrian Villarreal с акустической гитарой." >}}
+![Paul Adrian Villarreal с акустической гитарой.](https://res.cloudinary.com/yktoo/image/upload/blog/d7zdlsq98gt90923.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uqvfi8st22862096.jpg" "Держи пять!" >}}
+![Держи пять!](https://res.cloudinary.com/yktoo/image/upload/blog/uqvfi8st22862096.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yvgbw6kopdr82378.jpg" "Измеритель звукового давления в клубе: 88 dBA." >}}
+![Измеритель звукового давления в клубе: 88 dBA.](https://res.cloudinary.com/yktoo/image/upload/blog/yvgbw6kopdr82378.jpg)
 
 ---
 

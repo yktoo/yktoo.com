@@ -26,14 +26,19 @@ software: ymuse
 <!--more-->
 
 * Новая функция для добавления выделенного элемента библиотеки в выбранный плейлист ([#17](https://github.com/yktoo/ymuse/issues/17)):
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lefkmvf9eg3vb2qouvui.png" "Меню «Добавить к плейлисту»." >}}
+
+  ![Меню «Добавить к плейлисту».](https://res.cloudinary.com/yktoo/image/upload/blog/lefkmvf9eg3vb2qouvui.png)
+
   Функция поддерживается для всех элементов библиотеки: файлов, папок, исполнителей, альбомов, плейлистов и т.д. 
   Раньше для добавления элемента приходилось загружать плейлист в очередь воспроизведения, добавлять требуемое и сохранять очередь обратно в плейлист — теперь это делается в два клика.
 * Настройка отображения обложки альбома разделена на две: для треков из библиотеки и для Интернет-потоков ([#30](https://github.com/yktoo/ymuse/issues/30)). При этом настройки интерфейса перестали помещаться на вкладке, так что настройки плеера переехали на отдельную вкладку:
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wxzfleujpz3ktuzcetxx.png" "Настройки плеера." >}}
+
+  ![Настройки плеера.](https://res.cloudinary.com/yktoo/image/upload/blog/wxzfleujpz3ktuzcetxx.png)
+
   Смысл этого изменения в том, что запросы на скачивание картинки тормозят плеер, особенно при медленном соединении, а Интернет-потоки редко возвращают картинку обложки, поэтому для них опция по умолчанию выключена.
 * Добавлены отсутствующие сочетания клавиш в соответствующее окно (вызываемое по <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>?</kbd>):
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u2efnyhotahu3fpvp7zm.png" "Окно сочетаний клавиш." >}}
+
+  ![Окно сочетаний клавиш.](https://res.cloudinary.com/yktoo/image/upload/blog/u2efnyhotahu3fpvp7zm.png)
 
 ## Установка
 

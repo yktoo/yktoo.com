@@ -26,13 +26,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/oejkszsgh8yv3tb0uoca.
 
 Впрочем, сами маастрихтцы уже поздравили Роттердам с победой и признали, что «он действительно лучше подходит для проведения столь масштабного события».
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oejkszsgh8yv3tb0uoca.jpg" "Официальная заставка фестиваля Eurovision." >}}
+![Официальная заставка фестиваля Eurovision.](https://res.cloudinary.com/yktoo/image/upload/blog/oejkszsgh8yv3tb0uoca.jpg)
 
 С чем я лично совершенно согласен, Маастрихт находится ~~у чёрта на рогах~~ в самой юго-западной точке страны, вблизи бельгийской границы, на поезде пилить туда часа два — а Роттердам вот он, рядом, и транспортная инфраструктура у него подходит точно лучше.
 
 Весь город уже предвкушает надвигающуюся движуху. Бургомистр Ахмед Абуталеб [обещает](https://www.youtube.com/watch?v=7K_uTqn09ac) «закатать рукава и подготовить город и {{< fl "Ahoy" >}} к мероприятию».
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/636m0ummcpxi0626.jpg" "Роттердам, вид на Маас." >}}
+![Роттердам, вид на Маас.](https://res.cloudinary.com/yktoo/image/upload/blog/636m0ummcpxi0626.jpg)
 
 Даже роттердамская полиция [отреагировала](https://twitter.com/Politie_Rdam/status/1167384564869881856): «Пусть приезжает — мы готовы, будем присутствовать и помогать, зримо и незримо».
 

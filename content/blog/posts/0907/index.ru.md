@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1792221340/blog/s2jaaqe9e1cgjjjmauqy.jpg" "Изображение: кибермозг." >}}
+![Изображение: кибермозг.](https://res.cloudinary.com/yktoo/image/upload/v1792221340/blog/s2jaaqe9e1cgjjjmauqy.jpg)
 
 > <i class="fas fa-info-circle"></i> Вы можете подписаться на новости {{< fl "Comentario" >}} в [соответствующем блоге](/series/comentario) или через {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -40,7 +40,8 @@ software: comentario
 
 Уведомление появляется там, где оно уместно: на странице, к которой относится, глобально в Центре управления или — если что-то требует немедленного внимания — в модальном диалоге. Страница автоматически прокручивается, чтобы ошибки и предупреждения появились в поле зрения; закрытое уведомление остаётся скрытым для данного пользователя.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1792225177/blog/bb53n21rod8cczjuuqt5.png" "Пример уведомления об ошибке." "border shadow" >}}
+![Пример уведомления об ошибке.](https://res.cloudinary.com/yktoo/image/upload/v1792225177/blog/bb53n21rod8cczjuuqt5.png)
+{.border .shadow}
 
 Для рутинных подтверждений сообщение больше вообще не нужно: после успешного выполнения действия на только что нажатой кнопке ненадолго появляется галочка:
 
@@ -48,7 +49,8 @@ software: comentario
 
 Уведомления также сообщают о выходе новой версии {{< fl "Comentario" >}}, а количество ожидающих уведомлений админки отображается на кнопке пользователя в верхней навигационной панели.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1792225049/blog/lwtfamejb6o97ovztbkd.png" "Уведомление о доступном обновлении." "border shadow" >}}
+![Уведомление о доступном обновлении.](https://res.cloudinary.com/yktoo/image/upload/v1792225049/blog/lwtfamejb6o97ovztbkd.png)
+{.border .shadow}
 
 ### Вебхуки
 
@@ -56,23 +58,27 @@ software: comentario
 
 Таким образом {{< fl "Comentario" >}} становится источником событий для остальной вашей инфраструктуры: новый комментарий может попасть в чат, запустить пересборку статического сайта или пополнить вашу собственную очередь модерации, в пуш-режиме (без необходимости постоянно опрашивать {{< fl "API" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1792222560/blog/zgia4q7wk271vszerfyt.png" "Свойства вебхука." "border shadow" >}}
+![Свойства вебхука.](https://res.cloudinary.com/yktoo/image/upload/v1792222560/blog/zgia4q7wk271vszerfyt.png)
+{.border .shadow}
 
 Вебхуки регистрируются для каждого домена его владельцем, с помощью новой кнопки **Webhooks** в свойствах домена. Каждый вебхук получает собственный *секретный токен* для проверки подписи, а при помощи тестовой отправки (`ping`) можно сразу увидеть, доступен ли ваш эндпоинт и правильно ли принимает ли он сообщение от {{< fl "Comentario" >}}. Персональные данные комментаторов (емэйл, {{< fl "IP" >}}-адрес, страна) никогда не включаются в отправляемые данные.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1792222713/blog/gzpy7fs6mi02opbfssg5.png" "Подробности доставки вебхука." "border shadow" >}}
+![Подробности доставки вебхука.](https://res.cloudinary.com/yktoo/image/upload/v1792222713/blog/gzpy7fs6mi02opbfssg5.png)
+{.border .shadow}
 
 ### Журнал аудита
 
 Новый журнал аудита ([Audit log](https://docs.comentario.app/en/kb/audit-log/)) фиксирует различные действия пользователей и системы на сервере: кто вошёл в систему (или безуспешно пытался), кто изменил настройки домена, кто модерировал комментарий, кто заблокировал пользователя и так далее.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1792223030/blog/ieh1nje4v8uwwe4l9oxq.png" "Журнал аудита." "border shadow" >}}
+![Журнал аудита.](https://res.cloudinary.com/yktoo/image/upload/v1792223030/blog/ieh1nje4v8uwwe4l9oxq.png)
+{.border .shadow}
 
 Записи в журнал могут только добавляться; по истечении [срока хранения](https://docs.comentario.app/en/legal/privacy/#addendum-i-data-cleanup-policy) они автоматически удаляются. Персональные данные пользователя вычищаются из журнала при [удалении его учётной записи](https://docs.comentario.app/en/legal/account-removal/) в соответствии с требованиями {{< fl "GDPR" >}}.
 
 Записи можно фильтровать по множеству критериев: типу объекта, действию, результату, методу аутентификации, идентификатору {{< fl "Correlation ID" >}} (он группирует связанные записи и позволяет легко сопоставить сообщённую ошибку с тем, что происходило на сервере) и другим.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1792223279/blog/j4lxhvxjc7rtgfeefwfy.png" "Журнал аудита с применённым фильтром." "border shadow" >}}
+![Журнал аудита с применённым фильтром.](https://res.cloudinary.com/yktoo/image/upload/v1792223279/blog/j4lxhvxjc7rtgfeefwfy.png)
+{.border .shadow}
 
 ### Доступность
 

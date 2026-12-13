@@ -20,7 +20,7 @@ It's that time again: **Comentario** [**3.14.0 Hamiltonsbawn**](https://gitlab.c
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1749218114/blog/fdmhb3ik2m3ifpxt3mto.jpg" "AI-generated image." >}}
+![AI-generated image.](https://res.cloudinary.com/yktoo/image/upload/v1749218114/blog/fdmhb3ik2m3ifpxt3mto.jpg)
 
 > <i class="fas fa-info-circle"></i> You can follow relevant news in the [Comentario blog](/series/comentario) or via {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -61,7 +61,8 @@ Website URLs change — it’s part of how websites grow and evolve. But previou
 
 With the new *Move data* feature, you can now transfer all comments and statistics from one domain page to another.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1749220802/blog/qlrtklvol4rtvhb0vfyr.png" "Move domain page data screen." "border shadow" >}}
+![Move domain page data screen.](https://res.cloudinary.com/yktoo/image/upload/v1749220802/blog/qlrtklvol4rtvhb0vfyr.png)
+{.border .shadow}
 
 Once moved, the original ("donor") page is deleted automatically.
 
@@ -71,7 +72,8 @@ This makes it much easier to keep discussions intact across URL changes or redes
 
 List views in Comentario now remember your last sort order and restore it the next time you open them. In addition, the sort buttons now display the sorting property clearly, so no more guessing what "Sort" actually means.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1749221788/blog/h4ox7mcogyphvyhksrxd.png" "The new sort button." "border shadow" >}}
+![The new sort button.](https://res.cloudinary.com/yktoo/image/upload/v1749221788/blog/h4ox7mcogyphvyhksrxd.png)
+{.border .shadow}
 
 ### Other changes
 

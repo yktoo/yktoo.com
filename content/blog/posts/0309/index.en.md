@@ -27,7 +27,7 @@ However there was a number of considerations, which I'll start with.
 
 > To avoid any possible confusion I'd like to point out that everything here is about **the Netherlands**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9lgcssabu4ms0482.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/9lgcssabu4ms0482.jpg)
 
 ## Cons {#contra}
 

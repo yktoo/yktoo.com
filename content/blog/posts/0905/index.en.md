@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1774005386/blog/oha6clzytsy2mzvjultz.jpg" "AI-generated image." >}}
+![AI-generated image.](https://res.cloudinary.com/yktoo/image/upload/v1774005386/blog/oha6clzytsy2mzvjultz.jpg)
 
 > <i class="fas fa-info-circle"></i> You can follow relevant news in the [Comentario blog](/series/comentario) or via {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -34,13 +34,15 @@ Domain owners can now enable moderators to change name they comment with ([#222]
 
 First, the feature has to be enabled in the [instance](https://docs.comentario.app/en/configuration/backend/dynamic/domain.defaults.comments.customname.moderator/) or domain configuration. Once it's turned on, moderator users (which includes owners and [superusers](https://docs.comentario.app/en/kb/permissions/superuser/), too) will see a new *Custom name* input in their settings:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1774025351/blog/qnyc4iri0l3mfl9g4nos.png" "Custom name in User settings." "border shadow" >}}
+![Custom name in User settings.](https://res.cloudinary.com/yktoo/image/upload/v1774025351/blog/qnyc4iri0l3mfl9g4nos.png)
+{.border .shadow}
 
 This name can be set per [domain](https://docs.comentario.app/en/kb/domain/) and will apply to all comments the moderator creates or edits on that domain.
 
 It can also be changed in the domain user properties via the Admin UI:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1774025916/blog/cj8mvmfehoepefb9rnav.png" "Custom name in Edit domain user." "border shadow" >}}
+![Custom name in Edit domain user.](https://res.cloudinary.com/yktoo/image/upload/v1774025916/blog/cj8mvmfehoepefb9rnav.png)
+{.border .shadow}
 
 ### PostgreSQL support
 

@@ -15,7 +15,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/tt5xi22iwoyx2843.png"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tt5xi22iwoyx2843.png" "Страница концерта." >}}
+![Страница концерта.](https://res.cloudinary.com/yktoo/image/upload/blog/tt5xi22iwoyx2843.png)
 
 Это сегодня, приходите, билеты ещё есть.
 

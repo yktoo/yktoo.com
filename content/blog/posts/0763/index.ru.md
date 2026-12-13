@@ -49,6 +49,6 @@ software: sound-switcher-indicator
 
 ## Установка
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ueoiwjjzqsrkv3i0vmr8.gif" "Установка Sound Switcher Indicator из snap-пакета." >}}
+![Установка Sound Switcher Indicator из snap-пакета.](https://res.cloudinary.com/yktoo/image/upload/blog/ueoiwjjzqsrkv3i0vmr8.gif)
 
 Чтобы установить или обновить приложение, следуйте описанию на [соответствующей странице](/software/sound-switcher-indicator/installation).

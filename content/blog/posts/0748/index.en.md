@@ -27,7 +27,7 @@ The process went so well that I even managed to write a new media player applica
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vwonidluzk5sxpscdz4e.jpg" "Go Gopher: cheers to Ymuse!" >}}
+![Go Gopher: cheers to Ymuse!](https://res.cloudinary.com/yktoo/image/upload/blog/vwonidluzk5sxpscdz4e.jpg)
 
 ## Music Player Daemon
 
@@ -39,7 +39,7 @@ Apart from playing audio this service is hardly noticeable. In order to control 
 
 When I first learned about this concept of separation of visual from non-visual I was puzzled at first but then quickly realised its benefits.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jxl4vaketbwhgfkmrza2.svg" "How Music Player Daemon works." >}}
+![How Music Player Daemon works.](https://res.cloudinary.com/yktoo/image/upload/blog/jxl4vaketbwhgfkmrza2.svg)
 
 In this architecture MPD is in charge of maintaining the music library, which assumes scanning it for files and reading tags from them, as well as the playback. That is a given.
 
@@ -66,7 +66,7 @@ The last one is the consequence of Sonata being implemented with Python, which i
 
 Long story short, one day I decided to develop my own client implementation. The application has got the name [Ymuse](/software/ymuse) and a martini-glass-shaped icon alluding to the letter `Y`:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wlfb8v23knjqaefztiwg.png" "The Ymuse icon." >}}
+![The Ymuse icon.](https://res.cloudinary.com/yktoo/image/upload/blog/wlfb8v23knjqaefztiwg.png)
 
 ## Go Go Go
 
@@ -96,7 +96,7 @@ Practically, I can say Ymuse handles my **12K+**-track playlist some two to thre
 
 The latest Ymuse release is **0.7**, which looks as follows:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mkosprfb6pxouv8sta3b.png" "Ymuse v0.7." >}}
+![Ymuse v0.7.](https://res.cloudinary.com/yktoo/image/upload/blog/mkosprfb6pxouv8sta3b.png)
 
 At the moment I only provide [binaries](https://github.com/yktoo/ymuse/releases) for **64**-bit Linux (`.deb`, `.rpm`, and `.tar.gz`), but can extend them to other platforms if needed.
 

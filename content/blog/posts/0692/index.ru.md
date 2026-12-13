@@ -20,7 +20,7 @@ imageCredit: "Кадр из видео NOS."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/a1amtegaikfn63eis7yp.jpg" "Пресс-конференция. Кадр из видео NOS." >}}
+![Пресс-конференция. Кадр из видео NOS.](https://res.cloudinary.com/yktoo/image/upload/blog/a1amtegaikfn63eis7yp.jpg)
 
 ## Запрет собраний до 1 июня
 

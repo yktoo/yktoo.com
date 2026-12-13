@@ -29,7 +29,7 @@ imageCredit: "Фото: RVD."
 * **13:50** — Королевская процессия отбывает обратно в Нордейнде и там происходит так называемая {{< wiki "Balkonscène" "nl" "балконная сцена" >}} — королевская семья является народу с балкона дворца, а народ, как полагается, ликует.
 * **15:00** — Министр финансов передаёт чемоданчик с расчётом бюджета страны ({{< fl "Miljoenennota" >}}) {{< wiki "Палата_представителей_Нидерландов" "ru" "Палате представителей" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p784l2dt6nqo1479.jpg" "Королевская процессия в 2014 году. Фото pigbusiness.nl." >}}
+![Королевская процессия в 2014 году. Фото pigbusiness.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/p784l2dt6nqo1479.jpg)
 
 Содержание речи-обращения должно держаться в секрете до самого момента выступления, но каждый год традиционно утекает в прессу на несколько дней раньше. Вот и в этот раз [RTL Nieuws](https://www.rtlnieuws.nl/nieuws/politiek/artikel/4847551/hoekstra-miljoenennota-economie-robuust-onzekerheid) и [De Telegraaf](https://www.telegraaf.nl/nieuws/1031345873/drie-miljard-extra-lastenverlichting-in-uitgelekte-miljoenennota) опубликовали спойлеры за четыре дня до официального оглашения.
 
@@ -41,7 +41,7 @@ imageCredit: "Фото: RVD."
 
 Борода осталась, монеты и марки можно не перевыпускать.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/77tp4nd685ix1215.jpg" "Король Нидерландов Виллем-Александр и королева Максима. Фото: Ministerie van Financiën / Martijn Beekman." >}}
+![Король Нидерландов Виллем-Александр и королева Максима. Фото: Ministerie van Financiën / Martijn Beekman.](https://res.cloudinary.com/yktoo/image/upload/blog/77tp4nd685ix1215.jpg)
 
 Тронная речь ([пятистраничный PDF](http://download.omroep.nl/nos/docs/170919_troonrede.pdf)) начинается с упоминания 75-летия начала операции {{< wiki "Голландская_операция_(1944)" "ru" "Market Garden" >}} (1944), в ходе которой была произведена одна из крупнейших в истории высадок воздушного десанта — в голландских городах Эйндховен, Неймеген и Арнем.
 
@@ -96,7 +96,7 @@ imageCredit: "Фото: RVD."
 * Месячная стоимость базовой медстраховки ({{< fl "basisverzekering" >}}) вырастет примерно на **€ 3** и составит в среднем **€ 118,50**.
 * Стоимость пачки сигарет вырастет на **1** евро, все пачки должны будут выглядеть одинаково, в супермаркетах будет запрещено выставлять их на обозрение.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jblm3wqbf3190378.jpg" "Балконная сцена по окончании церемонии. Фото: RVD." >}}
+![Балконная сцена по окончании церемонии. Фото: RVD.](https://res.cloudinary.com/yktoo/image/upload/blog/jblm3wqbf3190378.jpg)
 
 ## Хорошо быть королём
 

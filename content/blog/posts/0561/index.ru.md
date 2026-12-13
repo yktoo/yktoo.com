@@ -21,29 +21,29 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/kokfnqt42anuwfcsxbxu.
 
 В комплекте: один экземпляр профессиональных кусачек. Что немаловажно, гаджет упакован в опечатанный пакет, — это гарантирует, что им ранее не пользовались.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/avvdemolgmabg67ttfki.jpg" "Гаджет в упаковке." >}}
+![Гаджет в упаковке.](https://res.cloudinary.com/yktoo/image/upload/blog/avvdemolgmabg67ttfki.jpg)
 
 ## Внешний вид
 
 Выглядит инструмент отлично, хвала дизайнерам {{< fl "Xiaomi" >}}!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tcaib8ewvrvmp6kkbcd0.jpg" "Кусачки для ногтей Xiaomi." >}}
+![Кусачки для ногтей Xiaomi.](https://res.cloudinary.com/yktoo/image/upload/blog/tcaib8ewvrvmp6kkbcd0.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f8padbwpzkur81a4dwca.jpg" "Кусачки для ногтей Xiaomi." >}}
+![Кусачки для ногтей Xiaomi.](https://res.cloudinary.com/yktoo/image/upload/blog/f8padbwpzkur81a4dwca.jpg)
 
 Полюбуйтесь, какая красота:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kokfnqt42anuwfcsxbxu.jpg" "Кусачки для ногтей Xiaomi." >}}
+![Кусачки для ногтей Xiaomi.](https://res.cloudinary.com/yktoo/image/upload/blog/kokfnqt42anuwfcsxbxu.jpg)
 
 Качество материалов и заточки тоже на высоте. С внутренней стороны ручки расположена довольно зацепистая пилка для ногтей.
 
 Отдельно следует отметить наличие пластикового чехла, удерживающего отстриженные фрагменты от разлетания по всей комнате:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qsewylrfrfvp5wbdfuq2.jpg" "Кусачки для ногтей Xiaomi." >}}
+![Кусачки для ногтей Xiaomi.](https://res.cloudinary.com/yktoo/image/upload/blog/qsewylrfrfvp5wbdfuq2.jpg)
 
 Чехол при желании легко снимается для прохождения процедуры вытряхивания в ведро:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/woaq3b9ahzppj245aeef.jpg" "Кусачки со снятым чехлом." >}}
+![Кусачки со снятым чехлом.](https://res.cloudinary.com/yktoo/image/upload/blog/woaq3b9ahzppj245aeef.jpg)
 
 ## Выводы
 

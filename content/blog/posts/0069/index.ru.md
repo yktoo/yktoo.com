@@ -11,13 +11,14 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/w1u3e30kcryj0599.JPG"
 
 О Домодедове у нас говорят в каждом выпуске новостей, и довольно много. Показывают интервью с политиками и аналитиками. Репортажи.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w1u3e30kcryj0599.JPG" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/w1u3e30kcryj0599.JPG)
 
 <!--more-->
 
 Показывают кадры российских новостей.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mb5gw2v87mi32132.JPG" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mb5gw2v87mi32132.JPG)
+
 О России в местном телевизоре вспоминают, говоря откровенно, не очень часто. Что в данном случае показывает, какое значение придаётся этому происшествию.
 
 Жалко, что (в очередной раз) от него пострадали не те, кто послужил ему причиной.

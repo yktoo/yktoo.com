@@ -17,7 +17,7 @@ places:
 
 Была парочка интересных мероприятий у нас в айкидо-клубе.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r3qlhpruww4k2065.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/r3qlhpruww4k2065.jpg)
 
 <!--more-->
 

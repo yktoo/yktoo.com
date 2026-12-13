@@ -17,6 +17,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/tisbld0syiqcnxcqh24p.
 
 Так или иначе, такова реальность. Планирую выпить по этому поводу европейского вина — моей любимой «Риохи» — и вам того же желаю!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tisbld0syiqcnxcqh24p.jpg" "Rioja Reserva 2015 / Federico Paternina." >}}
+![Rioja Reserva 2015 / Federico Paternina.](https://res.cloudinary.com/yktoo/image/upload/blog/tisbld0syiqcnxcqh24p.jpg)
 
 {{< fl "Farewell, Great Britain!" >}}

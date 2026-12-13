@@ -20,7 +20,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/kdnuqimu3od9pdx72jv9.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kdnuqimu3od9pdx72jv9.jpg" "Сергей Канн у себя в библиотеке. Ноябрь 2004 года." >}}
+![Сергей Канн у себя в библиотеке. Ноябрь 2004 года.](https://res.cloudinary.com/yktoo/image/upload/blog/kdnuqimu3od9pdx72jv9.jpg)
 
 Декабрь становится каким-то проклятым месяцем. Ровно год назад, в это же самое время, [умер мой отец](0764), в точности от того же самого и так же ошеломляюще быстро. Тоже в целом совершенно здоровый, бодрый человек, без каких-либо хронических заболеваний.
 
@@ -42,11 +42,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/kdnuqimu3od9pdx72jv9.
 
 На сайте библиотеки до сих пор доступна [его страница](http://www.prometeus.nsc.ru/staff/skann.ssi):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1639915433/blog/kxvnbrnaa6pxrykzagrg.png" "Страница С. К. Канна на сайте ГПНТБ." "border shadow" >}}
+![Страница С. К. Канна на сайте ГПНТБ.](https://res.cloudinary.com/yktoo/image/upload/v1639915433/blog/kxvnbrnaa6pxrykzagrg.png)
+{.border .shadow}
 
 Коллеги Сергея выпустили некролог, несколько казённым языком перечисляющий все его немалые заслуги в профессиональной сфере.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1639915562/blog/e1ete7ujylzccaexbuni.jpg" "Некролог, опубликованный сотрудниками ГПНТБ." "border shadow" >}}
+![Некролог, опубликованный сотрудниками ГПНТБ.](https://res.cloudinary.com/yktoo/image/upload/v1639915562/blog/e1ete7ujylzccaexbuni.jpg)
+{.border .shadow}
 
 В частности, кандидатскую диссертацию об истории Сибирской железной дороги — труд почти всей его жизни.
 

@@ -19,7 +19,7 @@ imageCredit: "Фото: Hello I'm Nik/Unsplash."
 
 По информации {{< fl "Emerce" >}}, сообщение о готовящейся экспансии онлайн-ритейлера появилось в закрытой группе {{< fl "Amazon Expert Group Netherlands" >}} на {{< fl "LinkedIn" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lw4mzzmkymyfygckgiiz.png" "Сообщение Amazon поставщикам." >}}
+![Сообщение Amazon поставщикам.](https://res.cloudinary.com/yktoo/image/upload/blog/lw4mzzmkymyfygckgiiz.png)
 
 В {{< yearp 2018 "прошлом" >}} году концерн уже запустил работу по переводу двух миллионов страниц товаров с немецкого на голландский, а также добавил возможность оплаты с помощью {{< fl "iDEAL" >}}, национальной нидерландской платёжной системы.
 

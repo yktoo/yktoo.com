@@ -22,13 +22,13 @@ Let me start with circumstances that pushed me in this direction. In 2016, in th
 
 I tend to think that it's better to regret what you have done than what you haven't, and after weighing the [pros and cons](0309) I've set the wheels in motion. On the 1<sup>st</sup> of October, 2016 my {{< fl "eenmanszaak" >}} was born at the [Chamber of Commerce](https://www.kvk.nl/). The delivery proved nice and easy, the newborn {{< fl "bedrijf" >}} has been christened as **Yktoo Solutions**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/29qxi5jq3ilc0481.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/29qxi5jq3ilc0481.png)
 
 In general one can pick any name for their business, provided that it isn't misleading or repeating any of the existing ones. An example of a misleading name is one that is based on a name that isn't yours (like "Johnson & Sons" if your name is not Johnson) or misrepresents the size or industry of the business ("Paradise Cleaning Industries" for a private house cleaner).
 
 My company's name was totally alright; the word *solutions* is very common in IT consulting. I've also registered the domain `yktoo.solutions` (many people still get surprised that such a {{< wiki "Top-level_domain" "en" "TLD" >}} exists) and developed a simple [website](https://www.yktoo.solutions/) for it. It's nice to cherish and nurture your own newborn business.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/71f5vydx1e672802.jpg" "Yktoo Solutions business cards." >}}
+![Yktoo Solutions business cards.](https://res.cloudinary.com/yktoo/image/upload/blog/71f5vydx1e672802.jpg)
 
 ## Learning is key {#learning}
 
@@ -46,21 +46,21 @@ Every few months the {{< fl "KvK" >}} organises a free "Starter's Day" ({{< fl "
 
 Last November I've attended one of such events in Utrecht.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ckggz1nifg4j3612.jpg" "KvK Startersdag." >}}
+![KvK Startersdag.](https://res.cloudinary.com/yktoo/image/upload/blog/ckggz1nifg4j3612.jpg)
 
 ## "The Digital Workplace" {#digitale-werkplaats}
 
 And in December I was invited by Google to another seminar called "The Digital Workplace" ([De Digitale Werkplaats](https://digitalewerkplaats.withgoogle.com/)).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bto45v4vedut3418.jpg" "Google's Digital Workplace: participant's badge." >}}
+![Google's Digital Workplace: participant's badge.](https://res.cloudinary.com/yktoo/image/upload/blog/bto45v4vedut3418.jpg)
 
 The company puts a lot of effort into promoting "search literacy" and, of course, their advertising services.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rykg8jz4udcr1415.jpg" "Google's Digital Workplace." >}}
+![Google's Digital Workplace.](https://res.cloudinary.com/yktoo/image/upload/blog/rykg8jz4udcr1415.jpg)
 
 There were a number of lectures on various subjects: how to build website navigation in the right way, the effective use of the Webmaster's Tools and Google Analytics, how to advertise etc. That all in Dutch, too—the speakers were Dutch Googlers who came from their development centre in Dublin specifically for this event.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ppckgu1d3spl3646.jpg" "'A successful website.'" >}}
+!['A successful website.'](https://res.cloudinary.com/yktoo/image/upload/blog/ppckgu1d3spl3646.jpg)
 
 ## Never stop learning {#keep-learning}
 

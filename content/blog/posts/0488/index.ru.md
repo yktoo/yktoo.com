@@ -29,7 +29,7 @@ image: "https://res.cloudinary.com/yktoo/video/upload/t_s640/vlog/ykwjc11p7pi96l
 
 Но особенно впечатляет, как Ксюша строит карту помещения, очень точную:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bybn17rv9s3jwz8nl3eh.png" "Карта помещения, построенная пылесосом." >}}
+![Карта помещения, построенная пылесосом.](https://res.cloudinary.com/yktoo/image/upload/blog/bybn17rv9s3jwz8nl3eh.png)
 
 На нём даже видны ножки от кресла на колёсиках — пятилучевая звёздочка посередине внизу.
 

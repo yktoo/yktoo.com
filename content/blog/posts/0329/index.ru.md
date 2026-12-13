@@ -18,13 +18,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/3otf4wz2wimb0341.jpg"
 
 И не то, чтобы со ней были какие-то проблемы — как раз наоборот, ни малейшей неисправности за всё время эксплуатации. Но, как известно, если ждать достаточно долго, то ~~перед тобой проплывёт труп твоего врага~~ проблемы не преминут появиться. Да и, в конце концов, хочется же порой чего-то новенького.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3otf4wz2wimb0341.jpg" "Toyota Prius PHV." >}}
+![Toyota Prius PHV.](https://res.cloudinary.com/yktoo/image/upload/blog/3otf4wz2wimb0341.jpg)
 
 ## Toyota Prius {#prius}
 
 Итак, это {{< fl "Toyota Prius PHV" >}} третьего поколения, модель {{< fl "ZVW35" >}}, впервые представленная в 2012 году. Моя же выпущена в сентябре **2014**-го, то есть ей три годика.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eidd0ypogh8o3001.jpg" "Toyota Prius PHV." >}}
+![Toyota Prius PHV.](https://res.cloudinary.com/yktoo/image/upload/blog/eidd0ypogh8o3001.jpg)
 
 Почему я постоянно выбираю именно {{< fl "Toyota Prius" >}}?
 
@@ -47,11 +47,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/3otf4wz2wimb0341.jpg"
 
 Этот более крупный аккумулятор Тойота решила запихнуть в багажник, из-за чего больше не осталось места для запасного колеса. Мне остаётся лишь надеяться, что оно не понадобится.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v5q54nnpxqmw1968.jpg" "Багажник Приуса." >}}
+![Багажник Приуса.](https://res.cloudinary.com/yktoo/image/upload/blog/v5q54nnpxqmw1968.jpg)
 
 Аккумулятор «с нуля» заряжается примерно за час (током 10 А, т.е. мощностью 2,3 кВт), что свидетельствует о том, что «нулю» соответствует остаточный заряд где-то в 50%. По местным расценкам на электроэнергию (около **€0,11** днём и **0,09** ночью) полный *электробак* обходится примерно в **25** евроцентов, что практически бесплатно. Езда на бензине примерно в шесть раз дороже (и это, заметьте, на гибриде, у которого средний расход всего **3-4 л** на 100 км) — в настоящее время литр 95-го стоит в наших краях около **1,50** евро.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pl87je1t63321096.jpg" "Аккумулятор." >}}
+![Аккумулятор.](https://res.cloudinary.com/yktoo/image/upload/blog/pl87je1t63321096.jpg)
 
 Кстати, у Приуса можно выставить таймер, чтобы заряжать его ночью по более дешёвому тарифу.
 
@@ -63,7 +63,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/3otf4wz2wimb0341.jpg"
 
 Обалденная штука {{< fl "Head-Up Display" >}} ({{< fl "HUD" >}}) — он проецирует текущую скорость и, опционально, подсказки GPS-навигатора прямо на ветровое стекло:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/idu1ezzf7gay0290.jpg" "Head-Up Display." >}}
+![Head-Up Display.](https://res.cloudinary.com/yktoo/image/upload/blog/idu1ezzf7gay0290.jpg)
 
 С ним можно видеть скорость, не отвлекаясь от дороги. Положение и яркость {{< fl "HUD" >}} настраиваются, его прекрасно видно в любых условиях, и при этом он нисколько не мешает.
 

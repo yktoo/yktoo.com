@@ -27,30 +27,30 @@ By the courtesy of Tom I'm publishing his [Greenhouse Series](http://tomhegen.de
 
 The Netherlands is the world's **number two** exporter of agricultural produce, second only to the United States, which has **270** times its land mass.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zzpfd63yz4btti6u5xqf.jpg" "Aerial view of Dutch greenhouses. Photo: ©Tom Hegen." >}}
+![Aerial view of Dutch greenhouses. Photo: ©Tom Hegen.](https://res.cloudinary.com/yktoo/image/upload/blog/zzpfd63yz4btti6u5xqf.jpg)
 
 This incredible result is achieved by implementing the most advanced technology in farming and agriculture, as well as by heavy optimisation of the processes.
 
 One example of that are LED-lit greenhouses, round the clock growing fruits and vegetables.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ptdmyfmpv0j7znvfxxv7.jpg" "Aerial view of Dutch greenhouses. Photo: ©Tom Hegen." >}}
+![Aerial view of Dutch greenhouses. Photo: ©Tom Hegen.](https://res.cloudinary.com/yktoo/image/upload/blog/ptdmyfmpv0j7znvfxxv7.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zymyzhdmp8sy2swoh4xy.jpg" "Aerial view of Dutch greenhouses. Photo: ©Tom Hegen." >}}
+![Aerial view of Dutch greenhouses. Photo: ©Tom Hegen.](https://res.cloudinary.com/yktoo/image/upload/blog/zymyzhdmp8sy2swoh4xy.jpg)
 
 This has obviously a very positive impact on the national economy and the food availability, but it also comes at a cost.
 
 For instance, the lighting and heating of the greenhouses are very energy-consuming. Another example is the {{< wiki "light pollution" >}} caused by that.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zllfujuzt8shxy2zofj9.jpg" "Aerial view of Dutch greenhouses. Photo: ©Tom Hegen." >}}
+![Aerial view of Dutch greenhouses. Photo: ©Tom Hegen.](https://res.cloudinary.com/yktoo/image/upload/blog/zllfujuzt8shxy2zofj9.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gnzazcio1aijjtk8nofu.jpg" "Aerial view of Dutch greenhouses. Photo: ©Tom Hegen." >}}
+![Aerial view of Dutch greenhouses. Photo: ©Tom Hegen.](https://res.cloudinary.com/yktoo/image/upload/blog/gnzazcio1aijjtk8nofu.jpg)
 
 But I have to admit: in the dark it does look splendid.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lbol8gspmhktabodv0a5.jpg" "Aerial view of Dutch greenhouses. Photo: ©Tom Hegen." >}}
+![Aerial view of Dutch greenhouses. Photo: ©Tom Hegen.](https://res.cloudinary.com/yktoo/image/upload/blog/lbol8gspmhktabodv0a5.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gjl48y9ahggjegz0ufw3.jpg" "Aerial view of Dutch greenhouses. Photo: ©Tom Hegen." >}}
+![Aerial view of Dutch greenhouses. Photo: ©Tom Hegen.](https://res.cloudinary.com/yktoo/image/upload/blog/gjl48y9ahggjegz0ufw3.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/od2mibei0eyiebdkpwfp.jpg" "Aerial view of Dutch greenhouses. Photo: ©Tom Hegen." >}}
+![Aerial view of Dutch greenhouses. Photo: ©Tom Hegen.](https://res.cloudinary.com/yktoo/image/upload/blog/od2mibei0eyiebdkpwfp.jpg)
 
 I also highly recommend Tom's [website](http://tomhegen.de/) and [Instagram](https://www.instagram.com/tomhegen.de/), there are plenty of other beautiful works by the photographer.

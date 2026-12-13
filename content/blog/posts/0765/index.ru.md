@@ -25,7 +25,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/xs6onpbyakjpszks82bx.
 
 Компьютер совершенно бесшумный и настолько маленький, что я закрепил его на кронштейне за монитором.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ophwulzixkjgznj26ymv.jpg" "Рабочее место автора." >}}
+![Рабочее место автора.](https://res.cloudinary.com/yktoo/image/upload/blog/ophwulzixkjgznj26ymv.jpg)
 
 Апгрейд пришёлся очень кстати, так как с марта вся страна [засела](0677) в [«умном локдауне»](0736), понемногу тупея взаперти.
 
@@ -33,7 +33,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/xs6onpbyakjpszks82bx.
 
 В {{< fl "NS" >}} я отработал чуть больше двух с половиной лет. Там действуют строгие ограничения на продолжительность контрактов, так что в какой-то момент нужно было двигаться дальше.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cresglxzdi9du31llvd9.jpg" "Центральный вокзал Утрехта. Локдаун." >}}
+![Центральный вокзал Утрехта. Локдаун.](https://res.cloudinary.com/yktoo/image/upload/blog/cresglxzdi9du31llvd9.jpg)
 
 С **1** сентября {{< yearp 2020 "прошлого" >}} года моим клиентом стал [Rijkswaterstaat](https://www.rijkswaterstaat.nl/), огромная организация, входящая в состав нидерландского Министерства инфраструктуры и окружающей среды и занимающаяся многими вопросами, от строительства мостов и дорог до разработки соответствующих ИТ-продуктов, таких как портал для организации совместной работы муниципалитетов.
 
@@ -45,7 +45,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/xs6onpbyakjpszks82bx.
 
 Нам [посчастливилось съездить](0550) в Зёльден в январе, до начала победного шествия {{< fl "COVID-19" >}} по миру. Это было, как всегда, незабываемо — горы, сноуборд, небо, солнце и *скорость*.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/wu88kobmfpv1v1e5amwb.jpg" "Зёльден." >}}
+![Зёльден.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/wu88kobmfpv1v1e5amwb.jpg)
 
 Потом пришёл ковид и отпуск стал неким пережитком стремительно отдаляющегося прошлого.
 
@@ -53,7 +53,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/xs6onpbyakjpszks82bx.
 
 Решили рискнуть и мы. Проложили себе примерный маршрут по окрестностям: Намюр (Бельгия) ⇒ Динан (Бельгия) ⇒ Люксембург ⇒ Метц (Франция) ⇒ Страсбург (Франция) ⇒ Эйфель (Германия).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yjfofhm4xxlivqtamxar.jpg" "Река Маас, Намюр, Бельгия." >}}
+![Река Маас, Намюр, Бельгия.](https://res.cloudinary.com/yktoo/image/upload/blog/yjfofhm4xxlivqtamxar.jpg)
 
 В связи с неясной эпидемиологической ситуацией отели мы бронировали прямо накануне, изменяя свои планы по вкусу и надобности.
 
@@ -61,7 +61,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/xs6onpbyakjpszks82bx.
 
 В Люксембурге я, кстати, впервые попал на Американское военное кладбище — раньше несколько раз пытался, но всякий раз оно было закрыто. Стройные, геометрически безупречные ряды крестов — необычное, даже завораживающее зрелище.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vfluulo9odjtg7gpqobt.jpg" "Американское военное кладбище, Люксембург." >}}
+![Американское военное кладбище, Люксембург.](https://res.cloudinary.com/yktoo/image/upload/blog/vfluulo9odjtg7gpqobt.jpg)
 
 ## Postoplan
 
@@ -95,4 +95,4 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/xs6onpbyakjpszks82bx.
 
 По традиции желаю всем упорства, настойчивости, везения и, конечно же, здоровья. Мы обязательно прорвёмся.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mzjud3p1xozmoxvwimrg.jpg" "Вырываемся из проклятого 2020-го." >}}
+![Вырываемся из проклятого 2020-го.](https://res.cloudinary.com/yktoo/image/upload/blog/mzjud3p1xozmoxvwimrg.jpg)

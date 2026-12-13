@@ -39,7 +39,7 @@ software: sound-switcher-indicator
 
 В диалоге настроек был убран внешний отступ у вкладок, что выглядит намного лучше (подсмотрено у {{< fl "Nautilus" >}}):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ywpgistj83d0fdwyug3h.png" "Диалог настроек Sound Switcher Indicator." >}}
+![Диалог настроек Sound Switcher Indicator.](https://res.cloudinary.com/yktoo/image/upload/blog/ywpgistj83d0fdwyug3h.png)
 
 ## Поддержка Ubuntu
 

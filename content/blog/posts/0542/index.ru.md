@@ -18,7 +18,7 @@ series: music
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qre07qixugajhgwbx5sj.jpg" "Иветта Янг." >}}
+![Иветта Янг.](https://res.cloudinary.com/yktoo/image/upload/blog/qre07qixugajhgwbx5sj.jpg)
 
 Иветта живёт в Сан-Хосе, штат Калифорния. Она выпустила первый свой альбом, {{< fl "Acoustics EP" >}}, в **2014** году, а на сегодняшний день у неё уже четыре сольных альбома и столько же с группой {{< fl "Covet" >}}, плюс сингл {{< fl "Ares" >}}.
 

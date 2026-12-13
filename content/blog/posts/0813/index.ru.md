@@ -20,7 +20,7 @@ series: dutch-expressions
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mnxerly4afep37ne0pfz.jpg" "Foetsie!" >}}
+![Foetsie!](https://res.cloudinary.com/yktoo/image/upload/blog/mnxerly4afep37ne0pfz.jpg)
 
 ## Значение
 

@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1734419396/blog/kqigwjqnoevsxot5wipu.jpg" "Изображение: кибермозг." >}}
+![Изображение: кибермозг.](https://res.cloudinary.com/yktoo/image/upload/v1734419396/blog/kqigwjqnoevsxot5wipu.jpg)
 
 > <i class="fas fa-info-circle"></i> Вы можете подписаться на новости {{< fl "Comentario" >}} в [соответствующем блоге](/series/comentario) или через {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -34,20 +34,23 @@ software: comentario
 
 Пользователь может выбрать предпочитаемый язык интерфейса на странице Профиля, а изначальное его значение определяется языком браузера в момент регистрации.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1734441302/blog/blcvup5ha4bgawlubrlx.png" "Настройка языка пользователя в Профиле." "border shadow" >}}
+![Настройка языка пользователя в Профиле.](https://res.cloudinary.com/yktoo/image/upload/v1734441302/blog/blcvup5ha4bgawlubrlx.png)
+{.border .shadow}
 
 ### Смена емэйл-адреса
 
 В новой версии администратор может [разрешить](https://docs.comentario.app/en/configuration/backend/dynamic/auth.emailupdate.enabled/) пользователям запускать процесс изменения емэйл-адреса в параметрах Динамической конфигурации ([#134](https://gitlab.com/comentario/comentario/-/issues/134)).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1734445093/blog/pzmz1nufmhu84hxbkf6i.png" "Параметр изменения емэйла." "border shadow" >}}
+![Параметр изменения емэйла.](https://res.cloudinary.com/yktoo/image/upload/v1734445093/blog/pzmz1nufmhu84hxbkf6i.png)
+{.border .shadow}
 
 Если он активирован, то любой пользователь может запросить смену своего емэйла, кликнув по кнопке <i class="fas fa-pencil btn btn-outline-secondary disabled" title="Pencil"></i> рядом с полем адреса на странице Профиля.
 
 * Если у него есть привилегия [суперпользователя](https://docs.comentario.app/en/kb/permissions/superuser/), то после этого он попадёт на страницу редактирования собственного пользователя.
 * Для остальных, обычных пользователей откроется страница с формой смены емэйла, позволяющая ввести необходимый адрес, а также пароль для подтверждения операции:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1734445332/blog/dxshocnydms55zps9ob4.png" "Страница смены емэйла." "border shadow" >}}
+![Страница смены емэйла.](https://res.cloudinary.com/yktoo/image/upload/v1734445332/blog/dxshocnydms55zps9ob4.png)
+{.border .shadow}
 
 После этого, если отправка емэйлов через {{< fl "SMTP" >}} настроена корректно, пользователю придёт запрос-подтверждение на новый адрес. Если {{< fl "SMTP" >}} не настроен, емэйл-адрес будет изменён сразу, без дополнительного подтверждения.
 
@@ -55,7 +58,8 @@ software: comentario
 
 Ещё один [новый параметр динамической конфигурации](https://docs.comentario.app/en/configuration/backend/dynamic/domain.defaults.comments.text.maxlength/) позволяет владельцу домена установить лимит на длину текста комментария ([#142](https://gitlab.com/comentario/comentario/-/issues/142)). По умолчанию он равен **4096** (как и было до этого), а диапазон допустимых значений простирается от **140** до **1 МиБ** (**1 048 576**) символов.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1734449373/blog/lisqxcwlrcjobhyl0gli.png" "Параметр максимальной длины коммента." "border shadow" >}}
+![Параметр максимальной длины коммента.](https://res.cloudinary.com/yktoo/image/upload/v1734449373/blog/lisqxcwlrcjobhyl0gli.png)
+{.border .shadow}
 
 Его исходное значение берётся при этом из соответствующего [глобального динамического параметра](https://docs.comentario.app/en/configuration/backend/dynamic/domain.defaults.comments.text.maxlength/).
 

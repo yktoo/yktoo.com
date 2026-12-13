@@ -25,7 +25,7 @@ imageCredit: "Фото: Breda Maakt Mij Blij."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682152329/blog/roco78cvheseldgj3ka1.jpg" "Фото: Breda Maakt Mij Blij." >}}
+![Фото: Breda Maakt Mij Blij.](https://res.cloudinary.com/yktoo/image/upload/v1682152329/blog/roco78cvheseldgj3ka1.jpg)
 
 ## Продажа вина
 

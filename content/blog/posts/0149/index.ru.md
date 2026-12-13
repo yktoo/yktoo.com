@@ -51,7 +51,7 @@ places:
 
 По вечерам в ТЦ открывалась танцплощадка с соответствующей отдыхающему контингенту «живой» музыкой:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/okag6e7g79m30434.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/okag6e7g79m30434.jpg)
 
 Наш сеанс бар-сёрфинга закончился в одном баре, где нам повезло познакомиться с англичанкой по имени {{< fl "Lisa" >}}. Этот бар расположен на самом краю торговой зоны, видимо, поэтому мы были единственными клиентами — мы разговорились и проговорили весь вечер.
 
@@ -61,7 +61,7 @@ places:
 
 Она также сообщила нам, что раньше такого сумасшедшего ветра на побережье не было, и появился он лишь несколько месяцев назад. И действительно, на тех открытках с видом нашего пляжа, которые я видел, отсутствуют ограждения из ткани вокруг зонтичных полей — видимо, их возвели для защиты дорогих клиентов (**€ 9** в день за зонтик и два лежака) от песка недавно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dfp3jcn54zpv1046.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/dfp3jcn54zpv1046.jpg)
 
 ## Горы! {#mountains}
 
@@ -69,7 +69,7 @@ places:
 
 Прокатные конторы (rent-a-car) расположены в Маспаломас чуть гуще, чем везде. Я просто зашёл в ту, что находилась прямо в нашем отеле. Говорят, что в разгар сезона взять машину напрокат может быть довольно сложно, но март здесь не то чтобы мёртвый сезон, — так, полуживой. Нам досталась изрядно потрёпанная, но бодрая Renault Clio (с **200+ тыс. км** на спидометре):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ogx6np6u0mwe2786.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ogx6np6u0mwe2786.jpg)
 
 Мы вырулили из Маспаломас и, с непривычки к гран-канарским дорогам не без некоторых навигационных трудностей, поехали по {{< fl "C812" >}} на запад.
 
@@ -84,33 +84,33 @@ places:
 
 Ну вот, инструктаж по технике безопасности получен, можно выезжать на серпантин.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fe7n4rseeeom0228.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/fe7n4rseeeom0228.jpg)
 
 Поначалу с непривычки охватывает чувство восторга от увиденного и начинает слегка кружиться голова — виды открываются просто волшебные:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/trnjq84rk0mp1504.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/trnjq84rk0mp1504.jpg)
 
 На узкой дороге периодически встречаются специальные «карманы», где можно безопасно остановиться, и это очень хорошо придумано.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0kpirrztlt260822.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0kpirrztlt260822.jpg)
 
 На картинке выше можно заметить велосипедиста: их на горных дорогах великое множество, ползущих в гору и несущихся вниз. Они — ещё одна причина быть осторожнее на поворотах: благодаря своей маневренности, они, в отличие от машин, могут разгоняться до значительных скоростей (**50-60 км/ч** — легко).
 
 Порой среди всей этой красоты можно заметить забавные артефакты, как, например, вот этот отель с видом на склон горы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mlq0ik528ilj1771.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mlq0ik528ilj1771.jpg)
 
 ## Пуэрто-Рико {#puerto-rico}
 
 У Гран-Канарии есть одноимённый с островом в Карибском море город — Пуэрто-Рико ({{< wiki "Puerto_Rico_de_Gran_Canaria" "en" "Puerto Rico" >}}, по-испански «богатый порт»). Это, собственно, скала, облепленная множеством белённых домов:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m65f9y40s8ej0955.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/m65f9y40s8ej0955.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7pzrkvag9g993107.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7pzrkvag9g993107.jpg)
 
 Инвентарь всегда под рукой — дворник подметает тротуар веткой пальмы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0txxv4ntwymy0450.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0txxv4ntwymy0450.jpg)
 
 Пуэрто-Рико намеренно создавался как курортный городок, он расположен на побережье и располагает отличным песчаным пляжем. Ничем, впрочем, не отличающимся от пляжей всех остальных прибрежных городов острова.
 
@@ -118,32 +118,32 @@ places:
 
 Ещё немного на запад по горам…
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kur3bp11g3t73570.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/kur3bp11g3t73570.jpg)
 
 … и мы прибываем в Пуэрто-де-Моган ({{< wiki "Puerto_de_Mogán" "en" "Puerto de Mogán" >}}, «Моганский порт»), столь же живописный, как и Пуэрто-Рико. Его принято называть здесь «маленькой Венецией», благодаря каналам, подпитываемым морской водой из залива.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jabxs48fv4bl0258.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/jabxs48fv4bl0258.jpg)
 
 В моменты отлива каналы заметно мельчают, местами обнажая дно. Мне показалось, что если это и Венеция, то совсем-совсем крохотная, но тем не менее уютная.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jm5gyn1avlmv2508.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/jm5gyn1avlmv2508.jpg)
 
 Городок этот тоже под завязку забит туристами, со всеми причитающимися атрибутами.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4zcgjdyv33gl1512.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/4zcgjdyv33gl1512.jpg)
 
 По определению здесь имеются порт и пляж. Из Пуэрто-Рико до Пуэрто-де-Могана можно добраться по воде, на пароме — нам говорили, что это стоит попробовать. И мы бы обязательно это сделали (тем более, что на пароме, который мы видели, было написано, что у него прозрачное дно), но мы приехали на машине, и девать её нам было некуда, да и не хотелось.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e3d4d98xgaeu1641.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/e3d4d98xgaeu1641.jpg)
 
 Вода очень красивого бирюзового цвета, и очень чистая.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9qrw91cs9ygm0650.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/9qrw91cs9ygm0650.jpg)
 
 В ней, соответственно, полно крупной рыбы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sirl9bk1bb4i2365.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/sirl9bk1bb4i2365.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/94qqcktue4ya2116.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/94qqcktue4ya2116.jpg)
 
 В [следующий раз](0150) мы поедем дальше в горы, посетим столицу острова Лас-Пальмас и город со смешным именем Аргуинегуин.

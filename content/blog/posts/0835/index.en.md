@@ -26,11 +26,12 @@ The version **2.3.9** of the [Sound Switcher Indicator](/software/sound-switcher
 
 * The Preferences dialog received a new **Prune configuration…** button, which allows to clean up stale device entries from the configuration file ([#120](https://github.com/yktoo/indicator-sound-switcher/issues/120)).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jgmkziivefdavwynd204.png" "Sound Switcher Indicator Preferences dialog." >}}
+![Sound Switcher Indicator Preferences dialog.](https://res.cloudinary.com/yktoo/image/upload/blog/jgmkziivefdavwynd204.png)
 
 This can help revert settings to defaults, as well as clean up any unwanted or obsolete configuration.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vltdf3bwxlz9mjj6uesg.gif" "Config pruning in action." "border shadow" >}}
+![Config pruning in action.](https://res.cloudinary.com/yktoo/image/upload/blog/vltdf3bwxlz9mjj6uesg.gif)
+{.border .shadow}
 
 ## Ubuntu support in the PPA
 

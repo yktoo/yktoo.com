@@ -20,7 +20,7 @@ The new version [Comentario 3.6.0](https://gitlab.com/comentario/comentario/-/re
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1710609306/blog/wunuxiikkodzefwfw0wr.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1710609306/blog/wunuxiikkodzefwfw0wr.jpg)
 
 ## What's new
 
@@ -32,7 +32,8 @@ This version introduces [i18n (internationalisation) support](https://docs.comen
 
 Comentario is capable of deriving the page language from its `<html lang="…">` value. This can be overridden using the [lang attribute](https://docs.comentario.app/en/configuration/embedding/comments-tag/lang/) on the comments tag.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1710611199/blog/euxxgmfxbtamxqnqocgb.png" "Comments tag options." "border shadow" >}}
+![Comments tag options.](https://res.cloudinary.com/yktoo/image/upload/v1710611199/blog/euxxgmfxbtamxqnqocgb.png)
+{.border .shadow}
 
 The Comentario demo website now showcases all three available languages: [English](https://demo.comentario.app/), [Dutch](https://demo.comentario.app/nl/), and [Russian](https://demo.comentario.app/ru/).
 
@@ -46,7 +47,7 @@ The Comentario demo website now showcases all three available languages: [Englis
 
 We've also added the ability to override the standard Terms of Service and Privacy Policy documents referenced, for example, in the Sign Up dialog ([#56](https://gitlab.com/comentario/comentario/-/issues/56)).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1710611986/blog/vuzjcmvb5czuxja1cmfa.png" "Sign Up dialog." >}}
+![Sign Up dialog.](https://res.cloudinary.com/yktoo/image/upload/v1710611986/blog/vuzjcmvb5czuxja1cmfa.png)
 
 Their URLs can be provided on the [command line](https://docs.comentario.app/en/configuration/backend/static/) or as Helm chart [parameters](https://docs.comentario.app/en/installation/helm-chart/parameters/), and will otherwise default to [those](https://docs.comentario.app/en/legal/) pointing to Comentario documentation.
 

@@ -29,7 +29,7 @@ series: dutch-expressions
 
 > свадьба по залёту
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sfip0ibpsvrcntomwexu.jpg" "Moetje. Фото: [Joeri van Veen](https://www.flickr.com/photos/joeri_van_veen)/Flickr/CC-BY-NC-ND 2.0." >}}
+![Moetje. Фото: [Joeri van Veen](https://www.flickr.com/photos/joeri_van_veen)/Flickr/CC-BY-NC-ND 2.0.](https://res.cloudinary.com/yktoo/image/upload/blog/sfip0ibpsvrcntomwexu.jpg)
 
 В данном случае голландцы, вопреки [традициям](0051), оказались лаконичнее прочих. В английском языке это же понятие известно как {{< wiki "shotgun wedding" "en" >}} («свадьба из-под ружья»).
 

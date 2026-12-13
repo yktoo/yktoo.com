@@ -25,4 +25,4 @@ imageCredit: "Фото: канал [Ёшкин Крот](https://t.me/eshkinkrot
 
 Так что никакой паники — спецоперация стабильно движется к заявленным целям!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cems5xvdsehthivvleuz.jpg" "«Дело за малым — выбрать верное направление!» Фото: канал [Ёшкин Крот](https://t.me/eshkinkrot/33085)." >}}
+![«Дело за малым — выбрать верное направление!» Фото: канал [Ёшкин Крот](https://t.me/eshkinkrot/33085).](https://res.cloudinary.com/yktoo/image/upload/blog/cems5xvdsehthivvleuz.jpg)

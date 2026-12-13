@@ -18,11 +18,11 @@ You'd be puzzled, too. What do you think an "inflatable treasure" is?
 
 No kidding, that's what it reads:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1v5x6xt6xjdc0145.jpg" "Inflatable treasure" >}}
+![Inflatable treasure](https://res.cloudinary.com/yktoo/image/upload/blog/1v5x6xt6xjdc0145.jpg)
 
 The right answer: it's a battery-powered [Xiaomi (Mijia) Electric Pump](http://ali.pub/3unhyy).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8glbicne1nyh2849.jpg" "Xiaomi Mijia Electric Pump." >}}
+![Xiaomi Mijia Electric Pump.](https://res.cloudinary.com/yktoo/image/upload/blog/8glbicne1nyh2849.jpg)
 
 I have to admit, it's a very good looking one. One might confuse it for a music player. I'm going to write a review after having used it for a while.
 

@@ -31,7 +31,7 @@ imageCredit: "Фото: Nik Morris/Flickr/CC-BY-NC-SA 2.0."
 
 {{< fl "ProRail" >}} хочет, чтобы запрет вступил в силу уже с **1** октября {{< year 2020 "этого" >}} года. До настоящего момента курение на станциях позволялось лишь в специальных выделенных зонах ({{< fl "rookzone" >}}), которые существуют с **2004** года.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t9rrkemslp7xbutut18b.jpg" "Зона для курения. Фото: Nik Morris/Flickr/CC-BY-NC-SA 2.0." >}}
+![Зона для курения. Фото: Nik Morris/Flickr/CC-BY-NC-SA 2.0.](https://res.cloudinary.com/yktoo/image/upload/blog/t9rrkemslp7xbutut18b.jpg)
 
 ## Прекращение продажи сигарет
 

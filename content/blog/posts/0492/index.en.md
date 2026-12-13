@@ -32,7 +32,7 @@ There's much more to the musician's irony, from composition names to his videos 
 
 The above-mentioned Josef 7, for your reference, looks like this:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1575470368/blog/ca7360z0usiakmfmhkfn.jpg" "Josef 7. Photo: owane.bandcamp.com." >}}
+![Josef 7. Photo: owane.bandcamp.com.](https://res.cloudinary.com/yktoo/image/upload/v1575470368/blog/ca7360z0usiakmfmhkfn.jpg)
 
 Which makes me think he's Owane's alter ego.
 

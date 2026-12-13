@@ -18,57 +18,57 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/088ge10jrnaz1903.jpg"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/088ge10jrnaz1903.jpg" "Медаль амерсфортского марафона." >}}
+![Медаль амерсфортского марафона.](https://res.cloudinary.com/yktoo/image/upload/blog/088ge10jrnaz1903.jpg)
 
 Погода обещала быть жаркой — прогноз утверждал, что будет **30 °C** и солнце. Так и вышло…
 
 Дистанции помельче (до 10 км) стартовали рано утром, когда было ещё не так жарко, марафон и полумарафон — в 10:30.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kixkmlce6wip3531.jpg" "Детский забег." >}}
+![Детский забег.](https://res.cloudinary.com/yktoo/image/upload/blog/kixkmlce6wip3531.jpg)
 
 Старт забега был традиционно на {{< fl "Eemplein" >}} на набережной реки Эйм.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rav0dajr743a0641.jpg" "Эйм." >}}
+![Эйм.](https://res.cloudinary.com/yktoo/image/upload/blog/rav0dajr743a0641.jpg)
 
 По мере приближения к времени старта температура неумолимо ползла вверх. В десять часов утра уже было градусов двадцать пять.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ihop0o0fmdhc2269.jpg" "Собираюсь с силами." >}}
+![Собираюсь с силами.](https://res.cloudinary.com/yktoo/image/upload/blog/ihop0o0fmdhc2269.jpg)
 
 Организация мероприятия была, как всегда, замечательной. Раздавали бутылки с водой и йогурты {{< fl "Campina" >}} (компания была одним из главных спонсоров мероприятия).
 
 На площади поставили сцену и проводили групповой сеанс разогрева участников (хотя впору бы скорее пришлось охлаждение).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/z3oll6wlcawa2928.jpg" "Разогрев." >}}
+![Разогрев.](https://res.cloudinary.com/yktoo/image/upload/blog/z3oll6wlcawa2928.jpg)
 
 Ведуще-зажигающей была тётенька изрядной комплекции:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ggl3rzr2idpc0916.jpg" "Ведущая-разогревающая." >}}
+![Ведущая-разогревающая.](https://res.cloudinary.com/yktoo/image/upload/blog/ggl3rzr2idpc0916.jpg)
 
 Стартовая черта. Господи, помоги…
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cbrtbzalxz220237.jpg" "Старт (полу)марафона." >}}
+![Старт (полу)марафона.](https://res.cloudinary.com/yktoo/image/upload/blog/cbrtbzalxz220237.jpg)
 
 Мы стартовали все одновременно — [140 марафонцев](https://results.sporthive.com/events/6280399465689907200/races/395733) (**42,2 км**) и [1138 полумарафонцев](https://results.sporthive.com/events/6280399465689907200/races/395734) (**21,1 км**), плюс ещё 38 [бегущих](https://results.sporthive.com/events/6280399465689907200/races/414813) марафон эстафетой, по очереди. Итого **1316** душ:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zll0ouydrnqb1813.jpg" "Полуторатысячная толпа на старте." >}}
+![Полуторатысячная толпа на старте.](https://res.cloudinary.com/yktoo/image/upload/blog/zll0ouydrnqb1813.jpg)
 
 Бежим. Труднее всего то, что бо́льшая часть забега проходит по открытой местности, под палящим солнцем.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hbbnrhl0q7xn2204.jpg" "На бегу." >}}
+![На бегу.](https://res.cloudinary.com/yktoo/image/upload/blog/hbbnrhl0q7xn2204.jpg)
 
 В небе ни облачка. Если бы не припекающее солнце, можно было бы наслаждаться видами.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/x02s6xey73l90922.jpg" "На бегу." >}}
+![На бегу.](https://res.cloudinary.com/yktoo/image/upload/blog/x02s6xey73l90922.jpg)
 
 Поначалу было ещё ничего, но по мере того, как влага покидала организм, преодолевать проклятые асфальтово-кирпичные километры становилось всё труднее.
 
 Самая жесть началась в последние три-пять километров — солнце как раз поднялось к зениту. К счастью, финальная пара километров проходила по центру Амерсфорта, где было достаточно тени. Так или иначе, до финиша я добрался и заслуженную медальку получил.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gajjrjqgrrdk2713.jpg" "После финиша." >}}
+![После финиша.](https://res.cloudinary.com/yktoo/image/upload/blog/gajjrjqgrrdk2713.jpg)
 
 Пробежал с очень неплохим [результатом](https://results.sporthive.com/events/6280399465689907200/races/395734/bib/878): **1:48:13**, лишь на 19 секунд медленнее моего [рекорда](0320), что в данных погодных обстоятельствах считаю своим личным подвигом.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/76lbdz9t3sjo1317.png" "Мой результат." >}}
+![Мой результат.](https://res.cloudinary.com/yktoo/image/upload/blog/76lbdz9t3sjo1317.png)
 
 На старте я стоял в самом начале, в кои-то веки брутто- и нетто-результаты совпадают.
 

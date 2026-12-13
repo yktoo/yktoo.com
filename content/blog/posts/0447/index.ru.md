@@ -16,7 +16,7 @@ imageCredit: "Фото: @realDonaldTrump."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k38skdetgyssc83ze4ws.jpg" "Бельгийская овчарка Конан. Фото из твита @realDonaldTrump." >}}
+![Бельгийская овчарка Конан. Фото из твита @realDonaldTrump.](https://res.cloudinary.com/yktoo/image/upload/blog/k38skdetgyssc83ze4ws.jpg)
 
 Несколько часов спустя выяснилось, что новый «американский герой» изначально [проходил](https://www.ad.nl/binnenland/hond-die-is-leider-opspoorde-werd-in-best-getraind-in-die-tweet-van-trump-herkende-ik-hem-meteen~a7d08427/) тренировку в центре {{< fl "DACH Police-Dogs and Services" >}} в нидерландском городе Бест ({{< fl "Best" >}}).
 

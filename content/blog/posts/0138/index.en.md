@@ -25,14 +25,14 @@ For the first time I finally partook in the [Nieuwjaarsduik](http://www.unox.nl/
 
 The main location for this "polar bear plunge" is Scheveningen pier in the Hague. We departed on time, so did we arrive. But finding a parking spot was a challenge, so we had to move to the port area and walk back from there. It took us about half an hour. People in orange Unox caps were walking in the opposite direction.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/obvjp3oi10g70182.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/obvjp3oi10g70182.jpg)
 
 The number of participants in Scheveningen was limited to ten thousand, and, since we were late, we couldn't buy a ticket anymore. On the other hand, the sea is the same everywhere, so I joined other people plunging outside of the fence.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u4fa4ksk1k7z2424.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/u4fa4ksk1k7z2424.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4vema8rnz0uv0455.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/4vema8rnz0uv0455.jpg)
 
 The wind on the coast was simply unbearable. Remarkably enough, the ice cold water (5-6° C) felt warmer than the air. I could resist the temptation to have a swim twice. Supporters hung around, cheering, in their coats and caps.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kqqg9dynvorh3486.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/kqqg9dynvorh3486.jpg)

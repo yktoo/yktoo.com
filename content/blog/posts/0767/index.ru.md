@@ -26,9 +26,13 @@ software: ymuse
 <!--more-->
 
 * Добавлена кнопка регулятора громкости ([#20](https://github.com/yktoo/ymuse/issues/20)):
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/svlzlewuinrronoii34u.gif" "Регулятор громкости MPD в Ymuse." >}}
+
+  ![Регулятор громкости MPD в Ymuse.](https://res.cloudinary.com/yktoo/image/upload/blog/svlzlewuinrronoii34u.gif)
+
 * Добавлена опция показа/скрытия панели инструментов на вкладке «Очередь» ([#23](https://github.com/yktoo/ymuse/issues/23)).
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fogws1tmmgdmdqmo3eab.gif" "Настройка показа панели инструментов." >}}
+
+  ![Настройка показа панели инструментов.](https://res.cloudinary.com/yktoo/image/upload/blog/fogws1tmmgdmdqmo3eab.gif)
+
 * Исправлена ошибка, приводившая к загрузке процессора и переполнению логов при потере соединения с {{< fl "MPD" >}} ([#26](https://github.com/yktoo/ymuse/issues/26), [#28](https://github.com/yktoo/ymuse/issues/28)).
 * Исправлен сброс выделения при клике правой кнопкой в очереди воспроизведения ([#21](https://github.com/yktoo/ymuse/issues/21)).
 * Обновлён компилятор {{< fl "Go" >}} (1.15.8) и зависимости `gompd` (2.2.0), `gotk3` (0.5.2), что в перспективе должно улучшить стабильность {{< fl "Ymuse" >}} ([#27](https://github.com/yktoo/ymuse/issues/27)). 

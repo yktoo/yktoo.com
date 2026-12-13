@@ -25,7 +25,7 @@ But back to the certification: as always, there are nuances, which I'd like to s
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mkwesrmbluxrbc1eqsmj.png" "My CKAD certificate." >}}
+![My CKAD certificate.](https://res.cloudinary.com/yktoo/image/upload/blog/mkwesrmbluxrbc1eqsmj.png)
 
 ## Prices
 
@@ -62,7 +62,7 @@ The simulator can be used twice, with both sessions having the same assignments.
 Since the time wasn't an issue in the sim session, I tried to be really thorough. It took me two-and-a-half hours to complete the exam with a **100%** (**98/98**) score.
 
 {{< spoiler "Simulator outcome example" >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gtgistxyjqygdma09rua.png" "An excerpt from my simulated exam results." >}}
+![An excerpt from my simulated exam results.](https://res.cloudinary.com/yktoo/image/upload/blog/gtgistxyjqygdma09rua.png)
 {{< /spoiler >}}
 
 ## Certification exam
@@ -95,7 +95,7 @@ What's funny, the last one required me to create a `CronJob` running every minut
 
 Anyway, I passed the exam with the score of **98** (seemingly out of **100**). The passing score was as low as **66**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sjfxbdvgu872ueu0ovb5.png" "My CKAD certification score." >}}
+![My CKAD certification score.](https://res.cloudinary.com/yktoo/image/upload/blog/sjfxbdvgu872ueu0ovb5.png)
 
 ## Tips and tricks
 
@@ -105,7 +105,7 @@ Should you ever want to also become a **Certified Kubernetes Application Develop
 
 Prepare a menu of bookmarks for concrete code snippets in Kubernetes docs, then put that menu on the Bookmarks bar in your browser such that you can open any of them in two clicks. Here's how my menu looked like:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ac1wwuqrxwsrubwp9xul.png" "My CKAD exam bookmark list." >}}
+![My CKAD exam bookmark list.](https://res.cloudinary.com/yktoo/image/upload/blog/ac1wwuqrxwsrubwp9xul.png)
 
 I added all three allowed sources here, but I only needed the docs. Links to GitHub and the blog didn't prove useful, but your experience may differ, of course.
 
@@ -134,7 +134,7 @@ You're not allowed to use any files or notes during the exam, so you'll need to 
 
 The last line, though, can be easily derived by running `kubectl completion bash | tail` and selecting the corresponding line up to the letter `k`:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nennnwkzqx193w6k5t6g.png" "How to get the `kubectl` completion statement for `k`." >}}
+![How to get the `kubectl` completion statement for `k`.](https://res.cloudinary.com/yktoo/image/upload/blog/nennnwkzqx193w6k5t6g.png)
 
 Do not forget to apply the changes to the current session afterwards by running:
 

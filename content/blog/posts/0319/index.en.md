@@ -21,7 +21,7 @@ So I've created a tiny [application indicator](https://unity.ubuntu.com/projects
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/raqp0z0dsc0l0578.png" "Docker Indicator icon." >}}
+![Docker Indicator icon.](https://res.cloudinary.com/yktoo/image/upload/blog/raqp0z0dsc0l0578.png)
 
 ## What is implemented so far {#features}
 
@@ -33,7 +33,7 @@ This is just an early beta that can still prove useful:
 
 Here's how it looks like:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6hyjhs5ko1970245.png" "Docker Indicator 0.1.0 screenshot." >}}
+![Docker Indicator 0.1.0 screenshot.](https://res.cloudinary.com/yktoo/image/upload/blog/6hyjhs5ko1970245.png)
 
 ## Installation {#install}
 

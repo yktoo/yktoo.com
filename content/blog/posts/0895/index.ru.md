@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1726409725/blog/ni6elgzbaxv5cemqgbga.jpg" "Киберизображение." >}}
+![Киберизображение.](https://res.cloudinary.com/yktoo/image/upload/v1726409725/blog/ni6elgzbaxv5cemqgbga.jpg)
 
 > **Важное объявление:** если вас в моём блоге интересуют только новости {{< fl "Comentario" >}}, добавьте в закладки [соответствующую страницу подборки](/series/comentario). Также доступна {{< rss-permalink "/series/comentario" `<i class="fas fa-rss"></i> RSS-лента` >}} с соответствующими постами.
 
@@ -32,7 +32,8 @@ software: comentario
 
 Отныне {{< fl "Comentario" >}} будет отображать спиннеры (вращающуюся анимацию) во время (потенциально) продолжительных операций, таких как логин, отправка комментария, голосование за коммент и т.п. ([#94](https://gitlab.com/comentario/comentario/-/issues/94)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1726413253/blog/ed80vo45b8wq2gwgz5i3.gif" "Спиннеры, показываемые во время сетевых операций." "border shadow" >}}
+![Спиннеры, показываемые во время сетевых операций.](https://res.cloudinary.com/yktoo/image/upload/v1726413253/blog/ed80vo45b8wq2gwgz5i3.gif)
+{.border .shadow}
 
 Также исправлена ещё одна проблема, связанная с отправкой коммента: кнопка `Добавить комментарий` становится недоступной после первого клика, делая невозможной повторную отправку того же комментария ([#116](https://gitlab.com/comentario/comentario/-/issues/116)).
 
@@ -42,25 +43,28 @@ software: comentario
 
 Для ценителей привожу диаграмму поиска альтернатив языковых вариантов, которая примерно соответствует алгоритму, используемому в {{< fl "Comentario" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1726414283/blog/y75umj77wx8oew8vefac.svg" "Диаграмма языковых вариантов." >}}
+![Диаграмма языковых вариантов.](https://res.cloudinary.com/yktoo/image/upload/v1726414283/blog/y75umj77wx8oew8vefac.svg)
 
 ### Свойства комментария
 
 Страница свойств комментария теперь отображает текст коммента в {{< fl "HTML" >}} и его «исходник» в {{< fl "Markdown" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1726415184/blog/xvnqfrjmkq158dd2ogbj.gif" "Текст в свойствах комментария." "border shadow" >}}
+![Текст в свойствах комментария.](https://res.cloudinary.com/yktoo/image/upload/v1726415184/blog/xvnqfrjmkq158dd2ogbj.gif)
+{.border .shadow}
 
 ### Свойства пользователя домена
 
 Владельцы домена получили возможность менять настройки подписки своих пользователей на уведомления на странице редактирования пользователя ([#119](https://gitlab.com/comentario/comentario/-/issues/119)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1726415390/blog/qwsyfnflb4ccde4f7qrv.png" "Страница редактирования пользователя домена с новыми настройками." "border shadow" >}}
+![Страница редактирования пользователя домена с новыми настройками.](https://res.cloudinary.com/yktoo/image/upload/v1726415390/blog/qwsyfnflb4ccde4f7qrv.png)
+{.border .shadow}
 
 ### Поддержка IPv6
 
 {{< fl "Comentario" >}} наконец-то полностью поддерживает регистрацию {{< fl "IPv6" >}}-адресов — был исправлен баг ([#95](https://gitlab.com/comentario/comentario/-/issues/95)) в таблицах БД, хранящих пользователей и комменты. В качестве бонуса, в свойствах пользователя и комментария теперь также отображаются соответствующие {{< fl "IP" >}}-адрес и страна — см. пример ниже. Кстати, по умолчанию {{< fl "Comentario" >}} записывает только первые два байта адреса.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1726415703/blog/njepket0e6piqlyfaw5e.png" "IP-адрес и страна пользователя." "border shadow" >}}
+![IP-адрес и страна пользователя.](https://res.cloudinary.com/yktoo/image/upload/v1726415703/blog/njepket0e6piqlyfaw5e.png)
+{.border .shadow}
 
 ### Документация
 

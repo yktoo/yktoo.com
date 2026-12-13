@@ -20,7 +20,7 @@ New version [Comentario **3.10.0 Donaghadee**](https://gitlab.com/comentario/com
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1726409725/blog/ni6elgzbaxv5cemqgbga.jpg" "AI-generated image." >}}
+![AI-generated image.](https://res.cloudinary.com/yktoo/image/upload/v1726409725/blog/ni6elgzbaxv5cemqgbga.jpg)
 
 > **An important announcement:** if you're only interested in news about Comentario, feel free to bookmark the [Comentario series page](/series/comentario). It also provides a dedicated {{< rss-permalink "/series/comentario" `<i class="fas fa-rss"></i> RSS feed` >}}.
 
@@ -32,7 +32,8 @@ New version [Comentario **3.10.0 Donaghadee**](https://gitlab.com/comentario/com
 
 The embedded Comentario comments now display a spinner during (potentially) long-running operations, such as signing in, submitting a comment, voting on a comment, stickying a comment etc. ([#94](https://gitlab.com/comentario/comentario/-/issues/94)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1726413253/blog/ed80vo45b8wq2gwgz5i3.gif" "Spinners showing during API calls." "border shadow" >}}
+![Spinners showing during API calls.](https://res.cloudinary.com/yktoo/image/upload/v1726413253/blog/ed80vo45b8wq2gwgz5i3.gif)
+{.border .shadow}
 
 It also addresses another problem related to submitting comments: the `Add Comment` button gets disabled after the first click, making it impossible to repeatedly submit the same comment ([#116](https://gitlab.com/comentario/comentario/-/issues/116)).
 
@@ -42,25 +43,28 @@ Language fallback path handling has been added ([#121](https://gitlab.com/coment
 
 For those interested, the fallback path should look a bit like below:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1726414283/blog/y75umj77wx8oew8vefac.svg" "Language variants diagram." >}}
+![Language variants diagram.](https://res.cloudinary.com/yktoo/image/upload/v1726414283/blog/y75umj77wx8oew8vefac.svg)
 
 ### Comment properties
 
 Comment properties page now also show comment text in HTML, as well as its Markdown source:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1726415184/blog/xvnqfrjmkq158dd2ogbj.gif" "Comment text in Properties." "border shadow" >}}
+![Comment text in Properties.](https://res.cloudinary.com/yktoo/image/upload/v1726415184/blog/xvnqfrjmkq158dd2ogbj.gif)
+{.border .shadow}
 
 ### Domain user properties
 
 Domain owners got the ability to change their users' notification settings on the corresponding Edit page ([#119](https://gitlab.com/comentario/comentario/-/issues/119)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1726415390/blog/qwsyfnflb4ccde4f7qrv.png" "Edit domain user page with the new switches." "border shadow" >}}
+![Edit domain user page with the new switches.](https://res.cloudinary.com/yktoo/image/upload/v1726415390/blog/qwsyfnflb4ccde4f7qrv.png)
+{.border .shadow}
 
 ### IPv6 support
 
 Finally, Comentario fully supports registering complete IPv6 addresses, fixing bugs ([#95](https://gitlab.com/comentario/comentario/-/issues/95)) in the user and comment database tables. As a bonus, the user's or commenter's IP address and country are now displayed, too (don't worry, the below is just an example; Comentario only registers the first two bytes of the address by default):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1726415703/blog/njepket0e6piqlyfaw5e.png" "User's IP address and country." "border shadow" >}}
+![User's IP address and country.](https://res.cloudinary.com/yktoo/image/upload/v1726415703/blog/njepket0e6piqlyfaw5e.png)
+{.border .shadow}
 
 ### Documentation
 

@@ -26,7 +26,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/9lgcssabu4ms0482.jpg"
 
 > На всякий случай, во избежание недоразумений, отмечу, что всё нижеперечисленное относится к **Нидерландам**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9lgcssabu4ms0482.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/9lgcssabu4ms0482.jpg)
 
 ## Аргументы «против» {#contra}
 

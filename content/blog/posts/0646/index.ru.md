@@ -17,16 +17,16 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/bcr6yj4u6ytofyivgnpe.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bcr6yj4u6ytofyivgnpe.jpg" "Что здесь не так?" >}}
+![Что здесь не так?](https://res.cloudinary.com/yktoo/image/upload/blog/bcr6yj4u6ytofyivgnpe.jpg)
 
 Сначала мне показалось, что это бракованная бутылка. Но оказалось, что хитроумные итальянцы просто решили отличиться и закрыли её стеклянной пробкой:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ucab7f5mjhj1e7yfbdd1.jpg" "Стеклянная пробка." >}}
+![Стеклянная пробка.](https://res.cloudinary.com/yktoo/image/upload/blog/ucab7f5mjhj1e7yfbdd1.jpg)
 
 Открывается, что характерно, вообще без штопора.
 
 Вот это вино:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xpcrpu7scv9brrmlnevm.jpg" "Виновница конфуза: Scaia Corvina 2016." >}}
+![Виновница конфуза: Scaia Corvina 2016.](https://res.cloudinary.com/yktoo/image/upload/blog/xpcrpu7scv9brrmlnevm.jpg)
 
 Всем хороших выходных! Берегите себя и свой штопор.

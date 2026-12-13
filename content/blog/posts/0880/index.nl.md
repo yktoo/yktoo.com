@@ -28,7 +28,10 @@ Vergeleken met de laatste [pre-release](en;0879):
 * Voor het eerst in zijn geschiedenis heeft het product bijna 100% end-to-end-testdekking, wat garandeert dat elke wijziging regressievrij is.
 * Talrijke bugfixes als gevolg van het vorige item.
 * Het Dashboard is opnieuw ontworpen: *views* en *comments* zijn nu twee aparte grafieken, pagina's en gebruikers kregen nieuwe achtergrond-grafieken:
-  {{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1700385664/blog/seyqgwcnbnqk44r30lb6.png" "Het vernieuwde Comentario Dashboard." "border shadow" >}}
+
+  ![Het vernieuwde Comentario Dashboard.](https://res.cloudinary.com/yktoo/image/upload/v1700385664/blog/seyqgwcnbnqk44r30lb6.png)
+  {.border .shadow}
+
 * Ondersteuning voor de verouderde PostgreSQL **9.x** is verwijderd, maar toegevoegd voor de versie **16**.
 * Domein eigenschappen: protocol-dropdown toegevoegd voor de keuze tussen `http://` ↔ `https://`.
 * Profiel: website URL toegevoegd.

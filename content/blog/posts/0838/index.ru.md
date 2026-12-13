@@ -21,7 +21,7 @@ series: dutch-expressions
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1661263511/blog/vpq9zkto6o0hlvcy0bgx.jpg" "Фото: [Anil Sharma/Pexels](https://www.pexels.com/photo/a-little-girl-with-her-fingers-in-her-mouth-11374846/)." >}}
+![Фото: [Anil Sharma/Pexels](https://www.pexels.com/photo/a-little-girl-with-her-fingers-in-her-mouth-11374846/).](https://res.cloudinary.com/yktoo/image/upload/v1661263511/blog/vpq9zkto6o0hlvcy0bgx.jpg)
 
 ## Значение
 

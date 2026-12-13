@@ -20,7 +20,7 @@ imageCredit: "Фото: NOS."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/32mswdmd3tud2035.jpg" "Lamborghini Huracán Spyder въехала в дорожный знак. Кадр из видео NOS." >}}
+![Lamborghini Huracán Spyder въехала в дорожный знак. Кадр из видео NOS.](https://res.cloudinary.com/yktoo/image/upload/blog/32mswdmd3tud2035.jpg)
 
 По свидетельствам очевидцев, Ламборгини выехала с большой скоростью на перекрёсток, задела микроавтобус охранного предприятия {{< fl "Dog Security" >}}, после чего врезалась в дорожный знак. После этого между водителями случилась перепалка, вылившаяся в задержание водителя Ламборгини. Что это мне напоминает?
 

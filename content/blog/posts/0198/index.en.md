@@ -31,4 +31,4 @@ I've solved this eventually. You only get the popping sound if the speaker's pow
 
 To cut the long story short, I eliminated the problem by plugging an Ikea's {{< fl "Patrull" >}} night light into the nearby socket. It's very compact and draws negligible power:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/d4vo7lbyib4g3157.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/d4vo7lbyib4g3157.jpg)

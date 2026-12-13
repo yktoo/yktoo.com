@@ -40,7 +40,7 @@ imageCredit: "Фото: Pexels/Pixabay."
 
 Области Де Валлен, где запрещено проводить экскурсии, обозначены на карте красным:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1581766974/blog/lpykg5myhzrivfpnbiwe.jpg" "Места в De Wallen, где запрещено водить туристов. Источник: Gemeente Amsterdam." >}}
+![Места в De Wallen, где запрещено водить туристов. Источник: Gemeente Amsterdam.](https://res.cloudinary.com/yktoo/image/upload/v1581766974/blog/lpykg5myhzrivfpnbiwe.jpg)
 
 Те же правила действуют и для «барных туров» ({{< fl "pubcrawls" >}}).
 

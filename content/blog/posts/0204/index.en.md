@@ -22,14 +22,14 @@ Yesterday we drove home from our friends. And somewhere in the residential area 
 
 Those abiding to the law are given a nice sign of appreciation, Bob's keychain:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/11hyjqss632o0035.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/11hyjqss632o0035.jpg)
 
 Autumn Amersfoort by night under the cut, as seen by a *sober* driver.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kiso0y774esk1340.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/kiso0y774esk1340.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v3kdnmw6czdq2396.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/v3kdnmw6czdq2396.jpg)
 
 A bike bridge named {{< fl "De Oversteek" >}} ("The Crossing"):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3u8qoel9vqe51656.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3u8qoel9vqe51656.jpg)

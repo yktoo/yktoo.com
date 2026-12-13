@@ -21,7 +21,7 @@ After that you spent a few days at home, weakening and fading, almost speechless
 
 We were told you were in a very, very poor condition. They gave you at most ten days. You managed to live eight.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/papa.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/papa.jpg)
 
 You were just four months short of your **85**. You passed away on the darkest day of the grimmest year. You went in peace and without pain. Perhaps, the best way to go.
 

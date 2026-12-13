@@ -26,6 +26,7 @@ series: ymuse
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sf7hvn8m5nmlpnppc0vv.png" "Статистика использования snap-пакета Ymuse." "border rounded" >}}
+![Статистика использования snap-пакета Ymuse.](https://res.cloudinary.com/yktoo/image/upload/blog/sf7hvn8m5nmlpnppc0vv.png)
+{.border .rounded}
 
 За минувший год **Ymuse** получил чуть больше сотни коммитов и десятки новых функций. И будет ещё больше: в приоритете сейчас переход на {{< fl "Go" >}} **1.16** и последнюю версию [gotk3](https://github.com/gotk3/gotk3) — а поменяли они там очень немало.

@@ -28,7 +28,7 @@ series: dutch-expressions
 
 Ответ про *глазастые крючки*, собственно, вот:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xusjho9gcmvaw2efb0vk.jpg" "Haken en ogen. Фото: [Rescued by Rover/Flickr/CC-BY-NC-SA 2.0](https://www.flickr.com/photos/rescuedbyrover/49858087613)." >}}
+![Haken en ogen. Фото: [Rescued by Rover/Flickr/CC-BY-NC-SA 2.0](https://www.flickr.com/photos/rescuedbyrover/49858087613).](https://res.cloudinary.com/yktoo/image/upload/blog/xusjho9gcmvaw2efb0vk.jpg)
 
 *Глазами* в данном случае называются одёжные {{< wiki "Крючок_(застёжка)" "ru" "петельки" >}}, за которые цепляются крючки. Как видно на фото выше, они и по-английски тоже «глаза»: {{< fl "eyes" >}}.
 

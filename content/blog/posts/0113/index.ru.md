@@ -30,7 +30,7 @@ image: "https://farm7.static.flickr.com/6073/6081186878_4b73998177_o.jpg"
 
 Итак, начнём с того, как сейчас выглядит типичный рабочий стол в 11.10:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/d6xqzgqpic4vz79hj06m.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/d6xqzgqpic4vz79hj06m.jpg)
 
 Можно заметить следующие изменения:
 
@@ -41,7 +41,7 @@ image: "https://farm7.static.flickr.com/6073/6081186878_4b73998177_o.jpg"
 
 Нажав на кнопку Убунту в Launcher, вы увидите новый Dash:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dov2iopri4ivik6dx7nk.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/dov2iopri4ivik6dx7nk.jpg)
 
 Dash стал действительно красивым и полупрозрачным, то же самое произошло и с Launcher и панелью. Прозрачность подстраивается на основе текущих обоев, чтобы лучше оттенять их.
 
@@ -49,7 +49,7 @@ Dash стал действительно красивым и полупрозр�
 
 Рассмотрим поближе линзу «Приложения»:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tqj5xfnkfgmpq1dmfkgj.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/tqj5xfnkfgmpq1dmfkgj.jpg)
 
 (*Да, я знаю, что некоторые значки отсутствуют в этом скриншоте, это известный баг*)
 
@@ -57,63 +57,63 @@ Dash стал действительно красивым и полупрозр�
 
 Различные линзы имеют разный набор фильтров. Вот, к примеру, линза Gwibber:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/efpxxrcxl49pk1vrke27.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/efpxxrcxl49pk1vrke27.jpg)
 
 Вы можете видеть, что для различных видов содержимого предоставляются различные методы отображения.
 
 Ещё одной классной особенностью Dash является активное размытие. Это означает, что он действительно размывает всё, что находится за ним, например, видео, воспроизводимое в медиаплеере:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yucyf61mgvzxbdrjqcot.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/yucyf61mgvzxbdrjqcot.jpg)
 
 Обратим свой взор к многочисленным приложениям. Вот текстовый редактор GEdit в развёрнутом состоянии:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/aaovwe090oezuemhuum0.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/aaovwe090oezuemhuum0.jpg)
 
 Легко заметить, что благодаря Unity освобождается большое количество места для работы, и система обрамляет приложение максимально скромным образом. Обратите внимание, что у развёрнутого окна не отображаются даже кнопки заголовка и меню; они появляются, если навести мышь на заголовок окна. Это действительно сильно улучшает вид рабочего стола, избавляя его от ненужных элементов.
 
 Также можно заметить, что кнопки панели инструментов теперь выполнены в соответствии с тёмной темой оформления и лучше согласуются с остальными элементами рабочего стола. Это хоть и мелкое, но приятное изменение. Вот пример того, как выглядит в этой теме Thunderbird:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s7kboptpkvil0bzelorq.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/s7kboptpkvil0bzelorq.jpg)
 
 В примере с GEdit значки, в отличие от Thunderbird, не монохромные. Изменение значков в Ubuntu 11.10 не планируется, однако в будущих версиях я ожидаю смены дизайна для лучшего соответствия тёмным панелям. Вот окно создания сообщения:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xqbaljtzpp25ukdsjigz.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/xqbaljtzpp25ukdsjigz.jpg)
 
 Gwibber — это приложение, которое претерпело изрядные изменения:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sb7mcpoj0e7jz1kbdmqc.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/sb7mcpoj0e7jz1kbdmqc.jpg)
 
 Gwibber теперь намного быстрее, гораздо удобнее в использовании и вообще стал более приятным инструментом социального общения. Кроме того, он теперь замечательно сочетается с тёмной темой оформления.
 
 Ещё одно переработанное приложение — Ubuntu Software Center:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h3jpurkw20ktfxvi0tcq.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/h3jpurkw20ktfxvi0tcq.jpg)
 
 Новый Ubuntu Software Center работает быстрее, выглядит интереснее и гораздо лучше интегрирован в систему.
 
 Не могу не отметить, что отличная работа, выполненная над GNOME Control Center в GNOME3, улучшила его внешний вид и соответствие общему стилю:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bxmo3sjubfncbp4ynhp5.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/bxmo3sjubfncbp4ynhp5.jpg)
 
 Вообще, весь механизм конфигурирования стал проще и удобнее, вот одна из панелей:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hxocejpdhcwbpfpvf9yz.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/hxocejpdhcwbpfpvf9yz.jpg)
 
 Давайте теперь обсудим индикаторы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hvsvi0xqyh98d1hlnwbz.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/hvsvi0xqyh98d1hlnwbz.jpg)
 
 В индикаторы внесено огромное количество изменений и улучшений стабильности; например, добавлен пункт меню для настройки данного индикатора, улучшены индикатор питания и индикатор «Обо мне», и т. д.
 
 Ну и, наконец, волшебное усовершенствование переключателя окон по Alt-Tab:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/owywrrwv0n9ctvoke7yp.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/owywrrwv0n9ctvoke7yp.jpg)
 
 Я в полном восторге от того, как он работает, а также как он сочетается с остальными элементами рабочего стола. Вы можете нажать Alt-Tab и выбрать нужное приложение с помощью стрелок. Если список открытых приложений не помещается в окне выбора, они складываются в гармошку в точности так же, как и в Launcher — это выглядит просто здорово.
 
 Если у какого-то приложения (например, Firefox) открыто несколько окон, вы можете найти его значок и нажать стрелку вниз: отобразится список окон приложения:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mcfzz2gzpnqesrforb5v.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mcfzz2gzpnqesrforb5v.jpg)
 
 Пока остановлюсь на этом. Надеюсь, изменения, сделанные для Ubuntu 11.10, вам понравились.
 

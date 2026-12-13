@@ -21,7 +21,7 @@ The popular British website *OMG! Ubuntu!* [published](https://www.omgubuntu.co.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/a7jfhfrtutjdcgjgthgy.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/a7jfhfrtutjdcgjgthgy.png)
 
 Four years ago they have [reviewed](https://www.omgubuntu.co.uk/2016/09/indicator-sound-switcher-makes-switching-audio-devices-ubuntu-snap) my other product, the [Sound Switcher Indicator](/software/sound-switcher-indicator), which gave a boost to the app's popularity at the time.
 

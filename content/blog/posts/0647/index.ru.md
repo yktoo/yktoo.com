@@ -32,7 +32,7 @@ places:
 
 Видимо, в связи с этим здесь установили памятники подснежникам:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bogsral5y4rcsk0krezz.jpg" "Памятники подснежникам." >}}
+![Памятники подснежникам.](https://res.cloudinary.com/yktoo/image/upload/blog/bogsral5y4rcsk0krezz.jpg)
 
 Отличное, кстати, место этот парк. Нам особенно нравится в нём блинная [Theehuis Rhijnauwen](https://theehuisrhijnauwen.nl/).
 

@@ -27,7 +27,7 @@ series: ymuse
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vwonidluzk5sxpscdz4e.jpg" "Go Gopher поднимает бокал за здравие Ymuse." >}}
+![Go Gopher поднимает бокал за здравие Ymuse.](https://res.cloudinary.com/yktoo/image/upload/blog/vwonidluzk5sxpscdz4e.jpg)
 
 ## Music Player Daemon
 
@@ -39,7 +39,7 @@ series: ymuse
 
 Когда я впервые познакомился с такой концепцией разделения компонентов на невизуальный (воспроизводящий аудио) и визуальный, то был немного озадачен, однако довольно быстро осознал её удобство.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jxl4vaketbwhgfkmrza2.svg" "Как работает Music Player Daemon." >}}
+![Как работает Music Player Daemon.](https://res.cloudinary.com/yktoo/image/upload/blog/jxl4vaketbwhgfkmrza2.svg)
 
 {{< fl "MPD" >}} берёт на себя управление музыкальной библиотекой (сканирование и индексирование аудиофайлов) и проигрывание файлов, а программу-клиента можно подобрать по вкусу. В такой архитектуре клиентов у {{< fl "MPD" >}}-демона может быть сколько угодно, причём они вообще могут располагаться на другом компьютере или даже мобильном телефоне — подключение к нему осуществляется по сетевому протоколу.
 
@@ -62,7 +62,7 @@ series: ymuse
 
 В общем, терпел я, терпел, и в конце концов не выдержал и написал свой клиент, который получил название [Ymuse](/software/ymuse) и иконку в виде бокала для мартини, напоминающего букву `Y`:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wlfb8v23knjqaefztiwg.png" "Иконка Ymuse." >}}
+![Иконка Ymuse.](https://res.cloudinary.com/yktoo/image/upload/blog/wlfb8v23knjqaefztiwg.png)
 
 ## Go Go Go
 
@@ -91,7 +91,7 @@ series: ymuse
 
 На данный момент выпущена версия программы **0.7**, которая выглядит так:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mkosprfb6pxouv8sta3b.png" "Ymuse v0.7." >}}
+![Ymuse v0.7.](https://res.cloudinary.com/yktoo/image/upload/blog/mkosprfb6pxouv8sta3b.png)
 
 Пока что доступны [бинарные сборки](https://github.com/yktoo/ymuse/releases) только под **64**-битный {{< fl "Linux" >}} (`.deb`, `.rpm` и `.tar.gz`). Если будет потребность, добавлю и другие платформы.
 

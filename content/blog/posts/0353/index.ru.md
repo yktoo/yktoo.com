@@ -18,7 +18,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1709304371/blog/fynj0nwks
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1709304371/blog/fynj0nwkspiylhlhvehr.jpg" "«Холокостер» (кадр из видео SWR)." >}}
+![«Холокостер» (кадр из видео SWR).](https://res.cloudinary.com/yktoo/image/upload/v1709304371/blog/fynj0nwkspiylhlhvehr.jpg)
 
 То, что это произошло именно в Германии, заметно усиливает эпичность фейла. Аттракциону уже придумали название «Холокостер» (аллюзия на «американские горки», {{< fl "roller coaster" >}}).
 

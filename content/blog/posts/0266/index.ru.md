@@ -30,23 +30,23 @@ places:
 
 Первые несколько месяцев я бегал по пятикилометровому маршруту, который аккуратно вписывается в пятиугольник из велодорожек, этакий {{< wiki "Государственный_знак_качества_СССР" "ru" "знак качества" >}}, проложенный вдоль зелёной насыпи, каждая сторона почти ровно по километру.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cf6zk8u6aj541247.png" "Хаутенский пятикилометровый знак качества." >}}
+![Хаутенский пятикилометровый знак качества.](https://res.cloudinary.com/yktoo/image/upload/blog/cf6zk8u6aj541247.png)
 
 Единственным досадным моментом является то, что до «пятёрки» ему не хватает 300 метров, которые приходится «добегать».
 
 Со временем мне понравилось бегать по 10 км, и бежать по этому пятиугольнику дважды мне быстро надоело, особенно учитывая, что теперь мне не хватало 600 м. Я нашёл другой маршрут, пролегающий вдоль {{< fl "Amsterdam-Rijnkanaal" >}}, что на картинке вверху находится в нижнем левом углу. Прошлой весной он выглядел вот так:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h5sspn8x6s722951.jpg" "Март. Amsterdam-Rijnkanaal справа." >}}
+![Март. Amsterdam-Rijnkanaal справа.](https://res.cloudinary.com/yktoo/image/upload/blog/h5sspn8x6s722951.jpg)
 
 А летом так вообще красота! Часть маршрута, пролегающая вдоль канала, проходит по велодорожке, которую местные власти окрестили «велодорожка для пения» ({{< fl "zangfietspad" >}}). На соответствующей табличке изображены поющий велосипедист и текст:
 
 > Здесь велосипедистам официально разрешено петь и подпевать. Больше никаких неудобных пауз в пении из-за того, что кто-то проезжает мимо!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nftj423gssuv2758.jpg" "Amsterdam-Rijnkanaal и Zangfietspad в июне." >}}
+![Amsterdam-Rijnkanaal и Zangfietspad в июне.](https://res.cloudinary.com/yktoo/image/upload/blog/nftj423gssuv2758.jpg)
 
 И всё бы было замечательно, но этой осенью все тополя, которые, [как утверждается](http://www.groentje.nl/articles/p-bomenkap-langs-amsterdam-rijnkanaal-en-lekkanaal-p), больные и ослабленные, начали срезать. Все взрослые деревья (а это 700 с восточной и 925 с западной стороны канала) вырубили и вывезли, вместо них посадили молодую поросль. Выглядеть это стало довольно неуютно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/66yahr0zif9g2936.jpg" "Amsterdam-Rijnkanaal с молодыми деревьями." >}}
+![Amsterdam-Rijnkanaal с молодыми деревьями.](https://res.cloudinary.com/yktoo/image/upload/blog/66yahr0zif9g2936.jpg)
 
 Им, конечно, виднее, хотя жалко былой тенистой аллеи — в жару там бегать было намного приятнее, чем по открытому месту. Ну и, как обычно, впечатляет основательность голландцев: чтобы защитить велодорожку от повреждения строительной техникой, её выложили металлическими листами на протяжении *двух километров в два ряда*.
 
@@ -68,107 +68,107 @@ places:
 
 Каждому участнику выдаётся индивидуальный номер с RFID-меткой, считываемой специальными устройствами на старте и финише, а также ещё в нескольких точках маршрута. На обороте можно при желании написать свои данные — на случай, если вдруг станет плохо. Полоски жёлтого цвета означают четвертьмарафон, **10,5 км**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nep1fb67cbul3588.jpg" "Номер с RFID-меткой." >}}
+![Номер с RFID-меткой.](https://res.cloudinary.com/yktoo/image/upload/blog/nep1fb67cbul3588.jpg)
 
 Если бы мы зарегистрировались заранее, на номерах ещё были бы напечатаны наши имена.
 
 Несмотря на то, что проводилось мероприятие впервые, организация была весьма неплохой. Под паркинг отвели здоровое поле:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1pyphmdc02wd1416.jpg" "Паркинг в De Haar." >}}
+![Паркинг в De Haar.](https://res.cloudinary.com/yktoo/image/upload/blog/1pyphmdc02wd1416.jpg)
 
 Раздевалки-одевалки-переодевалки:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/as5ti8rkbmsa2321.jpg" "Раздевалка." >}}
+![Раздевалка.](https://res.cloudinary.com/yktoo/image/upload/blog/as5ti8rkbmsa2321.jpg)
 
 Благодаря тому, что мероприятие пока ещё малоизвестное, народу было сравнительно немного. В популярных марафонах, таких как {{< wiki "Амстердамский_марафон" "ru" "амстердамский" >}} или {{< wiki "Роттердамский_марафон" "ru" "роттердамский" >}}, принимают участие десятки тысяч человек. Что довольно ужасненько с логистической точки зрения.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fmav6njdjlx61328.jpg" "De Halve van de Haar." >}}
+![De Halve van de Haar.](https://res.cloudinary.com/yktoo/image/upload/blog/fmav6njdjlx61328.jpg)
 
 Выдача номеров:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f3jmxi9pslr40399.jpg" "Пункт выдачи номеров." >}}
+![Пункт выдачи номеров.](https://res.cloudinary.com/yktoo/image/upload/blog/f3jmxi9pslr40399.jpg)
 
 Номер по-простому прикалывается четырьмя булавками к одежде.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i4csa73nr4cj2099.jpg" "Как правильно носить номер." >}}
+![Как правильно носить номер.](https://res.cloudinary.com/yktoo/image/upload/blog/i4csa73nr4cj2099.jpg)
 
 Тут же продают спортивную одежду и инвентарь.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zdqcvtmoixdf1171.jpg" "Киоски." >}}
+![Киоски.](https://res.cloudinary.com/yktoo/image/upload/blog/zdqcvtmoixdf1171.jpg)
 
 Скромный постамент для победителей забегов:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/13ycmsyyutrc1621.jpg" "Места победителей." >}}
+![Места победителей.](https://res.cloudinary.com/yktoo/image/upload/blog/13ycmsyyutrc1621.jpg)
 
 Для тех, кто хочет пробежать дистанцию за определённое время, в забеге участвуют так называемые «зайцы» ({{< fl "hazen" >}}) — профессиональные бегуны, придерживающиеся определённой скорости. Чтобы их было лучше видно, каждый несёт шарик определённого цвета: например, «зелёный» пробегает четвертьмарафон за 55 минут, белый за час, сиреневый за час и десять минут и так далее.
 
 Потом шарики отдаются детворе в качестве трофея.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v1ha3fxodkc40791.jpg" "Шарики «зайцев»." >}}
+![Шарики «зайцев».](https://res.cloudinary.com/yktoo/image/upload/blog/v1ha3fxodkc40791.jpg)
 
 Отбегав свои десять с полтиной, мы пошли прогуляться по парку и пофотографировать бегущих полумарафон (**20,1 км**).
 
 Линия старта и финиша:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wqdidrzsr0921627.jpg" "Старт, он же финиш." >}}
+![Старт, он же финиш.](https://res.cloudinary.com/yktoo/image/upload/blog/wqdidrzsr0921627.jpg)
 
 Когда пробегаешь под рамкой, специальные «пушки» считывают и регистрируют твой номер. Хронометр показывает общее время с момента старта.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o65xdjo8gfo80398.jpg" "Рамка считывателя." >}}
+![Рамка считывателя.](https://res.cloudinary.com/yktoo/image/upload/blog/o65xdjo8gfo80398.jpg)
 
 Как уже упоминалось, маршрут пролегает по очень живописной территории за́мкового парка, пару раз пересекая двор перед замком.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gpr5s5r6ppwy1433.jpg" "Парк замка De Haar." >}}
+![Парк замка De Haar.](https://res.cloudinary.com/yktoo/image/upload/blog/gpr5s5r6ppwy1433.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hvimct169o6i0663.jpg" "Парк замка De Haar." >}}
+![Парк замка De Haar.](https://res.cloudinary.com/yktoo/image/upload/blog/hvimct169o6i0663.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7yqzxy0q7uoc0235.jpg" "Замок De Haar." >}}
+![Замок De Haar.](https://res.cloudinary.com/yktoo/image/upload/blog/7yqzxy0q7uoc0235.jpg)
 
 Следуй за зелёным кроликом!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qv2bpmm4tfki0211.jpg" "Кролик-полумарафонец." >}}
+![Кролик-полумарафонец.](https://res.cloudinary.com/yktoo/image/upload/blog/qv2bpmm4tfki0211.jpg)
 
 Сады замка в зимне-весеннее время немножко голые, но всё равно красивые.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/js9kiu7cstxs0283.jpg" "Замок De Haar." >}}
+![Замок De Haar.](https://res.cloudinary.com/yktoo/image/upload/blog/js9kiu7cstxs0283.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xj8t8p5hpmgx0595.jpg" "Замок De Haar." >}}
+![Замок De Haar.](https://res.cloudinary.com/yktoo/image/upload/blog/xj8t8p5hpmgx0595.jpg)
 
 Помимо старта-финиша, в нескольких точках по маршруту расставлены дополнительные считыватели меток.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ssrpc412xm242222.jpg" "Фиксация промежуточных результатов." >}}
+![Фиксация промежуточных результатов.](https://res.cloudinary.com/yktoo/image/upload/blog/ssrpc412xm242222.jpg)
 
 Что довольно характерно для Голландии, фиксацией, обработкой и публикацией тайминга занимается отдельная компания.
 
 Ещё одна фирма фотографирует каждого пробегающего участника. За 25 метров до точки съёмки висит предупреждение, что нужно сделать умное и весёлое лицо (что после двадцати километров не каждому под силу):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6lak85qe94xu2551.jpg" "Через 25 м вылетит птичка." >}}
+![Через 25 м вылетит птичка.](https://res.cloudinary.com/yktoo/image/upload/blog/6lak85qe94xu2551.jpg)
 
 Потом ты пересекаешь луч фотофиниша…
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1jz43ymz69a53039.jpg" "Фотофиниш для улыбчивых." >}}
+![Фотофиниш для улыбчивых.](https://res.cloudinary.com/yktoo/image/upload/blog/1jz43ymz69a53039.jpg)
 
 … и автоматические камеры вносят тебя в анналы истории:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1xgwygm71iem0042.jpg" "Автофото на память." >}}
+![Автофото на память.](https://res.cloudinary.com/yktoo/image/upload/blog/1xgwygm71iem0042.jpg)
 
 Полученные фотографии и видео можно потом найти по своему номеру на сайте фирмы, за счастье ими обладать просят от **€12,50** за одно фото до **€45** за весь пакет вместе с видео.
 
 Плюс к этому, по всему маршруту стоит множество видеокамер, так что схитрить не удастся.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f85a2qfbam0x0565.jpg" "Былое и наши дни." >}}
+![Былое и наши дни.](https://res.cloudinary.com/yktoo/image/upload/blog/f85a2qfbam0x0565.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v82w907nzo8r1986.jpg" "Папарацци." >}}
+![Папарацци.](https://res.cloudinary.com/yktoo/image/upload/blog/v82w907nzo8r1986.jpg)
 
 За полкилометра до финиша зачем-то стоят сбивающие с толку красные рекламные ворота, под которыми тоже проложены считыватели.
 
 Кстати, девушка в розовой майке на фото внизу — не кто иная, как Сара Уотсон ({{< fl "Sarah Watson" >}}), внучка барона {{< wiki "Van_Zuylen_van_Nievelt" "en" "Van Zuylen van Nijevelt" >}}, прежнего владельца замка {{< fl "De Haar" >}}. Это именно она первой [подала идею](http://www.haarzuilens.net/) провести забег на территории замка.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/68zbnk0biw9t2725.jpg" "Sarah Watson справа." >}}
+![Sarah Watson справа.](https://res.cloudinary.com/yktoo/image/upload/blog/68zbnk0biw9t2725.jpg)
 
 Финишная прямая полумарафона:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8f5bx6ijaza03434.jpg" "Держи пять!" >}}
+![Держи пять!](https://res.cloudinary.com/yktoo/image/upload/blog/8f5bx6ijaza03434.jpg)
 
 Мой [результат](http://www.prorun.nl/uitslagen/de-halve-van-haar/) (номер **3160**) — **53:26** — оказался намного лучше, чем я ожидал. Я ставил целью бежать за «зайцем», финиширующим за час, в результате я обогнал и его, и того, кто бежал с шариком «0:55». Итог: **289** место (из 1325) в общем зачёте, **234** (из 662) среди мужчин.
 
@@ -178,17 +178,17 @@ places:
 
 Благодаря совсем маленькому масштабу события, стоило это удовольствие символические 4 евро (обычно €10-20 для 10 км).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mzoby75xbsca3466.jpg" "Номер 669 к старту, типа, готов." >}}
+![Номер 669 к старту, типа, готов.](https://res.cloudinary.com/yktoo/image/upload/blog/mzoby75xbsca3466.jpg)
 
 Именно в этот день стояла сумасшедшая для Голландии [жара в 27 °C](http://www.meteodelfzijl.nl/blog/?p=2608) (что при нашей влажности ощущается как все 35 °C). К счастью, это была пятница, и забег проводился в восемь часов вечера, когда солнце уже клонилось к закату.
 
 Всего участвовало **511** детей и **871** взрослый (из которых **555** бежало дистанцию в 5 км, **316** — 10 км), что для нашего городка не так уж мало.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4b9bofsx05ll2020.jpg" "Улицы забиты битком." >}}
+![Улицы забиты битком.](https://res.cloudinary.com/yktoo/image/upload/blog/4b9bofsx05ll2020.jpg)
 
 В ожидании старта:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7q8z33f1e7xy3173.jpg" "Скоро начнётся." >}}
+![Скоро начнётся.](https://res.cloudinary.com/yktoo/image/upload/blog/7q8z33f1e7xy3173.jpg)
 
 Мне очень понравилась наша местечковая атмосфера. Вдоль всех улиц стояли дети и взрослые, люди вышли из своих домов и подбадривали пробегающих. Многие вытащили садовые шланги и поливали ими всех желающих, чтобы спасти бегунов от жары. Дети подносили стаканчики с водой. В нескольких местах по маршруту стояли диджеи с колонками. В целом, было здорово!
 
@@ -200,41 +200,41 @@ places:
 
 Погода была исключительно солнечная и довольно жаркая.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q4fnqg836u8f3649.jpg" "Мост через Эйм." >}}
+![Мост через Эйм.](https://res.cloudinary.com/yktoo/image/upload/blog/q4fnqg836u8f3649.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/brapa86z5x5u2586.jpg" "Река Эйм." >}}
+![Река Эйм.](https://res.cloudinary.com/yktoo/image/upload/blog/brapa86z5x5u2586.jpg)
 
 Мероприятие это заметно более популярное, нежели предыдущие два.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mkuiu0d9whkm2371.jpg" "Marathon Amersfoort." >}}
+![Marathon Amersfoort.](https://res.cloudinary.com/yktoo/image/upload/blog/mkuiu0d9whkm2371.jpg)
 
 В толпе на старте можно было потеряться — всего было **1219** полумарафонцев и **121** марафонец.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1wl1nbihmi1p2902.jpg" "Старт марафона и полумарафона." >}}
+![Старт марафона и полумарафона.](https://res.cloudinary.com/yktoo/image/upload/blog/1wl1nbihmi1p2902.jpg)
 
 Но не все любят напрягаться в столь жаркий день.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v2uax16pwgjr0405.jpg" "Какой ещё марафон-шмарафон…." >}}
+![Какой ещё марафон-шмарафон….](https://res.cloudinary.com/yktoo/image/upload/blog/v2uax16pwgjr0405.jpg)
 
 Финиш:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ufxvfx9jlt3t2585.jpg" "Финиш марафона и полумарафона." >}}
+![Финиш марафона и полумарафона.](https://res.cloudinary.com/yktoo/image/upload/blog/ufxvfx9jlt3t2585.jpg)
 
 Поражает количество пожилых людей, способных пробежать 21 километр по такой жаре.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nrz3jl6x1sh00243.jpg" "Marathon Amersfoort." >}}
+![Marathon Amersfoort.](https://res.cloudinary.com/yktoo/image/upload/blog/nrz3jl6x1sh00243.jpg)
 
 Перед финишем установлен большой экран, на который можно было отправить своё фото через WhatsApp по указанному номеру.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jd6prtvcxh6l0092.jpg" "Экран, обновляемый через WhatsApp." >}}
+![Экран, обновляемый через WhatsApp.](https://res.cloudinary.com/yktoo/image/upload/blog/jd6prtvcxh6l0092.jpg)
 
 На него же периодически транслируют видео с камер, установленных вдоль маршрута:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gkbx6qsz4cew1053.jpg" "Видео забега." >}}
+![Видео забега.](https://res.cloudinary.com/yktoo/image/upload/blog/gkbx6qsz4cew1053.jpg)
 
 Уже добежавшие поддерживают финиширующих:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xz345r88gyxe3556.jpg" "Marathon Amersfoort: финиш." >}}
+![Marathon Amersfoort: финиш.](https://res.cloudinary.com/yktoo/image/upload/blog/xz345r88gyxe3556.jpg)
 
 Я записал на марафоне [несколько видео](/videoevents/vevt0033).
 

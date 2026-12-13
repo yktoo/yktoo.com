@@ -14,7 +14,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/04bvdttax8aq0077.jpg"
 
 Лет десять назад наша соседка посадила киви. Киви рос-рос, разросся на оба наших сада, но так и не принёс ни одного плода — до последнего лета. В середине августа на растении было замечено самое настоящее киви! Но, по иронии судьбы, глупый фрукт вырос с нашей стороны изгороди, чем немало огорчил соседку (хоть она и не сознаётся).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/04bvdttax8aq0077.jpg" "Хаутенский киви." >}}
+![Хаутенский киви.](https://res.cloudinary.com/yktoo/image/upload/blog/04bvdttax8aq0077.jpg)
 
 <!--more-->
 

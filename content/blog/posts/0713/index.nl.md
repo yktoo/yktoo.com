@@ -35,7 +35,7 @@ Deze tweede incarnatie van *InfoPi* is bijna helemaal opnieuw ontwikkeld. Om maa
 
 Tegenwoordig ziet er het applicatiescherm als volgt uit:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wnaauxybvl1limkdx8mi.jpg" "InfoPi 2.0.0 screenshot." >}}
+![InfoPi 2.0.0 screenshot.](https://res.cloudinary.com/yktoo/image/upload/blog/wnaauxybvl1limkdx8mi.jpg)
 
 Als je het tegen de vorige versie vergelijkt:
 
@@ -48,7 +48,7 @@ Als je het tegen de vorige versie vergelijkt:
 
 Ik ben vooral trots op de splinternieuwe temperatuurgrafieken binnen de weersvoorspelling tegel (geïmplementeerd met [Chart.js](https://www.chartjs.org/)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1585833788/blog/hag7jpcjyxtfv7fdfjjf.jpg" "InfoPi's temperatuurgrafiek." >}}
+![InfoPi's temperatuurgrafiek.](https://res.cloudinary.com/yktoo/image/upload/v1585833788/blog/hag7jpcjyxtfv7fdfjjf.jpg)
 
 Hierop worden de laag- en de hoogwaarden van de luchttemperatuur weergegeven volgens de Buienradar. Wat ook opvallend is is dat naarmate de voorspelling verder in de toekomst ligt, het betrouwbaarheidsinterval breder wordt.
 

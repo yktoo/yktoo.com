@@ -22,8 +22,8 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1702812774/blog/bcajsbxgx
 
 Пожалуй, впрочем, на второй вопрос ответ уже известен заранее: «А я-то что, они всё сами».
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702812774/blog/bcajsbxgx1onk5vv5nns.jpg" "О — Одиночество." >}}
+![О — Одиночество.](https://res.cloudinary.com/yktoo/image/upload/v1702812774/blog/bcajsbxgx1onk5vv5nns.jpg)
 
 Тем временем весь мир с нетерпением ждёт, разумеется, совсем другой «прямой линии», вот такой:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702813790/blog/svzccimptzxwcvahxuew.jpg" "Прямая линия Путина." >}}
+![Прямая линия Путина.](https://res.cloudinary.com/yktoo/image/upload/v1702813790/blog/svzccimptzxwcvahxuew.jpg)

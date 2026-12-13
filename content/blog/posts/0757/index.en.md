@@ -26,7 +26,7 @@ What's new in this version?
 
 The most noteworthy change is the album art display in the player, next to the current track's title:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1597326567/blog/vx7vpdn1lrskop110ts6.png" "Ymuse 0.14: album art display." >}}
+![Ymuse 0.14: album art display.](https://res.cloudinary.com/yktoo/image/upload/v1597326567/blog/vx7vpdn1lrskop110ts6.png)
 
 It's on by default and can be disabled in the program's Preferences.
 
@@ -43,7 +43,7 @@ MPD, in its turn, [looks](https://www.musicpd.org/doc/html/protocol.html#the-mus
 
 I've also added a delay before the player's settings are applied. You'll now see the changed applied only after one second, and not after every letter or click:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/glusxmlp663hpfseq0py.gif" "Delay in applying Ymuse's preferences." >}}
+![Delay in applying Ymuse's preferences.](https://res.cloudinary.com/yktoo/image/upload/blog/glusxmlp663hpfseq0py.gif)
 
 ## Installation
 

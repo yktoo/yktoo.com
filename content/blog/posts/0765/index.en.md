@@ -25,7 +25,7 @@ In early **2020** I've upgraded my workplace at home. I already had one curved *
 
 The PC is almost silent, and so small that I easily hid it behind one of the monitors.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ophwulzixkjgznj26ymv.jpg" "The author's workplace." >}}
+![The author's workplace.](https://res.cloudinary.com/yktoo/image/upload/blog/ophwulzixkjgznj26ymv.jpg)
 
 This upgrade came just on time because in March the whole country crashed into what's the government called the *smart lockdown* (which there's little smart about).
 
@@ -33,7 +33,7 @@ I've visited my office at the {{< fl "Nederlandse Spoorwegen" >}} only twice sin
 
 In the summer, after having worked for {{< fl "NS" >}} for two and a half years, there came a time for me to move on.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cresglxzdi9du31llvd9.jpg" "Utrecht Central Station. The lockdown." >}}
+![Utrecht Central Station. The lockdown.](https://res.cloudinary.com/yktoo/image/upload/blog/cresglxzdi9du31llvd9.jpg)
 
 {{< wiki "Directorate-General_for_Public_Works_and_Water_Management" "en" "Rijkswaterstaat" >}} has become my next client as of September **1<sup>st</sup>**, **2020**. It's a massive organisation charged with construction and maintenance of the Dutch public infrastructure, as well as making software facilitating those tasks.
 
@@ -45,7 +45,7 @@ Curiously enough, in **2017** I was a part of a team that developed [Standaard P
 
 We'd been fortunate to [have visited](ru;0550) Sölden last January, right before COVID-19 started its worldwide invasion. This was great, as usual: the mountains, the snowboarding, the sky, the sun, and the *speed*.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/wu88kobmfpv1v1e5amwb.jpg" "Sölden." >}}
+![Sölden.](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/wu88kobmfpv1v1e5amwb.jpg)
 
 Then came the pandemic and holidays gradually became an obsolete thing of the past.
 
@@ -53,7 +53,7 @@ There was, however, a short break between the *first* and the *second* waves. Th
 
 We'd also decided to grab our chance and drafted a route around Benelux and thereabouts: Namur (Belgium) ⇒ Dinant (Belgium) ⇒ Luxembourg ⇒ Metz (France) ⇒ Strasbourg (France) ⇒ Eifel (Germany).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yjfofhm4xxlivqtamxar.jpg" "The Meuse river, Namur, Belgium." >}}
+![The Meuse river, Namur, Belgium.](https://res.cloudinary.com/yktoo/image/upload/blog/yjfofhm4xxlivqtamxar.jpg)
 
 Since a lot of things were uncertain because of the pandemic back then, we preferred to book hotels right before departure, thus keeping our options open.
 
@@ -63,7 +63,7 @@ Also, in Luxembourg we've visited the American cemetary for the first time. We'v
 
 The geometrically perfect rows of crosses are an unusual, mesmerising sight.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vfluulo9odjtg7gpqobt.jpg" "Luxembourg American Cemetery." >}}
+![Luxembourg American Cemetery.](https://res.cloudinary.com/yktoo/image/upload/blog/vfluulo9odjtg7gpqobt.jpg)
 
 ## Postoplan
 
@@ -97,4 +97,4 @@ The life goes on, so we just need to *seize the day* and enjoy our being here.
 
 At this point I'd like to wish my readers to be persistent, balanced, successful, and, last but not least, in good health. We'll make it through.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mzjud3p1xozmoxvwimrg.jpg" "Breaking out of the hateful 2020." >}}
+![Breaking out of the hateful 2020.](https://res.cloudinary.com/yktoo/image/upload/blog/mzjud3p1xozmoxvwimrg.jpg)

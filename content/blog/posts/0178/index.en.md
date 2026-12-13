@@ -20,7 +20,7 @@ software: sound-switcher-indicator
 
 I couldn't take it anymore so I created an audio input/output switcher indicator for Ubuntu.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nxq0nd14z9ut1387.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/nxq0nd14z9ut1387.png)
 
 <!--more-->
 
@@ -36,7 +36,7 @@ After a long string of experiments with Python's non-immaculate multithreading i
 
 The icon was designed in Inkscape:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lq2uaiz7thp90010.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/lq2uaiz7thp90010.png)
 
 Any changes in PulseAudio daemon state are immediately reflected in menu's contents, even if it's open.
 

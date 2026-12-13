@@ -19,11 +19,11 @@ imageCredit: "Фото: zak mc/Wikimedia."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lpkjhnqwek2o2820.jpg" "Амстердам, Цветочный рынок. Фото: zak mc/Wikimedia." >}}
+![Амстердам, Цветочный рынок. Фото: zak mc/Wikimedia.](https://res.cloudinary.com/yktoo/image/upload/blog/lpkjhnqwek2o2820.jpg)
 
 Более того, цветы из тех луковиц, что всё же зацвели, не обнаружили *никакого сходства* с фотографией на упаковке.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fbzmgd5fh1qw1141.jpg" "Амстердам, Цветочный рынок. Фото: ms.Tea/Wikimedia." >}}
+![Амстердам, Цветочный рынок. Фото: ms.Tea/Wikimedia.](https://res.cloudinary.com/yktoo/image/upload/blog/fbzmgd5fh1qw1141.jpg)
 
 Также были протестированы луковицы, купленные на другом популярном цветочном рынке — {{< fl "Bloembollenboulevard" >}} около трассы {{< fl "N208" >}} в Лиссе — с похожим результатом: **2%** зацвели. Это серьёзный удар по имиджу Нидерландов как родины тюльпанов, так что, скорее всего, будут приниматься меры.
 

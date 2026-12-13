@@ -24,7 +24,7 @@ So today I proudly present **Sound Switcher Indicator 2.0.1**, which *finally* s
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fea8e5qk2bg91390.png" "Sound Switcher Indicator 2.0.1." >}}
+![Sound Switcher Indicator 2.0.1.](https://res.cloudinary.com/yktoo/image/upload/blog/fea8e5qk2bg91390.png)
 
 ## What's changed
 

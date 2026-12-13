@@ -20,7 +20,7 @@ series: music
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/imoemk6pqglvwwmjsrds.jpg" "Фото: Widek." >}}
+![Фото: Widek.](https://res.cloudinary.com/yktoo/image/upload/blog/imoemk6pqglvwwmjsrds.jpg)
 
 ## Музыка
 

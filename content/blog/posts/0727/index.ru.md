@@ -25,7 +25,7 @@ places:
 
 Кристину поместили в реабилитационном центре {{< fl "Amsterdam UMC" >}}. **7** января она [опубликовала](https://www.facebook.com/photo?fbid=2536071256504646) фото из больничной палаты в своём Фейсбуке:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dyc9bdekfccetrqwphf4.jpg" "Фото: Кристина Воробьёва/Facebook." >}}
+![Фото: Кристина Воробьёва/Facebook.](https://res.cloudinary.com/yktoo/image/upload/blog/dyc9bdekfccetrqwphf4.jpg)
 
 В комментарии к фото она сообщила, что её перевели из реанимации в обычную палату и что она перенесла двойную операцию на позвоночнике в районе шеи: ей удалили межпозвоночный диск и установили титановую пластину. На тот момент она не чувствовала ног и испытывала проблемы с правой рукой.
 
@@ -35,7 +35,7 @@ places:
 
 > Она приложила невероятное количество усилий. Её муж постоянно был рядом, не отходил от неё ни на шаг.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/me88towbupsmogvrmp6q.jpg" "Кристина и Рустэм в апреле 2018 г. Фото: Кристина Воробьёва/Facebook." >}}
+![Кристина и Рустэм в апреле 2018 г. Фото: Кристина Воробьёва/Facebook.](https://res.cloudinary.com/yktoo/image/upload/blog/me88towbupsmogvrmp6q.jpg)
 
 ## Акробатка мирового уровня
 

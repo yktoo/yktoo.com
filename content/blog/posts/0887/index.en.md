@@ -20,7 +20,7 @@ New version [Comentario 3.4.0](https://gitlab.com/comentario/comentario/-/releas
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1707733008/blog/evbnsyjh49j6rsxxrbcx.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1707733008/blog/evbnsyjh49j6rsxxrbcx.jpg)
 
 ## What's new
 
@@ -34,7 +34,8 @@ There's quite a bunch of improvements in this release.
 
 If it's activated (which is the default), any comments rendered on a webpage will update automatically as soon as something changes. That includes new comments and replies, comment deletions, votes, and the sticky status.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1707735208/blog/tlqnymgqp7rhz6tawdqn.gif" "Live update in action." "border shadow" >}}
+![Live update in action.](https://res.cloudinary.com/yktoo/image/upload/v1707735208/blog/tlqnymgqp7rhz6tawdqn.gif)
+{.border .shadow}
 
 The underlying technology used is [WebSockets](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API), which allows for a two-way realtime communication between the Comentario server and the browser.
 
@@ -48,7 +49,8 @@ There's also a number of related configuration settings:
 
 Also a long-expected feature, the new comment editor toolbar makes it easier to format text using [Markdown syntax](https://docs.comentario.app/en/kb/markdown/):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1707736299/blog/pibra3v6kelxjjumzd8v.gif" "Editor toolbar in Comentario." "border shadow" >}}
+![Editor toolbar in Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1707736299/blog/pibra3v6kelxjjumzd8v.gif)
+{.border .shadow}
 
 Using these buttons, you can easily format the selection, insert a list, a quote, a table etc.
 
@@ -60,7 +62,7 @@ On the animation above you can also see the `Preview` button. It's been released
 
 Another feature to appear with **3.3.0** was the removal of the `Comment anonymously` checkbox in favour of a new button in the Login popup:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1707738659/blog/lknfv4mi0ts3hqr37mlx.png" "Comment anonymously button in the Login dialog." >}}
+![Comment anonymously button in the Login dialog.](https://res.cloudinary.com/yktoo/image/upload/v1707738659/blog/lknfv4mi0ts3hqr37mlx.png)
 
 Now you don't have to tick off that checkbox every time; you'll only need to click the `Comment anonymously` button once, and all subsequent comments will be submitted anonymously.
 
@@ -70,19 +72,21 @@ Of course, you can change that at any moment by logging in explicitly.
 
 You can now hide comment replies by clicking on the left coloured border instead of using a dedicated button (functionality similar to Reddit comments):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1707737052/blog/dhry9bvfgheufz37mprj.gif" "Collapse by border click." "border shadow" >}}
+![Collapse by border click.](https://res.cloudinary.com/yktoo/image/upload/v1707737052/blog/dhry9bvfgheufz37mprj.gif)
+{.border .shadow}
 
 ### Editing and deletion options
 
 There are four new settings to finetune allowed comment operations (also [#61](https://gitlab.com/comentario/comentario/-/issues/61)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1707737589/blog/kaxvnxf50k9oi87i29fd.png" "New comment editing/deletion options." >}}
+![New comment editing/deletion options.](https://res.cloudinary.com/yktoo/image/upload/v1707737589/blog/kaxvnxf50k9oi87i29fd.png)
 
 ### Who deleted my comment?
 
 When a comment gets deleted, users can now see whether it's done by the author or the moderator ([#62](https://gitlab.com/comentario/comentario/-/issues/62)).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1707737843/blog/ovisaxoyas1i1cdkyeer.png" "Deleted comment." "border" >}}
+![Deleted comment.](https://res.cloudinary.com/yktoo/image/upload/v1707737843/blog/ovisaxoyas1i1cdkyeer.png)
+{.border}
 
 Due to security implications it's not always possible to give away that information, by Comentario will try to do its best.
 

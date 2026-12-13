@@ -10,7 +10,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/rdxlhkfj4gi90364.jpg"
 
 Которую неделю в нашем Баарнском офисе идёт ремонт.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rdxlhkfj4gi90364.jpg" "Европа. Кризис…" >}}
+![Европа. Кризис…](https://res.cloudinary.com/yktoo/image/upload/blog/rdxlhkfj4gi90364.jpg)
 
 Точнее, не ремонт, а обновление внешней отделки здания. По-моему, оно и так вполне себе прилично выглядело, так нет же, положено обновить — обновляют.
 

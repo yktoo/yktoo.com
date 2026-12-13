@@ -24,12 +24,12 @@ seeAlso:
 
 Это приложение отображает значок в области индикаторов или системном трее (зависит от того, каким десктопом вы пользуетесь). Меню индикатора позволяет переключать текущие порты входного и выходного звукового устройства (в терминах {{< fl "PulseAudio" >}} — {{< fl "source" >}} и {{< fl "sink" >}}, соответственно) в два клика:
 
-{{< imgfig "screenshot.png" "Меню индикатора" >}}
+![Меню индикатора](screenshot.png)
 
 Внешний вид устройств и их портов, отображаемых в меню, можно настроить с помощью соответствующего диалога:
 
-{{< imgfig "prefs-devices.png" "Диалог настроек." >}}
+![Диалог настроек.](prefs-devices.png)
 
 > Разработка {{< fl "Sound Switcher Indicator" >}} ведётся при помощи [бесплатной лицензии JetBrains](/blog/posts/0359).
 >
-> {{< button "https://www.jetbrains.com/?from=SoundSwitcherIndicator" "![JetBrains logo](jetbrains.png)" >}}
+> {{< button "https://www.jetbrains.com/?from=SoundSwitcherIndicator" "<img src='/en/software/sound-switcher-indicator/jetbrains.png' alt='JetBrains logo'>" >}}

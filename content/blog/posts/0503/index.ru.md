@@ -37,7 +37,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/vxh8pjqvldsi2pzcdsxm.
 
 После этого можно скрипт просто запускать (при запуске с ключом командной строки `-v` вывод будет намного подробнее):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sau6blvq4tvsnwpjjpg1.gif" "Работа скрипта резервного копирования Cloudinary." >}}
+![Работа скрипта резервного копирования Cloudinary.](https://res.cloudinary.com/yktoo/image/upload/blog/sau6blvq4tvsnwpjjpg1.gif)
 
 Скрипт сравнивает содержимое облачного хостинга и локального диска, скачивая только те изображения и видео, которые либо отсутствуют локально, либо имеют отличающийся размер.
 

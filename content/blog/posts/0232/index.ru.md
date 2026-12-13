@@ -14,7 +14,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/z37l5rm7fpl13398.jpg"
 
 Голландцы — народ прямолинейный и ~~циничный~~ прагматичный, и, что мне импонирует, они не носятся с политкорректностью, как, например, американцы. Я уже давеча приводил, [было дело](0073), пример из бесплатной ежедневной газеты {{< fl "Metro" >}}. Вот ещё один образец типично голландского неполиткорректного юмора оттуда же:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/z37l5rm7fpl13398.jpg" "«Гомик!»" >}}
+![«Гомик!»](https://res.cloudinary.com/yktoo/image/upload/blog/z37l5rm7fpl13398.jpg)
 
 <!--more-->
 

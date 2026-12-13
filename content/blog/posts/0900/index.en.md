@@ -22,7 +22,7 @@ And here’s where it gets really interesting: if you know your VO₂max today, 
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1742543781/blog/jjsttz3fhaxxcxn2dtih.png" "VO₂max trends over time for various initial fitness levels. Source: [Jayson Gifford](https://x.com/JaysonGifford/status/1537185279781482496)." >}}
+![VO₂max trends over time for various initial fitness levels. Source: [Jayson Gifford](https://x.com/JaysonGifford/status/1537185279781482496).](https://res.cloudinary.com/yktoo/image/upload/v1742543781/blog/jjsttz3fhaxxcxn2dtih.png)
 
 This graph, based on extensive data from the American College of Sports Medicine (ACSM), shows how VO₂max declines with age across different fitness levels:
 
@@ -40,7 +40,7 @@ Are you concerned yet?
 
 If not, let me introduce another graph:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1742568202/blog/nos4w61hemo5a0thxlhc.jpg" "All-cause mortality risk over time for middle-aged men ([source](https://yktoo.me/long-term-mortality-risk-46-years))." >}}
+![All-cause mortality risk over time for middle-aged men ([source](https://yktoo.me/long-term-mortality-risk-46-years)).](https://res.cloudinary.com/yktoo/image/upload/v1742568202/blog/nos4w61hemo5a0thxlhc.jpg)
 
 This comes from a massive [46-year-long study](https://yktoo.me/long-term-mortality-risk-46-years) tracking over **5,000** middle-aged males (aged ca. **48**), correlating their VO₂max with overall mortality risk.
 
@@ -89,7 +89,7 @@ However, if you want a more structured improvement, you can apply this formula:
 
 Recently, I took a VO₂max test at the Amsterdam Sports Medical Center. I was put on a treadmill, first having a low-pace warm up.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1742569981/blog/mha5j2ao08g3iddlme0v.jpg" "My VO₂max test in Amsterdam." >}}
+![My VO₂max test in Amsterdam.](https://res.cloudinary.com/yktoo/image/upload/v1742569981/blog/mha5j2ao08g3iddlme0v.jpg)
 
 Then came the real test, with an oxygen mask on. I started off with leisurely **10 km/h** for a few minutes, then the speed would increase by **1 km/h** every three minutes. I was also measured for blood lactate levels on each step (more on the importance of lactate in a future post).
 
@@ -105,7 +105,7 @@ Here are my results:
 
 That first figure is the big one. On the initial VO₂max graph, I plotted my score (**49.3**). This puts me well above the 95th percentile, meaning my fitness is better than **97-98%** of people my age (**49** years old). My expectation was much lower!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1742571755/blog/gfwqiu6ckagjrff4q6pe.png" "My heart rate and blood lactate levels vs. speed." >}}
+![My heart rate and blood lactate levels vs. speed.](https://res.cloudinary.com/yktoo/image/upload/v1742571755/blog/gfwqiu6ckagjrff4q6pe.png)
 
 However, among people tested at this medical center (many of them pro athletes), my result was even slightly below average.
 

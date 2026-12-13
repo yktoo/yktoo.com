@@ -23,7 +23,10 @@ software: comentario
 <!--more-->
 
 * New Dashboard chart showing daily view and comment counts for the past **30** days across all domains of the user:
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1681485503/blog/os19mq1xygamb6fxplfu.png" "New Dashboard with a chart for all user's domains." "border shadow" >}}
+
+  ![New Dashboard with a chart for all user's domains.](https://res.cloudinary.com/yktoo/image/upload/v1681485503/blog/os19mq1xygamb6fxplfu.png)
+  {.border .shadow}
+
 * Stats gathering has been optimised, which should deliver a noticeable performance gain, especially on domains with many views and comments.
 * Fix: stats is displayed for a correct **30**-day period now; metric counters use the same colours as the chart.
 * The embedded part:

@@ -16,7 +16,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/bi5kqwnjpk8s1207.jpg"
 
 Королева Беатрикс буквально только что объявила о своём решении уступить трон нидерландской монархии своему старшему сыну, 45-летнему Виллему-Александру.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bi5kqwnjpk8s1207.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/bi5kqwnjpk8s1207.jpg)
 
 Этого её шага ожидали уже довольно давно, с тех пор как в замке Дракенстайн ({{< wiki "Drakensteyn" "nl" "Drakensteyn" >}}) начались ремонтные работы несколько лет назад.
 
@@ -26,7 +26,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/bi5kqwnjpk8s1207.jpg"
 
 Беатрикс вступила на трон в [День Королевы](0153) 30 апреля 1980 года, и вот, ровно тридцать три года спустя, тоже 30 апреля, она передаст трон королю (пока что ещё кронпринцу) Виллему-Александру, а его супруга Максима станет новой королевой.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/o6gkgrj9b0sj1812.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/o6gkgrj9b0sj1812.jpg)
 
 Нидерландская монархия празднует в этом году 200 лет, ведя свой счёт с объявления независимости от французов в 1813-м. И у самой Беатрикс тоже скоро юбилей: через три дня, 31 января, исполнится ровно 75. Для своего возраста она довольно бодра, хотя в ней и заметна усталость.
 

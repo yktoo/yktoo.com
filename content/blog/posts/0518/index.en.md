@@ -28,10 +28,13 @@ What you'll need to create a masterpiece:
 
 Here's what we managed to cook up for the upcoming Christmas and the New Year:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yc9dcespnctseolh1uy3.jpg" "DIY postcard." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pdoni37vqcjdiv2efvgu.jpg" "DIY postcard." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/iswldwsfojjpm1tt0tug.jpg" "DIY postcard." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/owu7mkledfqgs9k50jyd.jpg" "DIY postcard." >}}
+![DIY postcard.](https://res.cloudinary.com/yktoo/image/upload/blog/yc9dcespnctseolh1uy3.jpg)
+
+![DIY postcard.](https://res.cloudinary.com/yktoo/image/upload/blog/pdoni37vqcjdiv2efvgu.jpg)
+
+![DIY postcard.](https://res.cloudinary.com/yktoo/image/upload/blog/iswldwsfojjpm1tt0tug.jpg)
+
+![DIY postcard.](https://res.cloudinary.com/yktoo/image/upload/blog/owu7mkledfqgs9k50jyd.jpg)
 
 Merry Christmas everyone!
 

@@ -11,13 +11,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/gcaznbmyllyj1498.JPG"
 
 Довольно оригинальное нововведение было замечено мной в местном супермаркете:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gcaznbmyllyj1498.JPG" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/gcaznbmyllyj1498.JPG)
 
 <!--more-->
 
 Вместе с колбасой в упаковку (цена та же, что и раньше) сразу вкладывается нож, и, надо сказать, довольно неплохой:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k4bfubfk515v2464.JPG" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/k4bfubfk515v2464.JPG)
 
 Инициативу одобряю. Правда, по прошествии некоторого времени эти ножи, наверное, девать будет некуда.
 
@@ -25,6 +25,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/gcaznbmyllyj1498.JPG"
 
 Бытует мнение, что сгущёнка — это чисто русское изобретение и иностранцы её в глаза не видали. Заявляю со всей ответственностью, что это полная чушь, она находится в том же супермаркете совершенно спокойно:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lb6u1mapyqps1755.JPG" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/lb6u1mapyqps1755.JPG)
 
 На вкус ни капли не отличается от «нашей».

@@ -18,7 +18,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/sbyyyf2kh8ombdngtuz2.
 
 С открытием двери проблем ни у кого не возникало. Каждый страждущий пользователь нажимал подсвеченную зелёным кнопку с символом <kbd><></kbd>, после чего дверь автоматически уезжала влево.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sbyyyf2kh8ombdngtuz2.jpg" "Автоматический туалет в поезде." >}}
+![Автоматический туалет в поезде.](https://res.cloudinary.com/yktoo/image/upload/blog/sbyyyf2kh8ombdngtuz2.jpg)
 
 А вот закрыть дверь ни у кого с первого раза не получилось.
 
@@ -26,13 +26,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/sbyyyf2kh8ombdngtuz2.
 
 Штука в том, что прямо рядом с дверью располагается писсуар, и эта кнопка предназначена для его смыва.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jmzlrpjxzcddopok7axc.jpg" "Неправильная кнопка." >}}
+![Неправильная кнопка.](https://res.cloudinary.com/yktoo/image/upload/blog/jmzlrpjxzcddopok7axc.jpg)
 
 После нажатия кнопки и характерного звука бегущей воды пользователю становилось очевидно, что дверь закрываться не намерена.
 
 Тогда он поворачивался обратно и уже тогда обнаруживал правильную кнопку, помеченную символом <kbd>><</kbd>. Мишн комплит, аплодисменты, занавес.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/akeibloj6qvt3ya9zivy.jpg" "Автоматический туалет в поезде." >}}
+![Автоматический туалет в поезде.](https://res.cloudinary.com/yktoo/image/upload/blog/akeibloj6qvt3ya9zivy.jpg)
 
 За те полчаса, что я провёл на своём посте, **пять** человек совершили ритуал «открыть дверь — смыть писсуар — удивиться — повернуться — закрыть дверь». Что наталкивает на определённые размышления.
 

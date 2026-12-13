@@ -33,7 +33,7 @@ imageCredit: "Фото: Janitors/Pixabay."
 
 {{< fl "NOS" >}} приводит карту соответствующих отрезков трасс:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pqr9qdzt7x35ol2mzxpw.jpg" "Системы магистрального контроля на провинциальных дорогах. Источник: NOS." >}}
+![Системы магистрального контроля на провинциальных дорогах. Источник: NOS.](https://res.cloudinary.com/yktoo/image/upload/blog/pqr9qdzt7x35ol2mzxpw.jpg)
 
 ## Наиболее опасные
 

@@ -13,13 +13,13 @@ Good morning dear patient! Please tell me, what do you observe on this photo?
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1rwe7bvjcp4r0932.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/1rwe7bvjcp4r0932.jpg)
 
 {{< spoiler "Here's what I see" >}}
 
 As for me, I see here an elephant sticking its tongue out.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w129402jeli01023.jpg" "An elephant!" >}}
+![An elephant!](https://res.cloudinary.com/yktoo/image/upload/blog/w129402jeli01023.jpg)
 
 Okay, okay, just kidding about the tongue.
 

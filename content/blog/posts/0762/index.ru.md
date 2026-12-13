@@ -36,13 +36,13 @@ imageCredit: "Кадр из видео NOS."
 
 Так, из {{< wiki "Рыцарский_зал" "ru" "Рыцарского зала" >}} Бинненхофа тронная речь короля была перенесена в церковь Св. Иакова ({{< wiki "Grote_of_Sint-Jacobskerk_(Den_Haag)" "nl" "Grote Kerk" >}}) в Гааге, поскольку она просторнее и там можно уместить больше посетителей, не нарушая установленной правилами полутораметровой дистанции.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ezw4rn1kjakfcukjmlbv.jpg" "Король Нидерландов Виллем-Александр произносит тронную речь. Кадр из [видео NOS](https://nos.nl/collectie/13848/artikel/2348378-troonrede-investeren-in-banen-economische-terugslag-op-komst)." >}}
+![Король Нидерландов Виллем-Александр произносит тронную речь. Кадр из [видео NOS](https://nos.nl/collectie/13848/artikel/2348378-troonrede-investeren-in-banen-economische-terugslag-op-komst).](https://res.cloudinary.com/yktoo/image/upload/blog/ezw4rn1kjakfcukjmlbv.jpg)
 
 Кроме того, отменилась {{< wiki "Balkonscène" "nl" "балконная сцена" >}} — явление монарха народу, — а саму монархическую чету вместо традиционной {{< wiki "Золотая_карета_(Нидерланды)" "ru" "золотой кареты" >}} привезли на место действия на «Ауди».
 
 Ну и, разумеется, то, как выглядела сама аудитория, внимавшая мудрым и выверенным придворными спичрайтерами словам Виллема-Александра.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ovzsfeuwy89ofgv1iujj.jpg" "Тронная речь. Кадр из [видео NOS](https://nos.nl/collectie/13848/artikel/2348378-troonrede-investeren-in-banen-economische-terugslag-op-komst)." >}}
+![Тронная речь. Кадр из [видео NOS](https://nos.nl/collectie/13848/artikel/2348378-troonrede-investeren-in-banen-economische-terugslag-op-komst).](https://res.cloudinary.com/yktoo/image/upload/blog/ovzsfeuwy89ofgv1iujj.jpg)
 
 Также не было традиционных зевак, стоящих вдоль маршрута процессии, — его огородили белыми непрозрачными щитами, специально, чтобы отвадить людей.
 
@@ -58,7 +58,7 @@ imageCredit: "Кадр из видео NOS."
 
 Конечно, атрибутика и ритуалы тоже интересны и важны, но основным событием в жизни страны в этот день всё-таки является представление министром финансов {{< fl "Miljoenennota" >}}, бюджетного меморандума, Парламенту Нидерландов.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ftlychijaxns4i8f7gxf.jpg" "Обложка Miljoenennota — 2021." >}}
+![Обложка Miljoenennota — 2021.](https://res.cloudinary.com/yktoo/image/upload/blog/ftlychijaxns4i8f7gxf.jpg)
 
 Вот что можно почерпнуть из этого [80-страничного документа](https://www.rijksoverheid.nl/binaries/rijksoverheid/documenten/begrotingen/2020/09/15/miljoenennota-2021/Miljoenennota%202021%20met%20omslag.pdf).
 
@@ -190,7 +190,7 @@ imageCredit: "Кадр из видео NOS."
 
 Так, собственный годовой бюджет монархической пары вырастет на **€ 68 тыс.** до **€ 1 394 000** (сумма, не облагаемая налогом), а бюджет для обслуживающего персонала и сопутствующих затрат — на **€ 138 тыс.**, до **€ 5 718 000**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vsb097sydolcdbfycjmj.jpg" "Нидерландская королевская семья в июле 2020 года. Фото: © RVD / Wesley de Wit." >}}
+![Нидерландская королевская семья в июле 2020 года. Фото: © RVD / Wesley de Wit.](https://res.cloudinary.com/yktoo/image/upload/blog/vsb097sydolcdbfycjmj.jpg)
 
 Не обойдена вниманием и кронпринцесса Амалия, которой **7** декабря {{< yearn 2021 "следующего" >}} года стукнет **18**: она получит **€ 296 000** на карманные расходы плюс **€ 1 338 000** на оплату издержек и персонала.
 

@@ -24,7 +24,7 @@ imageCredit: "Фото: [congerdesign/Pixabay](https://pixabay.com/photos/snowma
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cv8vyhjbxkin7cpogpge.jpg" "Фото: [congerdesign/Pixabay](https://pixabay.com/photos/snowman-winter-grasses-hoarfrost-4674856/)." >}}
+![Фото: [congerdesign/Pixabay](https://pixabay.com/photos/snowman-winter-grasses-hoarfrost-4674856/).](https://res.cloudinary.com/yktoo/image/upload/blog/cv8vyhjbxkin7cpogpge.jpg)
 
 ---
 

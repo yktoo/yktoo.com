@@ -13,7 +13,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/xho1bpes5i7b2075.jpg"
 
 Мы в Новый год сделали вот такое, по-настоящему фруктовое дерево:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xho1bpes5i7b2075.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/xho1bpes5i7b2075.jpg)
 
 <!--more-->
 

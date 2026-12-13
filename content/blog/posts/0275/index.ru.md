@@ -23,4 +23,4 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/y1u9th8ot4n42861.jpg"
 
 Будет больше, стэй тьюнд.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/y1u9th8ot4n42861.jpg" "Небо в огне." >}}
+![Небо в огне.](https://res.cloudinary.com/yktoo/image/upload/blog/y1u9th8ot4n42861.jpg)

@@ -35,29 +35,29 @@ To participate, you had to send in a photo of the place you usually listen to th
 
 Yet, a week later I received an email from the station informing me that I had won, and asking for my postal address for the prize. A few days later, I got a box wrapped in gift paper:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yj1ewp30tju1fzd1namn.jpg" "Prize by NPO Radio 1." >}}
+![Prize by NPO Radio 1.](https://res.cloudinary.com/yktoo/image/upload/blog/yj1ewp30tju1fzd1namn.jpg)
 
 ## Denver DAB-18
 
 What's in the box? A DAB+/FM receiver **Denver DAB-18** ([ca. €50 on bol.com](https://yktoo.me/jjwNDq)) and a greeting card.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h3n7pedmyv6pmtjprenp.jpg" "The box contents." >}}
+![The box contents.](https://res.cloudinary.com/yktoo/image/upload/blog/h3n7pedmyv6pmtjprenp.jpg)
 
 As for my name on the card, I'm quite used that people struggle to spell *Dmitry* correctly.
 
 The receiver supports the digital **DAB+** as well as the analogue **FM** transmissions, and even **Bluetooth**. Apart from the manual, the package only includes a DC adapter (**5 V**, **1 A**) with a round plug tip for an unclear reason — it'd be much better if they used a regular *Micro USB* or *USB Type C* plug.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yid65penjrmoq1nchmud.jpg" "Denver DAB-18: the package contents." >}}
+![Denver DAB-18: the package contents.](https://res.cloudinary.com/yktoo/image/upload/blog/yid65penjrmoq1nchmud.jpg)
 
 The device's appearance is *faux vintage*, with a big **STEREO** on the speaker grille (by the way, I remember the time when stereo was cool). That said, the cabinet is made of *real* wood.
 
 The front panel features a volume knob, six push buttons, a tiny two-line monochrome LCD with blue backlight, and a select dial.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ntfuflzi19edrfsgftjg.jpg" "Denver DAB-18 powered on." >}}
+![Denver DAB-18 powered on.](https://res.cloudinary.com/yktoo/image/upload/blog/ntfuflzi19edrfsgftjg.jpg)
 
 On the rear side you find a telescopic antenna, a battery compartment (it takes as many as **4** type **C/LR14** batteries), a DC power socket, an AUX sound input, and two bass reflex ports (it's STEREO after all). 
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/spswu5f5uvhx7fkbndbm.jpg" "Denver DAB-18: the rear side." >}}
+![Denver DAB-18: the rear side.](https://res.cloudinary.com/yktoo/image/upload/blog/spswu5f5uvhx7fkbndbm.jpg)
 
 ## Technical specs
 
@@ -85,4 +85,4 @@ After a few days in service I'm positive about this receiver.
 * There's also an alarm clock that triggers either a buzzer or a preset DAB/FM station.
 * The price is about [€50 on bol.com](https://yktoo.me/jjwNDq) (or free if you get lucky).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eebfawrj0u6hmb6ih6o7.jpg" "Denver DAB-18 dwelling on a shelf." >}}
+![Denver DAB-18 dwelling on a shelf.](https://res.cloudinary.com/yktoo/image/upload/blog/eebfawrj0u6hmb6ih6o7.jpg)

@@ -13,6 +13,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/vhvb0hrcfqb30335.png"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vhvb0hrcfqb30335.png" "Значок замка означает зашифрованное соединение с сайтом." >}}
+![Значок замка означает зашифрованное соединение с сайтом.](https://res.cloudinary.com/yktoo/image/upload/blog/vhvb0hrcfqb30335.png)
 
 Переадресация на **https://yktoo.com** c **http://yktoo.com** происходит автоматически, но может потребоваться обновление некоторых ссылок или, например, [RSS-подписок](/blog/subscribe).

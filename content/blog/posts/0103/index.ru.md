@@ -8,7 +8,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/8l0mwo2k5qwz1414.jpg"
 
 С блогом произошли некоторые давно запланированные изменения.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8l0mwo2k5qwz1414.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8l0mwo2k5qwz1414.jpg)
 
 Блог повзрослел и переехал на мой собственный домен. Новый адрес блога: **blog.yktoo.com**.
 

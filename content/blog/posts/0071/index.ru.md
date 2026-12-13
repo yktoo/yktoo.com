@@ -20,4 +20,4 @@ image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Gary-Moore-at-
 
 R. I. P.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gr1ovmv6x4gn1ivqrnzl.jpg" "Гэри Мур. Фото Wikimedia." >}}
+![Гэри Мур. Фото Wikimedia.](https://res.cloudinary.com/yktoo/image/upload/blog/gr1ovmv6x4gn1ivqrnzl.jpg)

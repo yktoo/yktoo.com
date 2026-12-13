@@ -30,21 +30,21 @@ places:
 
 Прямо возле края кратера природа специально установила гору {{< fl "Pico de Bandama" >}} высотой **569 м** над уровнем моря для того, чтобы туристам было удобнее фотографировать кратер.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/suya00xmay3r2117.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/suya00xmay3r2117.jpg)
 
 <!--more-->
 
 Природа не зря старалась: на вершине туристов пруд пруди, постоянно подъезжают автобусы. Сам кратер имеет в диаметре тысячу, а в глубину — двести метров:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7zegyy4oynal1409.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7zegyy4oynal1409.jpg)
 
 Выглядит это естественное сооружение очень непривычно. При слове «кратер» обычно ожидаешь увидеть нечто иное, такое скально-брутальное, а не вот эту зеленеющую ямку:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qtq8m05vdzik1324.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/qtq8m05vdzik1324.jpg)
 
 Кстати, не знаю, насколько он обитаемый, но какие-то признаки жизни на его дне виднеются:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u4x80akjtjl83602.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/u4x80akjtjl83602.jpg)
 
 ## Роке-Нубло {#roque-nublo}
 
@@ -54,81 +54,81 @@ places:
 
 Дальше можно просто идти вперёд — заблудиться там довольно трудно. Сначала тропинка ведёт вдоль скалы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6pe94cu9ipf03572.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/6pe94cu9ipf03572.jpg)
 
 Потом она вползает в лес на склонах каких-то ~~дырчатых~~ пористых скал.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/scjjeuowvi4g2674.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/scjjeuowvi4g2674.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rkkm8ubzug0s2956.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/rkkm8ubzug0s2956.jpg)
 
 При известной сноровке можно вскарабкаться по склону и залезть внутрь.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/b921xuwzpomx1057.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/b921xuwzpomx1057.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uxrikvos6re93298.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/uxrikvos6re93298.jpg)
 
 Если пройти лес и обогнуть скалу, открывается вид на Роке-Нубло:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pt8ju48tjxqp0190.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pt8ju48tjxqp0190.jpg)
 
 Выглядит этот природный монумент колоссально:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lblg3l90t2332806.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/lblg3l90t2332806.jpg)
 
 В полной мере можешь это оценить, лишь подойдя к скале вплотную.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jw1jz3upx1du1893.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/jw1jz3upx1du1893.jpg)
 
 На вершине постоянно дует очень сильный ветер, так и норовя сдуть тебя в какую-нибудь расселину.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/94v3x332yd3d0892.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/94v3x332yd3d0892.jpg)
 
 Уже очевидно, что обзор окрестных гор здесь непревзойдённый:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6bgjjo54g1a31438.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/6bgjjo54g1a31438.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ypw9mk7rvqbm2796.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ypw9mk7rvqbm2796.jpg)
 
 ## Терор {#teror}
 
 В полной мере насладившись скалами под аккомпанемент ветра, мы направились в город с нежным названием Терор ({{< wiki "Teror" "en" "Teror" >}}). Это довольно крупный населённый пункт, вот как он выглядит с окрестных гор:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v7x4jd66qtp82745.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/v7x4jd66qtp82745.jpg)
 
 Терор, как утверждает путеводитель по Гран-Канарии, выстроен в европейском стиле.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q5u79wvdo4u40197.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/q5u79wvdo4u40197.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wm91lk1s3ekz3164.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/wm91lk1s3ekz3164.jpg)
 
 Опрятный тихий городок — несмотря на название.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7v96bbrbbn7z1948.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7v96bbrbbn7z1948.jpg)
 
 Это, собственно, всё основное, что нам довелось повидать на славном собачьем острове Гран-Канарии. За три дня, что у нас была машина, мы проехали около 500 км, из которых примерно 300 пришлось на горы.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8hvpp2evva511269.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8hvpp2evva511269.jpg)
 
 ## Неосновное {#misc}
 
 Из прочего — в наше пребывание случился день Святого Патрика. У нас в Плайя-дел-Инглес возвели сцену, где исполняли рок-н-ролл местные и приезжие группы.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tt0poch8t6ci2934.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/tt0poch8t6ci2934.jpg)
 
 Кругом наливали {{< fl "Guinness" >}} и раздавали зелёные платки.
 
 Ещё мы видели афишу Московского Балета, который должен был выступать в Маспаломасе.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qmp33ci3qkl51386.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/qmp33ci3qkl51386.jpg)
 
 Ну и, конечно, океан. Он был прохладным, но после [Nieuwjaarsduik](0138) это просто парное молоко.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4osu6r5y83i42284.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/4osu6r5y83i42284.jpg)
 
 Последним, что мы увидели на земле испанской, было вот такое извращение над бутылками, продаваемое в аэропортовом дьюти-фри под видом искусства:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/am8ckx1rjaf60819.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/am8ckx1rjaf60819.jpg)
 
 ## Резюмируя {#wrap-up}
 

@@ -16,12 +16,12 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/venmqhtoozpdun1qcxnj.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/venmqhtoozpdun1qcxnj.jpg" "Иней на траве." >}}
+![Иней на траве.](https://res.cloudinary.com/yktoo/image/upload/blog/venmqhtoozpdun1qcxnj.jpg)
 
 Солнце встаёт:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hp6ykp6cvyjfqza5jyvg.jpg" "Восход солнца в Утрехте." >}}
+![Восход солнца в Утрехте.](https://res.cloudinary.com/yktoo/image/upload/blog/hp6ykp6cvyjfqza5jyvg.jpg)
 
 Хорошо, наверное, быть крановщиком. Можно делать красивые фото с высоты:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gh3pylch6mwn1omz4a4f.jpg" "Над туманом. Фото: public." >}}
+![Над туманом. Фото: public.](https://res.cloudinary.com/yktoo/image/upload/blog/gh3pylch6mwn1omz4a4f.jpg)

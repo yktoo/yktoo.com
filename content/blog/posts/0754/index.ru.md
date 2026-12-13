@@ -18,7 +18,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/hn3xpbrq8chvsgjtfgig.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hn3xpbrq8chvsgjtfgig.png" "Intellij IDEA 2020.1 Ultimate." >}}
+![Intellij IDEA 2020.1 Ultimate.](https://res.cloudinary.com/yktoo/image/upload/blog/hn3xpbrq8chvsgjtfgig.png)
 
 {{< fl "IntelliJ IDEA" >}} является, на мой взгляд, наиболее мощной {{< fl "IDE" >}} для практически чего угодно.
 
@@ -26,6 +26,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/hn3xpbrq8chvsgjtfgig.
 
 Одна из самых крутых киллер-фич в ней — это мгновенный поиск по всему проекту по <kbd>Ctrl</kbd>+<kbd>F</kbd>; разработки без неё я себе уже просто не представляю.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gf7x8esgdznwocicngcu.png" "Поиск по проекту в IntelliJ." >}}
+![Поиск по проекту в IntelliJ.](https://res.cloudinary.com/yktoo/image/upload/blog/gf7x8esgdznwocicngcu.png)
 
 Спасибо, {{< fl "JetBrains" >}}!

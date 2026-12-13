@@ -17,7 +17,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/rhtzlfix5mvx2539.png"
 
 Встроенный в телевизор видеоплеер имеет внушительную поддержку форматов и кодеков. Поддерживаются и FLV, и MKV, и даже новомодные кодеки {{< wiki "H.265" "ru" "H.265" >}} и {{< wiki "WebM" "ru" "VP8 (WebM)" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rhtzlfix5mvx2539.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/rhtzlfix5mvx2539.png)
 
 <!--more-->
 
@@ -39,29 +39,29 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/rhtzlfix5mvx2539.png"
 
 Вернёмся к видеоплееру. Его интерфейс прост, как автомат Калашникова.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xt56z2ebh53d3554.jpg" "Встроенный видеоплеер." >}}
+![Встроенный видеоплеер.](https://res.cloudinary.com/yktoo/image/upload/blog/xt56z2ebh53d3554.jpg)
 
 Очень хорошо, что поддерживаются субтитры — как встроенные, так и отдельными файлами (.srt, .sub, .psb и т.д.)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/62ene4h7q8ik3607.jpg" "Настройки субтитров." >}}
+![Настройки субтитров.](https://res.cloudinary.com/yktoo/image/upload/blog/62ene4h7q8ik3607.jpg)
 
 Также можно переходить по главам:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qtkaez0w507r1703.jpg" "Список глав." >}}
+![Список глав.](https://res.cloudinary.com/yktoo/image/upload/blog/qtkaez0w507r1703.jpg)
 
 И, чаще всего, перематывать в произвольное место:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1yyombjko2bb1786.jpg" "Управление плеером." >}}
+![Управление плеером.](https://res.cloudinary.com/yktoo/image/upload/blog/1yyombjko2bb1786.jpg)
 
 ## Аудио {#audio}
 
 Поддерживаемые аудиоформаты:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vlumlb5i5j2p2111.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vlumlb5i5j2p2111.png)
 
 Аудиоплеер тоже довольно незамысловат, и к тому же несколько… э-э… крупноват для такого экрана.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2bewux2vorlb0894.jpg" "Встроенный аудиоплеер." >}}
+![Встроенный аудиоплеер.](https://res.cloudinary.com/yktoo/image/upload/blog/2bewux2vorlb0894.jpg)
 
 Звуковая система в телевизоре для форм-фактора школьной доски — весьма достойного качества, но для меломанов явно недостаточного. Поэтому я планирую дополнить акустику саундбаром и сабвуфером.
 

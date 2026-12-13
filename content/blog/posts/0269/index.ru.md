@@ -25,7 +25,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/8bbm7rd8ejzl0196.jpg"
 
 Так вот, 27 декабря, на излёте две тыщи пятнадцатого, Марсела Бовио и К° провели уже ставший традиционным предновогодний концерт.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8bbm7rd8ejzl0196.jpg" "Anneke van Giersbergen, показывающая кулак, и Marcela Bovio." >}}
+![Anneke van Giersbergen, показывающая кулак, и Marcela Bovio.](https://res.cloudinary.com/yktoo/image/upload/blog/8bbm7rd8ejzl0196.jpg)
 
 Как и [два года назад](0175), концерт проходил в небольшом и уютном утрехтском клубе [Tivoli de Helling](http://www.dehelling.nl/), а самое любопытное — это внушительный список приглашённых музыкантов:
 
@@ -38,33 +38,33 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/8bbm7rd8ejzl0196.jpg"
 
 И в зале, и на сцене все были в предновогоднем настроении. Марсела в легкомысленной юбочке хихикала, дурачилась и спрашивала у всех, что у них было на рождественский ужин.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9urb7vdpcdy00998.jpg" "Marcela Bovio." >}}
+![Marcela Bovio.](https://res.cloudinary.com/yktoo/image/upload/blog/9urb7vdpcdy00998.jpg)
 
 Неутомимый басист-попрыгун Йохан ван Стратум, муж Марселы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/odqf9udyq7yq2233.jpg" "Johan van Stratum." >}}
+![Johan van Stratum.](https://res.cloudinary.com/yktoo/image/upload/blog/odqf9udyq7yq2233.jpg)
 
 С ним же был связан один забавный момент, когда Йохан, неистово размахивая гитарой, подцепил и приподнял грифом юбку Марселы — она недоумённо обернулась, мол, что там происходит?
 
 Ритм-гитарист Эрик Хазебрук, вновь с гитарой-обрубком, но количество струн с [последнего раза](0250) выросло до восьми.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qqaq1hljj2qm2490.jpg" "Eric Hazebroek." >}}
+![Eric Hazebroek.](https://res.cloudinary.com/yktoo/image/upload/blog/qqaq1hljj2qm2490.jpg)
 
 Марсела Бовио и Дианне ван Гирсберген исполняют {{< fl "Abends Will Ich Schlafen Gehn" >}} из оперы {{< wiki "Гензель_и_Гретель_(опера)" "ru" "«Гензель и Гретель»" >}} под аккомпанемент гитариста {{< fl "SoP" >}} Стефана Шульца. Точнее, должны исполнять, но Марсела вместо этого спрашивает Стефана, что он ел на ужин:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u3orbfhbsmqr2916.jpg" "Dianne van Giersbergen, Stephan Schultz, Marcela Bovio." >}}
+![Dianne van Giersbergen, Stephan Schultz, Marcela Bovio.](https://res.cloudinary.com/yktoo/image/upload/blog/u3orbfhbsmqr2916.jpg)
 
 Ещё она, как обычно, сыграла пару нот на скрипке:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/x0glc9seo4ip2856.jpg" "Marcela Bovio со скрипкой." >}}
+![Marcela Bovio со скрипкой.](https://res.cloudinary.com/yktoo/image/upload/blog/x0glc9seo4ip2856.jpg)
 
 Клавишник Джеффри Реве и Марсела на соло:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/amp3su1i6s6y3085.jpg" "Jeffrey Revet и Marcela Bovio." >}}
+![Jeffrey Revet и Marcela Bovio.](https://res.cloudinary.com/yktoo/image/upload/blog/amp3su1i6s6y3085.jpg)
 
 Ударник Мартайн Петерс по окончании шоу:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/24ruhi82pc6c0271.jpg" "Martijn Peters с пивом." >}}
+![Martijn Peters с пивом.](https://res.cloudinary.com/yktoo/image/upload/blog/24ruhi82pc6c0271.jpg)
 
 Самые интересные номера я, разумеется, записал на видео. Вот смешливая Марсела пытается начать серьёзную {{< fl "Abends Will Ich Schlafen Gehn" >}}, получается у неё не сразу:
 
@@ -100,25 +100,25 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/8bbm7rd8ejzl0196.jpg"
 
 Ещё немного фото с концерта:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/odjir7cuzqrv2261.jpg" "Marcela Bovio." >}}
+![Marcela Bovio.](https://res.cloudinary.com/yktoo/image/upload/blog/odjir7cuzqrv2261.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/c0ho6wjy7zd60039.jpg" "Eric Hazebroek." >}}
+![Eric Hazebroek.](https://res.cloudinary.com/yktoo/image/upload/blog/c0ho6wjy7zd60039.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8cyuqriwq4m12896.jpg" "Marcela Bovio." >}}
+![Marcela Bovio.](https://res.cloudinary.com/yktoo/image/upload/blog/8cyuqriwq4m12896.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/35ahe1mc51uv1700.jpg" "Marcela Bovio." >}}
+![Marcela Bovio.](https://res.cloudinary.com/yktoo/image/upload/blog/35ahe1mc51uv1700.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/iu5ft0h919qg0620.jpg" "Marcela Bovio." >}}
+![Marcela Bovio.](https://res.cloudinary.com/yktoo/image/upload/blog/iu5ft0h919qg0620.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lv6k9mehbjcb0414.jpg" "Marcela Bovio." >}}
+![Marcela Bovio.](https://res.cloudinary.com/yktoo/image/upload/blog/lv6k9mehbjcb0414.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7hjg4v7zvkvb0612.jpg" "Stream of Passion." >}}
+![Stream of Passion.](https://res.cloudinary.com/yktoo/image/upload/blog/7hjg4v7zvkvb0612.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/92nukuay7hqk1632.jpg" "Финальный поклон." >}}
+![Финальный поклон.](https://res.cloudinary.com/yktoo/image/upload/blog/92nukuay7hqk1632.jpg)
 
 Сет-лист — достался кому-то в качестве трофея:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5o0qo012y3e82182.jpg" "Сет-лист." >}}
+![Сет-лист.](https://res.cloudinary.com/yktoo/image/upload/blog/5o0qo012y3e82182.jpg)
 
 Кстати, недавно узнал о существовании [setlist.fm](http://www.setlist.fm/), собирающем информацию о песнях, прозвучавших на концертах — вот, например, [список для этого](http://www.setlist.fm/setlist/stream-of-passion/2015/de-helling-utrecht-netherlands-4bf2074a.html).
 

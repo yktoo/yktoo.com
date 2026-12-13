@@ -25,7 +25,7 @@ imageCredit: "Фото: Maurice/Flickr/CC-BY-NC-SA 2.0."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oh9ljhul25jj00ghucxn.jpg" "Nieuwjaarsduik." >}}
+![Nieuwjaarsduik.](https://res.cloudinary.com/yktoo/image/upload/blog/oh9ljhul25jj00ghucxn.jpg)
 
 Событие прошло в целом без происшествий (о последствиях в виде простуды и насморка, полагаю, станет известно позже).
 
@@ -33,16 +33,16 @@ imageCredit: "Фото: Maurice/Flickr/CC-BY-NC-SA 2.0."
 
 Самый крупный забег состоялся, как обычно, в Схевенингене — прибрежном районе Гааги, где в Северное море забежали **10 000** ~~безумцев~~ смельчаков. Температура воздуха около **3 °C**, воды — **4 °C**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dhxdql0zldpbzsfnpkxo.jpg" "Ныряние в Схевенингене." >}}
+![Ныряние в Схевенингене.](https://res.cloudinary.com/yktoo/image/upload/blog/dhxdql0zldpbzsfnpkxo.jpg)
 
 Участие в мероприятии стоило **€ 3**, из которых организаторы перечисляют один евро в фонд {{< fl "Stichting Vaarwens" >}}, организующий экскурсии для смертельно больных людей.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702139998/blog/g7lqkatxejjwnyetww3u.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702139998/blog/g7lqkatxejjwnyetww3u.png)
 
 ## Голое ныряние
 
 Для эстетов был также доступен вариант забега в воду [голышом](https://www.natuurlijknfn.nl/blote-nieuwjaarsduik/), хотя такой массовости здесь по понятным причинам не наблюдалось.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mb2shdm00dhhbpoflwb8.jpg" "Фото Natuurlijk NFN/Facebook." >}}
+![Фото Natuurlijk NFN/Facebook.](https://res.cloudinary.com/yktoo/image/upload/blog/mb2shdm00dhhbpoflwb8.jpg)
 
 Традиция забега в воду **1** января ведёт свою историю с **1965** года, и за всё время мероприятие отменялось лишь однажды, в **2007** году, когда низкая температура воды и сильное течение сделали его слишком опасным.

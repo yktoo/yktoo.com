@@ -26,7 +26,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/q0anpm81ueowonsz2wnh.
 
 Потом написала: а можно, я вам пришлю запрос на верификацию от {{< fl "Marktplaats" >}}, чтобы удостовериться, что это точно вы? Для этого нужно всего лишь перевести **€ 0,01** якобы через официальный сервис.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xbdvxl4xg7ivmhb0nssc.jpg" "Фрагмент нашей беесды в WhatsApp." >}}
+![Фрагмент нашей беесды в WhatsApp.](https://res.cloudinary.com/yktoo/image/upload/blog/xbdvxl4xg7ivmhb0nssc.jpg)
 
 После чего присылает линк следующего вида: `https://mp-idealoversteken.nl/pay/6069eb4601d50nyd67vdn778ndh4267hsbtt86Fr`.
 
@@ -34,7 +34,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/q0anpm81ueowonsz2wnh.
 
 При открытии ссылки видим страницу в дизайне самого {{< fl "marktplaats.nl" >}} 
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q0anpm81ueowonsz2wnh.png" "Страница mp-idealoversteken.nl" >}}
+![Страница mp-idealoversteken.nl](https://res.cloudinary.com/yktoo/image/upload/blog/q0anpm81ueowonsz2wnh.png)
 
 Что характерно, при попытке захода на сам сайт, в его корень, тебя просто перенаправляет на {{< fl "google.nl" >}}, то есть нужно иметь конкретный линк с идентификатором, чтобы эту страницу увидеть.
 
@@ -42,11 +42,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/q0anpm81ueowonsz2wnh.
 
 Дальше нужно выбрать свой банк, после чего попадаешь на страницу логина, тщательно копирующую соответствующую настоящую страницу. Вот, например, страница {{< fl "ABN Amro" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ne2yoe5ylvsktiizl2qh.png" "Фейковая страница логина ABN Amro." >}}
+![Фейковая страница логина ABN Amro.](https://res.cloudinary.com/yktoo/image/upload/blog/ne2yoe5ylvsktiizl2qh.png)
 
 А вот — {{< fl "ING" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/miwgpnwwdymejhqqpfrm.png" "Фишинговая страница логина ING." >}}
+![Фишинговая страница логина ING.](https://res.cloudinary.com/yktoo/image/upload/blog/miwgpnwwdymejhqqpfrm.png)
 
 Обе, как можно заметить, на том же самом домене `mp-idealoversteken.nl`. Что произойдёт после попытки залогиниться, догадаться нетрудно. Мошенники получат ваши логины-пароли и, вероятнее всего, даже код для двухфакторной аутентификации (она в Нидерландах обязательна для всех финансовых приложений).
 
@@ -60,7 +60,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/q0anpm81ueowonsz2wnh.
 
 Сразу же написал письмо на `verdacht@marktplaats.nl`, приложил скриншоты, а также в {{< fl "Namecheap" >}}, который значился регистратором домена — эти ребята оказались молодцами и тут же его прикрыли, сейчас он уже недоступен:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ziln5rfxs2n6uecd1b6u.png" "Данные WhoIs." >}}
+![Данные WhoIs.](https://res.cloudinary.com/yktoo/image/upload/blog/ziln5rfxs2n6uecd1b6u.png)
 
 ## Правила цифровой гигиены
 

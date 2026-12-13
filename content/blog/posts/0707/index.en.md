@@ -24,9 +24,14 @@ Because of the COVID-19 outbreak it isn't that crowded outside even though the w
 
 And a few more photos of our Dutch spring:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qlxdusbx4lqfhs2d86sb.jpg" "The Duurstede Castle." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jqh4ard6nqgedtwmumbk.jpg" "Spring in Houten." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ziebwllereltwi2ssexv.jpg" "Spring in Houten." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v1oxgpnman6jeb7gwxgr.jpg" "Spring in Houten." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/szozv8wluefthakqisvk.jpg" "Spring in Houten." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bgtsvc6zietaofcxaooq.jpg" "Three friends." >}}
+![The Duurstede Castle.](https://res.cloudinary.com/yktoo/image/upload/blog/qlxdusbx4lqfhs2d86sb.jpg)
+
+![Spring in Houten.](https://res.cloudinary.com/yktoo/image/upload/blog/jqh4ard6nqgedtwmumbk.jpg)
+
+![Spring in Houten.](https://res.cloudinary.com/yktoo/image/upload/blog/ziebwllereltwi2ssexv.jpg)
+
+![Spring in Houten.](https://res.cloudinary.com/yktoo/image/upload/blog/v1oxgpnman6jeb7gwxgr.jpg)
+
+![Spring in Houten.](https://res.cloudinary.com/yktoo/image/upload/blog/szozv8wluefthakqisvk.jpg)
+
+![Three friends.](https://res.cloudinary.com/yktoo/image/upload/blog/bgtsvc6zietaofcxaooq.jpg)

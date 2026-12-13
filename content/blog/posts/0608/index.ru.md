@@ -26,11 +26,11 @@ imageCredit: "Фото: @s_b_snark/Twitter."
 
 Во многих местах повалены деревья, с домов сорвало крыши.  
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/phwqdvxjq0n4e2kafdoz.jpg" "Кадр из видео Omroep Brabant." >}}
+![Кадр из видео Omroep Brabant.](https://res.cloudinary.com/yktoo/image/upload/blog/phwqdvxjq0n4e2kafdoz.jpg)
 
 В Гааге одно из деревьев [упало](https://nos.nl/artikel/2322294-ciara-trekt-weg-problemen-verwacht-in-ochtendspits.html) прямо на проезжающую машину, к счастью, никто не пострадал.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bkc7oeenxds1x20mvbax.jpg" "Упавшее на машину дерево. Фото: Regio15." >}}
+![Упавшее на машину дерево. Фото: Regio15.](https://res.cloudinary.com/yktoo/image/upload/blog/bkc7oeenxds1x20mvbax.jpg)
 
 В Роттердаме ослабло крепление крыши многоквартирного дома, жильцов эвакуировали, им пришлось провести ночь в гостинице или у родственников.
 
@@ -42,15 +42,15 @@ imageCredit: "Фото: @s_b_snark/Twitter."
 
 В аэропорту Схипхол было отменено около двухсот рейсов, самолёты испытывали большие сложности при посадке.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hxcrziubipbrosaugmmh.jpg" "Садящийся самолёт в Схипхоле во время урагана. Кадр из видео." >}}
+![Садящийся самолёт в Схипхоле во время урагана. Кадр из видео.](https://res.cloudinary.com/yktoo/image/upload/blog/hxcrziubipbrosaugmmh.jpg)
 
 Рейс {{< fl "Air Europa" >}} из Мадрида с тремястами пассажирами на борту трижды [пытался](https://nos.nl/artikel/2322344-vliegtuig-kon-niet-landen-door-storm-mensen-in-paniek-en-alles-klapperde.html) совершить посадку и в итоге вернулся обратно в Мадрид. У многих от происходящего сдали нервы, на видео слышно чей-то истеричный крик:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702140344/blog/nj89syjyhbmcfowhdmw9.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702140344/blog/nj89syjyhbmcfowhdmw9.png)
 
 У корабля ВМС Нидерландов, стоящего на якоре в районе Плимута, порвалась якорная цепь:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702140344/blog/e7vggrkoar1vceevpoly.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702140344/blog/e7vggrkoar1vceevpoly.png)
 
 Страховые компании сообщают о сотнях заявлений об ущербе от Киары.
 

@@ -21,7 +21,7 @@ imageCredit: "Фото: Hugo de Jonge/Twitter."
 
 Вчера об этом сообщил новый министр здравоохранения {{< fl "Hugo de Jonge" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702141975/blog/qxorupfobb9pavz5idu8.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702141975/blog/qxorupfobb9pavz5idu8.png)
 
 ## На всю страну
 
@@ -31,7 +31,7 @@ imageCredit: "Фото: Hugo de Jonge/Twitter."
 
 Больницы в Брабанте уже три дня назад [били](https://nos.nl/artikel/2327776-brabantse-ziekenhuizen-we-gaan-plat-en-hebben-hulp-nodig.html) тревогу в связи с нехваткой мест. В минувшие выходные более сотни пациентов были перемещены в другие больницы, в основном, в северные провинции, где процент заражения коронавирусом намного ниже.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hwounaqvgwlxb4ymvpxi.jpg" "Рост количества пациентов в брабантских больницах. Кадр из видео NOS." >}}
+![Рост количества пациентов в брабантских больницах. Кадр из видео NOS.](https://res.cloudinary.com/yktoo/image/upload/blog/hwounaqvgwlxb4ymvpxi.jpg)
 
 ## Отели
 

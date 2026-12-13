@@ -27,7 +27,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ezmrmtqnbozupd0hgzfv.
 
 Первое слушание по процессу {{< fl "MH17" >}} состоится **9** марта {{< year 2020 "этого" >}} года в особо охраняемом суде в Схипхоле. Повестки обвиняемым были направлены на адреса, известные нидерландской прокуратуре, но о фактическом проживании их по этим адресам ничего не известно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ezmrmtqnbozupd0hgzfv.jpg" "Монумент памяти жертвам крушения MH17 в Vijfhuizen." >}}
+![Монумент памяти жертвам крушения MH17 в Vijfhuizen.](https://res.cloudinary.com/yktoo/image/upload/blog/ezmrmtqnbozupd0hgzfv.jpg)
 
 ## Харченко
 

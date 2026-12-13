@@ -19,7 +19,7 @@ places:
 
 5 мая минувшего года, в светлый [праздник](0052) Дня освобождения, меня освободили от моего бумажника (а его, соответственно, от меня). Кража случилась в славном, в общем-то, городе Утрехте, на железнодорожном вокзале, в китайской забегаловке под названием [Charlie Chiu's](http://www.charliechiu.nl/), где мы решили остановиться пообедать перед долгим и изнурительным шоппингом.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8qfyhujyprxe0355.jpg" "Картинка с members.virtualtourist.com." >}}
+![Картинка с members.virtualtourist.com.](https://res.cloudinary.com/yktoo/image/upload/blog/8qfyhujyprxe0355.jpg)
 
 <!--more-->
 
@@ -37,13 +37,13 @@ places:
 
 Получив бумажку с адресом, мы направились на поиски. Полицейский участок находится в неприметном здании на Kroonstraat, пешком минутах в десяти от вокзала:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6zemyvkov0ye3327.jpg" "Взято с Google Street View." >}}
+![Взято с Google Street View.](https://res.cloudinary.com/yktoo/image/upload/blog/6zemyvkov0ye3327.jpg)
 
 В фойе ожидала своей очереди ещё одна жертва легкомыслия со сходным сюжетом: у парня тоже вытащили бумажник с документами, но из велосипедной сумки где-то в переходе.
 
 Тётенька-дежурный офицер провела нас в свой кабинет и начала составлять протокол, по-голландски {{< fl "Proces-verbaal" >}}, записывая все подробности.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s7g7vj0fy4y31212.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/s7g7vj0fy4y31212.png)
 
 Фиксация подробностей заняла добрый час тётенькиного времени. Надо отметить, что отношение со стороны полицейских исключительно дружелюбное и сочувственное, и при иных обстоятельствах встреча оставила бы приятное впечатление. Офицер сама позвонила в различные службы, чтобы заблокировать все мои пропавшие карточки. Позвонила и в ресторан, попросив проследить за тем, чтобы записи с их камер наблюдения не были затёрты.
 
@@ -76,4 +76,4 @@ places:
 
 А ресторан, кстати, закрыли. Уж не знаю, почему.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uua5mapjduxj2022.jpg" "Картинка с www.winemaps.com." >}}
+![Картинка с [www.winemaps.com](https://www.winemaps.com).](https://res.cloudinary.com/yktoo/image/upload/blog/uua5mapjduxj2022.jpg)

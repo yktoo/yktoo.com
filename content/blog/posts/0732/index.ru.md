@@ -18,7 +18,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/xtpf0skjngjps4okakmk.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xtpf0skjngjps4okakmk.jpg" "Гей-парад в Амстердаме, август 2018 года." >}}
+![Гей-парад в Амстердаме, август 2018 года.](https://res.cloudinary.com/yktoo/image/upload/blog/xtpf0skjngjps4okakmk.jpg)
 
 Парад должен был пройти с **25** июля по **2** августа. В [пресс-релизе](https://pride.amsterdam/wp-content/uploads/2017/05/PRESS-RELEASE-April-16-2020.pdf) организаторы отмечают, что во время коронавирусного кризиса проведение подобного мероприятия не является ни выполнимым, ни разумным.
 

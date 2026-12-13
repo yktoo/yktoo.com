@@ -29,7 +29,7 @@ imageCredit: "Фото: Onno de Bruin."
 
 Поскольку сам магазин [зарегистрирован](https://www.omroepbrabant.nl/nieuws/3177572/Belgische-grens-dwars-door-Zeeman-in-Baarle-Nassau-Ik-kon-geen-herenshirts-meer-kopen) в Нидерландах, он починяется голландским правилам, но бельгийскую его часть пришлось по требованию муниципалитета закрыть: её отгородили от посетителей красно-белой лентой.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/salezrgotgpdexwqi4r9.jpg" "Zeeman в Барле-Нассау. Фото: Onno de Bruin." >}}
+![Zeeman в Барле-Нассау. Фото: Onno de Bruin.](https://res.cloudinary.com/yktoo/image/upload/blog/salezrgotgpdexwqi4r9.jpg)
 
 Один из посетителей, сделавший фото выше, хотел купить пару ночных рубашек, но ему объяснили, что мужская одежда «лежит в Бельгии»:
 

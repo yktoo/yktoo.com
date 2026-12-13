@@ -18,7 +18,7 @@ imageCredit: "Фото: ProRail."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dhrpwym3lgiez7xwgy2a.jpg" "Трещина в рельсе, обнаруженная в ходе инспекции. Фото: ProRail." >}}
+![Трещина в рельсе, обнаруженная в ходе инспекции. Фото: ProRail.](https://res.cloudinary.com/yktoo/image/upload/blog/dhrpwym3lgiez7xwgy2a.jpg)
 
 В связи с этим происшествием пришлось на несколько часов почти полностью остановить движение поездов на довольно оживлённом маршруте {{< fl "Utrecht" >}} — {{< fl "Den Bosch" >}}. Партнёрская компания {{< fl "NS" >}} организовала на период ремонтных работ перевозку автобусами.
 

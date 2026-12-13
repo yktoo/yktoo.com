@@ -47,7 +47,7 @@ series: music
 
 ## Состав
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qectxlcinbpomdeucaam.jpg" "Фото: D.F.A." >}}
+![Фото: D.F.A.](https://res.cloudinary.com/yktoo/image/upload/blog/qectxlcinbpomdeucaam.jpg)
 
 * {{< fl "Alberto DeGrandis" >}} — ударные, вокал
 * {{< fl "Luca Baldassari" >}} — бас

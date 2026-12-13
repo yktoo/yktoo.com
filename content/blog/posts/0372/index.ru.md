@@ -22,7 +22,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/f8ifywom5oeq3296.jpg"
 
 На первом месте в общем рейтинге японская столица **Токио**, на втором **Сингапур**, а на третьем опять же японская **Осака** (главным спонсором рейтинга была японская {{< fl "NEC Corporation" >}}, но это, *конечно же*, простое совпадение).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wuqdo4pa253w1475.png" "Первые 30 строчек рейтинга безопасных городов — Амстердам выделен цветом. Таблица из рейтинга The Economist." >}}
+![Первые 30 строчек рейтинга безопасных городов — Амстердам выделен цветом. Таблица из рейтинга The Economist.](https://res.cloudinary.com/yktoo/image/upload/blog/wuqdo4pa253w1475.png)
 
 ## Основные положения документа
 

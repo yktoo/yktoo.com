@@ -20,7 +20,7 @@ imageCredit: "Кадр из видео NOS."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p4xf6wjr4n1fi9bxgttu.jpg" "Полиция и пожарные в Керкраде. Кадр из видео NOS." >}}
+![Полиция и пожарные в Керкраде. Кадр из видео NOS.](https://res.cloudinary.com/yktoo/image/upload/blog/p4xf6wjr4n1fi9bxgttu.jpg)
 
 Пострадавших от взрывов, к счастью, нет.
 

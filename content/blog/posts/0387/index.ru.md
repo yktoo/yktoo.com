@@ -26,19 +26,19 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/rqshij0es8jq0143.jpg"
 
 Вот, например, график энергии за сегодня. Погода для сентября стоит довольно солнечная, на графике можно видеть, что пик мощности составил **2 141 Вт**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dbrl4wjd8bnq1625.png" "Данные по солнечной энергии за один день." >}}
+![Данные по солнечной энергии за один день.](https://res.cloudinary.com/yktoo/image/upload/blog/dbrl4wjd8bnq1625.png)
 
 Это неплохо, максимальная паспортная мощность моей установки равна **3780 Вт** — но она недостижима в реальных условиях (ниже объясню, почему).
 
 Вот данные за каждый месяц {{< year 2019 "этого" >}} года:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8di5akh4bgt21208.png" "Данные помесячно." >}}
+![Данные помесячно.](https://res.cloudinary.com/yktoo/image/upload/blog/8di5akh4bgt21208.png)
 
 Пик производства электроэнергии закономерно приходится на июнь — **556 кВт·ч** — всё-таки 21 числа летнее солнцестояние. А самый «дохлый» месяц в этом плане — декабрь, в течение которого я сгенерировал лишь **36 кВт·ч**.
 
 И вот, наконец, данные за весь срок использования — с конца июля **2018** года:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hkiwfm0i949y0890.png" "Данные за всё время." >}}
+![Данные за всё время.](https://res.cloudinary.com/yktoo/image/upload/blog/hkiwfm0i949y0890.png)
 
 Всего сгенерировано **4,3 мегаватт-часа** энергии, что в денежном эквиваленте составляет примерно **€ 946** — неплохо для 14 месяцев использования. При стоимости всей установки около **€ 3 600** (без учёта НДС) она должна окупиться примерно за четыре года, после чего будет приносить прибыль. Это всё, разумеется, если погода будет примерно такой же — а последние два лета было довольно солнечно.
 
@@ -70,7 +70,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/rqshij0es8jq0143.jpg"
 
 И действительно, это были 28 плиток, служащие балластом для несущей рамы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/82hxaqee25tl0689.jpg" "Самая тяжёлая посылка на моей памяти." >}}
+![Самая тяжёлая посылка на моей памяти.](https://res.cloudinary.com/yktoo/image/upload/blog/82hxaqee25tl0689.jpg)
 
 Плитки выгрузили во дворе дома, где провели несколько недель в ожидании продолжения.
 
@@ -80,15 +80,15 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/rqshij0es8jq0143.jpg"
 
 Панели всё равно привезли, выгрузили их у меня в саду. Каждая форматом **165 × 99** см и весом около **18** кг.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/y9oog6y62c3j3358.jpg" "Солнечные панели." >}}
+![Солнечные панели.](https://res.cloudinary.com/yktoo/image/upload/blog/y9oog6y62c3j3358.jpg)
 
 Там они и стояли, ждали своей очереди.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yeliesjg4utn0877.jpg" "14 панелей." >}}
+![14 панелей.](https://res.cloudinary.com/yktoo/image/upload/blog/yeliesjg4utn0877.jpg)
 
 Панели из {{< wiki "Поликристаллический_кремний" "ru" "поликристаллического кремния" >}}, тип **JAP60S01-270/SC**; цифра 270 означает пиковую мощность в **270** ватт:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8438w3gawoxs3598.jpg" "Характеристики солнечной панели: тип JAP60S01-270/SC." >}}
+![Характеристики солнечной панели: тип JAP60S01-270/SC.](https://res.cloudinary.com/yktoo/image/upload/blog/8438w3gawoxs3598.jpg)
 
 Сейчас, год спустя, уже в ходу панели на 280 вт.
 
@@ -96,13 +96,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/rqshij0es8jq0143.jpg"
 
 Смонтировали несущую раму и прикрепили к ней мои четырнадцать панелей:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rqshij0es8jq0143.jpg" "Солнечная электростанция в сборе." >}}
+![Солнечная электростанция в сборе.](https://res.cloudinary.com/yktoo/image/upload/blog/rqshij0es8jq0143.jpg)
 
 Система такой конфигурации называется «восток-запад» ([oost-west](https://www.zonnepanelen.net/oost-west-zonnepanelen/)) и является оптимальной для плоской крыши, если не хватает места для ориентации всех панелей на юг — при условии поддержки инвертором, так как у него должно быть две независимых входных группы.
 
 Посередине каждого элемента располагается тот самый балласт в форме плиток. Как мне объяснили, рама просто покоится на крыше без закрепления; если крышу сверлить, возникает риск того, что она станет протекать.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/99ojq6v0vx7w3261.jpg" "Конфигурация «восток-запад»." >}}
+![Конфигурация «восток-запад».](https://res.cloudinary.com/yktoo/image/upload/blog/99ojq6v0vx7w3261.jpg)
 
 Система «восток-запад» на 5-7% менее эффективна, чем конфигурация с панелями «на юг», но зато более компактна.
 
@@ -118,11 +118,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/rqshij0es8jq0143.jpg"
 
 Вот как оно выглядит изнутри:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w9x2y94tkobf0319.jpg" "Отверстие — вид изнутри." >}}
+![Отверстие — вид изнутри.](https://res.cloudinary.com/yktoo/image/upload/blog/w9x2y94tkobf0319.jpg)
 
 А вот что находится снаружи:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jd61kercnw3w1817.jpg" "Отверстие — вид снаружи." >}}
+![Отверстие — вид снаружи.](https://res.cloudinary.com/yktoo/image/upload/blog/jd61kercnw3w1817.jpg)
 
 ## Инвертор
 
@@ -130,7 +130,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/rqshij0es8jq0143.jpg"
 
 Мой экземпляр — это модель {{< fl "Growatt 3600MTL-S" >}}, с двумя независимыми входными группами и максимальной выходной мощностью **3,6 кВт**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/11u544fqvcjh0897.jpg" "Инвертор Growatt 3600MTL-S." >}}
+![Инвертор Growatt 3600MTL-S.](https://res.cloudinary.com/yktoo/image/upload/blog/11u544fqvcjh0897.jpg)
 
 КПД инвертора — **97,9%**, это очень круто.
 
@@ -153,11 +153,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/rqshij0es8jq0143.jpg"
 
 Ну и, разумеется, у {{< fl "Growatt" >}} есть мобильное приложение, в котором можно просматривать примерно те же данные, что и на сайте.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/82c5qk12egnm0154.jpg" "Мобильное приложение Growatt." >}}
+![Мобильное приложение Growatt.](https://res.cloudinary.com/yktoo/image/upload/blog/82c5qk12egnm0154.jpg)
 
 Текущая генерируемая мощность:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9n3mgnaquaoj3532.jpg" "Мобильное приложение Growatt." >}}
+![Мобильное приложение Growatt.](https://res.cloudinary.com/yktoo/image/upload/blog/9n3mgnaquaoj3532.jpg)
 
 ## Ну и?
 

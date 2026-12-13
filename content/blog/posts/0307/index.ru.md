@@ -15,7 +15,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/8qtjm8gvyltq2667.jpg"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8qtjm8gvyltq2667.jpg" "Первая страница моей трудовой истории." >}}
+![Первая страница моей трудовой истории.](https://res.cloudinary.com/yktoo/image/upload/blog/8qtjm8gvyltq2667.jpg)
 
 И если кому-то покажется странным, что самая первая должность студента, к тому же ещё и очного отделения, оказалась «ведущий инженер», могу пояснить, что время было такое: сторож на стройке вполне мог получать зарплату выше профессора университета. Поэтому, чтобы меня, так сказать, завлечь, мой будущий начальник и дал мне самую высокую доступную на тот момент должность в отделе АСУ {{< wiki "Государственная_публичная_научно-техническая_библиотека_СО_РАН" "ru" "ГПНТБ СО РАН" >}}, крупнейшей библиотеке азиатской части страны.
 
@@ -23,4 +23,4 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/8qtjm8gvyltq2667.jpg"
 
 К этой знаменательной дате я подготовил краткое графическое изложение своей профессиональной биографии:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gqdpfub7zg742867.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/gqdpfub7zg742867.png)

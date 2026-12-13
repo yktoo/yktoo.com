@@ -21,7 +21,7 @@ software: docker-indicator
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/raqp0z0dsc0l0578.png" "Икона Docker Indicator." >}}
+![Икона Docker Indicator.](https://res.cloudinary.com/yktoo/image/upload/blog/raqp0z0dsc0l0578.png)
 
 ## Что мы умеем {#features}
 
@@ -33,7 +33,7 @@ software: docker-indicator
 
 Вот как это выглядит:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6hyjhs5ko1970245.png" "Скриншот Docker Indicator 0.1.0." >}}
+![Скриншот Docker Indicator 0.1.0.](https://res.cloudinary.com/yktoo/image/upload/blog/6hyjhs5ko1970245.png)
 
 ## Установка {#install}
 

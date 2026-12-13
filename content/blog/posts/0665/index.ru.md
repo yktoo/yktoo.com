@@ -18,7 +18,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/sj2b1pjcfwiru76lgyvb.
 
 Ассортимент их Интернет-магазина вчетверо шире, чем у его ближайшего конкурента {{< fl "Bol.com" >}}, [утверждает](https://nltimes.nl/2020/03/10/amazon-launches-full-online-store-netherlands) американский онлайн-гигант.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sj2b1pjcfwiru76lgyvb.jpg" "Веб-сайт нидерландского Amazon." >}}
+![Веб-сайт нидерландского Amazon.](https://res.cloudinary.com/yktoo/image/upload/blog/sj2b1pjcfwiru76lgyvb.jpg)
 
 Сайт предлагает бесплатную доставку товаров на дом для заказов от **€ 20**.
 

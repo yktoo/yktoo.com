@@ -98,10 +98,10 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/cuu3jcvgaxq11929.jpg"
 
 Вот эту фишку голландского домостроительства я совершенно не могу просечь. Процентов так с девяносто домов имеют стены разной степени наклонности, а на верхнем, третьем, этаже это практически стандарт. При этом они съедают уйму полезного места да и вообще подавляют.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cuu3jcvgaxq11929.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/cuu3jcvgaxq11929.jpg)
 
 Но есть и некоторое количество домов с плоскими крышами, которые от этого только выигрывают, как во внешнем виде, так и в полезной площади. Зачем скашивать стены — в упор не пойму.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wxaxi51x30ha1353.jpg" "Вот так-то лучше." >}}
+![Вот так-то лучше.](https://res.cloudinary.com/yktoo/image/upload/blog/wxaxi51x30ha1353.jpg)
 
 Пока всё, это были наши основные *охотничьи* критерии. Дальше расскажу об особенностях национальной ипотеки.

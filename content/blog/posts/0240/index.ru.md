@@ -19,7 +19,7 @@ series: beg-to-differ
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jhqcfn9ftecq0705.png" "Пример с одного форума." >}}
+![Пример с одного форума.](https://res.cloudinary.com/yktoo/image/upload/blog/jhqcfn9ftecq0705.png)
 
 Высказываются предположения, что это какие-то буквы, которые неправильно отображаются в нерусской кодовой странице. Или что это означает их вечно нахмуренные брови. Или много подбородков.
 

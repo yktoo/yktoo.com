@@ -25,40 +25,40 @@ Ghent inhabitants are very proud of the fact that their city once (in 2004) [won
 
 {{< fl "Oude Vismijn" >}} where Leie forks:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xkpr64x0y6xm0099.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/xkpr64x0y6xm0099.jpg)
 
 Graslei:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vfvj3bj0giif2499.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vfvj3bj0giif2499.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/djdne2j4s55o0750.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/djdne2j4s55o0750.jpg)
 
 St Michael's Bridge:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ztxivrt0vcw02556.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ztxivrt0vcw02556.jpg)
 
 The Leie river:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/me52kty76ujk2675.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/me52kty76ujk2675.jpg)
 
 Saint Nicholas' Church and the "Giant Wheel":
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/egya1bhx03ma3515.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/egya1bhx03ma3515.jpg)
 
 Christmas market on {{< fl "Korenmarkt" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eocs54104umr3383.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/eocs54104umr3383.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vobwf8nkzxgy2124.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vobwf8nkzxgy2124.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uuh7ns2h7dhl1342.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/uuh7ns2h7dhl1342.jpg)
 
 The belfry of Ghent ({{< fl "Belfort" >}}):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l6opc0da80mv2797.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/l6opc0da80mv2797.jpg)
 
 St Peter's Abbey ([Sint-Pietersabdij](http://www.sintpietersabdijgent.be/)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jo3go4dfo37w2188.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/jo3go4dfo37w2188.jpg)
 
 [The next part](0214) will be about the official Ghent graffiti street.

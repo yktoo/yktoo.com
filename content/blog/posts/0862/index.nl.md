@@ -30,7 +30,7 @@ Op een gegeven moment hield de ontwikkeling van Commento op. Er is geen enkele w
 
 Op een dag voelde ik dat ik het helemaal zat was en besloot ik zelf er een alternatief voor te ontwikkelen (net zoals ik vroeger deed met de [Sound Switcher Indicator](en;/software/sound-switcher-indicator) en [Ymuse](/software/ymuse), wat uiteindelijk een prima oplossing bleek).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1680875488/blog/aymiialjtcr6gxvtlh7d.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1680875488/blog/aymiialjtcr6gxvtlh7d.png)
 
 ## Ontmoet Comentario
 
@@ -52,7 +52,8 @@ Tot aan de laatste [release 2.3.0](https://gitlab.com/comentario/comentario/-/re
 
 Waarin verschilt Comentario van zijn voorganger Commento? Er is uiteraard een enorme lijst van veranderingen als gevolg van de hoeveelheid verricht werk.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1680877677/blog/qyoppijmu3zffyk9usah.png" "De Administratieve UI van Comentario." "border shadow" >}}
+![De Administratieve UI van Comentario.](https://res.cloudinary.com/yktoo/image/upload/v1680877677/blog/qyoppijmu3zffyk9usah.png)
+{.border .shadow}
 
 Op dit moment biedt Comentario minstens dezelfde functionaliteit als Commento, of meer. Hieronder worden enkele noemenswaardige verschillen genoemd:
 

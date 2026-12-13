@@ -17,7 +17,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ifxy8h5p3u732468.png"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ifxy8h5p3u732468.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ifxy8h5p3u732468.png)
 
 Конференция будет проходить в [Postillion Convention Center](https://www.postillionhotels.com/en-gb/conferenties-events/amsterdam) в Амстердаме, язык — английский, моё выступление запланировано на **14:35**. Будете в наших краях и интересуетесь темой — заходите, там помимо этого ещё [много чего](https://whitehallmedia.co.uk/idmeuropesep2018/programme/) будут рассказывать (но не забудьте сначала [зарегистрироваться](https://whitehallmedia.co.uk/idmeuropesep2018/registration)).
 

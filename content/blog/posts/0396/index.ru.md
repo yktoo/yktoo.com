@@ -22,7 +22,7 @@ imageCredit: "Фото: JillWellington."
 
 ## Great tits
 
-{{< imgfig "buurvrouw-wat-een-mooie-koolmezen.png" "Мнение Google Translate." >}}
+![Мнение Google Translate.](buurvrouw-wat-een-mooie-koolmezen.png)
 
 И Гугль совершенно прав. Для тех, кто слишком хорошо знает английский поясню, что:
 
@@ -38,7 +38,7 @@ imageCredit: "Фото: JillWellington."
 
 Вот ещё пример: реклама, шокирующая любого англоязычного человека:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qdmqrl1ufhsm2710.jpg" "Mama, die, die, die…" >}}
+![Mama, die, die, die…](https://res.cloudinary.com/yktoo/image/upload/blog/qdmqrl1ufhsm2710.jpg)
 
 И лишь голландец поймёт, что ребёнок говорит не «мама, умри», а всего лишь: «Мама, эту, эту, эту… Пожалуйста».
 

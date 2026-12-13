@@ -22,7 +22,7 @@ imageCredit: "Фото: politie.nl."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1681065215/blog/yy5tcbxc2tkygjswxijx.jpg" "Одна из операций по задержанию киберпреступников. Фото: politie.nl." >}}
+![Одна из операций по задержанию киберпреступников. Фото: politie.nl.](https://res.cloudinary.com/yktoo/image/upload/v1681065215/blog/yy5tcbxc2tkygjswxijx.jpg)
 
 Сколько точно человек пострадало из этих пятидесяти тысяч, достоверно неизвестно, но только в первый день таких [нашлось](https://yktoo.me/2eiuTa) около шести тысяч.
 
@@ -30,6 +30,7 @@ imageCredit: "Фото: politie.nl."
 
 Нидерландская полиция создала специальный сервис [Check je hack](https://www.politie.nl/informatie/checkjehack.html), на котором можно проверить, не содержится ли ваш емэйл-адрес в списках краденого.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1681066600/blog/jipiweyd6phdclslicvg.png" "Сервис Check je hack." "border shadow" >}}
+![Сервис Check je hack.](https://res.cloudinary.com/yktoo/image/upload/v1681066600/blog/jipiweyd6phdclslicvg.png)
+{.border .shadow}
 
 Именно это я и советую вам сделать: [проверьте](https://www.politie.nl/informatie/checkjehack.html), не взломали ли вас.

@@ -45,7 +45,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/bmo8qd9bgq2fkwgcxxic.
 
 Благодаря участию в проекте {{< fl "Gasunie" >}}, обладающей развитой системой газопроводов, полученный водород может легко быть экспортирован в близлежащие страны Европы. В настоящее время они используются в основном для транспортировки природного газа.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vaacqgdbxadrrndhu2x3.jpg" "«Европейская водородная долина» на базе NortH₂. Кадр из видео проекта." >}}
+![«Европейская водородная долина» на базе NortH₂. Кадр из видео проекта.](https://res.cloudinary.com/yktoo/image/upload/blog/vaacqgdbxadrrndhu2x3.jpg)
 
 Кроме того, в Нидерландах отлично развита логистическая сеть, включающая морские порты и транспортную сеть.
 

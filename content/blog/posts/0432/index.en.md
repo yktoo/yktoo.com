@@ -77,7 +77,7 @@ If you regularly travel with the train, it's likely you'll be better of buying o
 |{{< fl "OV Vrij" >}}      |Free trips in all kinds of public transport (train, bus, tram, metro) nationwide.                                            |**€ 370**           |
 {.table-striped}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wpyw59bv1yu60150.png" "Choice of subscriptions for NS Business Card." >}}
+![Choice of subscriptions for NS Business Card.](https://res.cloudinary.com/yktoo/image/upload/blog/wpyw59bv1yu60150.png)
 
 ### The Traject Vrij subscription
 
@@ -87,7 +87,7 @@ The only exception are long-distance routes where it might be cheaper to purchas
 
 Here's a sample calculation for the route Houten—Amsterdam Central Station:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cmfpu8zxom7r1384.png" "Houten—Amsterdam route subscription." >}}
+![Houten—Amsterdam route subscription.](https://res.cloudinary.com/yktoo/image/upload/blog/cmfpu8zxom7r1384.png)
 
 As you see on the screenshot above, it costs **€ 221** per month. Exactly the same subscription for a private person will cost **€ 301**, which is quite a difference.
 

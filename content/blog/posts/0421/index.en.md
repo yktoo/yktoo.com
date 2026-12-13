@@ -38,7 +38,7 @@ There's also a [snap](https://snapcraft.io/xournalpp) available.
 
 You can use this program as a notepad for drawings and notes, but in my opinion it's **PDF annotation** feature is where it really shines. All you need to do is open a PDF and there you go:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/25bk9kz1ii4s2514.png" "Xournal: annotating PDF has never been simpler." >}}
+![Xournal: annotating PDF has never been simpler.](https://res.cloudinary.com/yktoo/image/upload/blog/25bk9kz1ii4s2514.png)
 
 On the screenshot above, *Xournal* easily manages the **666**-page [WEF report](http://www3.weforum.org/docs/WEF_TheGlobalCompetitivenessReport2019.pdf) without a single hiccup.
 

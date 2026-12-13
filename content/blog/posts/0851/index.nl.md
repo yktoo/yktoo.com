@@ -25,7 +25,7 @@ Eerder is bekend geworden dat Ymuse in Debian Unstable terecht [is gekomen](http
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png" "Ymuse met een licht en donker thema." >}}
+![Ymuse met een licht en donker thema.](https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png)
 
 We verwachten dat [Ymuse](en;/software/ymuse) verschijnt in de komende **Ubuntu 23.04 Lunar Lobster**, die in april {{< yearn 2023 "volgend jaar" >}} wordt gereleased.
 

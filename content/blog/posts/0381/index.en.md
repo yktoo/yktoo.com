@@ -20,7 +20,7 @@ Please meet **[afk.best](https://afk.best/en/)**!
 
 <!--more-->
 
-{{< imgfig "afk.best.en.png" "The afk.best website." >}}
+![The afk.best website.](afk.best.en.png)
 
 You can search abbreviations with or without punctuation, the results will be the same. You can also search the text or the translation.
 

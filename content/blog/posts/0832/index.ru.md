@@ -33,29 +33,29 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ntfuflzi19edrfsgftjg.
 
 Но неделю спустя мне пришёл емэйл от радиостанции, там сообщалось, что я стал победителем, и просили сообщить им свой адрес. Спустя ещё несколько дней пришла коробка, завёрнутая в подарочную бумагу:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yj1ewp30tju1fzd1namn.jpg" "Подарок от NPO Radio 1." >}}
+![Подарок от NPO Radio 1.](https://res.cloudinary.com/yktoo/image/upload/blog/yj1ewp30tju1fzd1namn.jpg)
 
 ## Denver DAB-18
 
 В коробке — {{< fl "DAB+" >}}/{{< fl "FM" >}}-радио {{< fl "Denver DAB-18" >}} (стоит [около €50 на bol.com](https://yktoo.me/jjwNDq)) и поздравительная открытка.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h3n7pedmyv6pmtjprenp.jpg" "Содержимое посылки." >}}
+![Содержимое посылки.](https://res.cloudinary.com/yktoo/image/upload/blog/h3n7pedmyv6pmtjprenp.jpg)
 
 К тому, что голландцы моё имя — {{< fl "Dmitry" >}} — правильно написать не могут и постоянно перевирают, я уже давно привык. Нам главное ехать, а не шашечки.
 
 Радиоприёмник поддерживает и «цифру» {{< fl "DAB+" >}}, и аналоговый {{< fl "FM" >}}, и даже {{< fl "Bluetooth" >}}. В комплекте, помимо инструкции, лишь адаптер питания на **5 В**/**1 А** с круглым штеккером — непонятно только, почему нельзя было использовать обычный {{< fl "Micro USB" >}} или {{< fl "USB Type C" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yid65penjrmoq1nchmud.jpg" "Denver DAB-18: комплект поставки." >}}
+![Denver DAB-18: комплект поставки.](https://res.cloudinary.com/yktoo/image/upload/blog/yid65penjrmoq1nchmud.jpg)
 
 Оформлен девайс в олдскульно-винтажном ретро-стиле, на решётке динамиков большая надпись {{< fl "STEREO" >}} (я, между прочим, помню времена, когда это действительно было круто). Что характерно, корпус у него не «под дерево», а на самом деле деревянный.
 
 На передней панели *аналоговый* регулятор громкости, шесть кнопок, микроскопический двухстрочный монохромный ЖК-дисплей с синей подсветкой и цифровая крутилка для переключения каналов.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ntfuflzi19edrfsgftjg.jpg" "Denver DAB-18 в работе." >}}
+![Denver DAB-18 в работе.](https://res.cloudinary.com/yktoo/image/upload/blog/ntfuflzi19edrfsgftjg.jpg)
 
 Сзади у приёмника телескопическая антенна, батарейный отсек (ему хочется аж **4** штуки батареек типа {{< fl "C" >}}/{{< fl "LR14" >}}), гнездо питания, вход для внешнего источника звука и два порта фазоинверторов (стерео же!). 
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/spswu5f5uvhx7fkbndbm.jpg" "Denver DAB-18: вид сзади." >}}
+![Denver DAB-18: вид сзади.](https://res.cloudinary.com/yktoo/image/upload/blog/spswu5f5uvhx7fkbndbm.jpg)
 
 ## Спецификации
 
@@ -83,4 +83,4 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/ntfuflzi19edrfsgftjg.
 * Также есть будильник, либо издающий звуковой сигнал, либо включающий {{< fl "DAB/FM" >}}-радиостанцию.
 * Стоимость — [около €50 на bol.com](https://yktoo.me/jjwNDq) (или бесплатно при наличии удачи).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eebfawrj0u6hmb6ih6o7.jpg" "Denver DAB-18 в интерьере." >}}
+![Denver DAB-18 в интерьере.](https://res.cloudinary.com/yktoo/image/upload/blog/eebfawrj0u6hmb6ih6o7.jpg)

@@ -22,7 +22,7 @@ Later I checked on the app several times but my number never changed so I forgot
 
 Then, in early december {{< year 2019 "this year" >}} I've been notified that the waiting was over:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gjpzpy02i59yzcki9fbh.png" "Picnic's email." >}}
+![Picnic's email.](https://res.cloudinary.com/yktoo/image/upload/blog/gjpzpy02i59yzcki9fbh.png)
 
 Picnic is in many respects an unusual service, and that's what my narrative will be about.
 
@@ -30,7 +30,7 @@ Picnic is in many respects an unusual service, and that's what my narrative will
 
 [Picnic's website](https://picnic.app/) is limited to general company information and frequently asked questions. Lately they've also added an address checker, which allows one to find out whether they're already delivering groceries to your neighbourhood.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nb7lk82dz4aemh6ojkzz.png" "\"Yes, we deliver in your neighbourhood!\"" >}}
+!["Yes, we deliver in your neighbourhood!"](https://res.cloudinary.com/yktoo/image/upload/blog/nb7lk82dz4aemh6ojkzz.png)
 
 But that's about it. You cannot even register an account there, you're going to need Picnic's mobile app for that.
 
@@ -48,7 +48,7 @@ I've mentioned this when meeting with the company's top a while ago. Everyone di
 
 So here's your chance to see what under all that secrecy veil:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fd3xyfpoqbj4nu0wjzm2.jpg" "Picnic's mobile app." >}}
+![Picnic's mobile app.](https://res.cloudinary.com/yktoo/image/upload/blog/fd3xyfpoqbj4nu0wjzm2.jpg)
 
 In short, my conclusion is Picnic's variety of products is broad enough to render regular grocery shopping unnecessary.
 
@@ -68,7 +68,7 @@ You can order stuff starting at **€ 25**, and this amount already includes d
 
 The supermarket will also charge you **€ 0.35** for plastic bags the products are delivered in (regardless of their number). That's a mandatory EU surcharge, but it will get refunded as soon as you hand the bags back in.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nxmk2fq4zr3wejkyyryx.jpg" "Picnic's product delivery. Photo by Picnic." >}}
+![Picnic's product delivery. Photo by Picnic.](https://res.cloudinary.com/yktoo/image/upload/blog/nxmk2fq4zr3wejkyyryx.jpg)
 
 The same applies to the deposit for glass and plastic bottles ([statiegeld](/glossary/statiegeld)).
 
@@ -84,13 +84,13 @@ This is really cool. It's that {{< wiki "lean manufacturing" >}} principle that 
 
 This is probably the most visible aspect of Picnic: conspicuous electric trucks whizzing by here and there, clean, quiet, and elegant.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pf0hkx3ickwkoripgpvg.jpg" "Picnic's delivery truck. Photo by Picnic." >}}
+![Picnic's delivery truck. Photo by Picnic.](https://res.cloudinary.com/yktoo/image/upload/blog/pf0hkx3ickwkoripgpvg.jpg)
 
 There are about a thousand, and counting, of those driving around in the Netherlands.
 
 My kudos to the company. These trucks are emission-free, they stand out and help to drive down the cost of delivery big time.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mmwsxwvm3ky6bq5s6yt2.jpg" "Picnic's delivery truck. Photo by Picnic." >}}
+![Picnic's delivery truck. Photo by Picnic.](https://res.cloudinary.com/yktoo/image/upload/blog/mmwsxwvm3ky6bq5s6yt2.jpg)
 
 ## Route optimisation
 

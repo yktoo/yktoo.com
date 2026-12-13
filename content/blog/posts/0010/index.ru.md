@@ -16,7 +16,7 @@ places:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/urdewk9iy28v3542.jpg" "Кёукенхоф." >}}
+![Кёукенхоф.](https://res.cloudinary.com/yktoo/image/upload/blog/urdewk9iy28v3542.jpg)
 
 Много фото:
 
@@ -46,4 +46,4 @@ places:
 
 А при виде этого лабиринта мне сразу вспоминаются бессмертные «Трое в лодке, не считая собаки». Стены у него высотой примерно 2,10 м, в центре расположена смотровая площадка, которая позволяет подняться выше уровня стен и осмотреть лабиринт сверху:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k3uxgrab0uk01876.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/k3uxgrab0uk01876.jpg)

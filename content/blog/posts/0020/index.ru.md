@@ -14,7 +14,7 @@ places:
 
 Окончание учебного сезона на айкидо единогласно решено было отметить посещением китайского ресторана со свободной раздачей (то, что у нас принято называть «шведским столом»).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u26vqzng9v5x2310.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/u26vqzng9v5x2310.jpg)
 
 <!--more-->
 

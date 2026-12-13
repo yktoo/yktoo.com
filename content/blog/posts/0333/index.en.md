@@ -21,11 +21,11 @@ In particular, hotkey settings can be found under *Devices* ⇒  *Keyboard*. I'd
 
 Anyway, one thing has been driving me crazy about this Ubuntu version: the excruciatingly slow key autorepeat. It took quite some effort to locate the relevant setting in *Gnome Control Center*. This time around, what is directly related to the keyboard device in my view, Gnome wizards have shoved into *Universal Access*:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gu9yw1wxrl101352.png" "Gnome Universal Access." >}}
+![Gnome Universal Access.](https://res.cloudinary.com/yktoo/image/upload/blog/gu9yw1wxrl101352.png)
 
 Here one has to click the unremarkable bar labelled *Repeat Keys*. One might think that'll turn the value *On* into *Off*, but—surprise!—it brings up the Repeat Keys dialog:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/h4ufx9te7kcm3380.png" "Gnome: Repeat Keys settings." >}}
+![Gnome: Repeat Keys settings.](https://res.cloudinary.com/yktoo/image/upload/blog/h4ufx9te7kcm3380.png)
 
 The problem was, though, that this setting wouldn't visibly change the autorepeat speed, it seemed even it was doing the opposite. Ideas anyone? It took me about a month to figure out what was wrong with this dialog.
 

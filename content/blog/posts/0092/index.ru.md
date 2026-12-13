@@ -15,4 +15,4 @@ places:
 
 Я успешно сгорел на пляже за пару часов.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tt6cu4mjxgzg0765.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/tt6cu4mjxgzg0765.jpg)

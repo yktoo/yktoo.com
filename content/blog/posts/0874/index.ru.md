@@ -17,7 +17,7 @@ imageCredit: "Фото: ❄️♡💛♡❄️ Julita ❄️♡💛♡❄️/Pix
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1684494009/blog/sl25e62iel2cj5hzuax5.jpg" "PET-бутылки. Фото: [pasja1000/Pixabay](https://yktoo.me/pBRao5)." >}}
+![PET-бутылки. Фото: [pasja1000/Pixabay](https://yktoo.me/pBRao5).](https://res.cloudinary.com/yktoo/image/upload/v1684494009/blog/sl25e62iel2cj5hzuax5.jpg)
 
 ## Одноразовый пластик
 
@@ -33,7 +33,7 @@ imageCredit: "Фото: ❄️♡💛♡❄️ Julita ❄️♡💛♡❄️/Pix
 
 С **1** апреля {{< year 2023 "этого" >}} стал обязательным залог (так называемый [statiegeld](/glossary/statiegeld)) за алюминиевые банки для напитков в размере **15** евроцентов. Правило действует на всю металлическую упаковку для напитков размером до трёх литров (то есть включает и небольшие пивные бочонки).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1684495745/blog/skbttbytult7d1cwtqjw.jpg" "Пивные банки. Фото: [suLee/Pixabay](https://yktoo.me/auXhS7)." >}}
+![Пивные банки. Фото: [suLee/Pixabay](https://yktoo.me/auXhS7).](https://res.cloudinary.com/yktoo/image/upload/v1684495745/blog/skbttbytult7d1cwtqjw.jpg)
 
 Как работает {{< fl "statiegeld" >}} в Голландии, я подробно описывал [здесь](0528).
 
@@ -41,7 +41,7 @@ imageCredit: "Фото: ❄️♡💛♡❄️ Julita ❄️♡💛♡❄️/Pix
 
 А с **3** июля **2024** года пластиковые крышечки должны быть прикреплены к бутылкам, чтобы они не выбрасывались отдельно. Примерно так ([видео](https://www.youtube.com/watch?v=qpM_vtXf9k0)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1684496279/blog/g0ijeuvuozryy5o7evuf.webp" "Неотделяемая крышечка. Фото: ©www.nederlandschoon.nl." >}}
+![Неотделяемая крышечка. Фото: ©[www.nederlandschoon.nl](https://www.nederlandschoon.nl).](https://res.cloudinary.com/yktoo/image/upload/v1684496279/blog/g0ijeuvuozryy5o7evuf.webp)
 
 ## Логотип
 

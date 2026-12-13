@@ -18,7 +18,7 @@ imageCredit: "Фото: ©RVD - Z.M. de Koning."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hscvhrwx4shnhim7dc3z.jpg" "Принцесса Амалия в день своего шестнадцатилетия. Фото: ©RVD - Z.M. de Koning." >}}
+![Принцесса Амалия в день своего шестнадцатилетия. Фото: ©RVD - Z.M. de Koning.](https://res.cloudinary.com/yktoo/image/upload/blog/hscvhrwx4shnhim7dc3z.jpg)
 
 ## Конституционная обязанность
 

@@ -6,6 +6,6 @@ tags: ["birthday"]
 image: "https://res.cloudinary.com/yktoo/image/upload/blog/fs82byiznryb2875.png"
 ---
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fs82byiznryb2875.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/fs82byiznryb2875.png)
 
 It seems I've found the answer to the Ultimate Question of Life, the Universe, and Everything.

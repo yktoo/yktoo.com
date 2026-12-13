@@ -21,21 +21,21 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/sph9jjodycp9jbhhwkqe.
 
 Упаковка — типичная для {{< fl "Xiaomi" >}} коробка из белого картона, в данном случае с гордой надписью: «Победитель {{< fl "Red Dot Award" >}} — **2017**».
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tgyfjf3xobt8shgpyloy.jpg" "Отвёртка Xiaomi Wiha в упаковке." >}}
+![Отвёртка Xiaomi Wiha в упаковке.](https://res.cloudinary.com/yktoo/image/upload/blog/tgyfjf3xobt8shgpyloy.jpg)
 
 В коробке — ещё одна коробочка, алюминиевая, прямоугольная, со скруглёнными гранями. Она перетянута бумажной лентой с предупреждениями не использовать отвёртку для работы под напряжением, не давать её детям и не превышать крутящий момент **2 Н·м**, а также с призывом наслаждаться работой.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/enyib3qpd51jr2n7zxe2.jpg" "Алюминиевый бокс с отвёрткой и насадками." >}}
+![Алюминиевый бокс с отвёрткой и насадками.](https://res.cloudinary.com/yktoo/image/upload/blog/enyib3qpd51jr2n7zxe2.jpg)
 
 Довольно необычен способ открывания бокса с насадками: для этого нужно нажать на верхнюю его грань и встроенная пружина вытолкнет пластмассовый держатель из корпуса.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/g5ej7ubslwi8uqyixwfx.jpg" "Приоткрытый бокс." >}}
+![Приоткрытый бокс.](https://res.cloudinary.com/yktoo/image/upload/blog/g5ej7ubslwi8uqyixwfx.jpg)
 
 ## Комплект поставки
 
 После этого он просто вытаскивается из бокса. Вот всё содержимое комплекта — металлическая ручка и **24** бита-насадки:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dclfa4gmjodg9jktdxlr.jpg" "Содержимое комплекта Xiaomi Wiha." >}}
+![Содержимое комплекта Xiaomi Wiha.](https://res.cloudinary.com/yktoo/image/upload/blog/dclfa4gmjodg9jktdxlr.jpg)
 
 На каждой из насадок выгравирован её типоразмер и надпись {{< fl "Wiha" >}}, а удерживаются они на месте с помощью магнитов, и это очень удобно. Бит сам «запрыгивает» на нужное место, если поднести его к держателю.
 
@@ -45,13 +45,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/sph9jjodycp9jbhhwkqe.
 
 У рукоятки три грани, а колпачок на противоположном её конце вращается.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pszabbwqjwk6sdtrkl6q.jpg" "Отвёртка Xiaomi Wiha." >}}
+![Отвёртка Xiaomi Wiha.](https://res.cloudinary.com/yktoo/image/upload/blog/pszabbwqjwk6sdtrkl6q.jpg)
 
 Благодаря трёхгранной форме отвёртка довольно «ухватистая», пользоваться очень удобно.
 
 Широкий ассортимент насадок подходит, например, чтобы [ремонтировать мобильники](0338).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fryw55zkuur85d92lpwo.jpg" "Отвёртка Xiaomi Wiha в работе." >}}
+![Отвёртка Xiaomi Wiha в работе.](https://res.cloudinary.com/yktoo/image/upload/blog/fryw55zkuur85d92lpwo.jpg)
 
 Металл насадок очень прочный, в отличие от многих более дешёвых аналогов.
 

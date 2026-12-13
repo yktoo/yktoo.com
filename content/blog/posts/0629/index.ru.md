@@ -26,7 +26,7 @@ imageCredit: "Фото: Windpark Krammer."
 
 Наиболее уязвимым видом птиц здесь является хищный {{< wiki "орлан-белохвост" >}}, но система распознаёт и другие их виды, такие как колпицы, журавли и белые цапли.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/utcxmcnitmnjvneayljr.jpg" "Орлан-белохвост. Фото: Yathin S Krishnappa/Wikimedia/CC-BY-SA 3.0." >}}
+![Орлан-белохвост. Фото: Yathin S Krishnappa/Wikimedia/CC-BY-SA 3.0.](https://res.cloudinary.com/yktoo/image/upload/blog/utcxmcnitmnjvneayljr.jpg)
 
 Эколог {{< fl "Roland-Jan Buijs" >}}, участвовавший при проектировании парка, рассказывает:
 
@@ -42,7 +42,7 @@ imageCredit: "Фото: Windpark Krammer."
 
 Помимо камер, на ветряках также смонтированы микрофоны, улавливающие ультразвуковые сигналы летучих мышей. Если они в течение часа трижды улавливают ультразвук, то ветрогенератор также останавливается и остаётся в покое, пока в течение пятнадцати минут не будет принято ни одного сигнала.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/unlezdr16fpafvuo8nbx.jpg" "Диспетчерская ветроэлектростанции. Кадр из видео Omroep Zeeland." >}}
+![Диспетчерская ветроэлектростанции. Кадр из видео Omroep Zeeland.](https://res.cloudinary.com/yktoo/image/upload/blog/unlezdr16fpafvuo8nbx.jpg)
 
 Подобные остановки происходят практически ежедневно и обходятся они ветроэлектростанции от **120 000** до **180 000** евро в год, но менеджер проекта {{< fl "Gijs van Hout" >}} считает цену за сохранение природы оправданной.
 
@@ -50,7 +50,7 @@ imageCredit: "Фото: Windpark Krammer."
 
 {{< fl "Krammer" >}} [называет](https://www.windparkkrammer.nl/geschiedenis/) себя «крупнейшей инициативой граждан в Нидерландах». Она является результатом кооперации пяти тысяч участников проектов {{< fl "Zeeuwind" >}} и {{< fl "Deltawind" >}} и состоит из **34** турбин типа {{< fl "Enercon E-115" >}} суммарной мощностью **102 МВт**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rdovg92aqiwmlrytllvn.jpg" "Фото: Windpark Krammer." >}}
+![Фото: Windpark Krammer.](https://res.cloudinary.com/yktoo/image/upload/blog/rdovg92aqiwmlrytllvn.jpg)
 
 Генерируемая ей энергия напрямую используется такими потребителями как {{< fl "DSM" >}}, {{< fl "Google" >}}, {{< fl "Nouryon" >}} и {{< fl "Philips" >}}.
 

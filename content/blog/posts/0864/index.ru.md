@@ -17,11 +17,11 @@ imageCredit: "Фото: Markus Distelrath/Pixabay."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1681390619/blog/t3sgnz9hp31tdkehqwew.jpg" "Фото: [Markus Distelrath/Pixabay](https://pixabay.com/photos/wind-turbines-silhouettes-sunset-2991696/)." >}}
+![Фото: [Markus Distelrath/Pixabay](https://pixabay.com/photos/wind-turbines-silhouettes-sunset-2991696/).](https://res.cloudinary.com/yktoo/image/upload/v1681390619/blog/t3sgnz9hp31tdkehqwew.jpg)
 
 Вот например график [спотовых цен](https://yktoo.me/McFUwW) за сегодня, **13** апреля:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1681391050/blog/e878sm7kjkrqvb7ocxqk.png" "Спотовые цены за 1 кВт·ч электроэнергии (по состоянию на 13 апреля)." >}}
+![Спотовые цены за 1 кВт·ч электроэнергии (по состоянию на 13 апреля).](https://res.cloudinary.com/yktoo/image/upload/v1681391050/blog/e878sm7kjkrqvb7ocxqk.png)
 
 Видно, что в период с **13** до **15** часов цена киловатт-часа (на графике она с учётом НДС) уходила в минус до **-€ 0,06**. Происходит это из-за избытка производимого электричества на рынке — например, когда очень солнечно и ветрено, так что солнечные и ветровые электростанции работают чересчур усердно, а потребление отстаёт. В отдельные моменты — когда ветер слишком сильный — ветрогенераторы даже приходится [останавливать](https://yktoo.me/rEa57t), чтобы их не повредило.
 

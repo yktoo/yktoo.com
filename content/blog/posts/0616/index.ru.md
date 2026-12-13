@@ -20,7 +20,7 @@ imageCredit: "Фото: Javier Carcamo/Flickr/CC-BY-NC-SA 2.0."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/a374cxltjlwrc0dflpnx.svg" "Штрафы за нарушение ПДД в 2019 году." >}}
+![Штрафы за нарушение ПДД в 2019 году.](https://res.cloudinary.com/yktoo/image/upload/blog/a374cxltjlwrc0dflpnx.svg)
 
 При этом чуть более **1 млн** нарушений были совершены иностранцами — в основном, немцами (**39%**), бельгийцами (**28%**) и поляками (**9%**).
 

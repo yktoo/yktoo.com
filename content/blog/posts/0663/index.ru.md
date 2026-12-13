@@ -37,6 +37,6 @@ imageCredit: "Фото: andreas160578/Pixabay."
 
 {{< fl "Solarfields" >}} сообщила о ещё большем [проекте](https://www.solarfields.nl/projecten/biddinghuizen-dorhout-mees/) пиковой мощностью **125 МВт**, готовящемся в Биддингхёйзене (провинция Флеволанд).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i1bptskabobzz7kfk3wd.jpg" "Проект солнечного парка Dorhout Mees – Biddinghuizen. Фото: Solarfields." >}}
+![Проект солнечного парка Dorhout Mees – Biddinghuizen. Фото: Solarfields.](https://res.cloudinary.com/yktoo/image/upload/blog/i1bptskabobzz7kfk3wd.jpg)
 
 Похоже, наряду с [цветочными полями](0080) в Нидерландах скоро появится новый ориентир — поля солнечных панелей.

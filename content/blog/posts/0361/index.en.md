@@ -18,7 +18,7 @@ One of such things happened when I've [made](0357) the [yktoo.com repository](ht
 
 **One minute later**, and I mean it, just a minute after that event I received an alert from Google on my email:
 
-{{< imgfig "google-alert.png" "Google alert regarding the publicly available API key." >}}
+![Google alert regarding the publicly available API key.](google-alert.png)
 
 Google's apprehensions were wrong since the key was never secret anyway. It's always been visible to anyone in the source code of the [Map page](/blog/map), but that never drew the bot's attention.
 

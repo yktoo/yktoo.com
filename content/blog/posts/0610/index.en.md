@@ -27,7 +27,7 @@ So I was brave enough to not get scared off by storm Ciara (but nonetheless happ
 
 The seminar was three hours long, each of the teachers had an hour.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/aikido/qjurutfuvc0rvqgcd7dq.jpg" "Left to right: Jan Thesing, Tom Dijkman, René Habraken." >}}
+![Left to right: Jan Thesing, Tom Dijkman, René Habraken.](https://res.cloudinary.com/yktoo/image/upload/blog/aikido/qjurutfuvc0rvqgcd7dq.jpg)
 
 All three are very experienced, but all three differ in build and in style. I was fascinated to watch those differences during their performances of various techniques.
 
@@ -41,7 +41,7 @@ All three are very experienced, but all three differ in build and in style. I wa
 
 The seminar was held at the {{< fl "SportQube" >}} sport center, very modern and comfortable. The attendance was some fifty people, I think.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/aikido/e4jeh6gkt5zrvonzo0xh.jpg" "Group photo after the seminar. Photo by Tom Dijkman." >}}
+![Group photo after the seminar. Photo by Tom Dijkman.](https://res.cloudinary.com/yktoo/image/upload/blog/aikido/e4jeh6gkt5zrvonzo0xh.jpg)
 
 ## Photos
 

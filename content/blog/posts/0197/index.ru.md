@@ -18,7 +18,7 @@ places:
 
 Но тут подвернулся случай сэкономить трудовую еврокопеечку. В брошюрке с программой [Споффина](0196) обнаружился купон на посещение башни со скидкой: за два евро с полтиной с носа вместо четырёх. Купон был действителен по 31 августа, которое удачно пришлось на субботу. Ну правда, не переплачивать же кучу денег.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ql547j1urvpi1600.jpg" "Фото Pepijntje, via Wikimedia Commons." >}}
+![Фото Pepijntje, via Wikimedia Commons.](https://res.cloudinary.com/yktoo/image/upload/blog/ql547j1urvpi1600.jpg)
 
 <!--more-->
 
@@ -30,55 +30,55 @@ places:
 
 Несмотря на приличные внешние размеры башни, к её вершине ведёт традиционно узкая винтовая лестница из 346 ступенек. На первом «привале» гид попросил присутствующих детей показать, где, по их мнению, мы сейчас находимся:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kwnhtwwxtftn2407.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/kwnhtwwxtftn2407.jpg)
 
 Вид на площадь {{< fl "Lieve Vrouwekerkhof" >}} с первого уровня башни, расположенного примерно в одной трети от её высоты:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4uzysmpwhtnh1546.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/4uzysmpwhtnh1546.jpg)
 
 Видны традиционные террасы ресторанов и ~~куча бездельников~~ расслабляющиеся на солнце амерсфортцы.
 
 Вид на исторический центр, рисунок улиц которого, по словам нашего экскурсовода, практически не изменился за последние несколько сотен лет:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f0qtx0ei7m0x2766.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/f0qtx0ei7m0x2766.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/72dkyaykfnxm1784.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/72dkyaykfnxm1784.jpg)
 
 Но дома, конечно, со временем перестраиваются и обновляются:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5fhzgqajwxap1957.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5fhzgqajwxap1957.jpg)
 
 А вот вид на город вне исторического центра, совершенно другой коленкор:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hqqraqqyvu7o3491.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/hqqraqqyvu7o3491.jpg)
 
 Повсюду на крышах заметны панели солнечных батарей, «зелёная» энергия нынче в тренде. Вот, например, здание муниципалитета:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/56oyc33ezebj1592.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/56oyc33ezebj1592.jpg)
 
 Использование возобновляемых источников энергии активно поддерживается и субсидируется правительством. Многие этим пользуются, предоставляя крыши своих домов в аренду:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xo6qakrxbz5s2187.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/xo6qakrxbz5s2187.jpg)
 
 {{< fl "Westsingel" >}} и вездесущие велосипеды:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/46eglhfhm5390212.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/46eglhfhm5390212.jpg)
 
 Ещё один тренд в одной из самых интернетизированных стран мира — QR-коды, вплоть до экземпляров размером в несколько квадратных метров:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/63uqa9g801dq0268.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/63uqa9g801dq0268.jpg)
 
 Иные используют крыши для более практических целей:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/z8gr8ryxm74j1989.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/z8gr8ryxm74j1989.jpg)
 
 В этот визит нам удалось увидеть работу профессионального карильонера, которых в Нидерландах осталось уже крайне мало. Он играет на особом инструменте под названием {{< wiki "Карильон" "ru" "карильон" >}}, с хроматическим строем, как у фортепиано, но с рычагами вместо клавиш.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vhr7jqtmy9lj3325.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vhr7jqtmy9lj3325.jpg)
 
 Рычаги соединены тягами с языками колоколов:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ahqi9fq1w7i23124.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ahqi9fq1w7i23124.jpg)
 
 Особой гордостью амерсфортской башни Богородицы является наличие двух карильонов: традиционного, построенного в 1664 году с 35 колоколами, и нового, образца 1997 года с 58-ю. Помимо них, здесь есть ещё семь обычных колоколов, итого ровно сто штук.
 
@@ -94,30 +94,30 @@ places:
 
 После этого группа вскарабкалась по винтовой лестнице выше, на второй уровень башни, метрах в семидесяти над грешной землёй.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pk2u4crqds5o3271.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pk2u4crqds5o3271.jpg)
 
 Если отсюда посмотреть на площадь, можно увидеть вымощенные на её брусчатке контуры прежней церкви, к которой в былые времена примыкала башня:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yjd14ba5n7ot3009.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/yjd14ba5n7ot3009.jpg)
 
 В те лихие годы восемнадцатого века церковь использовалась для небогоугодных нужд: в ней располагался пороховой склад и лаборатория по изготовлению гранат. Бог, очевидно, не мог мириться с таким положением вещей, и в 1787 году взрыв в лаборатории унёс жизни семнадцати человек, а также необратимо повредил здание самой церкви. В 1806 г. было решено снести то, что от неё осталось, в целях безопасности — остался только силуэт.
 
 Солнце то выходило, то пряталось за облаками, что бросало на город причудливые тени:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gh4djwu5u1952624.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/gh4djwu5u1952624.jpg)
 
 Ещё немного видов сверху:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s00ncw444gtj2679.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/s00ncw444gtj2679.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qb4eysgaw7fy3070.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/qb4eysgaw7fy3070.jpg)
 
 Пока жизнь в городе кипит, но в пять все магазины закроются, и улицы опустеют до понедельника.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/onhhuyb58wf72859.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/onhhuyb58wf72859.jpg)
 
 Нельзя не упомянуть об ещё одной вещи. В прежние времена башня, благодаря своему центральному расположению и заметности, была началом отсчёта, нулевой точкой голландской кадастровой системы координат ({{< fl "nulpunt Rijksdriehoeskmeting Kadaster" >}}), о чём сообщается на указателе, установленном в полу в центре башни:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/65y5suqi3ygc0065.jpg" "Фото I, Ceinturion, via Wikimedia Commons." >}}
+![Фото I, Ceinturion, via Wikimedia Commons.](https://res.cloudinary.com/yktoo/image/upload/blog/65y5suqi3ygc0065.jpg)
 
 Но необходимость использования отрицательных координат порой приводила к ошибкам, в связи с чем в 1978 году начало координат перенесли на 155 км западнее и на 463 км южнее. Таким образом, нынешние кадастровые координаты башни — X = 155 000, Y = 463 000.

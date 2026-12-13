@@ -22,13 +22,13 @@ imageCredit: "Фото: zukunftssicherer/Pixabay."
 
 Он также утверждает, что многие из действующих в настоящий момент превентивных мер должны сохраняться до тех пор, пока ситуация не будет полностью под контролем, в противном случае нас вновь ждёт рост количества заболевших.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dw6alriuvbzl1fc1w5r7.png" "Последние статданные о коронавирусе в Нидерландах. Источник: RIVM." >}}
+![Последние статданные о коронавирусе в Нидерландах. Источник: RIVM.](https://res.cloudinary.com/yktoo/image/upload/blog/dw6alriuvbzl1fc1w5r7.png)
 
 ## Предсказания
 
 По последнему решению правительства Нидерландов — которое основывается на выводах {{< fl "RIVM" >}} — [правила соблюдения](0709) дистанции, домашней изоляции, запрета работы школ, ресторанов и т.д. были продлены до **28** апреля, но многие ограничения сохранятся и после этой даты.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qogq6kjizn53853fsytz.jpg" "Фото: @VRZHZ/Twitter." >}}
+![Фото: @VRZHZ/Twitter.](https://res.cloudinary.com/yktoo/image/upload/blog/qogq6kjizn53853fsytz.jpg)
 
 В чём различные вирусологи сходятся, так это что никто не способен предсказать развитие ситуации в будущем.
 
@@ -36,7 +36,7 @@ imageCredit: "Фото: zukunftssicherer/Pixabay."
 
 Если такое положение вещей сохранится, то вирус в конечном итоге выродится полностью. Но это происходит, подчёркивает он, исключительно благодаря введённым ограничениям, поэтому в этом вопросе важно идти «до самого конца» — иными словами, до тех пор, пока процесс распространения вируса не станет подконтрольным.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hahtmkghohqyth71fcd7.jpg" "Фото: zukunftssicherer/Pixabay." >}}
+![Фото: zukunftssicherer/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/hahtmkghohqyth71fcd7.jpg)
 
 ## Иммунитет
 

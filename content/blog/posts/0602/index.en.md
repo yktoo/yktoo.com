@@ -48,7 +48,7 @@ I do hope **Ostura** has settled now in terms of the line-up and look forward to
 
 ## Line-up
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dgxonfgsv59giyqucoyq.jpg" "Photo by Ostura." >}}
+![Photo by Ostura.](https://res.cloudinary.com/yktoo/image/upload/blog/dgxonfgsv59giyqucoyq.jpg)
 
 * *Elia Monsef* — vocals
 * *Danny Bou-Maroun* — keyboards, orchestration

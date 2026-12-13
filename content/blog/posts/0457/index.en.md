@@ -64,7 +64,7 @@ The program is extremely simple to use. All you need is to provide a video URL.
 
 For example:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ne9utarozbfbfrlhcdno.gif" "Example of youtube-dl video download." >}}
+![Example of youtube-dl video download.](https://res.cloudinary.com/yktoo/image/upload/blog/ne9utarozbfbfrlhcdno.gif)
 
 In the case you only need the *audio track* you'll have to add `-x`:
 

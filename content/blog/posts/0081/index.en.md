@@ -10,4 +10,4 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/xruub4jyw3sp3121.jpg"
 
 Why is it always like that?
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xruub4jyw3sp3121.jpg" "Poor aliens!" >}}
+![Poor aliens!](https://res.cloudinary.com/yktoo/image/upload/blog/xruub4jyw3sp3121.jpg)

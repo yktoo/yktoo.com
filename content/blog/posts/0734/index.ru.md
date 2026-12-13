@@ -21,7 +21,7 @@ imageCredit: "Фото: politie.nl."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qlgofulkeznvt9xvje3b.jpg" "Полиция возле здания. Фото: politie.nl." >}}
+![Полиция возле здания. Фото: politie.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/qlgofulkeznvt9xvje3b.jpg)
 
 Игроки на турнир в Зандаме съехались со всей страны.
 

@@ -21,7 +21,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/9e7brluw405h3500.jpg"
 
 Его можно вешать на стену или ставить на стол в комплектную подставку.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9e7brluw405h3500.jpg" "Термометр Xiaomi Mijia на стене." >}}
+![Термометр Xiaomi Mijia на стене.](https://res.cloudinary.com/yktoo/image/upload/blog/9e7brluw405h3500.jpg)
 
 Брал, конечно же, [на AliExpress](http://ali.pub/3qdxv7), цена вместе с доставкой **€ 9**.
 
@@ -31,7 +31,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/9e7brluw405h3500.jpg"
 
 Качество сборки, как обычно у {{< fl "Xiaomi" >}}, превосходное. Батарейка **CR2032** под задней крышкой, в комплекте помимо термометра и подставки также идёт двусторонний скотч, которым девайс можно приклеить, а также самоклеящаяся магнитная пластинка — с ней можно его примагнитить, например, к холодильнику.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xsbaocevgeas3079.jpg" "Показания четырёх термометров почти одинаковые." >}}
+![Показания четырёх термометров почти одинаковые.](https://res.cloudinary.com/yktoo/image/upload/blog/xsbaocevgeas3079.jpg)
 
 Показания всех четырёх экземпляров, как видно на фото выше, практически не различаются; обновляются они пару раз в минуту.
 

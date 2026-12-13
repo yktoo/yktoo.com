@@ -27,7 +27,7 @@ imageCredit: "Фото: Michael de Groot/Pixabay."
 
 Все они провели в Нидерландах в общей сложности **124 млн** ночей.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/doyw2xug5fwq4ghc7hzm.svg" "Количество туристов по годам. Источник: CBS." >}}
+![Количество туристов по годам. Источник: CBS.](https://res.cloudinary.com/yktoo/image/upload/blog/doyw2xug5fwq4ghc7hzm.svg)
 
 Наибольших прирост наблюдался в бунгало-парках (**+10,5%**). Хостелы, напротив, не пользовались особой популярностью.
 
@@ -35,10 +35,10 @@ imageCredit: "Фото: Michael de Groot/Pixabay."
 
 В географическом разрезе самыми популярными были провинции Северная Голландия и Северный Брабант:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/u3uzfm1rqt6jvohijzen.svg" "Прирост количества туристов за год по нидерландским провинциям. Источник: CBS." >}}
+![Прирост количества туристов за год по нидерландским провинциям. Источник: CBS.](https://res.cloudinary.com/yktoo/image/upload/blog/u3uzfm1rqt6jvohijzen.svg)
 
 Если же посмотреть по городам, то самыми популярными стали Амстердам (**+9%**) и Утрехт (**+2,3%**):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q3xgrur2fqo2t91qyk6m.svg" "Изменение количества туристов/ночей по городам. Источник: CBS." >}}
+![Изменение количества туристов/ночей по городам. Источник: CBS.](https://res.cloudinary.com/yktoo/image/upload/blog/q3xgrur2fqo2t91qyk6m.svg)
 
 Гаага и Роттердам в {{< yearp 2019 "прошлом" >}} году были менее популярными.

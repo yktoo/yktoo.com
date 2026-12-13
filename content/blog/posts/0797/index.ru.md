@@ -39,7 +39,7 @@ series: once.to
 
 С помощью {{< fl "URL Explorer" >}} это всё теперь как на ладони:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/prtnr42tgnggyvoy5k7n.png" "Результат исследование адреса в URL Explorer." >}}
+![Результат исследование адреса в URL Explorer.](https://res.cloudinary.com/yktoo/image/upload/blog/prtnr42tgnggyvoy5k7n.png)
 
 Красота, правда?
 
@@ -55,11 +55,13 @@ series: once.to
 
 Сначала желаемый букмарклет нужно «установить», перетащив его на панель закладок вашего браузера:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/k8vifalgnslhvbjjlghj.gif" "«Установка» букмарклета в браузере." "border shadow" >}}
+![«Установка» букмарклета в браузере.](https://res.cloudinary.com/yktoo/image/upload/blog/k8vifalgnslhvbjjlghj.gif)
+{.border .shadow}
 
 После этого вы сможете сокращать адрес текущей страницы в один клик:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ndfchsyb7pgpjvhodhrj.gif" "Сокращение URL страницы при помощи букмарклета." "border shadow" >}}
+![Сокращение URL страницы при помощи букмарклета.](https://res.cloudinary.com/yktoo/image/upload/blog/ndfchsyb7pgpjvhodhrj.gif)
+{.border .shadow}
 
 Так же, как и {{< fl "URL Explorer" >}}, букмарклеты бесплатны и доступны всем зарегистрированным пользователям в Центре управления.
 
@@ -76,7 +78,8 @@ series: once.to
 
 Кнопки для расшаривания доступны сразу после сокращения (или в свойствах ссылки):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ossgzgq58lfetnz6jq4a.png" "Результат сокращения URL." "rounded shadow" >}}
+![Результат сокращения URL.](https://res.cloudinary.com/yktoo/image/upload/blog/ossgzgq58lfetnz6jq4a.png)
+{.rounded .shadow}
 
 [QR-код](https://docs.once.to/ru/kb/qr-codes/) и фрагменты для вставки в {{< fl "HTML" >}} и {{< fl "Markdown" >}} доступны, как и прежде, под кнопкой `More` (в русскоязычной версии `Ещё`).
 

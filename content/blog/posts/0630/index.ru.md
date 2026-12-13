@@ -33,7 +33,7 @@ series: music
 
 ## Состав
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bqag8q5l5do3wyorrjkt.jpg" "Фото: Lost in Thought." >}}
+![Фото: Lost in Thought.](https://res.cloudinary.com/yktoo/image/upload/blog/bqag8q5l5do3wyorrjkt.jpg)
 
 * {{< fl "Deane Lazenby" >}} – вокал
 * {{< fl "David Grey" >}} – гитара, бэк-вокал

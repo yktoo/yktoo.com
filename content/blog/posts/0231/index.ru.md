@@ -27,7 +27,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/kong7rdm7e450507.jpg"
 
 Объёма хотелось не меньше, чем было, а именно одного терабайта. Поэтому выбор оказался невелик — **Samsung SSD 840 EVO 1TB**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kong7rdm7e450507.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/kong7rdm7e450507.jpg)
 
 Благо, цены на такие SSD уже упали до разумных величин.
 
@@ -46,7 +46,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/kong7rdm7e450507.jpg"
 
 И вот корпус без защитного стекла:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wvmp7r4qm5h23389.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/wvmp7r4qm5h23389.jpg)
 
 ## 2. Снятие дисплейной матрицы
 
@@ -56,29 +56,29 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/kong7rdm7e450507.jpg"
 
 iMac без дисплея:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v5jty8np50vd1877.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/v5jty8np50vd1877.jpg)
 
 В самом центре мы видим виновника торжества — безвременно почивший **Seagate Barracuda 7200.12**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lrugy90clov00820.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/lrugy90clov00820.jpg)
 
 ## 3. Извлечение жёсткого диска
 
 Смахнув скупую слезу и прочитав короткую отходную молитву, вывинчиваем два верхних винта и вынимаем покойника. Cнизу он вставлен в направляющие, поэтому из них его просто нужно вынуть. Не забудьте отключить шлейфы данных и питания, а также ещё один — термоинтерфейс, о котором ниже.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i8p9emve10os2463.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/i8p9emve10os2463.jpg)
 
 ## 4. Подготовка кронштейна для крепления SSD
 
 Самсунговский SSD намного меньше стоявшего там прежде монстра. Но нам не потребуются никакие переходники или дополнительные детали, чтобы закрепить его — достаточно просверлить два отверстия ⌀ 3 мм на оригинальной верхней скобе:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/w2airpr85u2l1366.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/w2airpr85u2l1366.jpg)
 
 ## 5. Закрепление SSD в корпусе
 
 Поскольку в SSD нет никаких движущихся частей, а сам он почти ничего не весит, двух винтов более чем достаточно для надёжного крепления:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2qh7flr1iwl00063.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/2qh7flr1iwl00063.jpg)
 
 После этого скоба привинчивается оригинальными винтами на исходное место, и к SSD подключаются шлейфы данных и питания.
 
@@ -92,7 +92,7 @@ iMac без дисплея:
 
 Я же последовал другому, тоже попавшемуся где-то, совету — просто закоротил соответствующие контакты:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bdp35753gnzw0532.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/bdp35753gnzw0532.jpg)
 
 По результатам нескольких месяцев эксплуатации никаких негативных последствий этого варварского решения мной не замечено. Кулер ведёт себя смирно, система вроде тоже не жалуется.
 
@@ -100,7 +100,7 @@ iMac без дисплея:
 
 Воспроизводим шаг №2 в обратном порядке, подключив обратно все коннекторы и закрепив дисплейную матрицу восемью винтами. Если всё сделано правильно, компьютер включится и спросит, как ему теперь жить дальше.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bim5m90lifwv0987.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/bim5m90lifwv0987.jpg)
 
 ## Вместо эпилога
 

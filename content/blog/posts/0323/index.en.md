@@ -24,29 +24,29 @@ This idea was suggested by Slavyan during the [Free Sofia Tour](0322#free-sofia-
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q9pn41ahg3123343.jpg" "Bus Sofia-Plovdiv." >}}
+![Bus Sofia-Plovdiv.](https://res.cloudinary.com/yktoo/image/upload/blog/q9pn41ahg3123343.jpg)
 
 ## European Capital of Culture {#ecc-2019}
 
 {{< wiki "Plovdiv" "en" "Plovdiv" >}} is the second largest Bulgarian city with **370 thousand** people. For some unknown reason it was selected as the {{< wiki "European_Capital_of_Culture" "en" "European Capital of Culture" >}} of 2019, which fills the inhabitants with pride.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8v2f3mgd7vel1117.jpg" "Plovdiv 2019 is the European Capital of Culture." >}}
+![Plovdiv 2019 is the European Capital of Culture.](https://res.cloudinary.com/yktoo/image/upload/blog/8v2f3mgd7vel1117.jpg)
 
 Everywhere in the downtown you see posters reminding passers-by of this big luck of the small Bulgarian city.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/buckiyds8xto1729.jpg" "Plovidv Together 2019." >}}
+![Plovidv Together 2019.](https://res.cloudinary.com/yktoo/image/upload/blog/buckiyds8xto1729.jpg)
 
 These spectacular buildings right next to the city centre make it even more surprising:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gdbp0nmvucq72334.jpg" "Ruins of Plovdiv." >}}
+![Ruins of Plovdiv.](https://res.cloudinary.com/yktoo/image/upload/blog/gdbp0nmvucq72334.jpg)
 
 I do hope these horrific artifacts will be pulled down by 2019.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2tyh2rwgjmht3675.jpg" "Ruins of Plovdiv." >}}
+![Ruins of Plovdiv.](https://res.cloudinary.com/yktoo/image/upload/blog/2tyh2rwgjmht3675.jpg)
 
 These mannequins seemingly tend to run away:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7p4lkkfopv6h0823.jpg" "Runaway mannequins." >}}
+![Runaway mannequins.](https://res.cloudinary.com/yktoo/image/upload/blog/7p4lkkfopv6h0823.jpg)
 
 ## Fountains! {#fountains}
 
@@ -54,15 +54,15 @@ Plovdiv loves fountains, just like [Sofia](0322#fountains-flowers-lions) does.
 
 This large pool is called the Singing Fountains:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/taxplmxckpqn2169.jpg" "The Singing Fountains." >}}
+![The Singing Fountains.](https://res.cloudinary.com/yktoo/image/upload/blog/taxplmxckpqn2169.jpg)
 
 Unfortunately, we couldn't witness them singing as they only operate starting **21:30** and only Thursday till Saturday. But reportedly, it's [beautiful](https://www.youtube.com/watch?v=Tk2kPkW_9ZQ).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hgueulccw6ue2439.jpg" "The Singing Fountains." >}}
+![The Singing Fountains.](https://res.cloudinary.com/yktoo/image/upload/blog/hgueulccw6ue2439.jpg)
 
 Another impressive fountain is located in front of the City-Hall:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7ihuzir7e5152576.jpg" "Fountain before the City-Hall." >}}
+![Fountain before the City-Hall.](https://res.cloudinary.com/yktoo/image/upload/blog/7ihuzir7e5152576.jpg)
 
 ## Free Plovdiv Tour {#free-plovdiv-tour}
 
@@ -70,15 +70,15 @@ We came to the centre with a specific goal in mind. We were told about a free gu
 
 The tour starts at the above fountain, right in front of the City-Hall ({{< fl "Община" >}} in Bulgarian):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ofbktar2zi5j2110.jpg" "Plovdiv City-Hall." >}}
+![Plovdiv City-Hall.](https://res.cloudinary.com/yktoo/image/upload/blog/ofbktar2zi5j2110.jpg)
 
 Our guide was an enthusiast historian and a student [Ilia Iliev](https://www.facebook.com/profile.php?id=100001670580619). Here he is telling us about a mascot of Plovdiv, the feeble-minded yet benevolent Milio ({{< fl "Мильо" >}}), in the old days known to the whole city:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/emdakjoq49vy1585.jpg" "Ilia Iliev." >}}
+![Ilia Iliev.](https://res.cloudinary.com/yktoo/image/upload/blog/emdakjoq49vy1585.jpg)
 
 Milio died from pneumonia in 1984, in poverty, and was commemorated in 2000's with a monument set at the same place he used to sit:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q7l2g03e2fom2354.jpg" "Monument to Milio." >}}
+![Monument to Milio.](https://res.cloudinary.com/yktoo/image/upload/blog/q7l2g03e2fom2354.jpg)
 
 A city legend has it that initially Milio was very clever and could speak languages, but turned mad after "reading too many books."
 
@@ -86,79 +86,79 @@ Curiously, Plovdiv also has some ancient constructions like Sofia, discovered no
 
 One of those constructions is a huge Roman stadium that could accommodate 30 thousand spectators. A scale copy of it is placed at the end of the street:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eyb9i2ln8i8c1922.jpg" "Scale model of the stadium." >}}
+![Scale model of the stadium.](https://res.cloudinary.com/yktoo/image/upload/blog/eyb9i2ln8i8c1922.jpg)
 
 The visible part of the original is limited to its round side, which can be seen via a pit in the street:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/htaxyfu7mpj71918.jpg" "Roman stadium." >}}
+![Roman stadium.](https://res.cloudinary.com/yktoo/image/upload/blog/htaxyfu7mpj71918.jpg)
 
 Straight next to it you can see the {{< wiki "Dzhumaya_Mosque" "en" "Dzhumaya Mosque" >}} built in **1364**, which makes it the oldest mosque in Europe:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eb2r9zlv1dsi3474.jpg" "Dzhumaya Mosque." >}}
+![Dzhumaya Mosque.](https://res.cloudinary.com/yktoo/image/upload/blog/eb2r9zlv1dsi3474.jpg)
 
 Then we were led into the historic part of Plovdiv ({{< fl "Стария Град" >}}, "Old Town").
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/txaeistdigvo1164.jpg" "Free Plovdiv Tour." >}}
+![Free Plovdiv Tour.](https://res.cloudinary.com/yktoo/image/upload/blog/txaeistdigvo1164.jpg)
 
 The tour audience was presented by tourists from all over the world: there were a Turkish couple, a British couple, an Australian, an Argentinian girl living in Spain etc. And, of course, a couple of Russians living in the Netherlands.
 
 Houses here are a mix of styles and epochs.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nbphnxwbeaiv1733.jpg" "The Old Town." >}}
+![The Old Town.](https://res.cloudinary.com/yktoo/image/upload/blog/nbphnxwbeaiv1733.jpg)
 
 The exteriors are beautiful, but I really doubt these houses are comfortable to live in.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4d90hamtfqls0291.jpg" "The Old Town." >}}
+![The Old Town.](https://res.cloudinary.com/yktoo/image/upload/blog/4d90hamtfqls0291.jpg)
 
 A sample of street cabinet graffiti:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dbnbp1xba3i32825.jpg" "Street cabinet." >}}
+![Street cabinet.](https://res.cloudinary.com/yktoo/image/upload/blog/dbnbp1xba3i32825.jpg)
 
 As the temperature climbed up, we started to feel like this:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sz9g3zlc4ehs1932.jpg" "A mood indicator." >}}
+![A mood indicator.](https://res.cloudinary.com/yktoo/image/upload/blog/sz9g3zlc4ehs1932.jpg)
 
 It gets even more "historical" as you move along. I wonder what it feels like to live in such houses and walk such streets:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jno4eef55jf13195.jpg" "The Old Town." >}}
+![The Old Town.](https://res.cloudinary.com/yktoo/image/upload/blog/jno4eef55jf13195.jpg)
 
 Ilia is delivering another story. He's a good narrator, but has a totally different style than Slavyan:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3x6c6z872avx1725.jpg" "Ilia Iliev." >}}
+![Ilia Iliev.](https://res.cloudinary.com/yktoo/image/upload/blog/3x6c6z872avx1725.jpg)
 
 A peculiar feature of old Plovdiv architecture: upper storeys are larger than the ground ones. The main reason for this was cost-saving, because house owners were charged based on the dimensions of the basement:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ggxsvsiktags1602.jpg" "A historical house." >}}
+![A historical house.](https://res.cloudinary.com/yktoo/image/upload/blog/ggxsvsiktags1602.jpg)
 
 The unremarkable house below has hosted the famous French poet {{< wiki "Alphonse_de_Lamartine" "en" "Alphonse de Lamartine" >}} for three days back in 1833, which is noted on a memorial plate on its facade. This was also the reason the house was visited in 1989 by François Mitterrand, then the French President—which there's another memorial plate about:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/srtry2pzu1o23391.jpg" "The house of Lamartine and Mitterrand." >}}
+![The house of Lamartine and Mitterrand.](https://res.cloudinary.com/yktoo/image/upload/blog/srtry2pzu1o23391.jpg)
 
 A large part of the history of Plovdiv is linked to the communist period of Bulgaria, which the population is nowadays hardly fond of.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gilxjs1418wu2019.jpg" "'Plovdiv-Leningrad 1980.'" >}}
+!['Plovdiv-Leningrad 1980.'](https://res.cloudinary.com/yktoo/image/upload/blog/gilxjs1418wu2019.jpg)
 
 Here's a monument to one of the victims of those years, the jazz musician {{< wiki "Александър_Николов" "bg" "Alexander Nikolov" >}} nicknamed {{< fl "Сашо Сладура" >}} (which can be translated as "Sweet Alex"). He was known because of his derision of communists and the regime, and he has paid a heavy price for it. He was sent to a work camp in 1961, where he was humiliated and killed shortly after:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/24ku38wr81qi2456.jpg" "Alexander Nikolov." >}}
+![Alexander Nikolov.](https://res.cloudinary.com/yktoo/image/upload/blog/24ku38wr81qi2456.jpg)
 
 Ilia also told us that the years immediately after the communist regime collapsed have seen a sharp rise of street crime. Back then it was not so uncommon that someone got shot down on the street in broad daylight. Luckily these days are over and it's quite safe there now. Although you still need to be wary of pickpockets.
 
 The Orthodox St Nicholas Church built in 1835:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/00v8xzjj34ld3569.jpg" "St Nicholas Church." >}}
+![St Nicholas Church.](https://res.cloudinary.com/yktoo/image/upload/blog/00v8xzjj34ld3569.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/itw8w9zi172y3068.jpg" "Mitropolit Paisiy street." >}}
+![Mitropolit Paisiy street.](https://res.cloudinary.com/yktoo/image/upload/blog/itw8w9zi172y3068.jpg)
 
 After that we came to the two thousand year old {{< wiki "Plovdiv_Roman_theatre" "en" "Plovdiv Roman Theatre" >}} built in the Roman Empire era.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/yat4cwjqm26p1098.jpg" "Plovdiv Roman Theatre: the entrance." >}}
+![Plovdiv Roman Theatre: the entrance.](https://res.cloudinary.com/yktoo/image/upload/blog/yat4cwjqm26p1098.jpg)
 
 It's amazing that such an ancient construction has been preserved underground, and that it's been successfully dug out in 1970's.
 
 The theatre is a semi-circle with an outer diameter of eighty metres, it can accommodate five to seven thousand spectators, and it's still being used! There's also a motorway right beneath it—you can see it on the photo below:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cfzidoiaw1yf0343.jpg" "Plovdiv Roman Theatre." >}}
+![Plovdiv Roman Theatre.](https://res.cloudinary.com/yktoo/image/upload/blog/cfzidoiaw1yf0343.jpg)
 
 This was the end of our tour, so we turned back to the bus station to return to Sofia.
 
@@ -174,4 +174,4 @@ I also have an idea of snowboarding in the local mountains.
 
 It's time to go back to Amsterdam!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hhthdgiz6ehz2957.jpg" "Flight to Amsterdam." >}}
+![Flight to Amsterdam.](https://res.cloudinary.com/yktoo/image/upload/blog/hhthdgiz6ehz2957.jpg)

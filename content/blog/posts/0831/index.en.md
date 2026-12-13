@@ -27,7 +27,7 @@ Lately, I got curious about manufacturing *flatpak*'s. I've made a couple of *sn
 
 As it turns out, making a `.flatpak` is a bit more straightforward as many routine tasks are automatically taken care of by `flatpak-builder`. At the same time, the documentation on the format is a bit sketchy, so the process involves a bunch of trial-and-error moves from the packager.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/spobjqjbkliyovl7wrav.png" "Ymuse enters Flathub." >}}
+![Ymuse enters Flathub.](https://res.cloudinary.com/yktoo/image/upload/blog/spobjqjbkliyovl7wrav.png)
 
 Anyway, **Ymuse** is now officially [listed on Flathub](https://github.com/flathub/com.yktoo.ymuse) and can be installed with:
 

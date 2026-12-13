@@ -24,7 +24,8 @@ imageCredit: "Фото: Hilary Clark/Pixabay."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682499837/blog/jwhcghezd8bapguzxpqg.jpg" "Письмо из Минобороны Нидерландов." "border shadow" >}}
+![Письмо из Минобороны Нидерландов.](https://res.cloudinary.com/yktoo/image/upload/v1682499837/blog/jwhcghezd8bapguzxpqg.jpg)
+{.border .shadow}
 
 Дальше там говорится:
 

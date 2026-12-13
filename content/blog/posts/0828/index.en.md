@@ -17,14 +17,14 @@ We didn't give her the name. I reckon, the previous owner noted the resemblance 
 
 Cheetah has just turned three. She's pretty calm for a Bengal. She loves sleeping on the windowsill, basking in the sun.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/y0xsurqix0wwtcfwy6se.jpg" "Cheetah." >}}
+![Cheetah.](https://res.cloudinary.com/yktoo/image/upload/blog/y0xsurqix0wwtcfwy6se.jpg)
 
 Or, conversely, in the darkness of the garage.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rsay14fmpldboccxg62p.jpg" "Cheetah." >}}
+![Cheetah.](https://res.cloudinary.com/yktoo/image/upload/blog/rsay14fmpldboccxg62p.jpg)
 
 Having a composed character, Cheetah is nonetheless somewhat willful. Which is what a decent cat is supposed to be.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dmvnazn675zykgcm2zdx.jpg" "Cheetah." >}}
+![Cheetah.](https://res.cloudinary.com/yktoo/image/upload/blog/dmvnazn675zykgcm2zdx.jpg)
 
 Cheetah has only been with us for two weeks, so she is still getting used to her new owners.

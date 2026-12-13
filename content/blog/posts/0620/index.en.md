@@ -37,7 +37,7 @@ The recording had started in **2008** and, like with [Ostura](0602), the progres
 
 All project's members play their instruments at a professional level. They have scored various awards, mainly in the classical and jazz genres.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ylf4ykscx69s6cefjyc5.jpg" "" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ylf4ykscx69s6cefjyc5.jpg)
 
 * *Herbie Langhans* — vocals
 * *Dilenya Mar* — vocals

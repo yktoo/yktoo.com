@@ -28,7 +28,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/jez5wummtohoq8jle3wp.
 
 Новые права выдаются также на **10** лет, и слегка отличаются дизайном — в частности, в них появились {{< fl "QR" >}}-код и круглое прозрачное окошко:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jez5wummtohoq8jle3wp.jpg" "Мои новые водительские права." >}}
+![Мои новые водительские права.](https://res.cloudinary.com/yktoo/image/upload/blog/jez5wummtohoq8jle3wp.jpg)
 
 Также в них есть {{< fl "NFC" >}}-чип, который может считываться, например, тем же самым приложением {{< fl "DigiD" >}} для подтверждения личности.
 

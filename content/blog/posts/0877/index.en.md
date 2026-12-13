@@ -25,7 +25,8 @@ After five months of intense development and **189** commits — which left no s
 
 In this version *nearly everything* is new, even though the look of the app has remained somewhat similar to version **2.x**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1695567045/blog/rdyckksgb6lyymmvqjnl.gif" "Comentario 3.x Administration UI." "border shadow" >}}
+![Comentario 3.x Administration UI.](https://res.cloudinary.com/yktoo/image/upload/v1695567045/blog/rdyckksgb6lyymmvqjnl.gif)
+{.border .shadow}
 
 ### Database structure
 
@@ -50,7 +51,8 @@ The following roles are available:
 * *Commenter* — a user who can write comments;
 * *Read-only* — a user who can only read comments.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1695562983/blog/qiwf5tdw3u7blx7jdinh.png" "User manager page." "border shadow" >}}
+![User manager page.](https://res.cloudinary.com/yktoo/image/upload/v1695562983/blog/qiwf5tdw3u7blx7jdinh.png)
+{.border .shadow}
 
 Next to that, there's the *superuser* privilege, which gives a user administrative rights in the system. Superusers can edit, delete, or ban (also a new feature!) other users.
 
@@ -62,7 +64,8 @@ The former governs database, mail, and external identity provider settings.
 
 The latter allows to edit sign-up and commenting settings. As the name suggests, those can be changed on-the-fly.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1695565324/blog/c0zhs0mforweeoz1tqxd.png" "Dynamic system configuration." "border shadow" >}}
+![Dynamic system configuration.](https://res.cloudinary.com/yktoo/image/upload/v1695565324/blog/c0zhs0mforweeoz1tqxd.png)
+{.border .shadow}
 
 ### Statistics
 
@@ -77,7 +80,8 @@ This data is depersonalised, so it introduces no privacy concerns, and includes:
 * OS name and version;
 * Device type (PC, tablet, mobile phone, TV).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1695568197/blog/f2ynsaagus8veslakeuc.png" "Comentario Dashboard." "border shadow" >}}
+![Comentario Dashboard.](https://res.cloudinary.com/yktoo/image/upload/v1695568197/blog/f2ynsaagus8veslakeuc.png)
+{.border .shadow}
 
 Displaying and slicing-and-dicing of the new data points will be added in future releases.
 

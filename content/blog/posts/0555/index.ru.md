@@ -15,6 +15,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/uevunqmunlkclyb2hxe1.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uevunqmunlkclyb2hxe1.jpg" "Утрехтское утро." >}}
+![Утрехтское утро.](https://res.cloudinary.com/yktoo/image/upload/blog/uevunqmunlkclyb2hxe1.jpg)
 
 Температура сегодня, кстати, **11 °C**. Это точно январь?

@@ -30,13 +30,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/lljbva964mmmot3hwoez.
 
 В настоящий момент мир находится в процессе так называемой «энергетической эволюции» ({{< fl "energy transition" >}}), когда структура генерации, потребления и распределения электрической энергии претерпевает сильные изменения: появляется всё больше промышленных и индивидуальных ветро- и солнечных электростанций, растёт количество электромобилей, теплообменных помп и т.д., в то время как доля традиционных — угольных, газовых, атомных и т.д. — электростанций неуклонно снижается.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oqlmwidbzhlnb07xaua5.jpg" "Солнечная тепловая электростанция. Фото: Christo Ras/Pixabay." >}}
+![Солнечная тепловая электростанция. Фото: Christo Ras/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/oqlmwidbzhlnb07xaua5.jpg)
 
 Возобновляемые источники энергии, при всех их плюсах, обладают одной общей проблемой — непредсказуемостью генерируемой мощности, зависящей от силы ветра или наличия облачности.
 
 Из-за всего вышеперечисленного в электрораспределительных сетях возникают значительные флуктуации: в одни моменты производство энергии может сильно превышать потребление, в другие — едва его покрывать.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gcrftc2tbqp7izhylekt.jpg" "Фото: Mabel Amber/Pixabay." >}}
+![Фото: Mabel Amber/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/gcrftc2tbqp7izhylekt.jpg)
 
 ## Equigy
 
@@ -54,7 +54,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/lljbva964mmmot3hwoez.
 
 Зато в видео не преминули упомянуть о том, что владельцы электромобилей смогут зарабывать на этом деньги — вот это каждому домохозяину близко и понятно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dwazzoomgihgu7zuvjt7.jpg" "Кадр из видео Equigy." >}}
+![Кадр из видео Equigy.](https://res.cloudinary.com/yktoo/image/upload/blog/dwazzoomgihgu7zuvjt7.jpg)
 
 ## Vandebron
 

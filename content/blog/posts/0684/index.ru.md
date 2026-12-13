@@ -37,7 +37,7 @@ imageCredit: "Фото: Darko Stojanovic/Pixabay."
 
 Тем же, у кого есть желание помочь, но отсутствует медицинское образование, предлагается вместо этого зарегистрироваться волонтёром на [NL Voor Elkaar](https://www.nlvoorelkaar.nl/).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jla6qpjyggdiufp1eu0j.jpg" "Веб-сайт NL Voor Elkaar." >}}
+![Веб-сайт NL Voor Elkaar.](https://res.cloudinary.com/yktoo/image/upload/blog/jla6qpjyggdiufp1eu0j.jpg)
 
 ## Сертификация
 

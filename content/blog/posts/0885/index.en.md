@@ -30,7 +30,7 @@ imageCredit: "Image: cybermind."
 
 The time flies like an arrow. Quite unexpectedly, it's an upshot moment again!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1703969714/blog/ebgqjyr8hul6prulfbho.jpg" "Image: cybermind." >}}
+![Image: cybermind.](https://res.cloudinary.com/yktoo/image/upload/v1703969714/blog/ebgqjyr8hul6prulfbho.jpg)
 
 ## War in Ukraine
 
@@ -73,7 +73,7 @@ https://res.cloudinary.com/yktoo/image/upload/v1704016771/blog/bbtql1owpnwumbplj
 
 We spent a weekend in April in the German Essen, taking a stroll along the banks of Ruhr and visiting the Red Dot Design Museum, which offers a great curiosity collection to see.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704018195/blog/up8dcdmkibvvxterqevl.jpg" "Red Dot Design Museum in Essen, Germany." >}}
+![Red Dot Design Museum in Essen, Germany.](https://res.cloudinary.com/yktoo/image/upload/v1704018195/blog/up8dcdmkibvvxterqevl.jpg)
 
 ### Croatia, Bosnia, Montenegro
 
@@ -92,7 +92,7 @@ https://res.cloudinary.com/yktoo/image/upload/v1704018799/blog/fubkovfisu0oyii5y
 
 In June we went — perhaps for the hundredth time — to Frankfurt. Every place is beautiful in June.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704019148/blog/qsbeyjhcqdj25f5nduyr.jpg" "Frankfurt am Main." >}}
+![Frankfurt am Main.](https://res.cloudinary.com/yktoo/image/upload/v1704019148/blog/qsbeyjhcqdj25f5nduyr.jpg)
 
 ### Stockholm
 
@@ -100,7 +100,7 @@ In July, when it's much too hot otherwise, we deliberately fled to the northern 
 
 It proved a great experience, friendly English-speaking people, gorgeous architecture. We looked for the roof hut of Carlsson, a character from every Russian kid's childhood:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704019683/blog/yiuwqqelltrvwj8l32u0.jpg" "Carlsson's hut in Stockholm." >}}
+![Carlsson's hut in Stockholm.](https://res.cloudinary.com/yktoo/image/upload/v1704019683/blog/yiuwqqelltrvwj8l32u0.jpg)
 
 Admired the famous designs of Stockholm Underground:
 
@@ -115,7 +115,7 @@ https://res.cloudinary.com/yktoo/image/upload/v1704019683/blog/mw0hxatdkv22cvwlr
 
 Wandered about the equally famous Public Library:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704019950/blog/lypfgy4hmhk1mmypudfi.jpg" "Stockholm Public Library." >}}
+![Stockholm Public Library.](https://res.cloudinary.com/yktoo/image/upload/v1704019950/blog/lypfgy4hmhk1mmypudfi.jpg)
 
 … and plenty of other places.
 
@@ -123,19 +123,19 @@ Wandered about the equally famous Public Library:
 
 We visited Eindhoven, the birthplace of Philips, for the first time.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704020177/blog/uaumolsqcixzpwr8zk5z.jpg" "Eindhoven." >}}
+![Eindhoven.](https://res.cloudinary.com/yktoo/image/upload/v1704020177/blog/uaumolsqcixzpwr8zk5z.jpg)
 
 ### Valkenburg
 
 Last Christmas we've finally seen the {{< fl "kerststad" >}} ("Christmas town") Valkenburg. It's mostly known for its caves and the "largest underground Christmas market in Europe." It seemed a bit overrated, yet was worth seeing once (but not more): 
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704020609/blog/sw0vqmlb5nel5xrgzjjb.jpg" "Underground Christmas market in Valkenburg." >}}
+![Underground Christmas market in Valkenburg.](https://res.cloudinary.com/yktoo/image/upload/v1704020609/blog/sw0vqmlb5nel5xrgzjjb.jpg)
 
 ### Tenerife
 
 Quite the opposite, we'll be celebrating the upcoming **2024** in the sunny Tenerife (one of the Canary islands), enjoying the air temperatures of **25 °C** (**77 °F**).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704020955/blog/jstgjpnblbafjbjjmjaz.jpg" "Los Gigantes, Tenerife." >}}
+![Los Gigantes, Tenerife.](https://res.cloudinary.com/yktoo/image/upload/v1704020955/blog/jstgjpnblbafjbjjmjaz.jpg)
 
 ## Sport
 
@@ -143,7 +143,7 @@ Quite the opposite, we'll be celebrating the upcoming **2024** in the sunny Tene
 
 On the Fools Day, the **1**<sup>st</sup> of April, I've passed a *sandan* (third dan) Aikido Aikikai exam in Leiden. With my quite moderate pace it took me **18** years to get there (well, COVID-19 was also to blame).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704017554/blog/kxg4hjxud7cjbeuqcyuv.jpg" "After the sandan exam." >}}
+![After the sandan exam.](https://res.cloudinary.com/yktoo/image/upload/v1704017554/blog/kxg4hjxud7cjbeuqcyuv.jpg)
 
 Then something unexpected happened: my sensei had a disagreement with the head of the Dutch Aikikai Foundation, just like it previously [had been](0273) with Joginder's dojo (there's apparently some pattern to it). Because of that I only got my official sandan diploma four months later, also in Leiden.
 
@@ -161,19 +161,20 @@ I keep running regularly all the time, and my yearly mileage is **704 km**. Not
 
 In the beginning of {{< year 2023 "this year" >}} I got so annoyed by Commento's bugs I started a new fork, which I called [Comentario](/software/comentario). In April it's seen its [first public release](0862), which was followed by a few more minor versions. In november an all-new version **3.0.0** was [published](0880).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1700385664/blog/seyqgwcnbnqk44r30lb6.png" "Comentario 3.0 Dashboard." "border shadow" >}}
+![Comentario 3.0 Dashboard.](https://res.cloudinary.com/yktoo/image/upload/v1700385664/blog/seyqgwcnbnqk44r30lb6.png)
+{.border .shadow}
 
 ### Ymuse
 
 [Ymuse](/software/ymuse), a GTK frontend to the [Music Player Daemon](https://www.musicpd.org/), has become [available](0851) in the standard package repositories of Ubuntu **23.04** and Debian Testing. I also released the version [0.22 Xylophone](0878) with support for drag-n-drop and a brand-new icon.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1696435031/blog/kk4yvcrmub7dmqq25tc7.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1696435031/blog/kk4yvcrmub7dmqq25tc7.png)
 
 ### Omgevingswet
 
 Now this is truly professional. And it's not happened just yet, but it will in a moment. January **1**<sup>st</sup> {{< yearn 2024 "next year" >}} a new regulation called [Omgevingswet](https://www.rijksoverheid.nl/onderwerpen/omgevingswet) will come into effect. It will replace **26** other laws that regulate various aspects of the living environment ({{< fl "leefomgeving" >}}): construction, permissions, restrictions etc.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1703974451/blog/an3kunk2gnafwp2vrjlm.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1703974451/blog/an3kunk2gnafwp2vrjlm.png)
 
 The website at [omgevingswet.overheid.nl](https://omgevingswet.overheid.nl/home) is the single entry point for the whole country, and I'm one of those who built it. According to the plan, at **00:00** on January first it'll expose all the new functionality provided in the new regulation 🤞
 
@@ -183,19 +184,19 @@ The website at [omgevingswet.overheid.nl](https://omgevingswet.overheid.nl/home)
 
 Last February we took part in the traditional carnival in the Dutch city of Den Bosch (it gets renamed to {{< fl "Oeteldonk" >}} during the event). It's a lot of fun, even though it's pretty cold. My outfit turned out a bit too popular with the (tipsy) crowd.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704021268/blog/gesogtu7nl3blqwrdyci.jpg" "Oeteldonk carnival." >}}
+![Oeteldonk carnival.](https://res.cloudinary.com/yktoo/image/upload/v1704021268/blog/gesogtu7nl3blqwrdyci.jpg)
 
 ### King's Day
 
 April **27** is the King's Day in Holland. Lots of orange in the streets.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/omynlis1shdvpleh9uz6.jpg" "King's Day 2023." >}}
+![King's Day 2023.](https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/omynlis1shdvpleh9uz6.jpg)
 
 ### Spoffin
 
 August is a high time for festivals, concerts, and the Pride here. There was a new edition of {{< fl "Spoffin" >}}, a street arts festival, held in Amersfoort. Despite the rainy weather and the holiday period the streets were overcrowded.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1704022053/blog/si2jmrl8pl1qgwwaxbkf.jpg" "Spoffin 2023 in Amersfoort." >}}
+![Spoffin 2023 in Amersfoort.](https://res.cloudinary.com/yktoo/image/upload/v1704022053/blog/si2jmrl8pl1qgwwaxbkf.jpg)
 
 ---
 

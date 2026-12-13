@@ -26,15 +26,15 @@ places:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xy78lk9reebq3294.jpg" "Чёрный пояс." >}}
+![Чёрный пояс.](https://res.cloudinary.com/yktoo/image/upload/blog/xy78lk9reebq3294.jpg)
 
 А ровно 11 лет назад, в марте 2005-го, я впервые пришёл в *додзё* сенсея [Рудика Манукяна](http://aikido72.ru/2-uncategorised/30-rudik-manukyan), в ту пору ещё обладателя второго дана Айкидо Айкикай (официальной ветви айкидо, ведущей свою историю от самого {{< wiki "Уэсиба,_Морихэй" "ru" "основателя" >}}). Под его чутким руководством ваш покорный слуга вырос за три года от нуля до второго *кю*, вскоре после чего [отчалил в Нидерланды](0001).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bwvkflda793l1669.jpg" "Рудик Манукян. Фото с сайта aikido72.ru." >}}
+![Рудик Манукян. Фото с сайта aikido72.ru.](https://res.cloudinary.com/yktoo/image/upload/blog/bwvkflda793l1669.jpg)
 
 Вторая часть повествования началась практически сразу же после переезда, когда я в течение пары недель [прошерстил](0011) додзё в округе и в итоге остановился на школе сенсея [Джогиндера Сингха](http://jogindersingh.com/). Уже через год с небольшим, в июне 2009-го, я сдал ему экзамен на первый кю.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cjlif8xx2vk72558.jpg" "Джогиндер Сингх. Фото Else Kramer." >}}
+![Джогиндер Сингх. Фото Else Kramer.](https://res.cloudinary.com/yktoo/image/upload/blog/cjlif8xx2vk72558.jpg)
 
 Тогда казалось, что следующая ступень, — первый дан и чёрный пояс — уже близко. Но сначала ряд личных обстоятельств, а впоследствии разногласия Джогиндера с руководством {{< fl "Dutch Aikikai Foundation" >}} (DAF) и его выход из DAF сделали перспективу их получения довольно призрачной.
 
@@ -46,17 +46,17 @@ places:
 
 И вот, в сентябре 2015-го началась третья часть истории. Я поступил в додзё [Aikido Groene Hart](http://www.aikidogroenehart.net/) под руководством сенсея Петера ван Лира ({{< fl "Peter van Lier" >}}). Петер ведёт занятия в небольшом городке {{< wiki "Вурден" "ru" "Вурден" >}} ({{< fl "Woerden" >}}), что неподалёку от Хаутена; его ученики также ведут тренировки в пяти филиалах школы в нескольких окрестных городах.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/z8kkw4hidijl2609.jpg" "Петер ван Лир. Фото с сайта aikidogroenehart.nl." >}}
+![Петер ван Лир. Фото с сайта aikidogroenehart.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/z8kkw4hidijl2609.jpg)
 
 Удивительно, но факт: в крохотном Вурдене, с его населением втрое меньше Амерсфорта (50 тыс. жителей против 150), занимающихся айкидо в несколько раз больше. Зал додзё тоже намного больше всех прочих, где я занимался, и при этом в нём бывает довольно тесно в отдельные дни.
 
 Начав заниматься у Петера, я посещал ежемесячные семинары по подготовке на шодан («первый дан», *яп.*) в [Aikido Centrum Leiden](http://aikidoleiden.nl/) под руководством его учителя, Марка Йонгстена ({{< fl "Marc Jongsten" >}}), недавно получившего шестой дан.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/1jppng4gqllc2762.jpg" "Марк Йонгстен. Фото с сайта aikidoleiden.nl." >}}
+![Марк Йонгстен. Фото с сайта aikidoleiden.nl.](https://res.cloudinary.com/yktoo/image/upload/blog/1jppng4gqllc2762.jpg)
 
 Он же и принимал у меня экзамен, заключавшийся в демонстрации различных техник айкидо. Как дорогой читатель уже догадался, сдача прошла успешно. В {{< fl "Aikido Groene Hart" >}} теперь ещё один первый дан и ещё один второй. Ещё троим нашим вручили недавно пришедшие из Японии дипломы о сданных в декабре прошлого года экзаменах (два вторых дана и один первый):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dbp6a3rk1wt43354.jpg" "Слева направо, верхний ряд: Bas Smeulders, John de Jong, Edwin van Wolven. Нижний: Martijn Bakker и я." >}}
+![Слева направо, верхний ряд: Bas Smeulders, John de Jong, Edwin van Wolven. Нижний: Martijn Bakker и я.](https://res.cloudinary.com/yktoo/image/upload/blog/dbp6a3rk1wt43354.jpg)
 
 Петер написал об этом событии [небольшой пост](http://www.aikidogroenehart.net/dmitry-en-martijn-slagen-voor-hun-dan-graad/).
 

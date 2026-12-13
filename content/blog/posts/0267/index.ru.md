@@ -27,7 +27,7 @@ places:
 
 {{< wiki "Супергруппа" "ru" "Супергруппа" >}} {{< fl "The Aristocrats" >}} была основана в 2011 году и в прошлом декабре представляла свой третий альбом {{< wiki "Tres_Caballeros" "en" "Tres Caballeros" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f01g409t6sq70951.jpg" "The Aristocrats, слева направо: Guthrie Govan, Marco Minnemann, Bryan Beller." >}}
+![The Aristocrats, слева направо: Guthrie Govan, Marco Minnemann, Bryan Beller.](https://res.cloudinary.com/yktoo/image/upload/blog/f01g409t6sq70951.jpg)
 
 К сожалению, продемонстрировать почтенной публике по этому поводу я мало что могу.
 
@@ -44,7 +44,7 @@ places:
 
 По списку проектов каждого можно оценить их уровень. Наиболее ярким из «Аристократов» является, пожалуй, британский гитарист {{< wiki "Гован,_Гатри" "ru" "Гатри Гован" >}} ({{< wiki "Guthrie_Govan" "en" "Guthrie Govan" >}}) — сказать про которого, что он виртуоз, — всё равно, что ничего не сказать. Это просто нужно слышать (и видеть).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oi4ozx0zjak40989.jpg" "Guthrie Govan." >}}
+![Guthrie Govan.](https://res.cloudinary.com/yktoo/image/upload/blog/oi4ozx0zjak40989.jpg)
 
 Из-за дурацких новых правил «Крестьянского хозяйства» мне удалось записать лишь пару видео посредственного качества.
 

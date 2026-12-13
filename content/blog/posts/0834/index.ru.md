@@ -23,7 +23,7 @@ imageCredit: "Фото: [Dcarrero/Wikimedia/CC-BY-SA 2.1](https://commons.wikime
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/owgxx8op0klxafum9dfw.jpg" "Типовой пожарный извещатель. Фото: [Dcarrero/Wikimedia/CC-BY-SA 2.1](https://commons.wikimedia.org/wiki/File:Smoke_detector_01.jpg)." >}}
+![Типовой пожарный извещатель. Фото: [Dcarrero/Wikimedia/CC-BY-SA 2.1](https://commons.wikimedia.org/wiki/File:Smoke_detector_01.jpg).](https://res.cloudinary.com/yktoo/image/upload/blog/owgxx8op0klxafum9dfw.jpg)
 
 ## Требования
 

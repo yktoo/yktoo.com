@@ -15,7 +15,7 @@ places:
 
 В прошлые выходные (с 16 по 19 мая 2013 г.), как я и [обещал](0183), у нас в Амерсфорте состоялся традиционный ежегодный джазовый фест. Тридцать четвёртый по счёту, если быть точным. Под предводительством небезызвестного Александра Бейтса:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/0o3yv6u8ib7v2787.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/0o3yv6u8ib7v2787.jpg)
 
 <!--more-->
 
@@ -29,17 +29,17 @@ places:
 
 По итогам концерта могу заключить, что оно того определённо стоило: я вообще впервые вот так перед собой видел исполнение фламенко.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xbbph2a7yvc30566.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/xbbph2a7yvc30566.jpg)
 
 Вокалистку зовут довольно непросто: Эрминия Фернандез Кордоба ({{< fl "Erminia Fernández Córdoba" >}}). Она родилась в 1980 году в Аргентине и выросла в Испании (Аликанте). Последние 15 лет живёт в Голландии, исполняя джаз, поп, южноафриканскую музыку и фламенко.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gzlqg8nwtor70995.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/gzlqg8nwtor70995.jpg)
 
 Её муж гитарист Артуро Рамон ([Arturo Ramón](http://www.arturoramon.com/)), несмотря на характерную внешность, родился в 1981 году в Голландии, в городе Гааге. Отец его голландец, а внешностью он обязан матери-испанке. Часто выступает и уже успел записать несколько CD.
 
 Пианист — простой голландский парень Тайс Борстен ({{< fl "Thijs Borsten" >}}) — играет  очень выразительно и свободно. Он — одна из моих находок на этом фестивале, надо будет за ним следить в будущем.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/si9byfa4etuc2289.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/si9byfa4etuc2289.jpg)
 
 Вот одна из видеозаписей с концерта:
 
@@ -59,7 +59,7 @@ places:
 
 [The Nordanians](http://www.nordanians.com/) — группа с забавным звучанием и несколько механичной музыкой.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dmk15d3iombv2496.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/dmk15d3iombv2496.jpg)
 
 Вшестером играют на гитаре, скрипке, виолончели, табле и всякой прочей всячине. Навряд ли можно назвать это джазом. Смотреть забавно, но влюбить меня в себя не смогли. Вот пример:
 
@@ -67,7 +67,7 @@ places:
 
 На фестивале было полным полно детей. Так как джаз им неинтересен, занимались они известно чем.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cgy480n9r08t1045.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/cgy480n9r08t1045.jpg)
 
 ## Анна Кайперс {#anna-cuijpers}
 
@@ -85,7 +85,7 @@ places:
 
 Так назвали толпу знаменитых джазменов, закрывавших фестиваль.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ljb2tcrzrcbx1541.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ljb2tcrzrcbx1541.jpg)
 
 Слева направо с саксофонами наперевес:
 

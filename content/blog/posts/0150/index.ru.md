@@ -21,50 +21,51 @@ places:
 
 В [прошлой серии](0149) мы впервые увидели настоящие горы. Из Пуэрто-де-Могана мы направляемся по {{< fl "C810" >}} дальше, теперь вглубь острова, на север.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/761vs82gd0a83517.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/761vs82gd0a83517.jpg)
 
 <!--more-->
 
 Растительность встречается всё реже, но тем не менее ухитряется расти даже на скалах.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lwdzld9xdj7y0883.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/lwdzld9xdj7y0883.jpg)
 
 До города Могана (к которому относится и прибрежный Пуэрто-де-Моган) ведёт довольно хорошая дорога, хорошо размеченная, хоть местами и узкая. Нужно быть внимательным, порой булыжники нависают прямо над дорогой:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kji7t9tnbzl41282.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/kji7t9tnbzl41282.jpg)
 
 Вот он, этот нахальный привет из миоцена:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q0cjlbtnfkb21441.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/q0cjlbtnfkb21441.jpg)
+
 У нас появилась идея достичь {{< wiki "Pico_de_Las_Nieves" "en" "Pico de Las Nieves" >}} (по-испански «вершина снегов»), высочайшую точку острова (**1 949 м** над уровнем моря), проблема только в том, что не совсем понятно, как туда добираться. Решили, что надо двигаться в сторону Айякаты ({{< fl "Ayacata" >}}), а от неё, по всей видимости, пешком. (Забегая вперёд, могу сообщить, что нас преследовал злой рок — мы не смогли достичь её ни в этот день, ни на следующий.)
 
 Наш отважный «Клио» карабкается всё выше, и выше, и выше, дорога петляет и извивается, всё это отзывается в ушах, которые закладывает.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wvnm9hro8chm0899.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/wvnm9hro8chm0899.jpg)
 
 Вот фрагмент той же дороги, снятый покрупнее:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vzfdgyk1nq4d2709.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vzfdgyk1nq4d2709.jpg)
 
 Мы периодически останавливаемся, чтобы осмотреться и отфотографироваться.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sd9nkpsivlud2573.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/sd9nkpsivlud2573.jpg)
 
 Только когда глушишь мотор, замечаешь, что здесь настолько же тихо, насколько живописно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pzw72vqhnlv11505.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pzw72vqhnlv11505.jpg)
 
 Ветра тут, в отличие от маспаломского побережья, почти нет. Насекомых, по крайней мере в это время, тоже. Только горы, мы и небо.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6e5008ktj7co0220.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/6e5008ktj7co0220.jpg)
 
 Без ветра, кстати, сразу становится жарко.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mbtk8tvgzhra2789.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mbtk8tvgzhra2789.jpg)
 
 Вот мы уже очень высоко, выше почти всех окрестных гор:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fnwd0uke0red0737.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/fnwd0uke0red0737.jpg)
 
 Когда мы преодолели более половины дороги до Айякаты, меня стал беспокоить тот факт, что бензина осталось уже довольно мало. В отличие от Голландии, где машину прокатная контора обычно выдаёт с полным баком, здесь мне дали лишь с одной третью, и сказали вернуть в таком же состоянии. Если индикатор бака показывает лишь две палочки из десяти, а в пределах видимости не то, что заправки, а вообще признаков жизни не видно, поневоле начнёшь тревожиться.
 
@@ -72,11 +73,11 @@ places:
 
 Не оставалось ничего иного, кроме как последовать её совету. Мы вновь повернули на юг, на какую-то узкую просёлочную дорогу, которая местами проходила по краю обрыва и не имела справа вообще никакого ограждения.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/skaiwihkvxbj2008.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/skaiwihkvxbj2008.jpg)
 
 В одном месте я обратил внимание на любопытное сооружение из огромных камней, сложенных пирамидкой:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xm498o7iokk12147.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/xm498o7iokk12147.jpg)
 
 Нижний камень в этой конструкции имеет в длину метра три и наверняка весит несколько тонн. Моё мнение — это баловались строители, когда проводили дорогу.
 
@@ -86,7 +87,7 @@ places:
 
 Аргуинегуин, несмотря на название, — ещё один обычный прибрежный городок. Пляж, пристань — всё как везде.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pnf3of4gwdvl0657.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pnf3of4gwdvl0657.jpg)
 
 ## Лас-Пальмас {#las-palmas}
 
@@ -94,43 +95,43 @@ places:
 
 Город расположен на самом северо-востоке острова, то есть, в верхнем правом его углу, и частично выходит на полуостров под названием {{< fl "Isleta" >}} («островок»). Вот как этот полуостров выглядит с северного побережья:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/7igigz2t81nx0352.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/7igigz2t81nx0352.jpg)
 
 А вот само северное побережье — отвесные скалистые берега выглядят довольно неприветливо:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5dxnx7w5bvdk2044.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/5dxnx7w5bvdk2044.jpg)
 
 Лас-Пальмас оставляет странное ощущение. С одной стороны у него пляж Лас-Кантерас ({{< fl "Playa de Las Canteras" >}}), где тем вечером дул холодный ветер:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ymtqf0gp12b42949.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ymtqf0gp12b42949.jpg)
 
 С другой — панельные многоэтажки, прилепившиеся к горам:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9zzgcrbc7tg90870.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/9zzgcrbc7tg90870.jpg)
 
 Порой вообще кажется, что они возвышаются прямо в океане.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/03yuebpcd7x90155.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/03yuebpcd7x90155.jpg)
 
 Здание гостиницы {{< fl "AC Hotel Gran Canaria" >}} напоминает огромную стопку голандских вафель с сиропом:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ui7qson45xwa1783.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ui7qson45xwa1783.jpg)
 
 Зато светофоры, похоже, проектировали люди с чувством юмора. Пока горит красный, на светофоре горит винтажный человечек из компьютерной игры:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3okmbg9arapa2449.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3okmbg9arapa2449.jpg)
 
 А когда загорается зелёный, он начинает бодро шагать (целиком заснять не получилось, выдержка фотоаппарата оказалась короче времени отрисовки всего кадра):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vbz812rig6dq0908.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/vbz812rig6dq0908.jpg)
 
 В остальном, Лас-Пальмас мне показался каким-то неприветливым, что ли. Вот таким:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/grs32w2fz4a00338.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/grs32w2fz4a00338.jpg)
 
 А ещё мы вдруг наткнулись на некий {{< fl "Intercontinental Rally Challenge" >}}: часть дороги была отгорожена, по эту сторону — толпы зрителей, по ту — бравые раллисты:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/54fydhlr52120790.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/54fydhlr52120790.jpg)
 
 Это {{< fl "@#$%$@$#" >}} ралли ещё перейдёт нам дорогу впоследствии, как раз по пути на {{< fl "Pico de Las Nieves" >}}.
 

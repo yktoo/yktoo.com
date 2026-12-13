@@ -19,13 +19,13 @@ places:
 
 Саксофонист {{< fl "Ben van den Dungen" >}}, внешне сильно напоминающий «лицо кавказской национальности», исполняет джаз уже не одно десятилетие и успел переиграть со множеством музыкантов.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tbx30rg7nzrm1838.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/tbx30rg7nzrm1838.jpg)
 
 <!--more-->
 
 Пианиста зовут просто {{< fl "Stormvogel" >}} («буревестник»), имён басиста и ударника я не запомнил.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9xdlf67bi3pi1977.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/9xdlf67bi3pi1977.jpg)
 
 В этот раз я снял довольно приличное видео со штатива. Заметив мою аппаратуру, Бен подмигнул мне (это есть на видео), а потом подошёл и сказал (точнее, прокричал) мне на ухо, что снимать я его, видите ли, могу, а вот на Ютьюб — ни-ни.
 

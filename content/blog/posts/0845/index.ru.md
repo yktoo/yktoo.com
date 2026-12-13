@@ -16,10 +16,14 @@ places:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ztgnlvkri660n6ckwrlr.jpg" "Закат в Хаутене." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wcyumzpsob0pjxnls7bn.jpg" "Закат в Хаутене." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/z4j2ltf7xgro28jqoucg.jpg" "Закат в Хаутене." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/c8dsx9rm1ces7m4e5svg.jpg" "Закат в Хаутене." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kbiasxc44c76s46lctlu.jpg" "Закат в Хаутене." >}}
+![Закат в Хаутене.](https://res.cloudinary.com/yktoo/image/upload/blog/ztgnlvkri660n6ckwrlr.jpg)
+
+![Закат в Хаутене.](https://res.cloudinary.com/yktoo/image/upload/blog/wcyumzpsob0pjxnls7bn.jpg)
+
+![Закат в Хаутене.](https://res.cloudinary.com/yktoo/image/upload/blog/z4j2ltf7xgro28jqoucg.jpg)
+
+![Закат в Хаутене.](https://res.cloudinary.com/yktoo/image/upload/blog/c8dsx9rm1ces7m4e5svg.jpg)
+
+![Закат в Хаутене.](https://res.cloudinary.com/yktoo/image/upload/blog/kbiasxc44c76s46lctlu.jpg)
 
 

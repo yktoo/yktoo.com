@@ -23,8 +23,10 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/rw76d22ruik51446.jpg"
 
 Пара фото:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rw76d22ruik51446.jpg" "Осень." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v2nfctey08lc2216.jpg" "Осень." >}}
+![Осень.](https://res.cloudinary.com/yktoo/image/upload/blog/rw76d22ruik51446.jpg)
+
+![Осень.](https://res.cloudinary.com/yktoo/image/upload/blog/v2nfctey08lc2216.jpg)
 
 А на некоторых улицах и деревья, и трава пока совсем зелёные, даже и не скажешь, что осень.
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tyvqyma8f2q60384.jpg" "Осень?" >}}
+
+![Осень?](https://res.cloudinary.com/yktoo/image/upload/blog/tyvqyma8f2q60384.jpg)

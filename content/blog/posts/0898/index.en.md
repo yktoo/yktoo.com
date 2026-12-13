@@ -27,7 +27,7 @@ I’m thrilled with the progress (also visible in the photo) — more details be
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1735133535/blog/du7hgu8vaiijik6poern.jpg" "The author in February and December 2024." >}}
+![The author in February and December 2024.](https://res.cloudinary.com/yktoo/image/upload/v1735133535/blog/du7hgu8vaiijik6poern.jpg)
 
 ## A Bit of Theory
 
@@ -43,7 +43,7 @@ Fat in the human body is stored in three main "depots":
 2. **Visceral fat**: Found around internal organs in the abdominal cavity. This is dangerous when excessive, raising inflammatory markers, impairing immunity, causing insulin resistance, and increasing cardiovascular risks. Reducing visceral fat improves overall health.
 3. **Subcutaneous fat**: Found under the skin and the least harmful of the three, though still quite noticeable.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1735137621/blog/xoxsdg8zxnwtm2bbo5ry.jpg" "Visceral and subcutaneous fat in the human body." >}}
+![Visceral and subcutaneous fat in the human body.](https://res.cloudinary.com/yktoo/image/upload/v1735137621/blog/xoxsdg8zxnwtm2bbo5ry.jpg)
 
 ### Losing Weight
 
@@ -75,11 +75,11 @@ Strength training is essential during both phases to preserve muscle mass. Those
 
 Here’s how my weight fluctuated {{< year 2024 "this year" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1735142958/blog/gjlvxsagdjpyxjtn17dl.svg" "My weight in 2024." >}}
+![My weight in 2024.](https://res.cloudinary.com/yktoo/image/upload/v1735142958/blog/gjlvxsagdjpyxjtn17dl.svg)
 
 Initially, I adopted a moderate food restriction approach: eating healthy, minimally processed, fiber-rich foods in moderation. By May, my weight had dropped from **87 kg** to **80 kg**. Then progress stalled.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1735151415/blog/cydk5lnfylecb3k05pbf.jpg" "My progress from February till December 2024." >}}
+![My progress from February till December 2024.](https://res.cloudinary.com/yktoo/image/upload/v1735151415/blog/cydk5lnfylecb3k05pbf.jpg)
 
 ### Counting Calories
 

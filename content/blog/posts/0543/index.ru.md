@@ -28,7 +28,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/qi9gtccxvwh93xw3l9p0.
 
 Лично для меня самым полезным является добавление ещё одной сети, четвёртой по счёту: теперь у {{< fl "Orbi" >}} три обычных сети + одна гостевая:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qi9gtccxvwh93xw3l9p0.png" "Настройки Wireless 3." >}}
+![Настройки Wireless 3.](https://res.cloudinary.com/yktoo/image/upload/blog/qi9gtccxvwh93xw3l9p0.png)
 
 Эта новая сеть, которая в административном интерфейсе получила название {{< fl "Wireless 3" >}}, по идее полагается использовать для всевозможных сующих свой нос в нашу личную жизнь {{< wiki "Интернет_вещей" "ru" "IoT" >}}-устройств. Им можно (и нужно) полностью запретить доступ друг к другу и к локальной сети, оставив лишь выход в Интернет.
 

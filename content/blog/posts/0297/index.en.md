@@ -21,7 +21,7 @@ Five days ago the mighty [Arjen Lucassen](/tags/Arjen-Lucassen) [has announced](
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nvv2nd5qa6ov2356.jpg" "Ayreon Universe. Image source: arjenlucassen.com." >}}
+![Ayreon Universe. Image source: arjenlucassen.com.](https://res.cloudinary.com/yktoo/image/upload/blog/nvv2nd5qa6ov2356.jpg)
 
 He also invited the fans to subscribe to the project's mailing list (something I've failed to spot on time). Those who did would have received a link to pre-sale that would allow them to buy tickets one day earlier.
 
@@ -31,7 +31,7 @@ According to Arjen, both shows (**6000** tickets in total) have been [sold out](
 
 I was to late for the mailing list, but still fortunate enough to have bought a ticket for this additional show. Which, by the way, has been sold out yesterday, too.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5ahz2sj7s7d80068.jpg" "Ayreon Universe: all the tickets gone. Photo from Arjen Lucassen's Facebook page." >}}
+![Ayreon Universe: all the tickets gone. Photo from Arjen Lucassen's Facebook page.](https://res.cloudinary.com/yktoo/image/upload/blog/5ahz2sj7s7d80068.jpg)
 
 So, a total of **9000** tickets was done with in [less than 48 hours](https://www.facebook.com/ArjenLucassenOfficial/videos/10153850665491152/). The shows will take place at [013](http://www.013.nl/), Tilburg.
 

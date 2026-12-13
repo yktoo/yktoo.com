@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1769152585/blog/ewe4h6zjrhvrbt6tro0c.jpg" "Изображение: кибермозг." >}}
+![Изображение: кибермозг.](https://res.cloudinary.com/yktoo/image/upload/v1769152585/blog/ewe4h6zjrhvrbt6tro0c.jpg)
 
 > <i class="fas fa-info-circle"></i> Вы можете подписаться на новости {{< fl "Comentario" >}} в [соответствующем блоге](/series/comentario) или через {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -32,7 +32,8 @@ software: comentario
 
 Любой зарегистрированный пользователь может теперь подписаться на *все новые комментарии на конкретной странице*, отметив соответствующий флажок в Настройках ([#209](https://gitlab.com/comentario/comentario/-/issues/209)):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1769152942/blog/atvxr9rift6pupeknywt.png" "Настройка уведомлений о новых комментах на странице." "border shadow" >}}
+![Настройка уведомлений о новых комментах на странице.](https://res.cloudinary.com/yktoo/image/upload/v1769152942/blog/atvxr9rift6pupeknywt.png)
+{.border .shadow}
 
 Когда он включен, пользователь будет получать емэйл-уведомление всякий раз, когда на данной странице появляется новый комментарий.
 

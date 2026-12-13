@@ -24,57 +24,57 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/r0621fz1crn01701.jpg"
 
 В один из них, [Noppes](http://www.noppeskringloopwinkel.nl) мы зашли по наводке друзей. Когда туда попадаешь, просто глаза разбегаются:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/9qog9qr62u2v3201.jpg" "Kringloopwinkel Noppes в Хаутене." >}}
+![Kringloopwinkel Noppes в Хаутене.](https://res.cloudinary.com/yktoo/image/upload/blog/9qog9qr62u2v3201.jpg)
 
 Мне стало любопытно, я поговорил с сотрудницей магазина. Деньги, вырученные от продажи товаров, идут на оплату аренды, зарплату сотрудников и прочие расходы. Судя по всему, это неплохой бизнес — только у одного этого {{< fl "Noppes" >}} **16** филиалов в разных городах.
 
 Чего здесь только нет! Огромное количество книг, все на голландском, конечно.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4a1woyxt2zoo2440.jpg" "Книги." >}}
+![Книги.](https://res.cloudinary.com/yktoo/image/upload/blog/4a1woyxt2zoo2440.jpg)
 
 Целый стеллаж с настольными играми — вот уж что стоит покупать здесь, а не в магазинах:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tt4hm9cb8zis3487.jpg" "Настольные игры." >}}
+![Настольные игры.](https://res.cloudinary.com/yktoo/image/upload/blog/tt4hm9cb8zis3487.jpg)
 
 Попадаются и совсем новые вещи. Вот, например, фотоальбом в упаковке:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2xndcn3y21ox0688.jpg" "Фотоальбом." >}}
+![Фотоальбом.](https://res.cloudinary.com/yktoo/image/upload/blog/2xndcn3y21ox0688.jpg)
 
 Очень много посуды, какой угодно, включая довольно необычную:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s0048vezrj1o2512.jpg" "Посуда." >}}
+![Посуда.](https://res.cloudinary.com/yktoo/image/upload/blog/s0048vezrj1o2512.jpg)
 
 Электроники не очень много. Допотопный проектор {{< fl "Toshiba" >}} за **€ 35**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3umhbedb3cse3063.jpg" "Проектор Toshiba." >}}
+![Проектор Toshiba.](https://res.cloudinary.com/yktoo/image/upload/blog/3umhbedb3cse3063.jpg)
 
 Пульты какие угодно — в наше время это, конечно, вряд ли кому нужно:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l7ffxm0rex101640.jpg" "Пульты ДУ." >}}
+![Пульты ДУ.](https://res.cloudinary.com/yktoo/image/upload/blog/l7ffxm0rex101640.jpg)
 
 Но есть и настоящие раритеты! Киноаппарат формата {{< fl "Super 8" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/l1bayz54qxsd2483.jpg" "Киноаппарат Super 8." >}}
+![Киноаппарат Super 8.](https://res.cloudinary.com/yktoo/image/upload/blog/l1bayz54qxsd2483.jpg)
 
 Электрическая пишущая машинка {{< fl "Scheidegger" >}}, судя по виду, в отличном состоянии:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tmehgu0skdeo2144.jpg" "Пишущая машинка." >}}
+![Пишущая машинка.](https://res.cloudinary.com/yktoo/image/upload/blog/tmehgu0skdeo2144.jpg)
 
 Плёночный фотоаппарат за **€ 6** (их тут вообще немало):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zjszp96t5cv51220.jpg" "Плёночный фотоаппарат." >}}
+![Плёночный фотоаппарат.](https://res.cloudinary.com/yktoo/image/upload/blog/zjszp96t5cv51220.jpg)
 
 А вот это просто недостижимая мечта моего детства, кассетный плеер {{< fl "Sony Walkman" >}} (всего **€ 1,5**):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kl76ggepgjsd3113.jpg" "Плеер Sony Walkman." >}}
+![Плеер Sony Walkman.](https://res.cloudinary.com/yktoo/image/upload/blog/kl76ggepgjsd3113.jpg)
 
 Изрядная коллекция винила, цены в районе одного-двух евро за штуку:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/r0621fz1crn01701.jpg" "Виниловые пластинки." >}}
+![Виниловые пластинки.](https://res.cloudinary.com/yktoo/image/upload/blog/r0621fz1crn01701.jpg)
 
 Настольный футбол в отличном состоянии, довольно дорогой по местным меркам — **€ 125**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uv6sl1by6bxt0589.jpg" "Фусбол." >}}
+![Фусбол.](https://res.cloudinary.com/yktoo/image/upload/blog/uv6sl1by6bxt0589.jpg)
 
 Желающих сдать в выходной день видимо-невидимо, в магазине целый склад вещей, которые ждут своей очереди быть разобранными и оценёнными. Испорченные предметы не принимаются.
 

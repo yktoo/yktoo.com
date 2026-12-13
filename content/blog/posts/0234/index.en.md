@@ -100,10 +100,10 @@ If your garden is not on the southern, south-eastern or south-western side, it'l
 
 I don't understand why some 90% of Dutch houses have slanting walls. On the top floor it's even a de-facto standard. Apart from the fact they are a waste of space, I find them depressing.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/cuu3jcvgaxq11929.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/cuu3jcvgaxq11929.jpg)
 
 There is a number of houses, though, that have flat roofs and straight walls, which looks much better in my opinion.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wxaxi51x30ha1353.jpg" "I like it this way." >}}
+![I like it this way.](https://res.cloudinary.com/yktoo/image/upload/blog/wxaxi51x30ha1353.jpg)
 
 These were our main *hunting* criteria. I'll follow up with more details on mortgages in the Netherlands.

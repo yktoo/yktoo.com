@@ -28,27 +28,27 @@ Recently I have been able to find a solution to this and make it exactly the way
 
 The solution came from AliExpress in the form of a [long-distance Qi charger](https://www.aliexpress.com/item/1005001530537959.html), priced at about **€ 14** including shipping:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pw1cxsd6hmhkjxuvk59m.jpg" "Long-distance Qi charger." >}}
+![Long-distance Qi charger.](https://res.cloudinary.com/yktoo/image/upload/blog/pw1cxsd6hmhkjxuvk59m.jpg)
 
 The seller claims the charger is able to function over distances of up to **20 mm**, and that indeed seems plausible.
 
 The rest was a matter of implementation. I removed the desktop and placed the wireless transmitter under it, using a couple of rubber pads so that it would gently press against the downside of the desktop:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/i4yubtqk5kwnuyqtimio.jpg" "The Qi charger at its permanent place." >}}
+![The Qi charger at its permanent place.](https://res.cloudinary.com/yktoo/image/upload/blog/i4yubtqk5kwnuyqtimio.jpg)
 
 The charger is then connected to a regular USB adapter:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vdnfqszwgw6ohr8mdqcp.jpg" "The Qi charger with the desktop removed." >}}
+![The Qi charger with the desktop removed.](https://res.cloudinary.com/yktoo/image/upload/blog/vdnfqszwgw6ohr8mdqcp.jpg)
 
 The next step was to replace the desktop and mark the spot where the mobile was to be put, since there was no clue as to where exactly the charger was beneath it.
 
 I used a silver metallic marker to draw two concentric circles right above the central point of the transmitter. Such a mark is both visually pleasing and wipe-resistant:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/iiylxappbe7olo04xzec.jpg" "The phone's landing spot." >}}
+![The phone's landing spot.](https://res.cloudinary.com/yktoo/image/upload/blog/iiylxappbe7olo04xzec.jpg)
 
 And voilà: once you put the phone down on the mark the charging starts. Magic!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/t9weipsstxvqxf9aealx.jpg" "The magical wireless charger." >}}
+![The magical wireless charger.](https://res.cloudinary.com/yktoo/image/upload/blog/t9weipsstxvqxf9aealx.jpg)
 
 The charger proved to work perfectly, it always recognises the phone and charges it fully in a couple of hours. The current drawn from the USB adapter is about **1.5 А**.
 

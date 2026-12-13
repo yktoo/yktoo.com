@@ -17,7 +17,7 @@ imageCredit: "Изображение: [Радио Свобода/Twitter](https:
 
 Сегодняшняя публикация [The Moscow Times](https://yktoo.me/FcCxAp), как мне кажется, многое проясняет.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rdjjzzolmsambs1lik36.jpg" "Путин у психолога. Изображение: [Радио Свобода/Twitter](https://mobile.twitter.com/SvobodaRadio/status/1597892638954655749)." >}}
+![Путин у психолога. Изображение: [Радио Свобода/Twitter](https://mobile.twitter.com/SvobodaRadio/status/1597892638954655749).](https://res.cloudinary.com/yktoo/image/upload/blog/rdjjzzolmsambs1lik36.jpg)
 
 Я знаю, что обычно нет никакого смысла обсуждать произносимое Путиным, но здесь особый случай:
 
@@ -37,5 +37,5 @@ imageCredit: "Изображение: [Радио Свобода/Twitter](https:
 
 Так что я знаю, что большинство россиян загадают на Новый год.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wjw2fcobthyhrna4ec0t.jpg" "С наступающим!" >}}
+![С наступающим!](https://res.cloudinary.com/yktoo/image/upload/blog/wjw2fcobthyhrna4ec0t.jpg)
 

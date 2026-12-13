@@ -36,7 +36,7 @@ The above were my incentives to search for alternatives.
 
 I've finally landed on [Cloudinary](https://cloudinary.com/invites/lpov9zyyucivvxsnalc5/l6ccxxrfxv0mdc6iewg8), which offers a free plan that includes **25** so-called *credits*. Each credit is equivalent to **1 GB** of storage, **1 GB** of bandwidth, or **1000** transformations. A transformation is, for instance, creation of a scaled-down image version.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lofwba8bki64dfhapgfk.png" "The Cloudinary console." >}}
+![The Cloudinary console.](https://res.cloudinary.com/yktoo/image/upload/blog/lofwba8bki64dfhapgfk.png)
 
 I had, however, no clue how much image storage I would need for **yktoo.com**. A while later this figure turned out to be just above one gigabyte.
 
@@ -59,7 +59,7 @@ To be honest, it's ridiculous to compare **Cloudinary** with the **Google Photos
 
 It's also possible to upload images from other websites, Dropbox, Facebook etc.:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oewitk5ezqalf8bno3a9.png" "Adding images to Cloudinary." >}}
+![Adding images to Cloudinary.](https://res.cloudinary.com/yktoo/image/upload/blog/oewitk5ezqalf8bno3a9.png)
 
 Another powerful feature of the service is *transformations*. You can apply various filters, scale or convert images, add text or frames and so on—on the fly.
 

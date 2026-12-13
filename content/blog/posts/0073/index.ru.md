@@ -17,6 +17,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/2fnx7vvje0if2836.jpg"
 
 Но поскольку ничего святого для них в этом дне нет, неудивительно, что всё это сопровождается подобными картинками:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/2fnx7vvje0if2836.jpg" "Международный женский день: Я уже сделал это с негритянкой и китаянкой" >}}
+![Международный женский день: Я уже сделал это с негритянкой и китаянкой](https://res.cloudinary.com/yktoo/image/upload/blog/2fnx7vvje0if2836.jpg)
 
 В общем, с праздником, дорогие дамы!

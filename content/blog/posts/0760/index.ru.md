@@ -21,7 +21,7 @@ software: ymuse
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/a7jfhfrtutjdcgjgthgy.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/a7jfhfrtutjdcgjgthgy.png)
 
 Четыре года назад [они рассказали](https://www.omgubuntu.co.uk/2016/09/indicator-sound-switcher-makes-switching-audio-devices-ubuntu-snap) про другой мой продукт, [Sound Switcher Indicator](/software/sound-switcher-indicator), после чего количество его пользователей заметно увеличилось.
 

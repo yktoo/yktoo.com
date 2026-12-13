@@ -18,7 +18,8 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/gubblprekfpezpimc1zv.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gubblprekfpezpimc1zv.png" "Zzzz" "shadow" >}}
+![Zzzz](https://res.cloudinary.com/yktoo/image/upload/blog/gubblprekfpezpimc1zv.png)
+{.shadow}
 
 Я полностью согласен с Натальей Киселёвой ([ссылка на запрещённый Фейсбук](https://yktoo.me/Mf75sN)):
 

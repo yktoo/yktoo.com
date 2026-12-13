@@ -16,7 +16,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/vhxrpldzbhbgbnvvatb4.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vhxrpldzbhbgbnvvatb4.jpg" "Бемби." >}}
+![Бемби.](https://res.cloudinary.com/yktoo/image/upload/blog/vhxrpldzbhbgbnvvatb4.jpg)
 
 > **Глава 21: Битва лисы и собаки**
 >

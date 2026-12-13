@@ -15,7 +15,7 @@ As it happens, the Soviet satirical magazine {{< wiki "Krokodil" >}} (**1938**),
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1642786407/blog/fevcpuudkzpdsvilqjtt.jpg" "The Krokodil magazine, issue 9, 1938." >}}
+![The Krokodil magazine, issue 9, 1938.](https://res.cloudinary.com/yktoo/image/upload/v1642786407/blog/fevcpuudkzpdsvilqjtt.jpg)
 
 The title goes:
 

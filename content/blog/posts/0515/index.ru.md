@@ -24,7 +24,7 @@ imageCredit: "Фото: Ich wünsche allen eine gesegnete Weihnachtszeit/Pixabay
 
 Вместо снега на Рождество ожидается цветение трав и деревьев. В их числе орешник и ольха, на пыльцу которых реагируют примерно треть всех аллергиков.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/gne2bnbggpgunfv3kwho.jpg" "Цветы орешника. Фото: Ich wünsche allen eine gesegnete Weihnachtszeit/Pixabay." >}}
+![Цветы орешника. Фото: Ich wünsche allen eine gesegnete Weihnachtszeit/Pixabay.](https://res.cloudinary.com/yktoo/image/upload/blog/gne2bnbggpgunfv3kwho.jpg)
 
 В последние годы момент цветения растений наступает всё раньше.
 

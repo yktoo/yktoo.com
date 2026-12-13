@@ -27,9 +27,14 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/jqh4ard6nqgedtwmumbk.
 
 Ещё несколько правдивых весенних фото:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qlxdusbx4lqfhs2d86sb.jpg" "Замок Duurstede." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jqh4ard6nqgedtwmumbk.jpg" "Весна в Хаутене." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ziebwllereltwi2ssexv.jpg" "Весна в Хаутене." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/v1oxgpnman6jeb7gwxgr.jpg" "Весна в Хаутене." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/szozv8wluefthakqisvk.jpg" "Весна в Хаутене." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bgtsvc6zietaofcxaooq.jpg" "Три подруги." >}}
+![Замок Duurstede.](https://res.cloudinary.com/yktoo/image/upload/blog/qlxdusbx4lqfhs2d86sb.jpg)
+
+![Весна в Хаутене.](https://res.cloudinary.com/yktoo/image/upload/blog/jqh4ard6nqgedtwmumbk.jpg)
+
+![Весна в Хаутене.](https://res.cloudinary.com/yktoo/image/upload/blog/ziebwllereltwi2ssexv.jpg)
+
+![Весна в Хаутене.](https://res.cloudinary.com/yktoo/image/upload/blog/v1oxgpnman6jeb7gwxgr.jpg)
+
+![Весна в Хаутене.](https://res.cloudinary.com/yktoo/image/upload/blog/szozv8wluefthakqisvk.jpg)
+
+![Три подруги.](https://res.cloudinary.com/yktoo/image/upload/blog/bgtsvc6zietaofcxaooq.jpg)

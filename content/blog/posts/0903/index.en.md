@@ -20,7 +20,7 @@ Just in time for Christmas, **Comentario** [**3.15.0 Iveagh**](https://gitlab.co
 
 [Comentario](/software/comentario) is a fast and powerful free comment server for web pages, written in Go.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1765275803/blog/uorjo9mfrrfc4n4boder.jpg" "AI-generated image." >}}
+![AI-generated image.](https://res.cloudinary.com/yktoo/image/upload/v1765275803/blog/uorjo9mfrrfc4n4boder.jpg)
 
 > <i class="fas fa-info-circle"></i> You can follow relevant news in the [Comentario blog](/series/comentario) or via {{< rss-permalink "/series/comentario" "RSS" >}}.
 

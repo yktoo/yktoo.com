@@ -23,7 +23,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/8l0mwo2k5qwz1414.jpg"
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8l0mwo2k5qwz1414.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8l0mwo2k5qwz1414.jpg)
 
 Новые ссылки нужно использовать в случае, если вы пользуетесь внешним агрегатором новостей типа {{< fl "Feedly" >}}.
 

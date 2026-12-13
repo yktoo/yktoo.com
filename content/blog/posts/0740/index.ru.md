@@ -19,7 +19,7 @@ imageCredit: "Изображение: [Rijksoverheid](https://www.rijksoverheid.
 
 Чрезвычайное постановление наделило председателей **25** региональных советов по безопасности (так называемые {{< fl "veiligheidsregio" >}}) широкими полномочиями и к тому же устранило традиционный контроль за их действиями со стороны городских советов ({{< fl "gemeenteraad" >}}).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wnauhstr43untczavxe0.png" "Нидерландские региональные советы по безопасности. Изображение: [Rijksoverheid](https://www.rijksoverheid.nl/onderwerpen/veiligheidsregios-en-crisisbeheersing/veiligheidsregios)." >}}
+![Нидерландские региональные советы по безопасности. Изображение: [Rijksoverheid](https://www.rijksoverheid.nl/onderwerpen/veiligheidsregios-en-crisisbeheersing/veiligheidsregios).](https://res.cloudinary.com/yktoo/image/upload/blog/wnauhstr43untczavxe0.png)
 
 Постановление это по понятным причинам писалось в спешке — из-за кризисной ситуации действовать требовалось быстро. Однако сейчас, когда пыль немного улеглась, нужно подойти к этому вопросу более ответственно, считают эксперты.
 

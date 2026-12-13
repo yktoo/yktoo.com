@@ -23,11 +23,11 @@ Just for your information, in Holland a number plate is always associated with a
 
 So let's take my first [leased Toyota](ru;0028) from this twelve-year-old photo as an example:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jypcrqe2jvtr2307.jpg" "Toyota Prius 2009 with me posing." >}}
+![Toyota Prius 2009 with me posing.](https://res.cloudinary.com/yktoo/image/upload/blog/jypcrqe2jvtr2307.jpg)
 
 Type in `16HDK2` in the {{< fl "Kenteken" >}} field at the [OVI page](https://ovi.rdw.nl/) and you'll get the following:
 
-{{< imgfig "ovi-kentekencheck-16hdk2.png" "The Toyota's registration data." >}}
+![The Toyota's registration data.](ovi-kentekencheck-16hdk2.png)
 
 One can easily verify it's indeed a {{< fl "Toyota Prius" >}}, grey ({{< fl "Kleur: grijs" >}}), first put on my name on November 16, 2017 at 15:20 ({{< fl "Datum tenaamstelling" >}} in the {{< fl "Vervaldata en historie" >}} section), and has had one business (me) and two private owners throughout its twelve year history (the {{< fl "Aantal eigenaren privé / zakelijk" >}} line).
 
@@ -42,11 +42,11 @@ Another thing that might prove useful is the mileage reading classification (*lo
 
 Here's another one, a piece of history spotted somewhere in the nearby woods:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4lmxutacrkgv3303.jpg" "Austin 3000 MK II." >}}
+![Austin 3000 MK II.](https://res.cloudinary.com/yktoo/image/upload/blog/4lmxutacrkgv3303.jpg)
 
 The results of the query:
 
-{{< imgfig "ovi-kentekencheck-de6304.png" "The Austin's data." >}}
+![The Austin's data.](ovi-kentekencheck-de6304.png)
 
 This red **Austin 3000 MK II** only had a single owner, was made in **1963** but entered Holland in 1990. The catalogue price is unspecified, which is a pity.
 

@@ -26,16 +26,16 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/d3e1bfedi7fd0513.jpg"
 
 Ну и в продолжение транспортной темы: у нас сегодня ВНЕЗАПНО выпал снег и — [опять](0140) — случился транспортный коллапс. Поезда не ходят:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8osvj9xrpkfa3657.jpg" "Проблемы с поездами." >}}
+![Проблемы с поездами.](https://res.cloudinary.com/yktoo/image/upload/blog/8osvj9xrpkfa3657.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/4skx0l3zk8620944.jpg" "Предупреждение об изменениях в расписании поездов." >}}
+![Предупреждение об изменениях в расписании поездов.](https://res.cloudinary.com/yktoo/image/upload/blog/4skx0l3zk8620944.jpg)
 
 Машины не ездят:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6oizloyxsne13494.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/6oizloyxsne13494.png)
 
 Фотографии внезапно выпавшего снега:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/olh3omd04e6h3502.jpg" "Центральный вокзал Утрехта (Utrecht Centraal)." >}}
+![Центральный вокзал Утрехта (Utrecht Centraal).](https://res.cloudinary.com/yktoo/image/upload/blog/olh3omd04e6h3502.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/d3e1bfedi7fd0513.jpg" "Центральный вокзал Утрехта (Utrecht Centraal)." >}}
+![Центральный вокзал Утрехта (Utrecht Centraal).](https://res.cloudinary.com/yktoo/image/upload/blog/d3e1bfedi7fd0513.jpg)

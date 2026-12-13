@@ -33,13 +33,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/x50by8a66apk2987.jpg"
 
 **Важно:** текст надо распечатывать *отражённым зеркально* по горизонтали!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bdffuxhy7m2t3485.jpg" "Текст в зеркальном отражении." >}}
+![Текст в зеркальном отражении.](https://res.cloudinary.com/yktoo/image/upload/blog/bdffuxhy7m2t3485.jpg)
 
 ## Шаг второй: переносим текст на предмет
 
 Лишнюю бумагу вокруг текста надо обрезать, после чего наложить его на предмет *буквами вниз* и нежными плавными движениями прогладить боковой стороной разогретого выжигателя.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oxtew51ap2473221.jpg" "Нежные поглаживания выжигателем." >}}
+![Нежные поглаживания выжигателем.](https://res.cloudinary.com/yktoo/image/upload/blog/oxtew51ap2473221.jpg)
 
 Смысл этой операции в том, что тонер из лазерного принтера расплавляется и приклеивается к дереву. Тонер по определению легкоплавкий, так как в принтере именно нагревом он фиксируется на бумаге.
 
@@ -51,32 +51,32 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/x50by8a66apk2987.jpg"
 
 Тут вступает в действие водопроводный кран: размочив бумагу под струёй воды, лёгкими круговыми движениями удаляем всю бумагу.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/vim70fj0zfzo0780.jpg" "Размачиваем и удалям бумажную основу." >}}
+![Размачиваем и удалям бумажную основу.](https://res.cloudinary.com/yktoo/image/upload/blog/vim70fj0zfzo0780.jpg)
 
 Выглядит печать на предмете неидеально, но это нестрашно:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ekulf8dgbiq61658.jpg" "Перенесённый текст." >}}
+![Перенесённый текст.](https://res.cloudinary.com/yktoo/image/upload/blog/ekulf8dgbiq61658.jpg)
 
 ## Шаг четвёртый: жжём
 
 Тут берём в руки усидчивость с выжигателем и аккуратно обходим все напечатанные тонером места.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5p7acota2yin0277.jpg" "Выжигание по тонеру." >}}
+![Выжигание по тонеру.](https://res.cloudinary.com/yktoo/image/upload/blog/5p7acota2yin0277.jpg)
 
 Смена насадок может оказаться полезной.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sthes5zt8af13115.jpg" "Выжигание по тонеру." >}}
+![Выжигание по тонеру.](https://res.cloudinary.com/yktoo/image/upload/blog/sthes5zt8af13115.jpg)
 
 ## Результат
 
 Так выглядит конечный результат:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/25ku0xf46osc1892.jpg" "Танто с надписью 合気道." >}}
+![Танто с надписью 合気道.](https://res.cloudinary.com/yktoo/image/upload/blog/25ku0xf46osc1892.jpg)
 
 Немного неидеально, конечно, но надо сначала немного набить руку.
 
 Вторым я обработал бокен, получилось заметно лучше:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/x50by8a66apk2987.jpg" "Бокен с надписью 合気道." >}}
+![Бокен с надписью 合気道.](https://res.cloudinary.com/yktoo/image/upload/blog/x50by8a66apk2987.jpg)
 
 Лучше всего надписи наносятся и держатся на дубе (из которого обычно и делают оружие в айкидо). На мягких сортах дерева нужно быть очень осторожным как с нанесением, так и с последующим использованием предмета.

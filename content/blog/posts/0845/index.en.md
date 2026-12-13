@@ -16,10 +16,14 @@ Photographed during our evening inline-skating session from the {{< fl "Schoneve
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ztgnlvkri660n6ckwrlr.jpg" "Sunset in Houten." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/wcyumzpsob0pjxnls7bn.jpg" "Sunset in Houten." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/z4j2ltf7xgro28jqoucg.jpg" "Sunset in Houten." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/c8dsx9rm1ces7m4e5svg.jpg" "Sunset in Houten." >}}
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kbiasxc44c76s46lctlu.jpg" "Sunset in Houten." >}}
+![Sunset in Houten.](https://res.cloudinary.com/yktoo/image/upload/blog/ztgnlvkri660n6ckwrlr.jpg)
+
+![Sunset in Houten.](https://res.cloudinary.com/yktoo/image/upload/blog/wcyumzpsob0pjxnls7bn.jpg)
+
+![Sunset in Houten.](https://res.cloudinary.com/yktoo/image/upload/blog/z4j2ltf7xgro28jqoucg.jpg)
+
+![Sunset in Houten.](https://res.cloudinary.com/yktoo/image/upload/blog/c8dsx9rm1ces7m4e5svg.jpg)
+
+![Sunset in Houten.](https://res.cloudinary.com/yktoo/image/upload/blog/kbiasxc44c76s46lctlu.jpg)
 
 

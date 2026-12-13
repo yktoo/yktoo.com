@@ -16,7 +16,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/8303fff0jigd0066.jpg"
 
 Случилось неизбежное: моё путешествие в параллельную реальность, [начавшееся](0001) ровно шесть лет назад, наконец-то получило логическое завершение. Намедни я официально стал голландцем, гражданином Королевства Нидерландов.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8303fff0jigd0066.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8303fff0jigd0066.jpg)
 
 <!--more-->
 
@@ -48,44 +48,44 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/8303fff0jigd0066.jpg"
 
 Вот и здесь встречает типично голландская атмосфера расслабленности и приветливости: улыбающиеся девушки угощают пирожными:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/qfc69d95elbx2897.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/qfc69d95elbx2897.jpg)
 
 Голландцы никак не могут без кофе, и муниципалитет даже обзавёлся собственными чашками:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/p8rvdao3ures0491.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/p8rvdao3ures0491.jpg)
 
 В назначенный час натурализующихся проводят в зал официальных заседаний, где на столах уже расставлены таблички с именами, все по алфавиту. Сотрудник муниципалитета объясняет собравшимся, как всё будет происходить — собравшиеся слушают вполуха.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3v4z9nn0s4cp1731.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3v4z9nn0s4cp1731.jpg)
 
 Всего проходят церемонию 31 человек, среди которых преобладают турки, арабы и прочие африканцы. Из рождённых в СССР — я один.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uxzr6l49lt9i0547.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/uxzr6l49lt9i0547.jpg)
 
 Начинается официальная часть. Выходит бургомистр Лукас Болсиус, который нас давеча [знакомил](0173) с Амерсфортом, и долго рассказывает о важности события, о том, что это значит — быть голландцем, что возможность быть собой — одна из ключевых свобод и т.п.
 
 После этого он произносит текст клятвы и начинает обход: по очереди подходит к каждому натурализующемуся, тот встаёт и произносит {{< fl "«Dat verklaar en beloof ik»" >}} («Объявляю и обещаю это», светский вариант) либо {{< fl "«Zo waarlijk helpe mij God almachtig»" >}} («Да поможет мне Бог всемогущий», религиозный вариант) — и в этот момент ~~сверкает молния~~ ты официально становишься голландцем.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/zqsf2g11nynb0895.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/zqsf2g11nynb0895.jpg)
 
 Бургомистр жмёт тебе руку и вручает свидетельство о приобретении гражданства, а также, бонусом, сувенирную монету с надписью {{< fl "Landgenoot. Stadsgenoot" >}} («соотечественник, со-горожанин») и картой Нидерландов с отмеченным на ней Амерсфортом:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3f4v88oncqw10165.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/3f4v88oncqw10165.jpg)
 
 Незамысловатый текст напечатан на листочке, лежащим на столе перед каждым претендентом на гражданство, а также отображается на больших экранах, висящих на стенах зала. Но народ то ли не понял объяснений, то ли просто не слушал — некоторые начинали читать листочек с самого начала (со слов «текст клятвы»). Впрочем, здесь к этому все наверняка привычные — никто и виду не подал.
 
 Практически все выбирали нерелигиозный вариант — наверняка в силу его простоты. На длинную фразу решился лишь отец семейства из Индонезии:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/88fy0tgu8n142569.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/88fy0tgu8n142569.jpg)
 
 По окончании процедуры новоиспечённые голландцы, включая и вашего покорного слугу, исполнили первый куплет королевского гимна ({{< fl "Wilhelmus" >}}). Весьма заковыристые [слова гимна](https://www.youtube.com/watch?v=nTXxFhWllm0) показывались на экранах на манер караоке.
 
 Ну и напоследок все собираются для группового фото с бургомистром:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/a4xtxa0ha4os3533.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/a4xtxa0ha4os3533.jpg)
 
 Все довольные и радостные. Бургомистр охотно фотографируется со всеми желающими.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6h33cewyezua1474.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/6h33cewyezua1474.jpg)
 
 Вот и вся история. Ещё примерно через неделю забираешь здесь же, в муниципалитете, готовый паспорт. Любопытно: в него вносят отпечатки указательных пальцев (снимают на сканере), а также твой рост, который пишут с твоих же слов.

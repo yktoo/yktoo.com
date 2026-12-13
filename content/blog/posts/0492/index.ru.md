@@ -32,7 +32,7 @@ series: music
 
 Упомянутый {{< fl "Josef 7" >}}, чтобы вы поняли, выглядит вот так:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1575470368/blog/ca7360z0usiakmfmhkfn.jpg" "Josef 7. Фото: owane.bandcamp.com." >}}
+![Josef 7. Фото: owane.bandcamp.com.](https://res.cloudinary.com/yktoo/image/upload/v1575470368/blog/ca7360z0usiakmfmhkfn.jpg)
 
 Я подозреваю, что это его альтер-эго.
 

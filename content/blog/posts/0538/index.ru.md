@@ -26,7 +26,7 @@ places:
 
 В номерах {{< fl "Sky Angels" >}} часто используются поддержки, когда один или оба акробата держат стропы зубами. Вот кадр из их [выступления в Монте-Карло](https://www.youtube.com/watch?v=LLrLnOmWic8) в **2017** году:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/kmhlcbxhwzjfhxzgakxz.jpg" "Кадр из вступления Sky Angels." >}}
+![Кадр из вступления Sky Angels.](https://res.cloudinary.com/yktoo/image/upload/blog/kmhlcbxhwzjfhxzgakxz.jpg)
 
 По свидетельствам очевидцев, первой упала Кристина, а Рустэм приземлился прямо на неё:
 

@@ -38,7 +38,7 @@ series: once.to
 * Также запретили ссылки на другие сокращатели ссылок и динамические {{< fl "DNS" >}};
 * Добавили капчу ([Google reCAPTCHA](https://www.google.com/recaptcha/)) для анонимных пользователей, заметно отбивающую охоту плодить мошеннические ссылки.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q4xxhjz1qmlhsybx4vnx.png" "Google reCAPTCHA в действии." >}}
+![Google reCAPTCHA в действии.](https://res.cloudinary.com/yktoo/image/upload/blog/q4xxhjz1qmlhsybx4vnx.png)
 
 Домен `1e.to` из списка опасных Гугл, конечно, удалил, и больше подобных проблем мы не имели.
 
@@ -57,7 +57,8 @@ series: once.to
 * В-третьих, скамеры почему-то часто пытаются скрыть конечный адрес за цепочкой редиректов с разных сервисов (для чего, мне лично не очень понятно, так как распутать такую цепочку для автоматизированного сервиса — задача совершенно тривиальная), а в таком варианте все их усилия идут прахом (а они сами — лесом).
 * Ну и, напоследок, приятный бонус: вы не сможете сократить несуществующий или недоступный адрес, что заметно снижает вероятность ошибки — и это на руку самому пользователю:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nmvfbirfoonhn2y8sbqo.png" "Попытка сократить несуществующий URL." "border shadow" >}}
+![Попытка сократить несуществующий URL.](https://res.cloudinary.com/yktoo/image/upload/blog/nmvfbirfoonhn2y8sbqo.png)
+{.border .shadow}
 
 В настоящий момент механизм «распаковки» применяется лишь к ссылкам, сокращённым анонимными пользователями, но в будущем он распространится на все ссылки.
 
@@ -65,7 +66,8 @@ series: once.to
 
 В случае, когда зловредная ссылка всё же просочилась через все вышеприведённые фильтры, любой посетитель [once.to](https://once.to/once) легко может на неё пожаловаться с помощью специальной [формы абьюз-репорта](https://once.to/abuse):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ktfwuvsudllmmltxqxnq.png" "Форма абьюз-репорта once.to." "border shadow" >}}
+![Форма абьюз-репорта once.to.](https://res.cloudinary.com/yktoo/image/upload/blog/ktfwuvsudllmmltxqxnq.png)
+{.border .shadow}
 
 Форма сама проконтролирует, что введённая ссылка действительно обслуживается сервисом, а также что она ещё не забанена.
 
@@ -77,23 +79,27 @@ series: once.to
 
 Появилась возможность просматривать статистику в разрезе ссылок, а точнее, коротких окончаний ({{< fl "slug" >}}):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/uopblhtcvqgsr3a8dfru.png" "Статистика в разрезе ссылок." "border shadow" >}}
+![Статистика в разрезе ссылок.](https://res.cloudinary.com/yktoo/image/upload/blog/uopblhtcvqgsr3a8dfru.png)
+{.border .shadow}
 
 Окончания в легенде (списке обозначений под диаграммой) кликабельны и по ним можно перейти к свойствам конкретной ссылки.
 
 Также кликабельными сделаны рефереры в соответствующей диаграмме:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/togrjzwlveu2qy6uyexx.png" "Статистика по реферерам." "border shadow" >}}
+![Статистика по реферерам.](https://res.cloudinary.com/yktoo/image/upload/blog/togrjzwlveu2qy6uyexx.png)
+{.border .shadow}
 
 А в статистике по странам и языкам выводятся подсказки с расшифровкой кода {{< fl "ISO" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hwhebunbeeodfstbigi4.png" "Статистика по языкам и подсказка-расшифровка." "border shadow" >}}
+![Статистика по языкам и подсказка-расшифровка.](https://res.cloudinary.com/yktoo/image/upload/blog/hwhebunbeeodfstbigi4.png)
+{.border .shadow}
 
 ## Мобильные устройства
 
 Также мы значительно улучшили «отзывчивость» статистических диаграмм на небольших экранах, с чем раньше были проблемы. Легенда теперь выводится под диаграммой и нормально масштабируется:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lhbd6uecijbxyq0gzutd.png" "Круговая диаграмма на экране мобильника." "border shadow" >}}
+![Круговая диаграмма на экране мобильника.](https://res.cloudinary.com/yktoo/image/upload/blog/lhbd6uecijbxyq0gzutd.png)
+{.border .shadow}
 
 ## Емэйл-рассылка
 

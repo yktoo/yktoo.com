@@ -19,11 +19,11 @@ places:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/3cc3gtxevk211231.jpg" "Медаль участника De Halve van De Haar 2017." >}}
+![Медаль участника De Halve van De Haar 2017.](https://res.cloudinary.com/yktoo/image/upload/blog/3cc3gtxevk211231.jpg)
 
 Очень доволен своим [результатом](https://evenementen.uitslagen.nl/2017/dehalvevandehaar/details.php?s=380), на данный момент наилучшим из всех своих забегов — **1:47:54**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ugu0l17fa1762306.png" "Результат полумарафона." >}}
+![Результат полумарафона.](https://res.cloudinary.com/yktoo/image/upload/blog/ugu0l17fa1762306.png)
 
 Заметный прогресс по сравнению с [амерсфортским](0279) (**1:55:04**) и [прошлым De Halve](0274) (**2:01:46**). Не зря я ~~убивался~~ тренировался!
 
@@ -31,6 +31,6 @@ places:
 
 Эти места, кстати, почему-то распределяются по брутто-времени (то есть времени с момента стартового выстрела), а не по нетто (времени с момента пересечения стартовой черты), что довольно странно. Поскольку дорожка на старте узкая, а народу много, проходит немало времени, пока ты дойдёшь вместе с толпой до собственно старта — у меня, например, это заняло 33 секунды.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/5n59m6drp7961978.jpg" "Довольный автор." >}}
+![Довольный автор.](https://res.cloudinary.com/yktoo/image/upload/blog/5n59m6drp7961978.jpg)
 
 Впрочем, получивший первое место [Ad Sluijter](https://evenementen.uitslagen.nl/2017/dehalvevandehaar/details.php?s=4) прибежал на полчаса с лишним раньше меня, так что есть куда расти!

@@ -17,6 +17,6 @@ Even though it doesn't directly affect me, I find it a bit sad. I second [Boris 
 
 Anyway, that's now a reality, and I'm planning to drink some great European wine to it—my favourite Rioja.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/tisbld0syiqcnxcqh24p.jpg" "Rioja Reserva 2015 / Federico Paternina." >}}
+![Rioja Reserva 2015 / Federico Paternina.](https://res.cloudinary.com/yktoo/image/upload/blog/tisbld0syiqcnxcqh24p.jpg)
 
 {{< fl "Farewell, Great Britain!" >}}

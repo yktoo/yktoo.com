@@ -21,7 +21,7 @@ software: ymuse
 
 {{< fl "Ymuse" >}} — это программа-клиент для [Music Player Daemon](https://www.musicpd.org/).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png" "Ymuse в светлой и тёмной темах." >}}
+![Ymuse в светлой и тёмной темах.](https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png)
 
 ## Что нового
 
@@ -29,7 +29,9 @@ software: ymuse
 
 * **Диалог выходов звука MPD**\
   Теперь можно активировать и деактивировать аудиовыходы {{< fl "MPD" >}} при помощи специального диалога ([#44](https://github.com/yktoo/ymuse/issues/44)):
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/eunuwzc30u8xtvybk6nw.png" "Диалог выходов звука MPD." >}}
+
+  ![Диалог выходов звука MPD.](https://res.cloudinary.com/yktoo/image/upload/blog/eunuwzc30u8xtvybk6nw.png)
+
   Диалог вызывается с помощью соответствующего пункта главного меню (под «сэндвич»-кнопкой в заголовке окна) либо комбинацией клавиш <kbd>Ctrl</kbd><kbd>O</kbd>.
 
   Доступные аудиовыходы настраиваются стандартным способом в [конфигурационном файле MPD](https://mpd.readthedocs.io/en/stable/user.html#configuring-audio-outputs).

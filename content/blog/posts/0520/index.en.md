@@ -20,7 +20,7 @@ So we've spotted a brilliant version of Mona Lisa, which we named "Mona Lisa Plu
 
 The "chubby" version of the original portrait anyone would immediately recognise was hanging among other works. Later we identified its author, the Colombian {{< wiki "Fernando Botero" >}}, who is well known for his "overweighty" figurative style.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dr9crqif4zbn7nle7jof.jpg" "Paitings on the quay of the Seine." >}}
+![Paitings on the quay of the Seine.](https://res.cloudinary.com/yktoo/image/upload/blog/dr9crqif4zbn7nle7jof.jpg)
 
 The painting (oil on canvas) was priced at **€ 75**.
 
@@ -32,10 +32,10 @@ Then we decided to go back to the quay and make a photo of Mona Lisa Plus. Back 
 
 A canvas print at Albelli (**20×30** cm) has cost me as little as ten euros, and the result was pretty amazing:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/faxg06jjjyflrcnb6low.jpg" "Mona Lisa Plus." >}}
+![Mona Lisa Plus.](https://res.cloudinary.com/yktoo/image/upload/blog/faxg06jjjyflrcnb6low.jpg)
 
 Just look at this beauty:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/immk1jtfjo9wj6k7xzln.jpg" "Mona Lisa Plus." >}}
+![Mona Lisa Plus.](https://res.cloudinary.com/yktoo/image/upload/blog/immk1jtfjo9wj6k7xzln.jpg)
 
 By the way, with the print [Albelli](https://www.albelli.nl/) has also sent me the code `19WINTER`: it gives you a **40%** discount on postcards and calenders and **25%** for all other products. The code is valid until **31** January **2020**.

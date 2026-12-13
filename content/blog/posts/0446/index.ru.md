@@ -12,4 +12,4 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/trwh8tiw67e4xg2kb3xc.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/trwh8tiw67e4xg2kb3xc.jpg" "Tesla в подарок." >}}
+![Tesla в подарок.](https://res.cloudinary.com/yktoo/image/upload/blog/trwh8tiw67e4xg2kb3xc.jpg)

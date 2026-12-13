@@ -20,7 +20,7 @@ software: sound-switcher-indicator
 
 Я не выдержал и написал индикатор для переключения звуковых устройств (входа/выхода) в Ubuntu.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nxq0nd14z9ut1387.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/nxq0nd14z9ut1387.png)
 
 <!--more-->
 
@@ -36,7 +36,7 @@ software: sound-switcher-indicator
 
 Значок индикатора сделал в Inkscape:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/lq2uaiz7thp90010.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/lq2uaiz7thp90010.png)
 
 Любые изменения состояния сервера PulseAudio отражаются на содержимом меню, причём, даже если оно открыто.
 

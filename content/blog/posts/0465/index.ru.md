@@ -14,6 +14,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/nrlun7inhvzgi3rxthk6.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/nrlun7inhvzgi3rxthk6.jpg" "Вечерний Утрехт. Осень." >}}
+![Вечерний Утрехт. Осень.](https://res.cloudinary.com/yktoo/image/upload/blog/nrlun7inhvzgi3rxthk6.jpg)
 
 {{< fl "P.S." >}} Кто-нибудь заметил НЛО на здании {{< fl "ProRail" >}}, слева от центральной башни?

@@ -20,7 +20,7 @@ It's been five years since [DKLang Localization Package](/software/dklang-locali
 
 That is, until now. The past couple of years [Embarcadero](http://www.embarcadero.com/) (the current group behind Delphi) have been expanding Delphi to new platforms using a new framework, {{< wiki "FireMonkey" "en" "FireMonkey" >}}. So now was the time to make a major update to DKLang. We've completely rewritten DKLang so that it now works on both 32 and 64 bit VCL projects and all current FireMonkey platforms (Win32, Win64, OSX, iOS and Android).
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/26gk9mjql1p41061.png" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/26gk9mjql1p41061.png)
 
 As of version **DKLang 5.0** we're cross-platform, both desktop and mobile!
 
@@ -30,17 +30,17 @@ In the 4.x family there's also a minor **4.01 release**, which fixes handling of
 
 ## Sample app screenshots {#sample-app-screenshots}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6iwjs8n0b7ou1713.png" "DKLang Constants Demo on Mac OS X." >}}
+![DKLang Constants Demo on Mac OS X.](https://res.cloudinary.com/yktoo/image/upload/blog/6iwjs8n0b7ou1713.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/s5w21cbawo3r3162.png" "DKLang Constants demo on iOS." >}}
+![DKLang Constants demo on iOS.](https://res.cloudinary.com/yktoo/image/upload/blog/s5w21cbawo3r3162.png)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/dy9m2n9glxvt0588.png" "DKLang Constants demo on Android." >}}
+![DKLang Constants demo on Android.](https://res.cloudinary.com/yktoo/image/upload/blog/dy9m2n9glxvt0588.png)
 
 ## DKLang in Delphi IDE {#delphi-ide}
 
 Below is a screenshot of Delphi form designer and the new DKLang Translation Storage editor.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jm9m25mako6b0276.png" "Delphi IDE with the Translation Storage editor." >}}
+![Delphi IDE with the Translation Storage editor.](https://res.cloudinary.com/yktoo/image/upload/blog/jm9m25mako6b0276.png)
 
 ## Source code and documentation {#code-and-docs}
 

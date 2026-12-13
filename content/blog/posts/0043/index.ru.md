@@ -40,7 +40,7 @@ places:
 
 После Голландии Париж кажется адом для автомобилиста. К вышеупомянутому стилю вождения, авариям и пробкам добавляются почти полное отсутствие разметки и множество дорожных ремонтов.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/f9t6f1s3kk561297.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/f9t6f1s3kk561297.jpg)
 
 Когда мы около десяти часов вечера подъехали к гостинице, то кружили по району минут пятнадцать в поисках места, чтобы хотя бы разгрузиться, и в конце концов я попросту заехал на тротуар около автобусной остановки — единственное место, где я никому не мешал. А ведь раньше Амстердам мне казался очень загруженным движением городом…
 
@@ -54,23 +54,23 @@ places:
 
 Успели мало. Полноценных дней у нас было примерно один.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/6k6uc4s4kgdo0666.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/6k6uc4s4kgdo0666.jpg)
 
 Начали, разумеется, с неё, с Эйфелевой.
 
 Сама по себе башня — удивительное сооружение. Обзор с неё восхитителен.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/xh8zzfqx1dnd0088.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/xh8zzfqx1dnd0088.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8ih0n24atya10763.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8ih0n24atya10763.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/rda96yeh18w32079.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/rda96yeh18w32079.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ht65wk3yhlmq2549.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ht65wk3yhlmq2549.jpg)
 
 Внутри совершенно бесшумно ходят лифты. Всё продумано. Конструкция оригинальна.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/46cz1ivtjev90788.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/46cz1ivtjev90788.jpg)
 
 Цены приемлемые (€ 8 со взрослого носа за второй этаж, € 13 за третий).
 
@@ -78,45 +78,45 @@ places:
 
 Первое — количество народу. Оно огромно. В каждую из четырёх опор стоит отдельная очередь: сначала досмотр сумок, потом касса, потом лифт на второй этаж. У нас это отняло около часа. Потом ещё примерно столько же, чтобы попасть в лифт на третий. На самом верху народу столько, что порой приходится продираться сквозь толпу.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ow9dctkratzs1550.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/ow9dctkratzs1550.jpg)
 
 Второе — негры. Они вьются вокруг, как комары, бренча связками маленьких Эйфелевых башенок. Они привязчивы, в точности как наши цыгане. Если долго не отвечать на притязания, цена на башенки падает в 5, а то и в 10 раз. Как-то я слышал, как они предлагают 5 штук за евро. Лучшая практика, как и с цыганами, — делать вид, будто ты глухонемой.
 
 Третье — дурацкий белый песок везде вокруг. Если хотя бы просто взять на руки ребёнка, становишься немного побеленным. Крайне неудачная идея, по-моему. Та же ерундовина и вокруг Лувра:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/sdppuzpqx82o2237.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/sdppuzpqx82o2237.jpg)
 
 И около брюссельского {{< wiki "Атомиум" "ru" "Атомиума" >}}, кстати, тоже.
 
 Ещё мы насмотрелись парижских улиц и побывали на Монмартре.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/hpa3mx6sslah3436.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/hpa3mx6sslah3436.jpg)
 
 Монмартр и базилика Сакре-Кёр, что на его вершине, конечно, сказочно красивы:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/pg16ke7o957n2357.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/pg16ke7o957n2357.jpg)
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/it0gceuuno5o0904.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/it0gceuuno5o0904.jpg)
 
 Мы к тому же прокатились по его окрестностям на специальном трамвайчике:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/bcvht41mfk3v0745.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/bcvht41mfk3v0745.jpg)
 
 И поглазели на приснопамятный Мулен-Руж:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mprjhxixivib3205.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mprjhxixivib3205.jpg)
 
 Проежали Сену (в следующий раз надо будет прокатиться на таком катере):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/mi60mgf585mx0846.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/mi60mgf585mx0846.jpg)
 
 Видели и столь популярные в Европе «живые статуи»:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/e0me69fuo2lb0175.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/e0me69fuo2lb0175.jpg)
 
 Париж в целом оставляет приятное впечатление.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/066dd1vgg3m70674.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/066dd1vgg3m70674.jpg)
 
 Чтобы его не портить, следует не брать с собой ни машину, ни велосипедов, избегать чёрных, не особо благополучных, районов, и отводить себе достаточно времени.
 

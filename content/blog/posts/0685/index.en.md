@@ -35,7 +35,7 @@ Genre-wise I'd personally relate them to [4Front](0659) and [7for4](0644).
 
 ## Line-up
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/ctyvpnnlueinc6ry2uan.jpg" "Electric Outlet. Photo by Lion Music." >}}
+![Electric Outlet. Photo by Lion Music.](https://res.cloudinary.com/yktoo/image/upload/blog/ctyvpnnlueinc6ry2uan.jpg)
 
 * {{< fl "Marcus Deml" >}} — guitar
 * {{< fl "Frank Itt" >}} — bass

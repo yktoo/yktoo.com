@@ -20,7 +20,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1774005386/blog/oha6clzytsy2mzvjultz.jpg" "Изображение: кибермозг." >}}
+![Изображение: кибермозг.](https://res.cloudinary.com/yktoo/image/upload/v1774005386/blog/oha6clzytsy2mzvjultz.jpg)
 
 > <i class="fas fa-info-circle"></i> Вы можете подписаться на новости {{< fl "Comentario" >}} в [соответствующем блоге](/series/comentario) или через {{< rss-permalink "/series/comentario" "RSS" >}}.
 
@@ -34,13 +34,15 @@ software: comentario
 
 Сначала эту функцию необходимо включить в [настройках по умолчанию](https://docs.comentario.app/en/configuration/backend/dynamic/domain.defaults.comments.customname.moderator/) или настройках конкретного домена. После её активации пользователи с правами модератора (включая владельцев и [суперпользователей](https://docs.comentario.app/en/kb/permissions/superuser/)) увидят в своих настройках новое поле *Переопределённое имя*:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1774025351/blog/qnyc4iri0l3mfl9g4nos.png" "Переопределённое имя в настройках пользователя." "border shadow" >}}
+![Переопределённое имя в настройках пользователя.](https://res.cloudinary.com/yktoo/image/upload/v1774025351/blog/qnyc4iri0l3mfl9g4nos.png)
+{.border .shadow}
 
 Такое имя задаётся для конкретного [домена](https://docs.comentario.app/en/kb/domain/) и влияет на все комментарии, создаваемые или редактируемые модератором на этом домене.
 
 Также его можно поменять в свойствах пользователя домена через {{< fl "Admin UI" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1774025916/blog/cj8mvmfehoepefb9rnav.png" "Переопределённое имя в свойствах пользователя домена." "border shadow" >}}
+![Переопределённое имя в свойствах пользователя домена.](https://res.cloudinary.com/yktoo/image/upload/v1774025916/blog/cj8mvmfehoepefb9rnav.png)
+{.border .shadow}
 
 ### Поддержка PostgreSQL
 

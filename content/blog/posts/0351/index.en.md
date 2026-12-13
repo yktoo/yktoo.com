@@ -23,7 +23,7 @@ In this regard its RSS feed links will change:
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/8l0mwo2k5qwz1414.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/blog/8l0mwo2k5qwz1414.jpg)
 
 An update is needed if you're using an external aggregator service like Feedly.
 

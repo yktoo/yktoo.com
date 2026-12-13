@@ -21,7 +21,7 @@ software: comentario
 
 [Comentario](/software/comentario) — это быстрый и мощный свободный сервер комментариев для веб-страниц, написанный на {{< fl "Go" >}}.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702113479/blog/bjjqfyprqw9ddphehlto.jpg" "С наступающими на нас праздниками!" >}}
+![С наступающими на нас праздниками!](https://res.cloudinary.com/yktoo/image/upload/v1702113479/blog/bjjqfyprqw9ddphehlto.jpg)
 
 ## Что нового
 
@@ -35,7 +35,8 @@ software: comentario
 
 Здесь уже присутствовала возможность загрузить свой аватар в профиле, в новой версии появилась кнопка {{< fl "Download from Gravatar" >}}:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702114302/blog/hu6hupxcavxgzjzvnjns.png" "Кнопка Gravatar в профиле пользователя." "border shadow" >}}
+![Кнопка Gravatar в профиле пользователя.](https://res.cloudinary.com/yktoo/image/upload/v1702114302/blog/hu6hupxcavxgzjzvnjns.png)
+{.border .shadow}
 
 Более того, если {{< fl "Gravatar" >}} активирован в [настройках Comentario](https://docs.comentario.app/en/configuration/backend/dynamic/domain.defaults.usegravatar/), аватар будет автоматически скачиваться при регистрации пользователя и обновляться после каждого логина.
 
@@ -47,7 +48,8 @@ software: comentario
 
 А ещё, страница импорта стала лучше выглядеть:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702114874/blog/aif8rayuavj4zfon2xg0.png" "Импорт данных, в качестве источника выбран WordPress." "border shadow" >}}
+![Импорт данных, в качестве источника выбран WordPress.](https://res.cloudinary.com/yktoo/image/upload/v1702114874/blog/aif8rayuavj4zfon2xg0.png)
+{.border .shadow}
 
 {{< fl "Comentario" >}} также стал поддерживать прямой импорт из `.gz`/`.zip`-архивов и из несжатых дамп-файлов. Также он понимает `.zip`-архивы с подкаталогами внутри.
 
@@ -83,7 +85,8 @@ software: comentario
 
 Если эту опцию выключить, удалённый комментарий будет пропадать сразу же после удаления вместе со всеми ответами на него.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702118404/blog/ju5y5lxojeyizzihug8s.png" "Настройка отображения удалённых комментов." "border shadow" >}}
+![Настройка отображения удалённых комментов.](https://res.cloudinary.com/yktoo/image/upload/v1702118404/blog/ju5y5lxojeyizzihug8s.png)
+{.border .shadow}
 
 Опция, однако, не влияет на отображение удалённых комментариев в административном интерфейсе — там для этого отдельная кнопка.
 
@@ -93,26 +96,27 @@ software: comentario
 
 Там же присутствует опция удаления комментариев, оставленных ныне удалёнными пользователями (раньше они также не удалялись):
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702118843/blog/copztohrgilop2yruvya.png" "Диалог подтверждения очистки комментариев." >}}
+![Диалог подтверждения очистки комментариев.](https://res.cloudinary.com/yktoo/image/upload/v1702118843/blog/copztohrgilop2yruvya.png)
 
 #### Опции при удалении и бане пользователей
 
 У пользователя появился выбор как поступить со своим «творческим наследием» при удалении аккаунта:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702119126/blog/gnud07gz4tx6qpwqfswu.png" "Диалог подтверждения при удалении аккаунта." >}}
+![Диалог подтверждения при удалении аккаунта.](https://res.cloudinary.com/yktoo/image/upload/v1702119126/blog/gnud07gz4tx6qpwqfswu.png)
 
 Он может либо пометить все свои комментарии удалёнными (и сохранить ответы), либо удалить их с концами (вместе с ответами).
 
 Точно такие же опции присутствуют при бане и удалении пользователя в административном интерфейсе.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702119396/blog/gew4mlu0kfqnyioju2ll.png" "Диалог подтверждения бана." >}}
+![Диалог подтверждения бана.](https://res.cloudinary.com/yktoo/image/upload/v1702119396/blog/gew4mlu0kfqnyioju2ll.png)
 
 
 ### Редактор атрибутов тега комментов
 
 На странице свойств домена, в разделе {{< fl "Installation" >}} (установка), появилась кнопка опций, раскрывающая форму конфигурации тега встраиваемых комментариев. С её помощью можно настроить поведение {{< fl "Comentario" >}} на конкретной странице:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702119836/blog/gke9noynvyvrq4psgyil.png" "Редактор опций HTML-тега." "border shadow" >}}
+![Редактор опций HTML-тега.](https://res.cloudinary.com/yktoo/image/upload/v1702119836/blog/gke9noynvyvrq4psgyil.png)
+{.border .shadow}
 
 ### Максимальный уровень вложенности
 
@@ -120,7 +124,8 @@ software: comentario
 
 Вот, например, как выглядит дерево комментариев с максимальным уровнем **2**:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702120460/blog/wgsazk7o35ycykr8s4ec.png" "Дерево комментариев с двумя уровнями." "border shadow" >}}
+![Дерево комментариев с двумя уровнями.](https://res.cloudinary.com/yktoo/image/upload/v1702120460/blog/wgsazk7o35ycykr8s4ec.png)
+{.border .shadow}
 
 ### … и прочее
 
@@ -136,4 +141,4 @@ software: comentario
 
 {{< include-file "/blog/_snippets/_comentario-footer.ru.md" >}}
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/v1702132791/blog/vhfwsdpiknlyvzehr2ed.jpg" >}}
+![](https://res.cloudinary.com/yktoo/image/upload/v1702132791/blog/vhfwsdpiknlyvzehr2ed.jpg)

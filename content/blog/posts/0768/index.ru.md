@@ -31,6 +31,6 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/pt0eb4adpukkb2jiv7ic.
 
 А основное веселье пришло несколько дней спустя, когда замёрзли все каналы — по-моему такого не было с **2012** года. Голландцы, слегка одуревшие взаперти, устроили самые настоящие народные гуляния на льду — повытаскивали столы, колонки, варили глинтвейн и какао.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/b8so0h4jmthyd7faeqbm.jpg" "Один из замёрзших каналов в Хаутене." >}}
+![Один из замёрзших каналов в Хаутене.](https://res.cloudinary.com/yktoo/image/upload/blog/b8so0h4jmthyd7faeqbm.jpg)
 
 А завтра уже обещают плюсовую температуру. Зима заканчивается.

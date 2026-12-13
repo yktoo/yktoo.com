@@ -14,7 +14,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/oh0atpl6y6l70386.jpg"
 
 I'm just back from Amersfoort where I've quite successfully finished a half marathon, **21.1 km**.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/oh0atpl6y6l70386.jpg" "Medal of the marathon." >}}
+![Medal of the marathon.](https://res.cloudinary.com/yktoo/image/upload/blog/oh0atpl6y6l70386.jpg)
 
 The day's been a scorcher with 27 °C (81 °F) in the shade. On the Dutch scale it's a lot, and with a clear blue sky you feel like being roasted.
 
@@ -26,22 +26,22 @@ In the result [table](http://nl.mylaps.com/evenementen/uitslagen/2016/jun/5/amer
 
 It was almost as many people this time.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/te0oxag1vmx71457.jpg" "Before the start." >}}
+![Before the start.](https://res.cloudinary.com/yktoo/image/upload/blog/te0oxag1vmx71457.jpg)
 
 On the other side of the start line:
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/q407xnxps7ir2744.jpg" "The start line." >}}
+![The start line.](https://res.cloudinary.com/yktoo/image/upload/blog/q407xnxps7ir2744.jpg)
 
 The first to start were two "wheelers":
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/m0k85xnsylrk2428.jpg" "The wheelers." >}}
+![The wheelers.](https://res.cloudinary.com/yktoo/image/upload/blog/m0k85xnsylrk2428.jpg)
 
 It was quite crowded, but the organisation was very good.
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/fdh6q1nyez0f3033.jpg" "Amersfoort." >}}
+![Amersfoort.](https://res.cloudinary.com/yktoo/image/upload/blog/fdh6q1nyez0f3033.jpg)
 
 Everyone who reached the finish was given a medal (on the photo above), a water bottle and a 500 gram bucket of Campina yoghurt (they were the main sponsors of the marathon).
 
 Despite the heat I loved the run. Running is fun, so join in!
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/jxkjgs308q1x2608.jpg" "Thumbs up!" >}}
+![Thumbs up!](https://res.cloudinary.com/yktoo/image/upload/blog/jxkjgs308q1x2608.jpg)

@@ -17,7 +17,7 @@ imageCredit: "Фото: Preis_King/Pixabay ."
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/n3qm7zrhae9k92dkyf1y.png" "Сервисный сайт Amazon для партнёров." >}}
+![Сервисный сайт Amazon для партнёров.](https://res.cloudinary.com/yktoo/image/upload/blog/n3qm7zrhae9k92dkyf1y.png)
 
 Стоимость регистрации на платформе — **€ 39** в месяц без учёта НДС.
 

@@ -20,7 +20,8 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/c1dtvacjv7saxuwvbn72.
 
 <!--more-->
 
-{{< imgfig "https://res.cloudinary.com/yktoo/image/upload/blog/c1dtvacjv7saxuwvbn72.png" "Сайт голландских сокращений afk.best." "border rounded" >}}
+![Сайт голландских сокращений afk.best.](https://res.cloudinary.com/yktoo/image/upload/blog/c1dtvacjv7saxuwvbn72.png)
+{.border .rounded}
 
 Сайт [afk.best](https://afk.best/ru/) был недавно обновлён (кому интересно, он был переписан с [Bootstrap](https://getbootstrap.com/) версии **4** на **5**). Также я туда периодически добавляю новые сокращения, с которыми сталкиваюсь.
 
