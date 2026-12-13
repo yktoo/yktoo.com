@@ -231,6 +231,11 @@ td.date {
     background-color: rgba($black, .09);
 }
 
+// Alerts
+.alert > p:last-child {
+    margin-bottom: 0;
+}
+
 // Blockquotes
 blockquote {
     background-color: $gray-100;

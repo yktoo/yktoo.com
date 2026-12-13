@@ -1,0 +1,22 @@
+{{- /* Render a Markdown blockquote. A quote starting with an alert marker becomes a Bootstrap alert, with an optional title.
+ Extra classes can be given on the line immediately following the quote, for example:
+
+    > [!WARNING] Optional title
+    > Alert text.
+    {.text-center .lead}
+
+ Supported alert types are the GitHub ones (note, tip, important, warning, caution) and info.
+*/ -}}
+{{- if eq .Type "alert" }}
+    {{- $styles := dict "note" "info" "info" "info" "tip" "success" "important" "primary" "warning" "warning" "caution" "danger" }}
+    {{- $style := index $styles .AlertType }}
+    {{- if not $style }}{{ errorf "Unknown alert type %q: %s" .AlertType .Position }}{{ end -}}
+<div class="alert alert-{{ $style }}{{ with .Attributes.class }} {{ . }}{{ end }}">
+{{ with .AlertTitle }}<div class="fw-bold">{{ . }}</div>
+{{ end }}{{ .Text }}
+</div>
+{{ else -}}
+<blockquote{{ with .Attributes.class }} class="{{ . }}"{{ end }}>
+{{ .Text }}
+</blockquote>
+{{ end -}}

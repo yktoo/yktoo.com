@@ -145,6 +145,10 @@ An image carousel is a fenced code block with the `carousel` language, handled b
 `layouts/_default/_markup/render-codeblock-carousel.html`. Each line is an image URL or page resource name, optionally
 followed by a description.
 
+Blockquotes go through `layouts/_default/_markup/render-blockquote.html`, which turns GitHub-style alerts
+(`> [!WARNING] Optional title`, with the text on the following `>` lines) into Bootstrap alerts. Extra classes go on the
+line right after the quote.
+
 Custom shortcodes in `layouts/shortcodes/` are used heavily in content (`opener-image`, `toc`,
 `spoiler`, `wiki`, `abbr`, `fl` for foreign-language spans, `video`, `stats`, `snapcraft-card`,
 `rss-permalink`, `audio-page-player`, …). Read the shortcode's comment header for its argument order before using it.

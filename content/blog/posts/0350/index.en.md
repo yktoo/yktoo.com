@@ -16,10 +16,8 @@ image: commento.png
 fulltextUrl: 'https://yktoo.solutions/blog/2019/07/28-self-hosting-commento-with-docker-compose/'
 ---
 
-{{< div "alert alert-warning" >}}
-**WARNING:**\
-Commento is abandoned. I strongly recommend [using Comentario](/software/comentario) instead.
-{{< /div >}}
+> [!WARNING] WARNING:
+> Commento is abandoned. I strongly recommend [using Comentario](/software/comentario) instead.
 
 ---
 
