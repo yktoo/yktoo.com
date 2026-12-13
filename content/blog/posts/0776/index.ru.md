@@ -15,7 +15,7 @@ tags:
     - Интернет
     - сайт
     - веб
-    - День короля
+    - День Короля
 image: "https://res.cloudinary.com/yktoo/image/upload/blog/ld9f9unxzip1uzo7mfge.jpg"
 imageCredit: "Цветочно-ягодный букет в руках автора."
 ---

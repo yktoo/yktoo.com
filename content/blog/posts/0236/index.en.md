@@ -7,7 +7,7 @@ tags:
     - holidays
     - Houten
     - Netherlands
-    - nieuwjaarsduik
+    - Nieuwjaarsduik
 image: "https://res.cloudinary.com/yktoo/image/upload/blog/ioiqmkd3p2u71084.jpg"
 ---
 

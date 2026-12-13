@@ -3,7 +3,7 @@ type: post
 date: "2013-01-20T00:00:00Z"
 title: "A Winter Evening with Stream of Passion 2013"
 tags:
-    - Autumn
+    - autumn
     - Ben Mathot
     - Charlotte Wessels
     - Damian Wilson

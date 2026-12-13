@@ -9,7 +9,7 @@ tags:
     - Raspberry Pi
     - gadgets
     - home automation
-    - diy
+    - DIY
     - software
 image: "https://res.cloudinary.com/yktoo/image/upload/blog/rs1f9dcy8kkwtsdsuld3.jpg"
 series: infopi

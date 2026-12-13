@@ -3,7 +3,7 @@ type: post
 date: "2015-01-03T00:00:00Z"
 title: "Новый, две тысячи пятнадцатый"
 tags:
-    - nieuwjaarsduik
+    - Nieuwjaarsduik
     - Нидерланды
     - праздники
     - фейерверки

@@ -5,7 +5,7 @@ title: "Adieu, Tele2!"
 tags:
     - боксинг
     - гаджеты
-    - интернет
+    - Интернет
     - Нидерланды
 image: "https://res.cloudinary.com/yktoo/image/upload/blog/iyotgn5t64rb2691.jpg"
 ---

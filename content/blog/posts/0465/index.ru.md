@@ -5,7 +5,7 @@ title: "Вечерний Утрехт"
 tags:
     - Нидерланды
     - Утрехт
-    - Красивое
+    - красивое
     - осень
 image: "https://res.cloudinary.com/yktoo/image/upload/blog/nrlun7inhvzgi3rxthk6.jpg"
 ---

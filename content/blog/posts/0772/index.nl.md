@@ -6,7 +6,7 @@ tags:
     - Nederland
     - once.to
     - nieuws
-    - internet
+    - Internet
     - web
     - Yktoo Solutions
     - software

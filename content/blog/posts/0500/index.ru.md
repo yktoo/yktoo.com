@@ -10,7 +10,7 @@ tags:
     - фриланс
     - бизнес
     - законодательство
-    - Новый Год
+    - Новый год
     - Prinsjesdag
 image: "https://res.cloudinary.com/yktoo/image/upload/blog/iwchhxlhal5tudkyjkiy.jpg"
 imageCredit: "Фото: Gerd Altmann/Pixabay."
