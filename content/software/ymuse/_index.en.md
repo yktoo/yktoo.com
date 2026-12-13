@@ -24,7 +24,7 @@ seeAlso:
 
 **Ymuse** is an easy, functional, and snappy GTK front-end (client) for [Music Player Daemon](https://www.musicpd.org/) written in Go.
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png Ymuse main window (Queue tab).
 https://res.cloudinary.com/yktoo/image/upload/blog/cwcmqjichatv2yklt2fu.png Ymuse main window: light theme.
 https://res.cloudinary.com/yktoo/image/upload/blog/wjiqs1dyzbrvppslficd.png Ymuse main window: dark theme.
@@ -35,7 +35,7 @@ https://res.cloudinary.com/yktoo/image/upload/blog/lgnnkthbnj5hk4uu5pwm.png Ymus
 https://res.cloudinary.com/yktoo/image/upload/blog/m4q41rd2klmfrcdft7nx.png Ymuse Preferences: Automation
 https://res.cloudinary.com/yktoo/image/upload/blog/vile5cveex5bd4vefg6e.png Ymuse Preferences: Player
 https://res.cloudinary.com/yktoo/image/upload/blog/vrqyquxgoncgxygly6kk.png Ymuse Preferences: Columns
-{{< /carousel >}}
+```
 
 ## Ymuse features
 

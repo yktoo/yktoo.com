@@ -24,7 +24,7 @@ seeAlso:
 
 **Ymuse** — это простое в использовании, но в то же время богатое функционалом и быстрое приложение-клиент для [Music Player Daemon](https://www.musicpd.org/), написанное на {{< fl "Go" >}} и использующее графическую библиотеку {{< fl "GTK" >}}.
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png Главное окно Ymuse (вкладка «Очередь»).
 https://res.cloudinary.com/yktoo/image/upload/blog/cwcmqjichatv2yklt2fu.png Главное окно Ymuse: светлая тема.
 https://res.cloudinary.com/yktoo/image/upload/blog/wjiqs1dyzbrvppslficd.png Главное окно Ymuse: тёмная тема.
@@ -35,7 +35,7 @@ https://res.cloudinary.com/yktoo/image/upload/blog/lgnnkthbnj5hk4uu5pwm.png На
 https://res.cloudinary.com/yktoo/image/upload/blog/m4q41rd2klmfrcdft7nx.png Настройки Ymuse: Автоматизация
 https://res.cloudinary.com/yktoo/image/upload/blog/vile5cveex5bd4vefg6e.png Настройки Ymuse: Плейер
 https://res.cloudinary.com/yktoo/image/upload/blog/vrqyquxgoncgxygly6kk.png Настройки Ymuse: Столбцы
-{{< /carousel >}}
+```
 
 ## Возможности Ymuse
 

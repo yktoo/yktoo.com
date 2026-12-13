@@ -41,22 +41,22 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-p
 
 И несколько впечатляющих фотографий — на многих видно, как низко висят облака:
 
-{{< carousel >}}
-  https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/sssffq5dx5rq9wvn5wtk.jpg Ла-Плань, Франция.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/tqy1nigmel0dxrk4cgjf.jpg Ла-Плань, Франция.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/zcyflpqr8ughe4vvslys.jpg Ла-Плань, Франция.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/ae19cdev0atx2djmorth.jpg Ла-Плань, Франция.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/wy8nf0okhtowpi5xji7n.jpg Ла-Плань, Франция.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/zkurfk2oaldul74oyl0i.jpg Ла-Плань, Франция.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/smes10rycxjigmcmhfmo.jpg Ла-Плань, Франция.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/p8vdpwazekrrwuftyitu.jpg Семья снеговиков. Ла-Плань, Франция.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/usivzatqbgrw3ehrhpfl.jpg Ла-Плань, Франция.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/brflwmkfsvsg6qzveu0h.jpg Ла-Плань, Франция.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/yumwjnnkhmrj9agtstrx.jpg Ла-Плань, Франция.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/em99p8wcd40vhcaocecp.jpg Ла-Плань, Франция.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/yralvump7c9gjza2yqnx.jpg Ла-Плань, Франция.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/t6te7ydmjxhszsq0kmbj.jpg Ла-Плань, Франция.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/sssffq5dx5rq9wvn5wtk.jpg Ла-Плань, Франция.
+https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/tqy1nigmel0dxrk4cgjf.jpg Ла-Плань, Франция.
+https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/zcyflpqr8ughe4vvslys.jpg Ла-Плань, Франция.
+https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/ae19cdev0atx2djmorth.jpg Ла-Плань, Франция.
+https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/wy8nf0okhtowpi5xji7n.jpg Ла-Плань, Франция.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/zkurfk2oaldul74oyl0i.jpg Ла-Плань, Франция.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/smes10rycxjigmcmhfmo.jpg Ла-Плань, Франция.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/p8vdpwazekrrwuftyitu.jpg Семья снеговиков. Ла-Плань, Франция.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/usivzatqbgrw3ehrhpfl.jpg Ла-Плань, Франция.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/brflwmkfsvsg6qzveu0h.jpg Ла-Плань, Франция.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/yumwjnnkhmrj9agtstrx.jpg Ла-Плань, Франция.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/em99p8wcd40vhcaocecp.jpg Ла-Плань, Франция.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/yralvump7c9gjza2yqnx.jpg Ла-Плань, Франция.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/t6te7ydmjxhszsq0kmbj.jpg Ла-Плань, Франция.
+```
 
 
 

@@ -104,13 +104,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/v1682697539/blog/koningsda
 
 Говоря об Амстердаме, нельзя обойти вниманием местные каналы. В День Короля и по прочим праздникам (таким как гей-прайд) здесь принято арендовать лодку на компанию (большую или маленькую, по размеру лодки).
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/mjx8dvfzvqhb7m7jfpce.jpg Лодки на каналах.
 https://res.cloudinary.com/yktoo/image/upload/v1682676271/blog/koningsdag-2023/x46cyntxdtwkl07c0ysx.jpg Лодки на каналах.
 https://res.cloudinary.com/yktoo/image/upload/v1682676268/blog/koningsdag-2023/i3sntygi3kqdscmrzg4q.jpg Лодки на каналах.
 https://res.cloudinary.com/yktoo/image/upload/v1682676267/blog/koningsdag-2023/v2zhb0srrw0tnpmhukdy.jpg Лодки на каналах.
 https://res.cloudinary.com/yktoo/image/upload/v1682676267/blog/koningsdag-2023/gyzd55d9ui3wqx2xfo3s.jpg Лодки на каналах.
-{{< /carousel >}}
+```
 
 ## Музейная площадь
 
@@ -132,10 +132,10 @@ https://res.cloudinary.com/yktoo/image/upload/v1682676267/blog/koningsdag-2023/g
 
 Деревья стоят в полном цвету, очень красиво:
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/v1682676270/blog/koningsdag-2023/rgeb5obicic9rzl1spff.jpg Цветущие деревья рядом с музеем Ван Гога.
 https://res.cloudinary.com/yktoo/image/upload/v1682676270/blog/koningsdag-2023/fxf7lgzwzprsj8lxes7d.jpg Цветущие деревья рядом с музеем Ван Гога.
-{{< /carousel >}}
+```
 
 ## Вонделпарк
 

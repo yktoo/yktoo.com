@@ -31,7 +31,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/fxu7qq7edsn7nm2bkdgm.
 
 Нам этого так теперь не хватает. Покойся с миром, любимая мамуля.
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/blog/cclo8np1jkcioyd8djsy.jpg
 https://res.cloudinary.com/yktoo/image/upload/blog/ep0hhviq83cpmkeuhx1j.jpg
 https://res.cloudinary.com/yktoo/image/upload/blog/gfbfxroknooupjjtlpkg.jpg
@@ -46,4 +46,4 @@ https://res.cloudinary.com/yktoo/image/upload/blog/vczjrcbetkkwixdjw0w5.jpg
 https://res.cloudinary.com/yktoo/image/upload/blog/vgwomecbxa1iskcorfvf.jpg
 https://res.cloudinary.com/yktoo/image/upload/blog/wpiegsjhvujnavxdzdnt.jpg
 https://res.cloudinary.com/yktoo/image/upload/blog/xq7tqogfi9holxqbg1ak.jpg
-{{< /carousel >}}
+```

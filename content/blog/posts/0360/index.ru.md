@@ -45,24 +45,24 @@ places:
 
 Ещё несколько фото с семинара:
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/5djp7gmfa0ot0359.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/on90uja6vmox3315.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/9j9d61cfrrae0347.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/5a4hafty20380026.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/y2wqv4k47efg1887.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/ok7sainljidb0770.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/g68vupgbwpzi2391.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/tzck2sbt1aks1759.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/gvchx6bwwpaq0649.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/frvxcp6n31972460.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/xnidw845s0sp0225.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/1uuq568f2tyr3308.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/szxpi32nsf2s1488.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/l2cm1grcu3pp2593.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/uaa3pyznamhm1292.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/suh8dsitxqwd3450.jpg Семинар в Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/606p0cfvoqsg0193.jpg Семинар в Aikido Centrum Leiden.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/5djp7gmfa0ot0359.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/on90uja6vmox3315.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/9j9d61cfrrae0347.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/5a4hafty20380026.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/y2wqv4k47efg1887.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/ok7sainljidb0770.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/g68vupgbwpzi2391.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/tzck2sbt1aks1759.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/gvchx6bwwpaq0649.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/frvxcp6n31972460.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/xnidw845s0sp0225.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/1uuq568f2tyr3308.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/szxpi32nsf2s1488.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/l2cm1grcu3pp2593.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/uaa3pyznamhm1292.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/suh8dsitxqwd3450.jpg Семинар в Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/606p0cfvoqsg0193.jpg Семинар в Aikido Centrum Leiden.
+```
 
 Время двигаться дальше, *сандан* ждёт!

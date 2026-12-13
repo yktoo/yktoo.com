@@ -19,11 +19,11 @@ SSI mechanism is quite useful for creating consistent website design. You define
 
 ## Screenshots
 
-{{< carousel >}}
-    screenshot-main.png                The main program window.
-    screenshot-project-options-dlg.png The Project options dialog.
-    screenshot-settings-dlg.png        The program settings dialog.
-{{< /carousel >}}
+```carousel
+screenshot-main.png                The main program window.
+screenshot-project-options-dlg.png The Project options dialog.
+screenshot-settings-dlg.png        The program settings dialog.
+```
 
 ## Requirements
 

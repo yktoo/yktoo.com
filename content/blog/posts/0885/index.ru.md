@@ -56,22 +56,22 @@ imageCredit: "Изображение: кибермозг."
 
 В начале марта мы провели неделю в итальянской Венеции. Это совершенно офигительное место, с очаровательной атмосферой итальянского бардака и неповторимым колоритом каналов, мостов и зданий в абсолютно запущенном состоянии. Ещё и, как выяснилось в процессе, родина апероль-шприца.
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/v1704016988/blog/ogkrlrehnbpkezlo0qxx.jpg Венеция.
 https://res.cloudinary.com/yktoo/image/upload/v1704017373/blog/ldfap0sszmjj0u0pt86b.jpg Венеция.
 https://res.cloudinary.com/yktoo/image/upload/v1704016988/blog/iryfutvpw0t20bapf5dg.jpg Венеция.
 https://res.cloudinary.com/yktoo/image/upload/v1704016988/blog/zx8mt8zvyerbgtzcumcd.jpg Венеция.
 https://res.cloudinary.com/yktoo/image/upload/v1704016503/blog/m432cxauwpzejkyr2per.jpg Венеция.
-{{< /carousel >}}
+```
 
 Заодно посетили острова Бурано, который так любят фотографы за разноцветные домики, и Мурано — родину одноимённой стеклянной посуды.
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/v1704017208/blog/cuevnjm6ktjhrof4586x.jpg Остров Бурано.
 https://res.cloudinary.com/yktoo/image/upload/v1704017208/blog/qmqnhbl1l4bv7pq1hjzb.jpg Остров Бурано.
 https://res.cloudinary.com/yktoo/image/upload/v1704017208/blog/aj5kef4z00vjzszbj6x9.jpg Остров Бурано.
 https://res.cloudinary.com/yktoo/image/upload/v1704016771/blog/bbtql1owpnwumbpljkg1.jpg Остров Бурано.
-{{< /carousel >}}
+```
 
 ### Эссен
 
@@ -83,14 +83,14 @@ https://res.cloudinary.com/yktoo/image/upload/v1704016771/blog/bbtql1owpnwumbplj
 
 В майские каникулы впервые увидели Хорватию, Боснию-Герцеговину и Черногорию. Тут сразу хочется приложить пару сотен красивых фоток, но я ограничусь несколькими.
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/v1704018794/blog/wacoeaipcw3nfib0zkyj.jpg Дубровник, Хорватия.
 https://res.cloudinary.com/yktoo/image/upload/v1704018795/blog/igpnqnadx60xtqx0orqi.jpg Дубровник, Хорватия.
 https://res.cloudinary.com/yktoo/image/upload/v1704018795/blog/njlww8pagi9ogi18qn1p.jpg Дубровник, Хорватия.
 https://res.cloudinary.com/yktoo/image/upload/v1704018795/blog/sgqoda8ao1aqejquhumf.jpg Дубровник, Хорватия.
 https://res.cloudinary.com/yktoo/image/upload/v1704018796/blog/qs2hlkasr4xpbr1dtcrt.jpg Херцег-Нови, Черногория.
 https://res.cloudinary.com/yktoo/image/upload/v1704018799/blog/fubkovfisu0oyii5yyrg.jpg Требинье, Босния-Герцеговина.
-{{< /carousel >}}
+```
 
 ### Франкфурт
 
@@ -106,14 +106,14 @@ https://res.cloudinary.com/yktoo/image/upload/v1704018799/blog/fubkovfisu0oyii5y
 
 Вдоволь насмотрелись на знаменитые, впечатляющие станции стокгольмского метро. Офигенно:
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/v1704019679/blog/kqjwuqnazceiwwyvyvbn.jpg Стокгольмское метро.
 https://res.cloudinary.com/yktoo/image/upload/v1704019679/blog/m0xqdb3ghj9vsj6r2wr1.jpg Стокгольмское метро.
 https://res.cloudinary.com/yktoo/image/upload/v1704019680/blog/yto6blesyztteep2pyqc.jpg Стокгольмское метро.
 https://res.cloudinary.com/yktoo/image/upload/v1704019678/blog/fkzxrknuxaraiwdioaer.jpg Стокгольмское метро.
 https://res.cloudinary.com/yktoo/image/upload/v1704019683/blog/tvqrlcdpfddxmwdez8ms.jpg Стокгольмское метро.
 https://res.cloudinary.com/yktoo/image/upload/v1704019683/blog/mw0hxatdkv22cvwlru6k.jpg Стокгольмское метро.
-{{< /carousel >}}
+```
 
 Посетили не менее знаменитую городскую библиотеку:
 

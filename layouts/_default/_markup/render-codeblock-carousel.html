@@ -1,0 +1,45 @@
+{{- /* Render a Bootstrap carousel from a fenced code block with the "carousel" language. Every nonempty line is an image URL
+ (or the name of a page resource), optionally followed by whitespace and a description, which may contain markup:
+
+    ```carousel
+    https://example.com/image.jpg The *first* image.
+    image.png                     The second image.
+    ```
+*/ -}}
+{{- $id := print "carousel-" (md5 .Inner) -}}
+<div id="{{ $id }}" class="carousel slide" data-bs-ride="carousel" data-slide-in>
+    <div class="carousel-inner">
+        {{- $idx := 0 }}
+        {{- range $row := split .Inner "\n" }}
+            {{- /* Skip over empty rows */ -}}
+            {{- with strings.TrimSpace $row }}
+                {{- $url := index (findRE `^\S+` . 1) 0 }}
+                {{- $desc := strings.TrimSpace (strings.TrimPrefix $url .) }}
+
+                {{- /* If it isn't a URL starting with "http(s)://" or an absolute path, consider it a page resource */ -}}
+                {{- if not (findRE "^(/|https?://)" $url) }}
+                    {{- with $.Page.Resources.GetMatch $url }}
+                        {{- $url = .RelPermalink }}
+                    {{- else }}
+                        {{- errorf "Failed to find carousel image %q: %s" $url $.Position }}
+                    {{- end }}
+                {{- end }}
+                <div class="carousel-item text-center{{ if eq $idx 0 }} active{{ end }}">
+                    <a class="image-link image-popup" href="{{ $url }}" data-effect="mfp-with-zoom" data-lightbox="image-1"><img src="{{ $url }}" alt="{{ $desc | $.Page.RenderString | plainify | default `Image` | safeHTML }}" class="img-fluid"></a>
+                    {{- with $desc }}
+                    <div class="carousel-caption">{{ . | $.Page.RenderString }}</div>
+                    {{- end }}
+                </div>
+                {{- $idx = add $idx 1 }}
+            {{- end }}
+        {{- end }}
+    </div>
+    <a class="carousel-control-prev" href="#{{ $id }}" role="button" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Previous</span>
+    </a>
+    <a class="carousel-control-next" href="#{{ $id }}" role="button" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Next</span>
+    </a>
+</div>

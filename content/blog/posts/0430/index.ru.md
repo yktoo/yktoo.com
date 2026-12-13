@@ -27,7 +27,7 @@ imageCredit: "Фото: zak mc/Wikimedia."
 
 Также были протестированы луковицы, купленные на другом популярном цветочном рынке — {{< fl "Bloembollenboulevard" >}} около трассы {{< fl "N208" >}} в Лиссе — с похожим результатом: **2%** зацвели. Это серьёзный удар по имиджу Нидерландов как родины тюльпанов, так что, скорее всего, будут приниматься меры.
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/blog/1k605v3ixrvs1574.jpg Лиссе, цветочные поля.
 https://res.cloudinary.com/yktoo/image/upload/blog/gws41vagqcwb0137.jpg Лиссе, цветочные поля.
 https://res.cloudinary.com/yktoo/image/upload/blog/9gpb348mufpn1558.jpg Лиссе, цветочные поля.
@@ -35,7 +35,7 @@ https://res.cloudinary.com/yktoo/image/upload/blog/ihqudlogihmm0990.jpg Лисс
 https://res.cloudinary.com/yktoo/image/upload/blog/idfmnmtbufvw0289.jpg Лиссе, цветочные поля.
 https://res.cloudinary.com/yktoo/image/upload/blog/addq6nhwglsz1037.jpg Лиссе, цветочные поля.
 https://res.cloudinary.com/yktoo/image/upload/blog/pcs3mwri7jod1188.jpg Лиссе, цветочные поля.
-{{< /carousel >}}
+```
 
 Кстати, на амстердамском рынке мы тоже недавно [были](0366) — я тогда писал ещё о наборе начинающего коноплевода. И купили, конечно же, пару пакетов луковиц тюльпанов — интересно будет посмотреть, что же из них вырастет.
 

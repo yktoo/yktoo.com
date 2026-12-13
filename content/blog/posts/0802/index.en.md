@@ -31,7 +31,7 @@ And when it comes to stubbornness, you were a damn good match for our dad. May i
 
 We're missing that so much now. Rest in peace, our beloved mum.
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/blog/cclo8np1jkcioyd8djsy.jpg
 https://res.cloudinary.com/yktoo/image/upload/blog/ep0hhviq83cpmkeuhx1j.jpg
 https://res.cloudinary.com/yktoo/image/upload/blog/gfbfxroknooupjjtlpkg.jpg
@@ -46,4 +46,4 @@ https://res.cloudinary.com/yktoo/image/upload/blog/vczjrcbetkkwixdjw0w5.jpg
 https://res.cloudinary.com/yktoo/image/upload/blog/vgwomecbxa1iskcorfvf.jpg
 https://res.cloudinary.com/yktoo/image/upload/blog/wpiegsjhvujnavxdzdnt.jpg
 https://res.cloudinary.com/yktoo/image/upload/blog/xq7tqogfi9holxqbg1ak.jpg
-{{< /carousel >}}
+```

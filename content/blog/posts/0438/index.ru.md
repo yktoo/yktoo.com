@@ -26,11 +26,11 @@ imageCredit: "Фото: Jan Derwig/Wikimedia."
 
 Его уменьшенная копия есть даже в парке миниатюр «Мадюродам»:
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/blog/m8mq88f5jqp61272.jpg Копия Zandkasteel в Мадюродаме.
 https://res.cloudinary.com/yktoo/image/upload/blog/q6dh3ngf80xj2965.jpg Копия Zandkasteel в Мадюродаме.
 https://res.cloudinary.com/yktoo/image/upload/blog/zkktyusfc4u30590.jpg Копия Zandkasteel в Мадюродаме.
-{{< /carousel >}}
+```
 
 Работая в {{< fl "ING" >}}, я в своё время провёл в этом здании немало времени. Оно выглядит необычно не только снаружи — внутри у него тоже почти нигде нет прямых углов.
 

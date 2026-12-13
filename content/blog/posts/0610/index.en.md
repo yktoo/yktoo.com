@@ -47,20 +47,20 @@ The seminar was held at the {{< fl "SportQube" >}} sport center, very modern and
 
 Below are some more photos taken during the seminar, all picked at Tom's Facebook page:
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/aikido/pvbo5uprbm0y6y2fk0f0.jpg
-    https://res.cloudinary.com/yktoo/image/upload/blog/aikido/p48gm53nlohpcadq47oa.jpg
-    https://res.cloudinary.com/yktoo/image/upload/blog/aikido/pn1quhqyaybobirhdidy.jpg
-    https://res.cloudinary.com/yktoo/image/upload/blog/aikido/g62waq81zbhtn2e4wgiu.jpg
-    https://res.cloudinary.com/yktoo/image/upload/blog/aikido/zvxcjfwjolvzc9lw0blz.jpg
-    https://res.cloudinary.com/yktoo/image/upload/blog/aikido/bl3kvepu3v4zontjc2j3.jpg
-    https://res.cloudinary.com/yktoo/image/upload/blog/aikido/rakzor5rlqtvgqoiij3d.jpg
-    https://res.cloudinary.com/yktoo/image/upload/blog/aikido/inzbcj0ctawh6epjmrdu.jpg
-    https://res.cloudinary.com/yktoo/image/upload/blog/aikido/z7mtkmbbon7djef2pp3g.jpg
-    https://res.cloudinary.com/yktoo/image/upload/blog/aikido/i6cxglbkauqzcvper7lq.jpg
-    https://res.cloudinary.com/yktoo/image/upload/blog/aikido/v3iphoirdwcz6agih5mx.jpg
-    https://res.cloudinary.com/yktoo/image/upload/blog/aikido/grb0k5jtb64fxlb1xlci.jpg
-    https://res.cloudinary.com/yktoo/image/upload/blog/aikido/g6ccflg6i2oni7vzmsvz.jpg
-    https://res.cloudinary.com/yktoo/image/upload/blog/aikido/ce29io7by1omiei8vwlw.jpg
-    https://res.cloudinary.com/yktoo/image/upload/blog/aikido/jmorsl30s8h1brzjbcna.jpg
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/aikido/pvbo5uprbm0y6y2fk0f0.jpg
+https://res.cloudinary.com/yktoo/image/upload/blog/aikido/p48gm53nlohpcadq47oa.jpg
+https://res.cloudinary.com/yktoo/image/upload/blog/aikido/pn1quhqyaybobirhdidy.jpg
+https://res.cloudinary.com/yktoo/image/upload/blog/aikido/g62waq81zbhtn2e4wgiu.jpg
+https://res.cloudinary.com/yktoo/image/upload/blog/aikido/zvxcjfwjolvzc9lw0blz.jpg
+https://res.cloudinary.com/yktoo/image/upload/blog/aikido/bl3kvepu3v4zontjc2j3.jpg
+https://res.cloudinary.com/yktoo/image/upload/blog/aikido/rakzor5rlqtvgqoiij3d.jpg
+https://res.cloudinary.com/yktoo/image/upload/blog/aikido/inzbcj0ctawh6epjmrdu.jpg
+https://res.cloudinary.com/yktoo/image/upload/blog/aikido/z7mtkmbbon7djef2pp3g.jpg
+https://res.cloudinary.com/yktoo/image/upload/blog/aikido/i6cxglbkauqzcvper7lq.jpg
+https://res.cloudinary.com/yktoo/image/upload/blog/aikido/v3iphoirdwcz6agih5mx.jpg
+https://res.cloudinary.com/yktoo/image/upload/blog/aikido/grb0k5jtb64fxlb1xlci.jpg
+https://res.cloudinary.com/yktoo/image/upload/blog/aikido/g6ccflg6i2oni7vzmsvz.jpg
+https://res.cloudinary.com/yktoo/image/upload/blog/aikido/ce29io7by1omiei8vwlw.jpg
+https://res.cloudinary.com/yktoo/image/upload/blog/aikido/jmorsl30s8h1brzjbcna.jpg
+```

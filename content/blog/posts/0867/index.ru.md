@@ -46,12 +46,12 @@ imageCredit: "Фото: Breda Maakt Mij Blij."
 
 Продавать вино монастырь стал сравнительно недавно, в **2018** году — у них есть даже свой [магазин](https://yktoo.me/y5wPjQ), где помимо вина продаются пиво, печенье и другие продукты из окрестных хозяйств.
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/v1682154598/blog/hfgspfikph7oikf2gy3r.jpg Фото: [монастырь Sint-Catharinadal](https://yktoo.me/1Opt1c).
 https://res.cloudinary.com/yktoo/image/upload/v1682152174/blog/b1ld0k7paywmixkjauvn.jpg Фото: [монастырь Sint-Catharinadal](https://yktoo.me/1Opt1c).
 https://res.cloudinary.com/yktoo/image/upload/v1682154709/blog/binha43tqk8ok66tkwoq.jpg Фото: [монастырь Sint-Catharinadal](https://yktoo.me/1Opt1c).
 https://res.cloudinary.com/yktoo/image/upload/v1682155543/blog/ventpbegwfdgx58usy9l.jpg Фото: [монастырь Sint-Catharinadal](https://yktoo.me/1Opt1c).
-{{< /carousel >}}
+```
 
 ## Алкоголь
 

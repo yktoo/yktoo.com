@@ -52,22 +52,22 @@ That said, none of my Russian friends gives any considerable thought to that. Th
 
 We have visited Venice, Italy, in the beginning of March. It's a magnificent little place, bustling with life, boasting of its poorly maintained yet absolutely charming houses. And — as we learned along the way — the origin of Aperol Spritz.
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/v1704016988/blog/ogkrlrehnbpkezlo0qxx.jpg Venice.
 https://res.cloudinary.com/yktoo/image/upload/v1704017373/blog/ldfap0sszmjj0u0pt86b.jpg Venice.
 https://res.cloudinary.com/yktoo/image/upload/v1704016988/blog/iryfutvpw0t20bapf5dg.jpg Venice.
 https://res.cloudinary.com/yktoo/image/upload/v1704016988/blog/zx8mt8zvyerbgtzcumcd.jpg Venice.
 https://res.cloudinary.com/yktoo/image/upload/v1704016503/blog/m432cxauwpzejkyr2per.jpg Venice.
-{{< /carousel >}}
+```
 
 We also visited the islands of Burano, the place beloved by photographers for its bright, colourful houses, and Murano — famous for its glassware.
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/v1704017208/blog/cuevnjm6ktjhrof4586x.jpg Burano.
 https://res.cloudinary.com/yktoo/image/upload/v1704017208/blog/qmqnhbl1l4bv7pq1hjzb.jpg Burano.
 https://res.cloudinary.com/yktoo/image/upload/v1704017208/blog/aj5kef4z00vjzszbj6x9.jpg Burano.
 https://res.cloudinary.com/yktoo/image/upload/v1704016771/blog/bbtql1owpnwumbpljkg1.jpg Burano.
-{{< /carousel >}}
+```
 
 ### Essen
 
@@ -79,14 +79,14 @@ We spent a weekend in April in the German Essen, taking a stroll along the banks
 
 We went eastwards for the holidays in May — to see Croatia, Bosnia & Herzegovina, and Montenegro. It's tempting to add a couple hundred photos of those, but I'll refrain from that.
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/v1704018794/blog/wacoeaipcw3nfib0zkyj.jpg Dubrovnik, Croatia.
 https://res.cloudinary.com/yktoo/image/upload/v1704018795/blog/igpnqnadx60xtqx0orqi.jpg Dubrovnik, Croatia.
 https://res.cloudinary.com/yktoo/image/upload/v1704018795/blog/njlww8pagi9ogi18qn1p.jpg Dubrovnik, Croatia.
 https://res.cloudinary.com/yktoo/image/upload/v1704018795/blog/sgqoda8ao1aqejquhumf.jpg Dubrovnik, Croatia.
 https://res.cloudinary.com/yktoo/image/upload/v1704018796/blog/qs2hlkasr4xpbr1dtcrt.jpg Herzeg Novi, Montenegro.
 https://res.cloudinary.com/yktoo/image/upload/v1704018799/blog/fubkovfisu0oyii5yyrg.jpg Trebinje, Bosnia and Herzegovina.
-{{< /carousel >}}
+```
 
 ### Frankfurt
 
@@ -104,14 +104,14 @@ It proved a great experience, friendly English-speaking people, gorgeous archite
 
 Admired the famous designs of Stockholm Underground:
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/v1704019679/blog/kqjwuqnazceiwwyvyvbn.jpg Stockholm Metro.
 https://res.cloudinary.com/yktoo/image/upload/v1704019679/blog/m0xqdb3ghj9vsj6r2wr1.jpg Stockholm Metro.
 https://res.cloudinary.com/yktoo/image/upload/v1704019680/blog/yto6blesyztteep2pyqc.jpg Stockholm Metro.
 https://res.cloudinary.com/yktoo/image/upload/v1704019678/blog/fkzxrknuxaraiwdioaer.jpg Stockholm Metro.
 https://res.cloudinary.com/yktoo/image/upload/v1704019683/blog/tvqrlcdpfddxmwdez8ms.jpg Stockholm Metro.
 https://res.cloudinary.com/yktoo/image/upload/v1704019683/blog/mw0hxatdkv22cvwlru6k.jpg Stockholm Metro.
-{{< /carousel >}}
+```
 
 Wandered about the equally famous Public Library:
 

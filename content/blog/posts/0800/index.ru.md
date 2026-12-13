@@ -64,7 +64,7 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/kdnuqimu3od9pdx72jv9.
 
 **Светлая память, братишка!**
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/blog/ld7u665dw4ibnrmhal5m.jpg
 https://res.cloudinary.com/yktoo/image/upload/blog/xsigidmkektk9quezhul.jpg
 https://res.cloudinary.com/yktoo/image/upload/blog/xnxx4lp5wjhuc1exkzyc.jpg
@@ -87,4 +87,4 @@ https://res.cloudinary.com/yktoo/image/upload/blog/cuiup2dxog7mq8gxdhxh.jpg
 https://res.cloudinary.com/yktoo/image/upload/blog/m5ani2us7eylo23lmkfv.jpg
 https://res.cloudinary.com/yktoo/image/upload/blog/ixer12ohqt3a4diqiits.jpg
 https://res.cloudinary.com/yktoo/image/upload/blog/jnzobhfpuctblqfg49qy.jpg
-{{< /carousel >}}
+```

@@ -19,11 +19,11 @@ licenses:
 
 ## Скриншоты
 
-{{< carousel >}}
-    screenshot-main.png                Главное окно программы.
-    screenshot-project-options-dlg.png Диалог опций проекта.
-    screenshot-settings-dlg.png        Диалог настроек программы.
-{{< /carousel >}}
+```carousel
+screenshot-main.png                Главное окно программы.
+screenshot-project-options-dlg.png Диалог опций проекта.
+screenshot-settings-dlg.png        Диалог настроек программы.
+```
 
 ## Системные требования
 

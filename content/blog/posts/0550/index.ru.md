@@ -65,13 +65,13 @@ places:
 
 Но при хорошей погоде виды с нашего балкона открывались просто волшебные:
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/gyt6tu1t8aadqofwpbyd.jpg Восход солнца
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/vtdvp7jxa80iv3dknzma.jpg Восход солнца
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/zojpj9xp4159naribbl4.jpg Восход солнца
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/yi6kt3x4ybgwtrxspfxa.jpg Восход солнца
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/jnfjpvurdygs9fmyzlfe.jpg Восход солнца.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/gyt6tu1t8aadqofwpbyd.jpg Восход солнца
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/vtdvp7jxa80iv3dknzma.jpg Восход солнца
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/zojpj9xp4159naribbl4.jpg Восход солнца
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/yi6kt3x4ybgwtrxspfxa.jpg Восход солнца
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/jnfjpvurdygs9fmyzlfe.jpg Восход солнца.
+```
 
 А бо́льшую часть времени погода была отличной. Жаль только, что с какого-то момента солнце заходит за горную гряду, и многие склоны теряются в тени.
 
@@ -89,13 +89,13 @@ places:
 
 ![Простор!](https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/jpt7jbalp9rgitmykmz0.jpg)
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/o3xdm4ldecegt98in7pd.jpg Гайслахкогль.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/epowos321nlqv3tzbhvu.jpg Гайслахкогль.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/i3ncovur4qv5sauewp2n.jpg Гайслахкогль.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/qwsdzbc3cgnnnukg6ue0.jpg Гайслахкогль.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/qnabgdtuz0dvasruafmx.jpg Гайслахкогль.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/o3xdm4ldecegt98in7pd.jpg Гайслахкогль.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/epowos321nlqv3tzbhvu.jpg Гайслахкогль.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/i3ncovur4qv5sauewp2n.jpg Гайслахкогль.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/qwsdzbc3cgnnnukg6ue0.jpg Гайслахкогль.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/qnabgdtuz0dvasruafmx.jpg Гайслахкогль.
+```
 
 ### Тиффенбахский ледник
 
@@ -219,25 +219,25 @@ places:
 
 Ещё немного фото:
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/fosghi2ja2orxv7ei0n9.jpg Зёльден.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/xqqdrcd9ncznx4jmybd3.jpg Зёльден.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/ygv7upqsmdkz8xauoujq.jpg Кусочек радуги.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/vu85unxoid74ddfi8473.jpg Зёльден.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/rxbtgtyhswwtgunylibp.jpg Избушка без курьих ножек.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/m2ypsvdlrdiy0tieuthb.jpg Зёльден.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/zqipxfaq8zpt5qhpujxk.jpg Зёльден.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/vl2cqdm6ymbjqzhawrek.jpg Зёльден.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/glr81qk2zwrasfn3uglk.jpg Спасательный вертолёт.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/luzjxlq9wrb8jgcxnnfq.jpg Вид на наше село.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/xfvpvactixhfpovcmqe0.jpg Зёльден.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/efxwgakqqfm8vzhztrs8.jpg Зёльден.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/auwipv8bqtwtzysekc96.jpg Вид на наше село.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/ooyazywoas7eltfdoss5.jpg Надвигается метель.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/wxohik5yd8aa3hfgjpfv.jpg Зёльден.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/l0b2tclchlw8dhszrobu.jpg Зёльден.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/h2ekphmeg1lkukqh8nym.jpg Зёльден.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/dhaczdzy8qzysr7q2edj.jpg Зёльден.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/urmypdobtycganebdz2y.jpg Зёльден.
-    https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/fbklo3wio3deaxzr2az4.jpg Зёльден.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/fosghi2ja2orxv7ei0n9.jpg Зёльден.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/xqqdrcd9ncznx4jmybd3.jpg Зёльден.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/ygv7upqsmdkz8xauoujq.jpg Кусочек радуги.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/vu85unxoid74ddfi8473.jpg Зёльден.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/rxbtgtyhswwtgunylibp.jpg Избушка без курьих ножек.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/m2ypsvdlrdiy0tieuthb.jpg Зёльден.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/zqipxfaq8zpt5qhpujxk.jpg Зёльден.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/vl2cqdm6ymbjqzhawrek.jpg Зёльден.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/glr81qk2zwrasfn3uglk.jpg Спасательный вертолёт.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/luzjxlq9wrb8jgcxnnfq.jpg Вид на наше село.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/xfvpvactixhfpovcmqe0.jpg Зёльден.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/efxwgakqqfm8vzhztrs8.jpg Зёльден.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/auwipv8bqtwtzysekc96.jpg Вид на наше село.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/ooyazywoas7eltfdoss5.jpg Надвигается метель.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/wxohik5yd8aa3hfgjpfv.jpg Зёльден.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/l0b2tclchlw8dhszrobu.jpg Зёльден.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/h2ekphmeg1lkukqh8nym.jpg Зёльден.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/dhaczdzy8qzysr7q2edj.jpg Зёльден.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/urmypdobtycganebdz2y.jpg Зёльден.
+https://res.cloudinary.com/yktoo/image/upload/blog/soelden-2020/fbklo3wio3deaxzr2az4.jpg Зёльден.
+```

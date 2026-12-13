@@ -20,14 +20,14 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/pgzzjcg5fpuk0569.jpg"
 
 Все мосты через каналы украсили висячими клумбами:
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/bc8pz7bmdrlo0562.jpg Амстердамские каналы.
-    https://res.cloudinary.com/yktoo/image/upload/blog/pl9o3se944im0941.jpg Амстердамские каналы.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2nyvl5kwc59n3127.jpg Амстердамские каналы.
-    https://res.cloudinary.com/yktoo/image/upload/blog/pgzzjcg5fpuk0569.jpg Амстердамские каналы.
-    https://res.cloudinary.com/yktoo/image/upload/blog/kkfmcwjcelw52055.jpg Амстердамские каналы.
-    https://res.cloudinary.com/yktoo/image/upload/blog/88d6hlqt3pvx1757.jpg Амстердамские каналы.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/bc8pz7bmdrlo0562.jpg Амстердамские каналы.
+https://res.cloudinary.com/yktoo/image/upload/blog/pl9o3se944im0941.jpg Амстердамские каналы.
+https://res.cloudinary.com/yktoo/image/upload/blog/2nyvl5kwc59n3127.jpg Амстердамские каналы.
+https://res.cloudinary.com/yktoo/image/upload/blog/pgzzjcg5fpuk0569.jpg Амстердамские каналы.
+https://res.cloudinary.com/yktoo/image/upload/blog/kkfmcwjcelw52055.jpg Амстердамские каналы.
+https://res.cloudinary.com/yktoo/image/upload/blog/88d6hlqt3pvx1757.jpg Амстердамские каналы.
+```
 
 На площади Дам, перед музеем восковых фигур Тюссо, всегда что-нибудь происходит. Пускают мыльные пузыри на радость детям, зарабатывая копеечку:
 
@@ -67,18 +67,18 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/pgzzjcg5fpuk0569.jpg"
 
 Очень стильно выглядят названия мостов прямо на перилах:
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/55pmqj2xklv11029.jpg Bet van Beerenbrug («Мост Бет ва Берен»).
-    https://res.cloudinary.com/yktoo/image/upload/blog/6sbixriu34ht1213.jpg Grimnessesluis («Шлюз Гримнессе»).
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/55pmqj2xklv11029.jpg Bet van Beerenbrug («Мост Бет ва Берен»).
+https://res.cloudinary.com/yktoo/image/upload/blog/6sbixriu34ht1213.jpg Grimnessesluis («Шлюз Гримнессе»).
+```
 
 Засилье велосипедов:
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/y80mv59ocbsd0610.jpg Уличная велопарковка.
-    https://res.cloudinary.com/yktoo/image/upload/blog/fxoxmimbbmpf1109.jpg Уличная велопарковка.
-    https://res.cloudinary.com/yktoo/image/upload/blog/01s32u3f78ij2865.jpg Уличная велопарковка.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/y80mv59ocbsd0610.jpg Уличная велопарковка.
+https://res.cloudinary.com/yktoo/image/upload/blog/fxoxmimbbmpf1109.jpg Уличная велопарковка.
+https://res.cloudinary.com/yktoo/image/upload/blog/01s32u3f78ij2865.jpg Уличная велопарковка.
+```
 
 Квартал Красных фонарей чуть менее, чем полностью состоит, помимо собственно красных окон со жрицами платной любви, из [кофешопов](0362), ресторанов, сувенирных лавок и секс-шопов.
 

@@ -33,10 +33,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/aupdyp7wdrk5futv5sef.
 ## Виллем-Александр
 
 Сам король Виллем-Александр, которому сегодня стукнуло **53**, подал пример — вместо запланированного в этом году высочайшего визита в Маастрихт вся семья также остаётся дома. Попозировав для фото, королевская семья удаляется обратно:
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/pvtr2pp8np1sahhogrgq.jpg Фото: [©Koninklijk Huis/Twitter](https://twitter.com/koninklijkhuis/status/1254671961524965377).
-    https://res.cloudinary.com/yktoo/image/upload/blog/ejtlhxdghojuyh8gnnbf.jpg Фото: [©Koninklijk Huis/Twitter](https://twitter.com/koninklijkhuis/status/1254671961524965377).
-{{< /carousel >}}
+
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/pvtr2pp8np1sahhogrgq.jpg Фото: [©Koninklijk Huis/Twitter](https://twitter.com/koninklijkhuis/status/1254671961524965377).
+https://res.cloudinary.com/yktoo/image/upload/blog/ejtlhxdghojuyh8gnnbf.jpg Фото: [©Koninklijk Huis/Twitter](https://twitter.com/koninklijkhuis/status/1254671961524965377).
+```
 
 В своей [речи](https://www.telegraaf.nl/nieuws/1472959005/koning-in-toespraak-maak-er-het-beste-van) он выразил надежду, что это «последний в истории День Короля, празднуемый дома».
 

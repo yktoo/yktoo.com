@@ -19,12 +19,12 @@ imageCredit: "Фото: Karen van der Horst/NOS Ooggetuige."
 
 <!--more-->
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/xxgckpmlouvucnlzfpc5.jpg Бреда. Фото: Gwennie Benjamins/NOS Ooggetuige.
-    https://res.cloudinary.com/yktoo/image/upload/blog/acbxwjfj8oovvvryf1bg.jpg Тилбург. Фото: Karen van der Horst/NOS Ooggetuige.
-    https://res.cloudinary.com/yktoo/image/upload/blog/oxaurgjhusntv5oiihhv.jpg Валс. Фото: Taco Vos/NOS Ooggetuige.
-    https://res.cloudinary.com/yktoo/image/upload/blog/zrlwvmaucsgqqt3oqa57.jpg Veluwe. Фото: Theo van Dalen/NOS Ooggetuige.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/xxgckpmlouvucnlzfpc5.jpg Бреда. Фото: Gwennie Benjamins/NOS Ooggetuige.
+https://res.cloudinary.com/yktoo/image/upload/blog/acbxwjfj8oovvvryf1bg.jpg Тилбург. Фото: Karen van der Horst/NOS Ooggetuige.
+https://res.cloudinary.com/yktoo/image/upload/blog/oxaurgjhusntv5oiihhv.jpg Валс. Фото: Taco Vos/NOS Ooggetuige.
+https://res.cloudinary.com/yktoo/image/upload/blog/zrlwvmaucsgqqt3oqa57.jpg Veluwe. Фото: Theo van Dalen/NOS Ooggetuige.
+```
 
 ## Пробки
 

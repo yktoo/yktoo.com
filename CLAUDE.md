@@ -141,7 +141,11 @@ Markdown images go through `layouts/_default/_markup/render-image.html`. An imag
 indent it. The URL is either absolute or the name of a page resource (a missing one fails the build). Bare URLs in a
 caption aren't autolinked, so write them as `[text](url)`.
 
-Custom shortcodes in `layouts/shortcodes/` are used heavily in content (`opener-image`, `carousel`, `toc`,
+An image carousel is a fenced code block with the `carousel` language, handled by
+`layouts/_default/_markup/render-codeblock-carousel.html`. Each line is an image URL or page resource name, optionally
+followed by a description.
+
+Custom shortcodes in `layouts/shortcodes/` are used heavily in content (`opener-image`, `toc`,
 `spoiler`, `wiki`, `abbr`, `fl` for foreign-language spans, `video`, `stats`, `snapcraft-card`,
 `rss-permalink`, `audio-page-player`, …). Read the shortcode's comment header for its argument order before using it.
 

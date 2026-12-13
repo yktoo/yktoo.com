@@ -24,7 +24,7 @@ seeAlso:
 
 **Ymuse** is een makkelijke, functionele en snelle front-end voor [Music Player Daemon](https://www.musicpd.org/) geschreven in Go.
 
-{{< carousel >}}
+```carousel
 https://res.cloudinary.com/yktoo/image/upload/blog/e6ecokfftenpwlwswon1.png Ymuse hoofdvenster (Wachtrij-tabblad).
 https://res.cloudinary.com/yktoo/image/upload/blog/cwcmqjichatv2yklt2fu.png Ymuse hoofdvenster: lichtthema.
 https://res.cloudinary.com/yktoo/image/upload/blog/wjiqs1dyzbrvppslficd.png Ymuse hoofdvenster: donkerthema.
@@ -35,7 +35,7 @@ https://res.cloudinary.com/yktoo/image/upload/blog/lgnnkthbnj5hk4uu5pwm.png Ymus
 https://res.cloudinary.com/yktoo/image/upload/blog/m4q41rd2klmfrcdft7nx.png Ymuse Instellingen: Automatisering
 https://res.cloudinary.com/yktoo/image/upload/blog/vile5cveex5bd4vefg6e.png Ymuse Instellingen: Speler
 https://res.cloudinary.com/yktoo/image/upload/blog/vrqyquxgoncgxygly6kk.png Ymuse Instellingen: Kolommen
-{{< /carousel >}}
+```
 
 ## Kenmerken van Ymuse
 

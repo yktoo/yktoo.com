@@ -28,12 +28,12 @@ seeAlso:
 
 ## Скриншоты
 
-{{< carousel >}}
-    screenshot-main.png                  Главное окно программы.
-    screenshot-open-lang-files-dlg.png   Диалог открытия языковых файлов.
-    screenshot-diff-log-dlg.png          Диалог обнаруженных различий.
-    screenshot-find-replace-dlg.png      Диалог поиска и замены.
-    screenshot-replace-prompt-dlg.png    Диалог подтверждения замены.
-    screenshot-translation-props-dlg.png Диалог свойств перевода.
-    screenshot-settings-dlg.png          Диалог настроек программы.
-{{< /carousel >}}
+```carousel
+screenshot-main.png                  Главное окно программы.
+screenshot-open-lang-files-dlg.png   Диалог открытия языковых файлов.
+screenshot-diff-log-dlg.png          Диалог обнаруженных различий.
+screenshot-find-replace-dlg.png      Диалог поиска и замены.
+screenshot-replace-prompt-dlg.png    Диалог подтверждения замены.
+screenshot-translation-props-dlg.png Диалог свойств перевода.
+screenshot-settings-dlg.png          Диалог настроек программы.
+```

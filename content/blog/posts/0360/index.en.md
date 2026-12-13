@@ -44,24 +44,24 @@ It's the first time I noticed it's not entirely hand-written as some, printed, c
 
 Some more seminar photos:
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/5djp7gmfa0ot0359.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/on90uja6vmox3315.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/9j9d61cfrrae0347.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/5a4hafty20380026.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/y2wqv4k47efg1887.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/ok7sainljidb0770.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/g68vupgbwpzi2391.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/tzck2sbt1aks1759.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/gvchx6bwwpaq0649.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/frvxcp6n31972460.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/xnidw845s0sp0225.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/1uuq568f2tyr3308.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/szxpi32nsf2s1488.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/l2cm1grcu3pp2593.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/uaa3pyznamhm1292.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/suh8dsitxqwd3450.jpg The seminar at Aikido Centrum Leiden.
-    https://res.cloudinary.com/yktoo/image/upload/blog/606p0cfvoqsg0193.jpg The seminar at Aikido Centrum Leiden.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/5djp7gmfa0ot0359.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/on90uja6vmox3315.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/9j9d61cfrrae0347.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/5a4hafty20380026.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/y2wqv4k47efg1887.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/ok7sainljidb0770.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/g68vupgbwpzi2391.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/tzck2sbt1aks1759.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/gvchx6bwwpaq0649.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/frvxcp6n31972460.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/xnidw845s0sp0225.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/1uuq568f2tyr3308.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/szxpi32nsf2s1488.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/l2cm1grcu3pp2593.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/uaa3pyznamhm1292.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/suh8dsitxqwd3450.jpg The seminar at Aikido Centrum Leiden.
+https://res.cloudinary.com/yktoo/image/upload/blog/606p0cfvoqsg0193.jpg The seminar at Aikido Centrum Leiden.
+```
 
 On to the {{< fl "sandan" >}}!

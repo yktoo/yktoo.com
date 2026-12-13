@@ -41,19 +41,19 @@ Ondanks het weer stelt La Plagne nooit teleur. De sneeuw wordt hier beter verzor
 
 En nu, een paar epische foto’s—veel met wolken die zó laag hangen dat het leek alsof ze gewoon gezellig mee wilden doen:
 
-{{< carousel >}}
-  https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/sssffq5dx5rq9wvn5wtk.jpg La Plagne, Frankrijk.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/tqy1nigmel0dxrk4cgjf.jpg La Plagne, Frankrijk.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/zcyflpqr8ughe4vvslys.jpg La Plagne, Frankrijk.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/ae19cdev0atx2djmorth.jpg La Plagne, Frankrijk.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/wy8nf0okhtowpi5xji7n.jpg La Plagne, Frankrijk.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/zkurfk2oaldul74oyl0i.jpg La Plagne, Frankrijk.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/smes10rycxjigmcmhfmo.jpg La Plagne, Frankrijk.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/p8vdpwazekrrwuftyitu.jpg Sneeuwmannetjes. La Plagne, Frankrijk.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/usivzatqbgrw3ehrhpfl.jpg La Plagne, Frankrijk.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/brflwmkfsvsg6qzveu0h.jpg La Plagne, Frankrijk.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/yumwjnnkhmrj9agtstrx.jpg La Plagne, Frankrijk.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/em99p8wcd40vhcaocecp.jpg La Plagne, Frankrijk.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/yralvump7c9gjza2yqnx.jpg La Plagne, Frankrijk.
-  https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/t6te7ydmjxhszsq0kmbj.jpg La Plagne, Frankrijk.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/sssffq5dx5rq9wvn5wtk.jpg La Plagne, Frankrijk.
+https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/tqy1nigmel0dxrk4cgjf.jpg La Plagne, Frankrijk.
+https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/zcyflpqr8ughe4vvslys.jpg La Plagne, Frankrijk.
+https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/ae19cdev0atx2djmorth.jpg La Plagne, Frankrijk.
+https://res.cloudinary.com/yktoo/image/upload/v1743596872/blog/2025-la-plagne/wy8nf0okhtowpi5xji7n.jpg La Plagne, Frankrijk.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/zkurfk2oaldul74oyl0i.jpg La Plagne, Frankrijk.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/smes10rycxjigmcmhfmo.jpg La Plagne, Frankrijk.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/p8vdpwazekrrwuftyitu.jpg Sneeuwmannetjes. La Plagne, Frankrijk.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/usivzatqbgrw3ehrhpfl.jpg La Plagne, Frankrijk.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/brflwmkfsvsg6qzveu0h.jpg La Plagne, Frankrijk.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/yumwjnnkhmrj9agtstrx.jpg La Plagne, Frankrijk.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/em99p8wcd40vhcaocecp.jpg La Plagne, Frankrijk.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/yralvump7c9gjza2yqnx.jpg La Plagne, Frankrijk.
+https://res.cloudinary.com/yktoo/image/upload/v1743596871/blog/2025-la-plagne/t6te7ydmjxhszsq0kmbj.jpg La Plagne, Frankrijk.
+```

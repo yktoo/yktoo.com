@@ -114,12 +114,12 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/cajav
 
 В кабину танка можно было попасть, отстояв небольшую очередь, но снимать там было довольно сложно: темно, тесно и много детей.
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/lugzbf2jz3vgnztqbhc4.jpg В танке
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/kbdkbapy3bocnjl2nrvi.jpg В танке
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/nkxhvf0iugdcsspbqayp.jpg В танке
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/c59dqsaomdnnjn6msfbz.jpg Система подачи снаряда
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/lugzbf2jz3vgnztqbhc4.jpg В танке
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/kbdkbapy3bocnjl2nrvi.jpg В танке
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/nkxhvf0iugdcsspbqayp.jpg В танке
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/c59dqsaomdnnjn6msfbz.jpg Система подачи снаряда
+```
 
 Характеристика «Хоувицера»:
 
@@ -136,10 +136,10 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/cajav
 
 Танка военным показалось мало (а может, они просто хотели чувствовать себя как дома), поэтому в зале также стоял истребитель {{< fl "F-16" >}}.
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/sxkbyxjfidnky4w5bfwz.jpg Истребитель F-16.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/xwishqebtbtnptej6ytz.jpg Истребитель F-16.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/sxkbyxjfidnky4w5bfwz.jpg Истребитель F-16.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/xwishqebtbtnptej6ytz.jpg Истребитель F-16.
+```
 
 В него залезать было, к сожалению, нельзя. Вместо этого вокруг самолёта построили полосу препятствий:
 
@@ -149,10 +149,10 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/cajav
 
 Известный производитель электронного оборудования {{< wiki "Thales" >}} прикатил универсальный мобильный радар ({{< fl "Multi Mission Radar" >}}), установленный на вездеход {{< fl "Scania" >}}.
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/ntfgjqhw0wvcvodeiosy.jpg Мобильный Multi Mission Radar.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/y7kn5o8ragos92re5nyz.jpg Мобильный Multi Mission Radar.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/ntfgjqhw0wvcvodeiosy.jpg Мобильный Multi Mission Radar.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/y7kn5o8ragos92re5nyz.jpg Мобильный Multi Mission Radar.
+```
 
 Тут же рядом стояла его масштабная копия:
 
@@ -203,19 +203,19 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/cajav
 
 А вот вариант в «гражданской» расцветке:
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/une3spx7ryqb91c5qphw.jpg Электробайк Trefecta.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/c5db1cifc0etpgyf09on.jpg Электробайк Trefecta.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/une3spx7ryqb91c5qphw.jpg Электробайк Trefecta.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/c5db1cifc0etpgyf09on.jpg Электробайк Trefecta.
+```
 
 ![Электробайк Trefecta.](https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/t2ezq8imapuaqqxjwlro.jpg)
 
 А это уже более серьёзный агрегат — электромотоцикл [Orphiro](http://www.orphiro.nl/):
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/fxmyqtb8dp6npy3zgx3z.jpg Электрический мотоцикл Orphiro.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/zlgdsmrosqcv0bnoko5q.jpg Электрический мотоцикл Orphiro.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/fxmyqtb8dp6npy3zgx3z.jpg Электрический мотоцикл Orphiro.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/zlgdsmrosqcv0bnoko5q.jpg Электрический мотоцикл Orphiro.
+```
 
 Информации о нём пока что мало и он ещё не запущен в серию. Но выглядит красиво.
 
@@ -245,11 +245,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/cajav
 
 На витрине были выставлены многочисленные дозиметры и детекторы вредных веществ.
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/oi0ehbpigmvtqrgtogva.jpg Дозиметр RadEye.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/qtbcd7eipbdnx6h23vrf.jpg Детектор газа AirSense.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/c0on7sb8rqzt7p9olo5f.jpg Монитор химических веществ.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/oi0ehbpigmvtqrgtogva.jpg Дозиметр RadEye.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/qtbcd7eipbdnx6h23vrf.jpg Детектор газа AirSense.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/c0on7sb8rqzt7p9olo5f.jpg Монитор химических веществ.
+```
 
 Значительная часть экспозиции минобороны была расположена снаружи, под открытым небом.
 
@@ -337,10 +337,10 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/cajav
 
 Разумеется, было много примеров {{< fl "3D" >}}-напечатанных предметов.
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/lm50jssfg2nfu9qjzgwn.jpg Напечатанные 3D-львы.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/ufxs2hcc4avaz1nj0cgl.jpg Напечатанная на 3D-принтере реактивная турбина.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/lm50jssfg2nfu9qjzgwn.jpg Напечатанные 3D-львы.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/ufxs2hcc4avaz1nj0cgl.jpg Напечатанная на 3D-принтере реактивная турбина.
+```
 
 Была даже целая акустическая система, послушать которую, к сожалению, было нельзя:
 
@@ -422,10 +422,10 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/cajav
 
 Вот {{< fl "McLaren 570S" >}} выглядит заметно эффектнее, хотя он, скажем мягко, скорее анти-экологичен. Он почему-то рекламировал здесь телефоны {{< fl "OnePlus" >}}.
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/bt9muykqhkkrdjnmnrtg.jpg McLaren 570S Coupe.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/l5hwnuyhaq3zzfd8wyid.jpg McLaren 570S Coupe.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/bt9muykqhkkrdjnmnrtg.jpg McLaren 570S Coupe.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/l5hwnuyhaq3zzfd8wyid.jpg McLaren 570S Coupe.
+```
 
 ### И все-все-все
 
@@ -457,13 +457,13 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/cajav
 
 Они встречали тебя в проходах, как например, очень симпатично моргающий {{< fl "Phi" >}} или мимимишный {{< fl "Alpha Mini" >}}:
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/qzfz89geudrzh5l4umhn.jpg Phi.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/lc0q0mooympzeklbcazm.jpg Тоже Phi.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/sgn6qo036uklrcvpifwd.jpg Alpha Mini.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/yaqnwyze9esgnjgh9xt5.jpg Sanbot.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/wvfwir75cf1y1atfau7i.jpg Zora. Надпись: «Руками не трогать».
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/qzfz89geudrzh5l4umhn.jpg Phi.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/lc0q0mooympzeklbcazm.jpg Тоже Phi.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/sgn6qo036uklrcvpifwd.jpg Alpha Mini.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/yaqnwyze9esgnjgh9xt5.jpg Sanbot.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/wvfwir75cf1y1atfau7i.jpg Zora. Надпись: «Руками не трогать».
+```
 
 ### Футболисты
 
@@ -491,11 +491,11 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/cajav
 
 {{< fl "Ozobot" >}} и комплекты {{< fl "mBot" >}} можно было приобрести тут же. Стоимость «шарика» не такая уж маленькая — **€ 70**.
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/wftut7h6y8e4bw2oz6tn.jpg Ozobot.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/yno3g4521gp9zqnj3dvr.jpg Роботы mBot.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/z2ur7xsv0z5hbgd6qus1.jpg Роботы mBot.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/wftut7h6y8e4bw2oz6tn.jpg Ozobot.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/yno3g4521gp9zqnj3dvr.jpg Роботы mBot.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/z2ur7xsv0z5hbgd6qus1.jpg Роботы mBot.
+```
 
 ### Pink to the Future
 
@@ -503,26 +503,26 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/cajav
 
 Здесь они предлагали попробовать собрать Лего с помощью роботов: 
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/fpo2qojjo5xwfxljpggc.jpg Робот для сборки Лего.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/qxvqaet5ymipxfzfgpag.jpg Робот для сборки Лего.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/xaouow3as9g7ogbk3mfr.jpg Роботы для сборки Лего.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/uhskilzdwfpbybmvwkyu.jpg Робот-манипулятор.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/fpo2qojjo5xwfxljpggc.jpg Робот для сборки Лего.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/qxvqaet5ymipxfzfgpag.jpg Робот для сборки Лего.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/xaouow3as9g7ogbk3mfr.jpg Роботы для сборки Лего.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/uhskilzdwfpbybmvwkyu.jpg Робот-манипулятор.
+```
 
 ### Сделай сам
 
 Здесь же подрастающее поколение учили основам робототехники и программирования.
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/ej4ufmtqfc2idx4ppdsd.jpg Программирование для самых маленьких.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/elrummjttbp6g5yssf0i.jpg Программирование для самых маленьких.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/hydukehlilkactdnuvpi.jpg Программирование для самых маленьких.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/zcjki4khofj02uhohimy.jpg Построй своего робота.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/zbilxz0pwo9crn5tiu4p.jpg Робомашина и робособака.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/ilhtbync5y712vxyxqpo.jpg Сборка моделей.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/eevu36zzghncvxb62u9e.jpg Набор для изучения альтернативных источников энергии.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/ej4ufmtqfc2idx4ppdsd.jpg Программирование для самых маленьких.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/elrummjttbp6g5yssf0i.jpg Программирование для самых маленьких.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/hydukehlilkactdnuvpi.jpg Программирование для самых маленьких.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/zcjki4khofj02uhohimy.jpg Построй своего робота.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/zbilxz0pwo9crn5tiu4p.jpg Робомашина и робособака.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/ilhtbync5y712vxyxqpo.jpg Сборка моделей.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/eevu36zzghncvxb62u9e.jpg Набор для изучения альтернативных источников энергии.
+```
 
 ### Бои роботов
 
@@ -552,10 +552,10 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/cajav
 
 Отдельная секция была посвящена дронам, но по сравнению с роботами их тут было не так много. 
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/ordzzxt6iadw42kgdnrr.jpg Дроны.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/bqhjynptinzpwr014unq.jpg Дроны.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/ordzzxt6iadw42kgdnrr.jpg Дроны.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/bqhjynptinzpwr014unq.jpg Дроны.
+```
 
 ## Гейминг и VR
 
@@ -563,12 +563,12 @@ image: "https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/cajav
 
 Самые крупные стенды были у {{< fl "Ubisoft" >}} и {{< fl "Samsung" >}}:
 
-{{< carousel >}}
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/w1hfohb2aviq3h6vxpbw.jpg Стенд Ubisoft.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/uxqpmua1pzeoyk8bh3at.jpg Стенд Ubisoft.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/dveu26722xaf19bgcnau.jpg Гейминг — XBOX One X.
-    https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/lmlmma60xpzxjlhagikj.jpg Гейминг — Samsung Galaxy S10.
-{{< /carousel >}}
+```carousel
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/w1hfohb2aviq3h6vxpbw.jpg Стенд Ubisoft.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/uxqpmua1pzeoyk8bh3at.jpg Стенд Ubisoft.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/dveu26722xaf19bgcnau.jpg Гейминг — XBOX One X.
+https://res.cloudinary.com/yktoo/image/upload/blog/2019-bright-day/lmlmma60xpzxjlhagikj.jpg Гейминг — Samsung Galaxy S10.
+```
 
 На стенде Самсунга выстроилась длинная очередь желающих потрогать складной {{< fl "Galaxy Fold" >}}. Тоже мне, невидаль.
 
