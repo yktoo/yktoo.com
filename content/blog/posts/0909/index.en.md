@@ -43,6 +43,24 @@ New version highlights:
 
 Now a bit more details on the above.
 
+### Performance
+
+Back in the day, I sweated quite a bit trying to make Ymuse process lists faster, the play queue in particular. In fact, that was one of my main reasons for developing my own MPD client in the first place: Sonata, which I was using at the time, was incredibly sluggish (unsurprisingly, given that it was written in Python).
+
+Ymuse coped just fine with my playlist of **16 thousand**-odd tracks, but any change to it (reloading the list, adding or removing tracks, etc.) was still slow. Finding a solution was complicated by the fact that the GTK documentation is pretty scarce, while its features' implementations are inconsistent, and prone to changes from version to version. On top of that came quirks of `gotk3`, the library that makes it possible to use GTK in Go programs in the first place.
+
+And then came Claude, which essentially meant a revolution in application programming (and I'm still trying to wrap my head around it). I asked it to find out where all the ~~money~~ resources went. Just six minutes later it discovered that the main slowdown came from the list clearing procedure: it removed rows from first to last, and every removal forces GTK to recalculate the filter for all the remaining ones. The "why" question I'd rather leave to the developers of `gtk_list_store_clear()`. Claude, meanwhile, ran a benchmark with the removal order reversed, from the last row to the first, and the results were, well, peculiar:
+
+{{< table "table" >}}
+| Rows   | Removal from the start | Removal from the end | Filling the list (for comparison) |
+|--------|------------------------|----------------------|-----------------------------------|
+| 10,000 | 0.68 s                 | 0.034 s              | 0.31 s                            |
+| 20,000 | 3.99 s                 | 0.060 s              | 0.74 s                            |
+| 40,000 | 21.06 s                | 0.127 s              | 1.52 s                            |
+{{< /table >}}
+
+On a list of **40 thousand** rows, removal became no less than **166** times faster! We then optimised loading even further by hiding rows from the filter (`GtkTreeModelFilter`) when it isn't in use, and pulled a couple more tricks. As a result, Ymuse is as snappy as ever with my playlist.
+
 ### Dark mode
 
 [Andy Bruce](https://github.com/andychenbruce) [contributed](https://github.com/yktoo/ymuse/pull/100) support for the system colour scheme: Ymuse reads it from the XDG Settings portal, so it switches between the light and dark variants of your GTK theme together with the rest of the desktop, including when the preference changes while it's running.

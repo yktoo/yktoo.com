@@ -43,6 +43,24 @@ De belangrijkste vernieuwingen:
 
 Nu wat meer details.
 
+### Prestaties
+
+Ik heb indertijd heel wat zweetdruppels gelaten om Ymuse lijsten sneller te laten verwerken, met name de wachtrij. Sterker nog, dat was voor mij een van de belangrijkste redenen om een eigen MPD-cliënt te ontwikkelen: Sonata, dat ik toen gebruikte, was genadeloos traag (nogal logisch aangezien het in Python geschreven was).
+
+Met mijn afspeellijst van ruim **16 duizend** nummers kon Ymuse prima overweg, maar elke wijziging daarin (herladen, nummers toevoegen of verwijderen, enz.) was traaaaaag. Het zoeken naar een oplossing werd bemoeilijkt doordat de documentatie van GTK nogal karig is, terwijl de functionaliteit hier en daar gebrekkig en/of inconsequent is geïmplementeerd, en ook nog eens per versie verandert. Daar kwamen de *quirks* van `gotk3` bovenop, de bibliotheek die het überhaupt mogelijk maakt om GTK in Go-programma's te gebruiken.
+
+En toen kwam Claude, wat in feite een revolutie betekende op het gebied van applicatieprogrammering (en ik ben er nog steeds niet helemaal uit). Ik vroeg hem uit te zoeken waar al de resources naartoe gingen. Slechts zes minuten later bleek dat de grootste vertraging werd veroorzaakt door de procedure voor het leegmaken van de lijst: deze verwijderde rijen van de eerste tot de laatste, en bij elke verwijdering moest GTK het filter voor alle overgebleven rijen opnieuw berekenen. De vraag "waarom" laat ik liever over aan de ontwikkelaars van `gtk_list_store_clear()`. Claude voerde ondertussen een benchmark uit met de verwijderingsvolgorde omgekeerd, van de laatste rij naar de eerste, en de resultaten waren, nou ja, merkwaardig:
+
+{{< table "table" >}}
+| Rijen  | Verwijderen vanaf het begin | Verwijderen vanaf het einde | Lijst vullen (ter vergelijking) |
+|--------|-----------------------------|-----------------------------|---------------------------------|
+| 10.000 | 0,68 s                      | 0,034 s                     | 0,31 s                          |
+| 20.000 | 3,99 s                      | 0,060 s                     | 0,74 s                          |
+| 40.000 | 21,06 s                     | 0,127 s                     | 1,52 s                          |
+{{< /table >}}
+
+Bij een lijst met **40 duizend** rijen ging het verwijderen maar liefst **166** keer sneller! Vervolgens hebben we het laden nog verder geoptimaliseerd door rijen uit het filter (`GtkTreeModelFilter`) te verbergen wanneer dit niet in gebruik is, en hebben we nog een paar andere trucjes toegepast. Het resultaat is dat Ymuse zelf met mijn afspeellijst echt vlot werkt.
+
 ### Donkere modus
 
 [Andy Bruce](https://github.com/andychenbruce) heeft ondersteuning voor het systeemkleurenschema [bijgedragen](https://github.com/yktoo/ymuse/pull/100): Ymuse leest het uit via het XDG Settings-portaal en wisselt samen met de rest van het bureaublad tussen de lichte en donkere variant van je GTK-thema, ook als de instelling verandert terwijl Ymuse draait.
